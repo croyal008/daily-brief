@@ -1,6 +1,6 @@
 {
- "date": "2026-11-28",
- "generated_at": "2026-11-28T11:03:15+00:00",
+ "date": "2026-11-29",
+ "generated_at": "2026-11-29T11:04:26+00:00",
  "ai_summaries": true,
  "topics": [
   {
@@ -72,28 +72,28 @@
  ],
  "overview": [
   {
+   "topic": "world",
+   "text": "Spain votes in a snap election that could bring a far-right party into government for the first time since Franco."
+  },
+  {
+   "topic": "world",
+   "text": "An explosion at a school in eastern Afghanistan killed 10 and wounded 110, mostly children, apparently originating in a neighboring explosives depot."
+  },
+  {
+   "topic": "world",
+   "text": "Myanmar military airstrikes on a wedding venue and market killed at least 30, days after an international court found the state committed genocide."
+  },
+  {
+   "topic": "science",
+   "text": "The EPA says no elevated lead levels turned up in Iowa's drinking water after the army detonated the nation's lead azide stockpile."
+  },
+  {
    "topic": "us",
-   "text": "A powerful Thanksgiving storm hit the East Coast, leaving hundreds of thousands without power; restoration is under way as rain eases."
-  },
-  {
-   "topic": "politics",
-   "text": "U.S. forces disabled a commercial ship that allegedly tried to breach the Iran blockade, according to Central Command."
-  },
-  {
-   "topic": "politics",
-   "text": "Bipartisan lawmakers urge Trump to rescind Putin's invitation to next month's G20 summit in Florida over alleged intelligence-sharing with Iran."
-  },
-  {
-   "topic": "world",
-   "text": "Canada's top court largely upheld Quebec's ban on religious symbols for public sector workers."
-  },
-  {
-   "topic": "world",
-   "text": "An explosion near a school in Afghanistan killed at least seven students and injured nearly 100, officials say."
+   "text": "A Somali American Uber driver attacked near Minneapolis in an alleged hate crime has died of his injuries."
   },
   {
    "topic": "local",
-   "text": "The Spurs rallied from 20 down to beat the Lakers 99-96 and reach the NBA Cup knockout round."
+   "text": "Three people were killed and four injured in a San Antonio east side crash allegedly caused by an intoxicated driver."
   }
  ],
  "upcoming": [
@@ -104,7 +104,7 @@
    "matchup": "Spurs vs. Celtics",
    "time": "3:00 PM",
    "start": "2026-11-29T15:00:00-06:00",
-   "today": false,
+   "today": true,
    "tv": "NBA TV, DAZN SAS",
    "record": "16-4",
    "opp_record": "12-7",
@@ -122,548 +122,517 @@
    "record": "5-7",
    "opp_record": "6-4",
    "live": false
+  },
+  {
+   "team": "UTSA",
+   "opponent": "North Texas",
+   "home": true,
+   "matchup": "UTSA vs. North Texas",
+   "time": "7:00 PM",
+   "start": "2026-12-05T19:00:00-06:00",
+   "today": false,
+   "tv": "ABC",
+   "record": "10-2",
+   "opp_record": "8-4",
+   "live": false
   }
  ],
  "stories": [
   {
-   "headline": "✅ Spurs 99, Lakers 96",
-   "summary": "Final · vs. Lakers · Record 16-4",
-   "stat": "Stephon Castle: 26 PTS, 9 AST",
-   "sources": [
-    {
-     "name": "ESPN recap",
-     "url": "https://www.espn.com/nba/recap?gameId=401909333"
-    }
-   ],
-   "id": "team-san-antonio-spurs",
-   "topic": "myteams",
-   "why": ""
-  },
-  {
-   "headline": "✅ UTSA 28, Tulsa 22",
-   "summary": "Final · vs. Tulsa · Record 10-2",
-   "stat": "AJ Wilson: 4 REC, 153 YDS, 2 TD",
-   "sources": [
-    {
-     "name": "ESPN recap",
-     "url": "https://www.espn.com/college-football/recap?gameId=401862840"
-    }
-   ],
-   "id": "team-utsa-roadrunners",
-   "topic": "myteams",
-   "why": ""
-  },
-  {
    "id": "local-3",
    "topic": "local",
-   "headline": "Spurs erase 20-point deficit to beat Lakers, reach NBA Cup knockouts",
-   "summary": "San Antonio rallied to beat Los Angeles 99-96 and advance to the NBA Cup knockout round as a wild card.",
-   "why": "The comeback keeps the Spurs' Cup run alive.",
-   "sources": [
-    {
-     "name": "Yahoo Sports",
-     "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQUEM0aXhSaENKaVJTbFNTaXVnV05YSjVPM01Lc04tWFZ5QTFQM2hNalVXNWJqYWQ4ZlpCX1BHSElDN19CZlM4S2RzMkE5MnhWa3NUdjlxNmNUbWZiejk2c04ydFlsWnNoSTg0NGZuUm9MWnF0TlZIZzNjOVJvZVJmSG9tQzlYZzV1RnFPU3JkWEpUWjdlYnhzWGRGVDlwNmlWUjc5RTIzUEdwM3pZR0VnU0xVQzAwemxMeHZfck1BVzNpM2xkRkh3LUxvT0UyaTNjclBEQWNGWklOSkFCTzJZa3lGZUJISmE3X0V0b18zdGpxVzVqUVdnR004cEUzUG9o?oc=5"
-    },
-    {
-     "name": "Sports Illustrated",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOX18yRzJnLUhLcFBhNFBZTEs4b0lfTXFkbHhPR0E5eFdRcHpKdzZyTkxzYnlmUWx6cjhEbzk0VjVCTHhRVy1FZTc4RHlhWVpCNlhlWjVzekdQT3pwelpSbVdXMzg0bi1la1h5SkEtQUNfeTgySmJGamstZG82bVFRRjZyRmd0UklYa085RzZtcmNseXhVa0pmd3hVU1JCaW9LSjZlYTBCcmlkWnJpZFQ3aW0zLUQ?oc=5"
-    },
-    {
-     "name": "Reuters",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTExSVjAwVjhmZzZzaFdVU3dFNlZ3Um40M2RMWk5xWmd6UVd0aGE1emtfMmJrUDNTMFRCWkx5S0swY2tqU1c4ZkdabllDQWpRZ01pc0tFUlFyTlFHQldGTWJRUnZYTnZDNVRNQ0pONEE2dVBka3hObDhObFFGaHUwWm43Z2Z4Zl8xVFRRaFJja1dieFpTUXB3dF9RelowVEd5RkRvZ1JTam5tQmxnOEk3Tg?oc=5"
-    }
-   ],
-   "time": "2026-11-28T09:33:43+00:00"
-  },
-  {
-   "id": "local-11",
-   "topic": "local",
-   "headline": "UTSA beats Tulsa, earns home field for American title game",
-   "summary": "UTSA took down Tulsa to clinch home-field advantage in the American Conference championship game.",
-   "why": "",
-   "sources": [
-    {
-     "name": "San Antonio Express-News",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPWTdXU2xPWDZONUVZb0J4NDJ0eEF0RjFDRk8ybTBhaXBIaHRLa1RsODNoOUctSEpWLUpVVUxmRThaRHVoNjAwODA3ZFBlU2hCWTFPTURpdURzNHhIYzhSeVlraTBQaG9KQm94d0RJUldHcXFKWjJIeEwwRE14RE1hUF9FMHA5NDk4d1hGX0h6VTNBNkpqVHhlUFhpbDU1U2h5WHlQZ0pNdGwzbWlOUlhZMFV2V0M?oc=5"
-    },
-    {
-     "name": "NOLA.com",
-     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPdXJoQnFRYXowNnRhYlQzdXVDTjkwRGNMTVNiQ0NpZnpfWmZlU3NqQmhzNFhUTlExNE43Y2Q1cU93QmhGdXhfMUZmMUs5UjJiZmM1Vl9DWHJVUmxCbW9oMVhQWkRENmgtRGdXNnMyNzkyOGhobmJZSG5ua0E1V0hpV0VuOGFIUGVhUDJ3TTJGZDBwdTE5TkJWZzAzeTBHWGRxaGdhQ3lqZU04OE5QN3JVVXB0bklDTlFfLThGdGpGSGlMeVBjWlNmQWFLaTB5Y1BPN1RkWHdTUlB1Qm_SAeABQVVfeXFMT1hOTkoySVBOTE9XeHJqY1J3bG5QbTZZenhSYWd2ZkUtSGhoc01zQWJPT29qbWM3TklYWnh5X2hweHU0Y01CYlBlcTNuaWZrUXIwbWx2QU5iUWVjSndSZ2hvWlY3b2hOMUhmbHRWZDBsRzlyOWFHZGZ5UWRHQkVCWXFvVC1UYnd4amtYTllaV0lOTTl1WEdzV0JCOVJQaVFHY0tUUkkzbUZIaGNHX1RTYzdCVjluWllzUUxid0hfTjdBcW9zSjVUY3Q4eWNCNnhIeGJMSjNLWlk5RkVjT0pnOGQ?oc=5"
-    }
-   ],
-   "time": "2026-11-28T00:01:00+00:00"
-  },
-  {
-   "id": "local-4",
-   "topic": "local",
-   "headline": "Truck crashes into San Antonio dog daycare on Thanksgiving",
-   "summary": "A truck crashed into a San Antonio dog daycare on Thanksgiving, and one dog is still missing.",
-   "why": "",
+   "headline": "Three killed in San Antonio crash blamed on intoxicated driver",
+   "summary": "Police say an intoxicated driver allegedly caused a multivehicle crash on San Antonio's East Side, killing three, including an adult and two children, and injuring four. An 18-wheeler was involved.",
+   "why": "A deadly local crash on city roads, with children among the victims.",
    "sources": [
     {
      "name": "KSAT",
-     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPTXRGTU4tYnFHVGpubHJicl95WTBxZFFRclJiR0E1VUc4T3VJLVR4Q2lPVGhGY2JMWWRRQy04SndheDA5TWh1YjhVRkhJVkVTeTJDMmhsYUYtbWxDNHJTSUtPd3l3LTBvMmhrNHRyMXhjRGR4WS1hQVgzOHZxSmhEUnVTMXBYTmtkT1dfaTA5TDVGc1c0OVE0NG0xMzZYWVgtdUFodEQ5eVdOaElKdXg5VVVPQVI5NlRsVTJwYW9TNG95YUxXTWd4Tmh3?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNWkZHdmM2Z0ZRWkRxSWh5eUhNYnAtTE02NllLMDFfQ25QU09mSHAtTmtxZ3hacTZZbF9jNkdVMW4yZm1vM0tJLXJONVFvbTFEYkpJbEFnZm9aa2tHSERDbDUtU1dGVExWQVYxaENQTHZxNW5vLWRhbzV4T3VMQ0duOWthWDNkLU9IYlVPZk45Vm9ONThnWGFWejI1S0t3SkpJS3c?oc=5"
     },
     {
-     "name": "MySA",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPRFNoQnVmUTNTRWpLdlhfYndHMnl5OG1WRTdlX2JNUXBodXY5a2dtQ0JkZGY4N0hNVjVhLW01Q0xEWjdCSkhYc3dVcTFkQXI0NklBcTRxYnkzZGJTd2s0c2ZjWDFEYUFzaXpScHppd1JLMGJfTmlDNWJwOGNFek43MEJYZHN5RVFqUlFONUhzejRURV82dElKVnBUMA?oc=5"
+     "name": "kens5.com",
+     "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQbDM0MmZBVW1RU1FzWFRJRTJ1YzIyMEo3a0g0T0hVN1Q1REh5eHBpYnFGSWFXTk1jaG5HMWxuZlhvQkJteDc1V21fbjVoS0lJc1Nrd3NnMHpLb3MwRXJZTDJZbEJNNUlHS0FkOUZmcldQc1pEZ1djdVNJQ1VYVGpEUVh5dTFFTVloUDloUTB4aHQxUTdCdXdvNFA5X0xJMlVhYWJvSGJWb0toeW5tMHktYlpSQjBZeFdORFNISGJGbVd0TnF5SElvdzAyUmNGREdEMzNlSC03S2ZmbU9GVGFVZ21sLTlDb3FoNnk5dE1wdFNWRUZrYWc?oc=5"
     },
     {
-     "name": "Oskaloosa Herald",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPcDJ1M1JLSUtHbl9FclM2WGFXMHhJem1fZC1nSEZkT3BRTFZJQjlNN1pySUtjS3lUUUcyckJmdlBKV0NSZ1ZnWGx4dmFDcjFCbnJvSHBaMjlqM1lvRWw5V253MVQ1a3MzTzh3Y1IyOUE1UHpZRGZMSHVJREFSTE5FMG5sT0c2WkdSUDBwS1E1V25iWG5BLWd6eWwwS3E4Wk40dHl5TVpaWW8wOU9pQkt3OXpEQ0FEc3c1?oc=5"
+     "name": "WOAI",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQdVlDYUR1NlFwelZDUTF0Y3h2TVVEVXhCVktOSlZGMjNWVXY2RVF1SERISnV3UWNtV2Z2X0xPQngzbmxha0RUVWdvOWdyeWlGbU9rdnItbHV3TWRKSmVfN2pILTczeWRRdlBENnh1Vl93eWxwbjZxN3pRajJGTUdKR1M1bzRmVDJIZVFLay02c01NZDRhd1ctN3VJOEpkNkQwOHFkWA?oc=5"
     }
    ],
-   "time": "2026-11-28T05:44:29+00:00"
+   "time": "2026-11-29T06:30:09+00:00"
   },
   {
-   "id": "us-3",
-   "topic": "us",
-   "headline": "Thanksgiving storm batters East Coast, knocking out power to nearly 1 million",
-   "summary": "A powerful storm flooded streets and downed trees and power lines from New York to Virginia. Skies cleared Friday and power is slowly being restored to hundreds of thousands of customers.",
-   "why": "Outages and flooding disrupted holiday plans and travel across a large part of the country.",
-   "sources": [
-    {
-     "name": "NPR",
-     "url": "https://www.npr.org/2026/11/27/g-s1-156004/up-first-newsletter-thanksgiving-storm-black-friday-shopping-asylum-supreme-court"
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/11/28/parts-of-us-clean-up-after-thanksgiving-storm-lashes-east-coast?traffic_source=rss"
-    }
-   ],
-   "time": "2026-11-28T03:00:00+00:00"
-  },
-  {
-   "id": "us-5",
-   "topic": "us",
-   "headline": "OpenAI countersues Apple over alleged trade secret theft",
-   "summary": "OpenAI accuses Apple of stealing trade secrets and discouraging hardware suppliers from working on future OpenAI devices. It follows Apple's suit accusing OpenAI of poaching employees.",
-   "why": "The dispute between two major tech firms could shape the AI device market.",
-   "sources": [
-    {
-     "name": "CBS News",
-     "url": "https://www.cbsnews.com/news/openai-countersues-apple-trade-secrets-lawsuit/"
-    },
-    {
-     "name": "The Guardian",
-     "url": "https://www.theguardian.com/technology/2026/nov/27/openai-countersues-apple-trade-secrets"
-    }
-   ],
-   "time": "2026-11-27T23:28:50+00:00"
-  },
-  {
-   "id": "us-1",
-   "topic": "us",
-   "headline": "Postponed Macy's 100th Thanksgiving Day parade gets a do-over with 100 balloons and 1,000 clowns",
-   "summary": "Macy's 100th Thanksgiving Day Parade is taking place a few days later than the holiday after being postponed due to bad weather",
+   "id": "local-5",
+   "topic": "local",
+   "headline": "UTSA draws North Texas in American Conference title game",
+   "summary": "The UTSA Roadrunners will host North Texas for the American Conference football championship, after beating Tulsa.",
    "why": "",
    "sources": [
     {
-     "name": "ABC News",
-     "url": "https://abcnews.com/US/wireStory/postponed-macys-100th-thanksgiving-day-parade-gets-100-138494330"
+     "name": "UT San Antonio Today",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOUDBCRHMxU1RNWkVqVG00R2dibHg1eTV3cEN6eVJoOF9rZUlTTDV2eUZxcnNBSU84Y1pLaWRBUGk1Ni1vdU1wdENDd2xDV2JjT1R6eGxxT2JBQUQwYURCUlVnOXBLNFhINWt1OWEtcDNKUzlRamVBeUJpWWtmS3VtRl8xcjBfOVdrQl85VGRpd05SbUY1czRkQThVdkZKTHc?oc=5"
     },
     {
-     "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/videos/cmx29qd8ew4xo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "name": "NPR",
-     "url": "https://www.npr.org/2026/11/27/nx-s1-6043796/new-balloons-will-fly-in-the-postponed-100th-macys-thanksgiving-day-parade"
+     "name": "San Antonio Express-News",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNX3JDOVRxWlRHaUJQcS1Db0g5UXVzcm5pYVN4N2JVV1NUU0N3Y3dCUkRsX00zc0pycG1BVVl1VVhVT3AzS0hkYUcza1JFWUQtWUgxOHpOVTlkY2ZPQ0FVS0NiRGtrdWVHYjdUZjZfTzRGTTZVR19Qc2tHZTA0S3FGckdHTEhFVHg0SVJiWlBQbFhUQ1RNbjg2NzdIZ2doN0hDRVVSTllEbUplQVYyNnlMVjh3?oc=5"
     }
    ],
-   "time": "2026-11-28T08:55:07+00:00"
+   "time": "2026-11-29T00:44:19+00:00"
+  },
+  {
+   "id": "local-12",
+   "topic": "local",
+   "headline": "Cold front with gusty winds arrives in San Antonio",
+   "summary": "A cold front bringing gusty winds is moving into San Antonio, according to MySA.",
+   "why": "Affects weekend plans and outdoor decorations.",
+   "sources": [
+    {
+     "name": "MySA",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVlU5eDUwRUpnMmQwbUhHU3IzRDhXVkdxaHAxajZ3a25IcUFsSGRHSGlPU1N0SS01cnVYcTZpNDNWaXdRZ0EzQ3VUdElkczVJd2gzNFFkUEpXOUtDRnpoY09CR29USzIzNl9xVXRtbFRWY3l0Z3UyOWNIcDhfRnd3Y1lRTkZaWElieG1TREFB?oc=5"
+    }
+   ],
+   "time": "2026-11-29T10:17:31+00:00"
+  },
+  {
+   "id": "us-2",
+   "topic": "us",
+   "headline": "Somali American Uber driver attacked near Minneapolis dies",
+   "summary": "Mohamed Yusuf died Saturday at Hennepin County Medical Center from injuries after a passenger assaulted him earlier this month. His family and CAIR-Minnesota call the attack a hate crime.",
+   "why": "A possible hate crime that has drawn national attention.",
+   "sources": [
+    {
+     "name": "ABC News",
+     "url": "https://abcnews.com/US/wireStory/somali-american-uber-driver-attacked-minneapolis-died-138505252"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/11/29/somali-american-uber-driver-attacked-in-minneapolis-dies-from-injuries?traffic_source=rss"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/us-news/2026/nov/28/minnesota-somali-uber-driver-death-cair"
+    }
+   ],
+   "time": "2026-11-29T07:13:32+00:00"
+  },
+  {
+   "id": "us-8",
+   "topic": "us",
+   "headline": "Supreme Court to decide if assault weapons bans are constitutional",
+   "summary": "The Supreme Court is set to hear arguments in a major case on whether assault weapons bans violate the Second Amendment.",
+   "why": "The ruling could reshape gun laws nationwide.",
+   "sources": [
+    {
+     "name": "ABC News",
+     "url": "https://abcnews.com/US/wireStory/supreme-court-decide-assault-weapons-bans-violate-amendment-138495369"
+    }
+   ],
+   "time": "2026-11-28T15:47:09+00:00"
+  },
+  {
+   "id": "us-4",
+   "topic": "us",
+   "headline": "Regulators close United Fidelity Bank, biggest failure since 2024",
+   "summary": "Federal regulators closed United Fidelity Bank, the seventh U.S. bank to fail this year according to the FDIC and the largest closure since 2024.",
+   "why": "",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2026/11/28/nx-s1-6056410/united-fidelity-bank-failure-first-citizens"
+    }
+   ],
+   "time": "2026-11-29T02:03:19+00:00"
   },
   {
    "id": "politics-1",
    "topic": "politics",
-   "headline": "Two million children have lost food stamp benefits",
-   "summary": "Cuts in the Republican domestic policy bill were meant to root out fraud and push adults to work. The New York Times reports two million children have lost benefits.",
-   "why": "The cuts directly affect household food budgets for millions of families.",
-   "sources": [
-    {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/11/28/us/politics/millions-of-children-are-losing-food-stamps.html"
-    }
-   ],
-   "time": "2026-11-28T10:02:17+00:00"
-  },
-  {
-   "id": "politics-4",
-   "topic": "politics",
-   "headline": "U.S. forces disable ship allegedly trying to breach Iran blockade",
-   "summary": "A U.S. military aircraft struck a Palau-flagged commercial ship with precision munitions after multiple warnings, Central Command said.",
-   "why": "It shows the U.S. enforcing its blockade of Iran with force.",
+   "headline": "Spain votes in election that could put far right in power",
+   "summary": "Spaniards are voting in a snap general election in which Socialist PM Pedro Sánchez faces a conservative and far-right coalition including Vox. It would be the first far-right government since Franco.",
+   "why": "A major political shift in a large European country.",
    "sources": [
     {
      "name": "CBS News",
-     "url": "https://www.cbsnews.com/live-updates/iran-war-trump-us-threats-diplomacy-strait-of-hormuz/"
-    }
-   ],
-   "time": "2026-11-28T10:26:51+00:00"
-  },
-  {
-   "id": "politics-12",
-   "topic": "politics",
-   "headline": "Lawmakers urge Trump to disinvite Putin from G20 summit",
-   "summary": "A bipartisan group wants Trump to rescind Vladimir Putin's invitation to next month's G20 in Florida over alleged intelligence-sharing with Iran.",
-   "why": "",
-   "sources": [
+     "url": "https://www.cbsnews.com/news/spain-elections-pedro-sanchez-peoples-party-vox/"
+    },
     {
-     "name": "CBS News",
-     "url": "https://www.cbsnews.com/video/lawmakers-ask-trump-to-rescind-putins-g20-invitation-over-alleged-intelligence-sharing-with-iran/"
-    }
-   ],
-   "time": "2026-11-28T01:03:29+00:00"
-  },
-  {
-   "id": "world-1",
-   "topic": "world",
-   "headline": "Canada's top court upholds Quebec ban on religious symbols",
-   "summary": "The Supreme Court largely upheld a Quebec secularism law barring public sector workers from wearing conspicuous religious symbols, in a closely watched ruling.",
-   "why": "The ruling tests the balance between minority rights and government power.",
-   "sources": [
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/videos/cke8905v712no?at_medium=RSS&at_campaign=rss"
+    },
     {
      "name": "The Guardian",
-     "url": "https://www.theguardian.com/world/2026/nov/27/canadas-top-court-upholds-quebec-law-barring-public-sector-workers-from-wearing-religious-symbols"
-    },
-    {
-     "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/cq3dgpy9lem3o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/11/27/world/canada/canada-supreme-court-quebec-religion-bill-21.html"
+     "url": "https://www.theguardian.com/world/2026/nov/28/spain-vote-election-could-far-right-power-first-time-franco"
     }
    ],
-   "time": "2026-11-27T21:17:12+00:00"
+   "time": "2026-11-29T10:34:59+00:00"
   },
   {
-   "id": "world-5",
-   "topic": "world",
-   "headline": "Seven students killed, nearly 100 injured in Afghanistan blast",
-   "summary": "An Afghan interior ministry spokesman says the explosion was caused by carelessness at a nearby explosives depot. Officials say casualty figures are preliminary.",
-   "why": "",
+   "id": "politics-5",
+   "topic": "politics",
+   "headline": "SNAP cuts have cost two million children food benefits",
+   "summary": "Republicans said cuts in their domestic policy bill would root out fraud and push adults to work, but two million children have lost food stamp benefits.",
+   "why": "Shows the real-world effect of the federal policy change on families.",
    "sources": [
     {
-     "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/ckp80jyz6dl8o?at_medium=RSS&at_campaign=rss"
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/11/28/us/politics/snap-cuts-children-trump.html"
     }
    ],
-   "time": "2026-11-28T10:14:37+00:00"
+   "time": "2026-11-28T10:02:18+00:00"
+  },
+  {
+   "id": "politics-3",
+   "topic": "politics",
+   "headline": "GOP fights over MAGA's future after midterm losses",
+   "summary": "A fight is escalating inside the Republican Party over the direction of the movement President Trump started, following a poor midterm showing.",
+   "why": "Shapes the party's course heading into the next political cycle.",
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/11/29/us/politics/trump-republicans-midterms-losses-maga-future.html"
+    }
+   ],
+   "time": "2026-11-29T10:01:50+00:00"
   },
   {
    "id": "world-3",
    "topic": "world",
-   "headline": "Kenyan cult leader convicted over 123 more deaths",
-   "summary": "Paul Mackenzie was found guilty of killing 123 followers, weeks after being jailed for the mass murder of children.",
-   "why": "",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/28-11-sv-kenya-cult-leader-paul-mackenzie?traffic_source=rss"
-    },
-    {
-     "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/cmy49de4xx1zo?at_medium=RSS&at_campaign=rss"
-    }
-   ],
-   "time": "2026-11-28T09:59:11+00:00"
-  },
-  {
-   "id": "tech-1",
-   "topic": "tech",
-   "headline": "The M5 MacBook Air just got its biggest discount since Apple raised the price",
-   "summary": "If you’ve been holding off on buying a new MacBook Air since Apple raised prices by $200 in June, you’re in luck.",
-   "why": "",
-   "sources": [
-    {
-     "name": "The Verge",
-     "url": "https://www.theverge.com/gadgets/1044771/m5-macbook-air-black-friday-2026-deal-sale"
-    }
-   ],
-   "time": "2026-11-28T02:16:43+00:00"
-  },
-  {
-   "id": "tech-2",
-   "topic": "tech",
-   "headline": "Pensions and benefits services still down after 'cyber incident'",
-   "summary": "The UK's former chief technology officer says the Department for Work and Pensions may have been hit by hackers, but the government has not confirmed that.",
-   "why": "",
-   "sources": [
-    {
-     "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/cm1wrgqyq4d8o?at_medium=RSS&at_campaign=rss"
-    }
-   ],
-   "time": "2026-11-28T09:10:32+00:00"
-  },
-  {
-   "id": "tech-3",
-   "topic": "tech",
-   "headline": "Intel faced a choice: Give Trump 10% or face the consequences",
-   "summary": "Intel faced pressure to surrender a 10% stake to unlock billions in promised grants.",
-   "why": "",
-   "sources": [
-    {
-     "name": "Ars Technica",
-     "url": "https://arstechnica.com/tech-policy/2026/11/intel-faced-a-choice-give-trump-10-or-face-the-consequences/"
-    }
-   ],
-   "time": "2026-11-27T12:05:01+00:00"
-  },
-  {
-   "id": "science-1",
-   "topic": "science",
-   "headline": "Hundreds of thousands still without power a day after US slammed with Thanksgiving storms",
-   "summary": "Heavy rains and high winds downed trees and power lines and led to water rescues from New York to Virginia Skies cleared along the US eastern seaboard on Friday, and power was being restored to hundreds of thousands of customers whose…",
-   "why": "",
-   "sources": [
-    {
-     "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/cre3dj5n7dpwo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "name": "The Guardian",
-     "url": "https://www.theguardian.com/us-news/2026/nov/27/heavy-rain-wind-flooding-us-thanksgiving"
-    }
-   ],
-   "time": "2026-11-28T01:55:33+00:00"
-  },
-  {
-   "id": "science-2",
-   "topic": "science",
-   "headline": "Capsized tanker carrying 7,000 tonnes of diesel to be towed away from Ibiza",
-   "summary": "There are fears of a major oil spillage off Ibiza but the ship's fuel tanks are so far intact.",
-   "why": "",
-   "sources": [
-    {
-     "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/cvrlgz6g0ekgo?at_medium=RSS&at_campaign=rss"
-    }
-   ],
-   "time": "2026-11-27T20:34:45+00:00"
-  },
-  {
-   "id": "science-3",
-   "topic": "science",
-   "headline": "Rare turtles found inside baggage at Amsterdam airport",
-   "summary": "The endangered reptiles were bound with duct tape to prevent them moving, officials say.",
-   "why": "",
-   "sources": [
-    {
-     "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/cm5y1380q3vgo?at_medium=RSS&at_campaign=rss"
-    }
-   ],
-   "time": "2026-11-27T13:38:07+00:00"
-  },
-  {
-   "id": "business-1",
-   "topic": "business",
-   "headline": "A.I. Companies Race for Space in New York, a City That Doesn’t Have Much of It",
-   "summary": "The artificial intelligence boom is on track to help lift Manhattan’s office market to its strongest year since 2000. But as the market tightens, A.I. companies have had to get creative for real estate.",
-   "why": "",
-   "sources": [
-    {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/11/28/business/ai-offices-nyc-perplexity.html"
-    }
-   ],
-   "time": "2026-11-28T10:00:44+00:00"
-  },
-  {
-   "id": "business-2",
-   "topic": "business",
-   "headline": "It’s Boom Times for Old TV Shows. New TV, Not So Much.",
-   "summary": "Fewer original series, decision fatigue and a desire for comfort have viewers escaping to the past.",
-   "why": "",
-   "sources": [
-    {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/11/27/business/media/old-tv-shows-mad-men.html"
-    }
-   ],
-   "time": "2026-11-27T17:02:48+00:00"
-  },
-  {
-   "id": "business-3",
-   "topic": "business",
-   "headline": "From £250 job to £9,000 bill: Inside the rogue trader networks scamming customers at scale",
-   "summary": "Networks of plumbers and electricians are scamming people on a large scale, the BBC reveals.",
-   "why": "",
-   "sources": [
-    {
-     "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/c65yme31k7m2o?at_medium=RSS&at_campaign=rss"
-    }
-   ],
-   "time": "2026-11-27T00:58:49+00:00"
-  },
-  {
-   "id": "sports-1",
-   "topic": "sports",
-   "headline": "Fan shoves Luka Dončić after he flings his wristband at a woman in crowd",
-   "summary": "This is not a good look for Luka, regardless of his innocent explanation",
-   "why": "",
-   "sources": [
-    {
-     "name": "CBS Sports",
-     "url": "https://www.cbssports.com/nba/news/fan-shoves-luka-doncic-after-he-flings-his-wristband-at-a-woman-in-crowd/"
-    },
-    {
-     "name": "The New York Times",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVkFVMXFWbTZ1QUtkUEJ6d2JnU2c3cndIN214Rlk4RFpJTVphVHhzaW9feGRrMHBiTWhiYlBqRk5vTVRFSndYcUxEeDItbnNWWWdabjdvOHhubll2c2QzR1BmZlFyTi1KMnc1QVNpc1NoRHpPWGViel9qX0E0MEpQMDQxWjFzc0Yyb1FvR0hELTU2NlFWT2RIQll2WVBTZWswcFE?oc=5"
-    },
-    {
-     "name": "NBC Los Angeles",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPRnhucHZ2eTVXM1dwYnhNcmljbmNCYmdvaHhmeWU2M3RabDZfcmxCaVB3NGtzMUNETjN5dFh1SmRyM0ZETXhONmtsZ0ptRDY4U0hIRC1IRXZZSENDU2p5TnZoVlh4Y0UzaEVHYVA1VWNmdDc0ZjlrR05lTi12SkNyZEZnTFROTF9Cb09LejdnZjlmR2Q5R01EVFZzUkdDWFloaFHSAaoBQVVfeXFMTkdfaTJtVTlWakN2ZGNlN3JneU9sRU9BaUtyV3pPY0RSX3ZudmNnTm9BV09NUjlUSXRjVFZKMm1XaU9vM0pBS0ptd090YmxIa2gxcU44dEhXcmIxV1ZveWtxaUhvTXFidDk3aVd5ZFV0OXdiYURlcEJuOVNoSUk0QkNLZGpYOEhYUmVKV0NzZlJkc1VuNFFqRWVUUGs3VDVSbEpVOGZBVzdBamc?oc=5"
-    }
-   ],
-   "time": "2026-11-28T07:41:06+00:00"
-  },
-  {
-   "id": "sports-2",
-   "topic": "sports",
-   "headline": "Mark Pope buyout, contract details: How much it would cost Kentucky to fire coach after loss to Wichita State",
-   "summary": "Mark Pope is not looking for anyone else to blame after Kentucky’s embarrassing overtime defeat to Wichita State.",
-   "why": "",
-   "sources": [
-    {
-     "name": "CBS Sports",
-     "url": "https://www.cbssports.com/college-basketball/news/mark-pope-buyout-contract-kentucky-coach/"
-    },
-    {
-     "name": "EssentiallySports",
-     "url": "https://sports.yahoo.com/mens-college-basketball/articles/100-mark-pope-speaks-illegal-103000492.html"
-    }
-   ],
-   "time": "2026-11-28T10:30:00+00:00"
-  },
-  {
-   "id": "sports-3",
-   "topic": "sports",
-   "headline": "Lille predicted XI v Le Mans: Davide Ancelotti to make two changes to side that beat Bayern Munich",
-   "summary": "Davide Ancelotti is expected to make two changes to the Lille OSC side that beat Bayern Munich in the UEFA Champions League on Wednesday night. Hakon Arnar Haraldsson could drop to the bench, with Sor",
-   "why": "",
-   "sources": [
-    {
-     "name": "Get French Football News",
-     "url": "https://sports.yahoo.com/soccer/articles/lille-predicted-xi-v-le-103900921.html"
-    },
-    {
-     "name": "BBC",
-     "url": "https://www.bbc.co.uk/sport/football/articles/cmly5j49ypzqo?at_medium=RSS&at_campaign=rss"
-    }
-   ],
-   "time": "2026-11-28T10:39:00+00:00"
-  },
-  {
-   "id": "culture-1",
-   "topic": "culture",
-   "headline": "Contrary to popular belief, foot traffic and spending at malls is up",
-   "summary": "This is the biggest shopping weekend for the American mall, which — despite widespread belief to the contrary — is not dying. One reason? Teens and tweens have rediscovered the hangout.",
+   "headline": "School explosion in eastern Afghanistan kills 10, wounds 110",
+   "summary": "A blast at a primary and middle school in Kunar province killed 10 and wounded 110, mostly children. Officials say it appears to have originated at a neighboring explosives depot.",
    "why": "",
    "sources": [
     {
      "name": "NPR",
-     "url": "https://www.npr.org/2026/11/27/nx-s1-6026490/contrary-to-popular-belief-foot-traffic-and-spending-at-malls-is-up"
+     "url": "https://www.npr.org/2026/11/28/nx-s1-6056284/explosion-school-eastern-afghanistan"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/nov/28/school-explosion-in-eastern-afghanistan-kills-10-and-wounds-110"
     }
    ],
-   "time": "2026-11-27T22:08:13+00:00"
+   "time": "2026-11-28T20:40:49+00:00"
   },
   {
-   "id": "culture-2",
-   "topic": "culture",
-   "headline": "Carly Rae Jepsen's viral hit proves what fans knew all along",
-   "summary": "The Call Me Maybe star returns to the UK Top 40 as her single Run Away With Me gets a GTA VI boost.",
+   "id": "world-4",
+   "topic": "world",
+   "headline": "Myanmar airstrikes on wedding venue and market kill at least 30",
+   "summary": "Military airstrikes hit a wedding venue in the northeast and a market in the west, killing at least 30, a week after an international court found the state committed genocide.",
    "why": "",
    "sources": [
     {
      "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/cq3dgp88p744o?at_medium=RSS&at_campaign=rss"
+     "url": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/nov/28/myanmar-military-airstrikes-on-wedding-and-market-kill-dozens"
     }
    ],
-   "time": "2026-11-28T03:03:36+00:00"
+   "time": "2026-11-28T21:40:35+00:00"
   },
   {
-   "id": "culture-3",
-   "topic": "culture",
-   "headline": "‘Focker In-Law’ Reunites Skyler Gisondo, Beanie Feldstein and Eduardo Franco",
-   "summary": "Skyler Gisondo, Beanie Feldstein and Eduardo Franco had breakout roles in the 2019 high-school comedy. Now, they’re reuniting for “Focker In-Law.”",
+   "id": "world-5",
+   "topic": "world",
+   "headline": "Israeli strike kills two MSF staff at Gaza City clinic",
+   "summary": "Médecins Sans Frontières says Israel struck its marked clinic, killing two staff. Israel claims the security guards were Hamas members; MSF and the WHO head denounced the attack.",
+   "why": "",
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/nov/28/medecins-sans-frontieres-staff-killed-gaza-israeli-strike"
+    }
+   ],
+   "time": "2026-11-28T12:14:49+00:00"
+  },
+  {
+   "id": "tech-1",
+   "topic": "tech",
+   "headline": "2026 Kindle Paperwhite review: Page-turn buttons are back, for a price",
+   "summary": "Kindles are getting costlier faster than they're getting better.",
+   "why": "",
+   "sources": [
+    {
+     "name": "Ars Technica",
+     "url": "https://arstechnica.com/gadgets/2026/11/2026-kindle-paperwhite-review-page-turn-buttons-are-back-for-a-price/"
+    }
+   ],
+   "time": "2026-11-28T12:00:20+00:00"
+  },
+  {
+   "id": "tech-2",
+   "topic": "tech",
+   "headline": "Almost every great Black Friday deal is still available",
+   "summary": "Black Friday has passed, but that doesn’t mean you missed out. Far from it. Almost all of the same deals from yesterday are still available, but some retailers plan to end theirs once the clock turns to early Sunday morning.",
+   "why": "",
+   "sources": [
+    {
+     "name": "The Verge",
+     "url": "https://www.theverge.com/gadgets/1045110/best-black-friday-still-happening-2026-deals-tech-gadgets-gift-ideas"
+    }
+   ],
+   "time": "2026-11-29T00:31:07+00:00"
+  },
+  {
+   "id": "tech-3",
+   "topic": "tech",
+   "headline": "Govee’s smart outdoor lights are 30 percent off just in time for the holidays",
+   "summary": "If you’re starting to decorate for the holidays, Govee’s 50-foot Permanent Outdoor Lights 2 are currently on sale at Amazon and Govee for $125.99 ($54 off) for Black Friday, matching their lowest price to date.",
+   "why": "",
+   "sources": [
+    {
+     "name": "The Verge",
+     "url": "https://www.theverge.com/gadgets/1044073/govee-permanent-outdoor-lights-2-black-friday-2026-deal-sale"
+    }
+   ],
+   "time": "2026-11-28T19:15:37+00:00"
+  },
+  {
+   "id": "science-1",
+   "topic": "science",
+   "headline": "EPA finds no elevated lead in Iowa water after detonation",
+   "summary": "The EPA says initial tests show no elevated lead levels in Iowa's drinking water after the army detonated the nation's lead azide stockpile on November 25.",
+   "why": "Eases concerns about contamination from the detonation.",
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cm5y1kk1zgk2o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/iowa-lead-detonation-epa-testing-results-soon/"
+    },
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2026/11/28/nx-s1-6056359/epa-results-iowa-lead-testing"
+    }
+   ],
+   "time": "2026-11-29T02:06:48+00:00"
+  },
+  {
+   "id": "science-2",
+   "topic": "science",
+   "headline": "Peptide epitalon now available by prescription in U.S.",
+   "summary": "The peptide epitalon, which originated at a Soviet meat-processing plant, is now available by prescription in the United States and has reached the FDA's agenda.",
    "why": "",
    "sources": [
     {
      "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/11/27/movies/focker-in-law-cast-gisondo-feldstein-franco.html"
+     "url": "https://www.nytimes.com/2026/11/28/science/epitalon-peptide-soviet-history.html"
     }
    ],
-   "time": "2026-11-27T10:02:31+00:00"
+   "time": "2026-11-28T16:05:15+00:00"
+  },
+  {
+   "id": "science-5",
+   "topic": "science",
+   "headline": "COPD, third leading cause of death, may get better treatments",
+   "summary": "Chronic obstructive pulmonary disease has long been poorly understood and hard to treat, but that is starting to change.",
+   "why": "Relevant to a leading global killer.",
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/11/28/well/copd-treatments.html"
+    }
+   ],
+   "time": "2026-11-28T10:00:50+00:00"
+  },
+  {
+   "id": "business-1",
+   "topic": "business",
+   "headline": "Black Friday spending expected near $13 billion, Adobe says",
+   "summary": "Shoppers were expected to spend nearly $13 billion on Black Friday alone, with big spending on tech despite tight budgets.",
+   "why": "A gauge of consumer strength amid budget pressure.",
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/11/28/business/black-friday-shopping.html"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/video/shoppers-expected-to-spend-nearly-13-billion-this-black-friday-adobe-says/"
+    }
+   ],
+   "time": "2026-11-28T22:43:59+00:00"
+  },
+  {
+   "id": "business-2",
+   "topic": "business",
+   "headline": "IEA chief warns harsh winter could push European energy prices higher",
+   "summary": "International Energy Agency head Fatih Birol says it is impossible to imagine the energy system returning to its pre-war state, and a harsh winter could drive prices higher.",
+   "why": "",
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cm3vgznnkdqdo?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "time": "2026-11-29T08:54:20+00:00"
+  },
+  {
+   "id": "business-3",
+   "topic": "business",
+   "headline": "Mark Cuban pursues lower-cost medicine with new venture",
+   "summary": "The Dallas billionaire's latest venture aims to lower the cost of medicine, and he says he is willing to work with both parties and with A.I.",
+   "why": "",
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/11/29/business/mark-cuban-health-care-politics-ai-texas.html"
+    }
+   ],
+   "time": "2026-11-29T10:01:55+00:00"
+  },
+  {
+   "id": "sports-6",
+   "topic": "sports",
+   "headline": "Pochettino's Man Utd thrashed by Brentford in first home game",
+   "summary": "Manchester United lost back-to-back league games by four goals, beaten by Brentford in Mauricio Pochettino's first Premier League match at Old Trafford.",
+   "why": "",
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/sport/football/videos/ckj05yl2lzgmo?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "time": "2026-11-28T20:00:15+00:00"
+  },
+  {
+   "id": "sports-5",
+   "topic": "sports",
+   "headline": "Indiana to face UCLA in Big Ten title game",
+   "summary": "Washington's upset of Oregon set the Big Ten championship matchup of Indiana against UCLA, ending title hopes for Oregon and Iowa.",
+   "why": "",
+   "sources": [
+    {
+     "name": "CBS Sports",
+     "url": "https://www.cbssports.com/college-football/news/conference-championship-scenarios-2026-big-ten-sec-acc-big-12/"
+    }
+   ],
+   "time": "2026-11-29T04:50:02+00:00"
+  },
+  {
+   "id": "sports-3",
+   "topic": "sports",
+   "headline": "Arsenal host Manchester City in Premier League showdown",
+   "summary": "Arsenal and Manchester City meet Sunday at the Emirates in a title showdown that may prove meaningless, according to the BBC.",
+   "why": "",
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/sport/football/articles/ck9q8yj9893do?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "time": "2026-11-29T06:25:57+00:00"
+  },
+  {
+   "id": "culture-1",
+   "topic": "culture",
+   "headline": "Beach Boys co-founder Mike Love dies at 85",
+   "summary": "Mike Love, who co-founded the Beach Boys, has died aged 85. The group's harmonies and melodies became a staple of Southern California culture.",
+   "why": "Marks the loss of a founding voice of American pop.",
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cw0k6n23453jo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/mike-love-co-founder-beach-boys-dies-age-85/"
+    },
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/11/28/arts/music/mike-love-dead.html"
+    }
+   ],
+   "time": "2026-11-29T10:50:34+00:00"
+  },
+  {
+   "id": "culture-2",
+   "topic": "culture",
+   "headline": "Marching bands raise funds to stay for delayed Macy's parade",
+   "summary": "After weather forced the parade's postponement, donors big and small helped student musicians afford to stay in New York and perform.",
+   "why": "",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2026/11/28/nx-s1-6056401/macys-parade-marching-bands-fundraise-new-york"
+    }
+   ],
+   "time": "2026-11-28T22:30:32+00:00"
+  },
+  {
+   "id": "culture-9",
+   "topic": "culture",
+   "headline": "Irish actor and comedian PJ Gallagher dies aged 51",
+   "summary": "PJ Gallagher appeared on Irish television for more than two decades, in shows including Naked Camera and The Young Offenders.",
+   "why": "",
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cwp83j2k31g3o?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "time": "2026-11-28T13:34:39+00:00"
   }
  ],
  "weather": {
   "location": "San Antonio, TX",
   "today": {
-   "date": "2026-11-28",
-   "emoji": "☀️",
-   "desc": "Clear",
-   "summary": "Clear today, with a high of 73° and a low of 39°. No rain expected. Big swing from morning to afternoon, so dress in layers.",
-   "high": 73,
-   "low": 39,
+   "date": "2026-11-29",
+   "emoji": "☁️",
+   "desc": "Cloudy",
+   "summary": "Cloudy today, with a high of 65° and a low of 45°. No rain expected. Windy, with gusts up to 51 mph.",
+   "high": 65,
+   "low": 45,
    "rain": 0,
-   "feels_high": 68,
-   "feels_low": 36,
+   "feels_high": 58,
+   "feels_low": 40,
    "precip_in": 0,
-   "wind": 10,
-   "gust": 19,
-   "uv": 5,
-   "sunrise": "7:08 AM",
+   "wind": 24,
+   "gust": 51,
+   "uv": 4,
+   "sunrise": "7:09 AM",
    "sunset": "5:35 PM",
    "slots": [
     {
      "label": "Morning",
-     "temp": 42,
+     "temp": 55,
      "emoji": "☀️",
      "desc": "Clear",
      "rain": 0
     },
     {
      "label": "Midday",
-     "temp": 65,
-     "emoji": "☀️",
-     "desc": "Clear",
+     "temp": 62,
+     "emoji": "☁️",
+     "desc": "Cloudy",
      "rain": 0
     },
     {
      "label": "Afternoon",
-     "temp": 72,
-     "emoji": "☀️",
-     "desc": "Clear",
+     "temp": 64,
+     "emoji": "☁️",
+     "desc": "Cloudy",
      "rain": 0
     },
     {
      "label": "Evening",
-     "temp": 59,
-     "emoji": "🌙",
-     "desc": "Clear",
+     "temp": 53,
+     "emoji": "☁️",
+     "desc": "Cloudy",
      "rain": 0
     }
    ]
   },
   "days": [
    {
-    "date": "2026-11-29",
-    "emoji": "☁️",
-    "desc": "Cloudy",
-    "high": 64,
-    "low": 49,
-    "rain": 0
-   },
-   {
     "date": "2026-11-30",
     "emoji": "☁️",
     "desc": "Cloudy",
-    "high": 64,
-    "low": 46,
+    "high": 63,
+    "low": 38,
     "rain": 0
    },
    {
@@ -678,33 +647,41 @@
     "date": "2026-12-02",
     "emoji": "🌦️",
     "desc": "Light drizzle",
-    "high": 77,
+    "high": 78,
     "low": 59,
-    "rain": 8
+    "rain": 5
    },
    {
     "date": "2026-12-03",
     "emoji": "🌦️",
     "desc": "Drizzle",
-    "high": 71,
-    "low": 58,
-    "rain": 43
+    "high": 79,
+    "low": 65,
+    "rain": 41
    },
    {
     "date": "2026-12-04",
-    "emoji": "🌤️",
-    "desc": "Mostly clear",
-    "high": 69,
-    "low": 56,
-    "rain": 10
+    "emoji": "☀️",
+    "desc": "Clear",
+    "high": 74,
+    "low": 59,
+    "rain": 6
    },
    {
     "date": "2026-12-05",
-    "emoji": "⛅",
-    "desc": "Partly cloudy",
-    "high": 71,
-    "low": 53,
-    "rain": 4
+    "emoji": "☀️",
+    "desc": "Clear",
+    "high": 73,
+    "low": 55,
+    "rain": 5
+   },
+   {
+    "date": "2026-12-06",
+    "emoji": "☁️",
+    "desc": "Cloudy",
+    "high": 73,
+    "low": 56,
+    "rain": 7
    }
   ]
  }

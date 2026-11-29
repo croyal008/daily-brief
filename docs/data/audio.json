@@ -1,8 +1,8 @@
 {
- "date": "2026-11-28",
- "generated_at": "2026-11-28T11:03:15+00:00",
- "url": "https://cdn.jsdelivr.net/gh/croyal008/daily-brief@d73683fa6d683106f4359821903256a2f54562e4/brief-20261128-1105.mp3",
- "duration": 334.8,
+ "date": "2026-11-29",
+ "generated_at": "2026-11-29T11:04:26+00:00",
+ "url": "https://cdn.jsdelivr.net/gh/croyal008/daily-brief@b8fbe43ab1626e95b40f83d3b9a80f69426de62d/brief-20261129-1106.mp3",
+ "duration": 390.0,
  "voice": "Azure en-US-Phoebe:DragonHDOmniLatestNeural",
  "style": "host",
  "chapters": [
@@ -11,85 +11,85 @@
    "label": "Intro",
    "sid": null,
    "topic": null,
-   "text": "Good morning. It's Saturday, November 28th, the Spurs won, UTSA won, and the weather is behaving. Let's get into it."
+   "text": "Happy Sunday, it's November 29th. Wind is the main character today, the Spurs play this afternoon, and we've got a bit of everything in between. Let's get into it."
   },
   {
-   "t": 7.75,
+   "t": 11.25,
    "label": "🌤️ Weather",
    "sid": null,
    "topic": "weather",
-   "text": "Dress in layers today. It starts chilly at 42, feels more like 36 with the wind, then climbs to a high of 73. Midday is 65, the afternoon is 72, and it's back down to 59 by evening. Zero chance of rain. Sunday through Tuesday is cloudy and dry, then drizzle shows up Wednesday and sticks around Thursday with a 43 percent chance."
+   "text": "San Antonio is cloudy today with a high of 65 and a low of 45, and no rain. The wind is the story. Gusts could hit 51 miles per hour, so it feels more like 40 to 58 depending on when you step out. Hold onto your hat and your patio furniture. Monday dips to a low of 38, then Tuesday jumps to 72. Drizzle shows up Wednesday and Thursday, and Friday clears out."
   },
   {
-   "t": 30.45,
+   "t": 35.05,
    "label": "🏆 My Teams",
-   "sid": "team-san-antonio-spurs",
+   "sid": null,
    "topic": "myteams",
-   "text": "The Spurs beat the Lakers 99 to 96 and are now 16 and 4. They were down by 20 and came all the way back. Stephon Castle had 26 points and 9 assists, and the win sends San Antonio into the NBA Cup knockout round as a wild card. Not a bad way to spend a Friday."
+   "text": "Spurs day. San Antonio, 16 and 4, takes on the Celtics, 12 and 7, at 3 this afternoon on NBA TV and DAZN. That's a really good Celtics team, and the Spurs are a really good team too, which is a nice thing to be able to say. Pour something warm and settle in, because the wind outside is a good excuse to stay on the couch."
   },
   {
-   "t": 47.45,
-   "label": "🏆 My Teams",
-   "sid": "team-utsa-roadrunners",
-   "topic": "myteams",
-   "text": "UTSA took care of Tulsa, 28 to 22, and moves to 10 and 2. AJ Wilson did most of the damage with four catches for 153 yards and two touchdowns. That's an average of nearly 38 yards a catch, if you like doing math on a Saturday. The win also locks up home field for the American Conference title game, so the Roadrunners get to host it."
+   "t": 53.85,
+   "label": "🎬 Culture & Entertainment",
+   "sid": "culture-1",
+   "topic": "culture",
+   "text": "Mike Love, the Beach Boys co-founder, has died at 85. His publicist says he passed Saturday evening surrounded by family, and no cause was given, though he'd had health problems in recent months. Love started the band in 1961 with his cousins Brian, Dennis and Carl Wilson, plus their friend Al Jardine. He was the one constant member through all the years and all the lineup changes, and he co-wrote lyrics on California Girls, Good Vibrations and I Get Around. The band sold more than 100 million records worldwide. Pet Sounds usually gets the critical crown, but Love's words are the sunshine in everything else. His son wrote, God only knows how much I love you, dad. And John Stamos, who's toured with the band since 1985, said it was a privilege to have loved someone enough to hurt this much."
   },
   {
-   "t": 68.05,
-   "label": "🏈 Sports",
-   "sid": "sports-1",
-   "topic": "sports",
-   "text": "The Lakers, meanwhile, had a rough night in San Antonio, and Luka Dončić took it personally. He went 1 for 13 from three in the loss. Over the last couple of weeks he's 26 for 100. After the game he flung his wristband toward a woman in the crowd, then turned around to retrieve it. The man with her handed it back and shoved him, and security stepped in fast. Luka says he throws his wristband almost every game, heard she didn't want it, and went back to get it. The video shows the woman saying something first, and he appeared to flip a middle finger earlier. So his wristband found its target more reliably than his jumper did. Meanwhile, the Spurs fans just watched a 20-point lead evaporate on the other side, and that's the part we're enjoying."
-  },
-  {
-   "t": 108.3,
-   "label": "🇺🇸 U.S.",
-   "sid": "us-3",
-   "topic": "us",
-   "text": "Thanksgiving did not go well on the East Coast. A powerful storm swept through from New York to Virginia, flooding streets, knocking down trees and power lines, and cutting power to nearly a million customers at its peak. More than 260,000 were still in the dark on Friday. It was the wettest Thanksgiving on record in Washington, and nearly two inches fell in New York's Central Park. Hundreds of flights were canceled both days, and one traveler sat in LaGuardia for thirteen hours trying to get to Chicago. Several states declared emergencies, and the president says he'll consider releasing emergency funds. Skies cleared Friday, and crews are working through the repairs."
-  },
-  {
-   "t": 143.85,
-   "label": "🇺🇸 U.S.",
-   "sid": "us-1",
-   "topic": "us",
-   "text": "The one tradition that actually got canceled by that storm gets a do-over today. Macy's 100th Thanksgiving Day Parade, postponed for the first time ever, is stepping off this morning with all the balloons, floats and a thousand clowns. Some marching bands from out of town had to scramble to raise tens or even hundreds of thousands of dollars to stay in New York a few extra days. The celebrity lineup mostly survives, and they've added Gloria Gaynor and LL Cool J. Yes, the I Will Survive woman for the parade that just survived. NBC and Peacock have it from 8:30 Eastern, so 7:30 here, until noon Eastern. The National Dog Show rebroadcast follows."
-  },
-  {
-   "t": 179.7,
-   "label": "🇺🇸 U.S.",
-   "sid": "us-5",
-   "topic": "us",
-   "text": "Apple sued OpenAI in June, accusing it of stealing trade secrets to build hardware, naming OpenAI's chief hardware officer Tang Tan and a technical staffer, Chang Liu. Both used to work at Apple. On Friday OpenAI hit back with a countersuit, saying Apple deliberately sets up departing employees so it can accuse them, and their new employers, of stealing whenever convenient. It calls that a trap. Apple says that's a distraction and notes OpenAI has already been ordered to stop using Apple's confidential information. The backdrop is that OpenAI bought the device startup of Jony Ive, the designer behind the iPhone, last year. So Apple's old design star is now building the thing Apple is suing over, and no one is surprised the lawyers got involved."
-  },
-  {
-   "t": 218.45,
-   "label": "💻 Tech",
-   "sid": "tech-3",
-   "topic": "tech",
-   "text": "Court filings are filling in how the government ended up owning ten percent of Intel. In August 2025, a Commerce Department lawyer told Intel's chief financial officer not to make the mistake of thinking this was a negotiation. The board could say no, he said, but there would be consequences he couldn't predict. Days later, the board said yes. Trump announced the government now owned ten percent, valued around eleven billion dollars, for which the United States paid nothing. Very bold approach to the old line, nice chip company you've got there, shame if something happened to it. It also fits a pattern. Trump said this week he convinced Nvidia's board to rehire chief executive Jensen Huang."
-  },
-  {
-   "t": 253.25,
+   "t": 95.75,
    "label": "🎬 Culture & Entertainment",
    "sid": "culture-2",
    "topic": "culture",
-   "text": "Carly Rae Jepsen has spent a decade being told her best song isn't Call Me Maybe, and fans have always agreed. It's Run Away With Me, released in 2015, and it stalled at number 58 on the charts. Then it turned up in Grand Theft Auto VI, soundtracking a sequence with jet skis and champagne bottles shot off the back of a yacht. Its daily streams went from 20,000 to 281,000 overnight, and it just landed at a new UK peak of 28. Jepsen says she hasn't played the game yet and plans to become a late-in-life gamer. A song about falling head over heels with someone, now with explosions nearby. Seems about right."
+   "text": "The 100th Macy's Thanksgiving Day Parade got postponed because of a storm. That's the first postponement in a century, and it left hundreds of student musicians stuck paying for two extra nights in New York, which is not a cheap place to be stranded. The internet showed up. Within about 48 hours, donors had raised more than a million dollars. The Marching Illini needed 175,000 dollars to keep 410 students in town and ended up with over 350,000. Pearland High School from Texas raised about 350,000 for roughly 500 band members. Not everyone could stay. Seven bands withdrew, including Alabama's Million Dollar Band, a name that has to sting a little right now. The parade finally stepped off Saturday, and the kids who made it got their moment."
   },
   {
-   "t": 286.6,
+   "t": 137.7,
+   "label": "🏈 Sports",
+   "sid": "sports-3",
+   "topic": "sports",
+   "text": "Arsenal host Manchester City at the Emirates today, and on paper it's the biggest game in English soccer. Arsenal sit top, City are third, six points back, and Arsenal are the reigning champions, their first title since 2004. Here's the catch. City were found guilty on almost all of the 115 charges the Premier League brought against them, and they're appealing. So they're third in the table and also among the betting favorites to be relegated, which is a neat trick, mostly pulled off by getting convicted of nearly everything. Seven weeks ago, right after the verdict, City went to Anfield and beat Liverpool three-nil, and it still felt weirdly beside the point. Today may feel the same. Great teams, big stage, giant asterisk."
+  },
+  {
+   "t": 176.85,
+   "label": "📍 Local · San Antonio",
+   "sid": "local-5",
+   "topic": "local",
+   "text": "Good news for the Alamo City. UTSA beat Tulsa and now hosts North Texas for the American Conference football championship. A home title game means the Roadrunners get their own crowd, their own turf and no long bus ride, which is a real edge in a one-game showdown. Wear the orange, make some noise, and let North Texas deal with the wind."
+  },
+  {
+   "t": 197.05,
+   "label": "🏛️ Politics",
+   "sid": "politics-1",
+   "topic": "politics",
+   "text": "Spain is voting today in a snap general election, and it could end with the country's most right-wing government since the dictator Franco died in 1975. Prime Minister Pedro Sánchez, a Socialist and one of Europe's loudest left-wing voices against Donald Trump, is fighting to hold on. He's defied Trump on NATO spending and even met New York City's mayor, Zohran Mamdani. At home, though, the mood is sour over housing, immigration and corruption. The challengers are the center-right People's Party, led by Alberto Núñez Feijóo, and the anti-immigration Vox party, led by Santiago Abascal. Housing is the big flashpoint. An 87-year-old Madrid woman, Maricarmen Abascal, was carried out of the apartment she'd lived in for over 70 years after her landlord tried to more than triple her rent. She died two weeks later, before she could sign a new lease. Her story sparked nationwide protests."
+  },
+  {
+   "t": 245.4,
+   "label": "🇺🇸 U.S.",
+   "sid": "us-8",
+   "topic": "us",
+   "text": "The Supreme Court hears arguments Wednesday on whether state and local assault weapons bans violate the Second Amendment. About a dozen states have bans on rifles like the AR-15, the most widely owned rifle in the country. Gun rights groups, backed by the Trump administration, say banning it is unconstitutional, and they note it's involved in a relatively small share of overall gun violence. Bill Sack of the Second Amendment Foundation called it the Super Bowl of gun rights. On the other side, Nicole Hockley, whose 6-year-old son Dylan was killed at Sandy Hook in 2012, is coming to Washington with other families and survivors. She co-founded Sandy Hook Promise and believes Connecticut's ban has helped prevent more school shootings. With a conservative-majority court, this could reshape gun law across the country."
+  },
+  {
+   "t": 286.9,
+   "label": "🇺🇸 U.S.",
+   "sid": "us-2",
+   "topic": "us",
+   "text": "Mohamed Yusuf, a 51-year-old Somali American Uber driver, has died. He was attacked by a passenger in a Minneapolis suburb on November 14, and authorities say he was strangled with a seatbelt, run over by his own car and left in a ditch. He died Saturday at Hennepin County Medical Center. Samit Apurva Patel, 25, was charged with attempted second-degree murder and carjacking, and the Hennepin County Attorney says charges will be upgraded to second-degree intentional murder. According to court documents, Yusuf was on the phone with his brother, also an Uber driver, when the passenger said he didn't like the name Mohamed. His family and the Council on American-Islamic Relations in Minnesota are calling it a hate crime."
+  },
+  {
+   "t": 328.75,
    "label": "⚡ Quick hits",
    "sid": null,
    "topic": null,
-   "text": "A few quick ones. A truck crashed into a San Antonio dog daycare on Thanksgiving, and one dog is still missing. Canada's Supreme Court voted six to one to largely uphold Quebec's ban on religious symbols for public sector workers, and critics say it guts minority rights. Customs officers in Amsterdam found 26 Vallarta mud turtles, some of the rarest in the world, duct-taped inside a traveler's checked bag, and an arrest was made. The mall is not dead: indoor mall visits rose four percent last month, outdoor ones almost six, and teens have rediscovered hanging out. And in Britain, online pension and benefits services are still down after what the government calls a cyber incident, though payments are supposed to continue."
+   "text": "Quick hits. In college football, Washington beat Oregon in double overtime, which sends Indiana and UCLA to Indianapolis for the Big Ten title game and knocks out Oregon and Iowa. Over in England, Mauricio Pochettino's first home game with Manchester United ended in a loss to Brentford, their second straight league defeat by four goals, a rough welcome to Old Trafford. In banking, regulators closed United Fidelity Bank of Evansville, Indiana, with about 5.9 billion dollars in assets. First Citizens takes over, it's the seventh bank failure this year, and customers can keep using their branches as usual. In Iowa, the EPA says it found no lead in 38 drinking water samples after the army blew up nearly five tonnes of lead azide on Tuesday, with thousands more results still to come. And in eastern Afghanistan, a blast at a school in Kunar province killed 10 and wounded 110, mostly children. Officials say it appears to have come from a neighboring explosives depot, and an investigation is underway."
   },
   {
-   "t": 325.85,
+   "t": 383.9,
    "label": "Wrapping up",
    "sid": null,
    "topic": null,
-   "text": "That's your Saturday. Grab a jacket for the morning, shed it by lunch, and enjoy the Spurs win and UTSA's home game. Talk to you tomorrow."
+   "text": "That's your Sunday. Stay warm, keep a grip on anything that isn't nailed down, and go Spurs. Talk tomorrow."
   }
  ],
- "backup_url": "https://github.com/croyal008/daily-brief/releases/download/podcast/brief-20261128-1105.mp3"
+ "backup_url": "https://github.com/croyal008/daily-brief/releases/download/podcast/brief-20261129-1106.mp3"
 }
