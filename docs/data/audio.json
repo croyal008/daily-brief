@@ -1,8 +1,8 @@
 {
- "date": "2026-11-29",
- "generated_at": "2026-11-29T11:04:26+00:00",
- "url": "https://cdn.jsdelivr.net/gh/croyal008/daily-brief@b8fbe43ab1626e95b40f83d3b9a80f69426de62d/brief-20261129-1106.mp3",
- "duration": 390.0,
+ "date": "2026-11-30",
+ "generated_at": "2026-11-30T11:24:25+00:00",
+ "url": "https://cdn.jsdelivr.net/gh/croyal008/daily-brief@207f9862418f452b2a043f84839c0f4e20ddcf3f/brief-20261130-1126.mp3",
+ "duration": 351.9,
  "voice": "Azure en-US-Phoebe:DragonHDOmniLatestNeural",
  "style": "host",
  "chapters": [
@@ -11,85 +11,78 @@
    "label": "Intro",
    "sid": null,
    "topic": null,
-   "text": "Happy Sunday, it's November 29th. Wind is the main character today, the Spurs play this afternoon, and we've got a bit of everything in between. Let's get into it."
+   "text": "Happy Monday, it's November 30th, and your Spurs are rolling into a very lopsided matchup tonight. Let's get you caught up."
   },
   {
-   "t": 11.25,
-   "label": "🌤️ Weather",
-   "sid": null,
-   "topic": "weather",
-   "text": "San Antonio is cloudy today with a high of 65 and a low of 45, and no rain. The wind is the story. Gusts could hit 51 miles per hour, so it feels more like 40 to 58 depending on when you step out. Hold onto your hat and your patio furniture. Monday dips to a low of 38, then Tuesday jumps to 72. Drizzle shows up Wednesday and Thursday, and Friday clears out."
-  },
-  {
-   "t": 35.05,
+   "t": 7.75,
    "label": "🏆 My Teams",
-   "sid": null,
+   "sid": "team-san-antonio-spurs",
    "topic": "myteams",
-   "text": "Spurs day. San Antonio, 16 and 4, takes on the Celtics, 12 and 7, at 3 this afternoon on NBA TV and DAZN. That's a really good Celtics team, and the Spurs are a really good team too, which is a nice thing to be able to say. Pour something warm and settle in, because the wind outside is a good excuse to stay on the couch."
+   "text": "Victor Wembanyama went off last night: 40 points, 10 rebounds and 7 blocks as the Spurs took down the Celtics, 126 to 105. That's 17 and 4 on the season, and it's getting hard to find the ceiling on this team. Tonight they're at Milwaukee against the Bucks at 7 PM. You can catch it on MyMi or the Bucks App. The Bucks are 3 and 18, so this is the kind of game where you spot trouble before you get comfortable. No sleepwalking, boys."
   },
   {
-   "t": 53.85,
-   "label": "🎬 Culture & Entertainment",
-   "sid": "culture-1",
-   "topic": "culture",
-   "text": "Mike Love, the Beach Boys co-founder, has died at 85. His publicist says he passed Saturday evening surrounded by family, and no cause was given, though he'd had health problems in recent months. Love started the band in 1961 with his cousins Brian, Dennis and Carl Wilson, plus their friend Al Jardine. He was the one constant member through all the years and all the lineup changes, and he co-wrote lyrics on California Girls, Good Vibrations and I Get Around. The band sold more than 100 million records worldwide. Pet Sounds usually gets the critical crown, but Love's words are the sunshine in everything else. His son wrote, God only knows how much I love you, dad. And John Stamos, who's toured with the band since 1985, said it was a privilege to have loved someone enough to hurt this much."
+   "t": 34.0,
+   "label": "🏈 Sports",
+   "sid": "sports-2",
+   "topic": "sports",
+   "text": "Rough night in Cleveland. Browns quarterback Deshaun Watson was carted off late in a 16 to 13 loss to the Raiders on Sunday Night Football, after his left knee appeared to hyperextend when he planted on the sideline. Coach Todd Monken said it's significant, that it doesn't look good, and that they don't know more yet. Shedeur Sanders came in and threw an incomplete pass on fourth down, and Vegas kneeled out the clock. And the timing stings. Watson, who's 31, was having easily his best season since arriving from Houston five years ago: 2,388 yards, eight touchdowns, four picks, and six game-winning drives, the most in the league. Monken says he has a lot of confidence in Sanders, who made a spot start earlier this year. We'll find out more once the scans come back."
   },
   {
-   "t": 95.75,
+   "t": 74.75,
+   "label": "🏈 Sports",
+   "sid": "sports-1",
+   "topic": "sports",
+   "text": "Arsenal and Manchester City drew two-all at the Emirates, and the referees are the ones who'll be getting the angry emails. Jurrien Timber bundled in a late equalizer for Arsenal, after a first half where he was lucky to stay on the pitch following a hair pull on Jeremy Doku. Was there arm on the goal? Was City's keeper fouled? Then, in the dying seconds, Josko Gvardiol headed a corner toward goal and Viktor Gyokeres blocked it. Handball? The video assistant said no. City's boss Enzo Maresca listed his complaints, and the club says it's writing to Pro Ref on Monday demanding a full explanation. Midfielder Elliott Anderson said they were protected today. Which is a lot of feelings from a club that usually has the league title to console it."
+  },
+  {
+   "t": 115.25,
+   "label": "🇺🇸 U.S.",
+   "sid": "us-7",
+   "topic": "us",
+   "text": "Baseball is staring at a Tuesday deadline. That's when the owners and the players' union need a new collective bargaining agreement, which is the contract that sets how the sport divides its money and runs its business. Miss it and a lockout could follow, meaning owners shut players out and everything freezes. It also hits ordinary people, because local businesses near ballparks live off the games. At its core, it's a bunch of billionaires and a bunch of millionaires arguing over who gets what share of the pie, and meanwhile the hot dog vendor is the one who could lose a season. We'll see what Tuesday brings."
+  },
+  {
+   "t": 146.5,
+   "label": "💻 Tech",
+   "sid": "tech-1",
+   "topic": "tech",
+   "text": "Jensen Huang, the Nvidia boss, is going to Capitol Hill on Tuesday, behind closed doors. That's the same Jensen Huang who was reinstated just eleven days after resigning in disgrace. The mess started with revelations of extramarital affairs, including one with Alice Huang, no relation, who's alleged to be a Chinese spy. She used to run Megaspeed, a Singapore company that's Nvidia's biggest chip customer in Southeast Asia. Beijing denies the espionage claims. The worry is that Megaspeed funneled advanced chips to China around US export limits, and lawmakers will likely ask when the relationship started, how long it lasted, and what they talked about. Which makes this the rare congressional hearing where pillow talk is the actual evidence. Meanwhile, the Trump family has investments in data center and AI firms partnered with Nvidia, so conflict-of-interest questions are circling there too."
+  },
+  {
+   "t": 196.2,
    "label": "🎬 Culture & Entertainment",
    "sid": "culture-2",
    "topic": "culture",
-   "text": "The 100th Macy's Thanksgiving Day Parade got postponed because of a storm. That's the first postponement in a century, and it left hundreds of student musicians stuck paying for two extra nights in New York, which is not a cheap place to be stranded. The internet showed up. Within about 48 hours, donors had raised more than a million dollars. The Marching Illini needed 175,000 dollars to keep 410 students in town and ended up with over 350,000. Pearland High School from Texas raised about 350,000 for roughly 500 band members. Not everyone could stay. Seven bands withdrew, including Alabama's Million Dollar Band, a name that has to sting a little right now. The parade finally stepped off Saturday, and the kids who made it got their moment."
+   "text": "Huw Edwards, the former BBC news anchor and convicted sex offender, is getting a Channel 4 documentary, Huw Edwards, Guilty, airing Tuesday. The BBC's media editor Katie Razzall saw a preview and says it paints him as angry, self-absorbed, vain, and at times delusional. Survivors, charities and politicians have slammed Channel 4 for giving him a platform. Edwards says he owes people a profound apology and isn't after a comeback. But between this, a five-part podcast tied to an interview in the Observer newspaper, and a Channel 5 drama starring Martin Clunes about his downfall, the not-a-comeback is booked solid. Razzall's verdict is that none of it is likely to rehabilitate him, and she questions whether there's any public interest at all."
   },
   {
-   "t": 137.7,
-   "label": "🏈 Sports",
-   "sid": "sports-3",
-   "topic": "sports",
-   "text": "Arsenal host Manchester City at the Emirates today, and on paper it's the biggest game in English soccer. Arsenal sit top, City are third, six points back, and Arsenal are the reigning champions, their first title since 2004. Here's the catch. City were found guilty on almost all of the 115 charges the Premier League brought against them, and they're appealing. So they're third in the table and also among the betting favorites to be relegated, which is a neat trick, mostly pulled off by getting convicted of nearly everything. Seven weeks ago, right after the verdict, City went to Anfield and beat Liverpool three-nil, and it still felt weirdly beside the point. Today may feel the same. Great teams, big stage, giant asterisk."
-  },
-  {
-   "t": 176.85,
-   "label": "📍 Local · San Antonio",
-   "sid": "local-5",
-   "topic": "local",
-   "text": "Good news for the Alamo City. UTSA beat Tulsa and now hosts North Texas for the American Conference football championship. A home title game means the Roadrunners get their own crowd, their own turf and no long bus ride, which is a real edge in a one-game showdown. Wear the orange, make some noise, and let North Texas deal with the wind."
-  },
-  {
-   "t": 197.05,
-   "label": "🏛️ Politics",
-   "sid": "politics-1",
-   "topic": "politics",
-   "text": "Spain is voting today in a snap general election, and it could end with the country's most right-wing government since the dictator Franco died in 1975. Prime Minister Pedro Sánchez, a Socialist and one of Europe's loudest left-wing voices against Donald Trump, is fighting to hold on. He's defied Trump on NATO spending and even met New York City's mayor, Zohran Mamdani. At home, though, the mood is sour over housing, immigration and corruption. The challengers are the center-right People's Party, led by Alberto Núñez Feijóo, and the anti-immigration Vox party, led by Santiago Abascal. Housing is the big flashpoint. An 87-year-old Madrid woman, Maricarmen Abascal, was carried out of the apartment she'd lived in for over 70 years after her landlord tried to more than triple her rent. She died two weeks later, before she could sign a new lease. Her story sparked nationwide protests."
-  },
-  {
-   "t": 245.4,
+   "t": 236.05,
    "label": "🇺🇸 U.S.",
-   "sid": "us-8",
+   "sid": "us-1",
    "topic": "us",
-   "text": "The Supreme Court hears arguments Wednesday on whether state and local assault weapons bans violate the Second Amendment. About a dozen states have bans on rifles like the AR-15, the most widely owned rifle in the country. Gun rights groups, backed by the Trump administration, say banning it is unconstitutional, and they note it's involved in a relatively small share of overall gun violence. Bill Sack of the Second Amendment Foundation called it the Super Bowl of gun rights. On the other side, Nicole Hockley, whose 6-year-old son Dylan was killed at Sandy Hook in 2012, is coming to Washington with other families and survivors. She co-founded Sandy Hook Promise and believes Connecticut's ban has helped prevent more school shootings. With a conservative-majority court, this could reshape gun law across the country."
+   "text": "Southern California got shaken on Saturday. A preliminary magnitude 5 earthquake hit about three miles southwest of Manhattan Beach, the biggest in the region since 2014. Caltech seismologist Allen Husker says there have been more than 100 aftershocks, at least three above magnitude 4, and they should keep shrinking, since the first day is always the worst. No injuries have been reported, and the Manhattan Beach pier has reopened. But city inspectors have put red or yellow tags, meaning severe to moderate damage, on multiple properties. Considering that's an affluent beach town, those are some very expensive yellow stickers."
   },
   {
-   "t": 286.9,
-   "label": "🇺🇸 U.S.",
-   "sid": "us-2",
-   "topic": "us",
-   "text": "Mohamed Yusuf, a 51-year-old Somali American Uber driver, has died. He was attacked by a passenger in a Minneapolis suburb on November 14, and authorities say he was strangled with a seatbelt, run over by his own car and left in a ditch. He died Saturday at Hennepin County Medical Center. Samit Apurva Patel, 25, was charged with attempted second-degree murder and carjacking, and the Hennepin County Attorney says charges will be upgraded to second-degree intentional murder. According to court documents, Yusuf was on the phone with his brother, also an Uber driver, when the passenger said he didn't like the name Mohamed. His family and the Council on American-Islamic Relations in Minnesota are calling it a hate crime."
+   "t": 270.25,
+   "label": "🌍 World",
+   "sid": "world-4",
+   "topic": "world",
+   "text": "Spain just swung right. Prime Minister Pedro Sánchez lost re-election to the conservative People's Party, led by Alberto Núñez Feijóo, who's likely the next prime minister. The big story is Vox, the far-right party that's grown fast over the last decade, and its gains. Vox looks set to enter national government, which would be a first since Spain returned to democracy in the late 1970s. Its leader, Santiago Abascal, rejects the far-right label while openly embracing far-right positions. Trump called Sánchez's defeat great news, after years of clashes over NATO and Spain's refusal to meet its defense spending commitments, and Italy's Giorgia Meloni congratulated her friends. Expect far-right parties in France, Germany and Britain to take notes."
   },
   {
-   "t": 328.75,
+   "t": 309.8,
    "label": "⚡ Quick hits",
    "sid": null,
    "topic": null,
-   "text": "Quick hits. In college football, Washington beat Oregon in double overtime, which sends Indiana and UCLA to Indianapolis for the Big Ten title game and knocks out Oregon and Iowa. Over in England, Mauricio Pochettino's first home game with Manchester United ended in a loss to Brentford, their second straight league defeat by four goals, a rough welcome to Old Trafford. In banking, regulators closed United Fidelity Bank of Evansville, Indiana, with about 5.9 billion dollars in assets. First Citizens takes over, it's the seventh bank failure this year, and customers can keep using their branches as usual. In Iowa, the EPA says it found no lead in 38 drinking water samples after the army blew up nearly five tonnes of lead azide on Tuesday, with thousands more results still to come. And in eastern Afghanistan, a blast at a school in Kunar province killed 10 and wounded 110, mostly children. Officials say it appears to have come from a neighboring explosives depot, and an investigation is underway."
+   "text": "Quick hits. Baylor has officially hired Jeff Traylor away from UTSA, and the Roadrunners have bid him farewell. In Chicago, the Cook County court clerk's office has gone paper-only after a cyberattack on Thanksgiving Day knocked its case system offline, though hearings will go on as scheduled. Kim Jong Un is headed to China at Xi Jinping's invitation, possibly by train as soon as today, with Trump-Kim meeting speculation swirling. And in Israel, Netanyahu and opposition leader Gadi Eisenkot ended unity talks without a deal, so Eisenkot is pressing on with a government without him. Finally, doctors say there's no scientific evidence that black mold causes murderous rage, whatever social media tells you."
   },
   {
-   "t": 383.9,
+   "t": 347.7,
    "label": "Wrapping up",
    "sid": null,
    "topic": null,
-   "text": "That's your Sunday. Stay warm, keep a grip on anything that isn't nailed down, and go Spurs. Talk tomorrow."
+   "text": "That's your Monday. Go Spurs, keep Wemby healthy, and I'll catch you tomorrow."
   }
  ],
- "backup_url": "https://github.com/croyal008/daily-brief/releases/download/podcast/brief-20261129-1106.mp3"
+ "backup_url": "https://github.com/croyal008/daily-brief/releases/download/podcast/brief-20261130-1126.mp3"
 }

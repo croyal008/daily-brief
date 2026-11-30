@@ -1,0 +1,588 @@
+{
+ "date": "2026-11-30",
+ "generated_at": "2026-11-30T11:24:25+00:00",
+ "ai_summaries": true,
+ "topics": [
+  {
+   "id": "myteams",
+   "name": "My Teams",
+   "emoji": "🏆",
+   "default_on": true
+  },
+  {
+   "id": "local",
+   "name": "Local · San Antonio",
+   "emoji": "📍",
+   "default_on": true
+  },
+  {
+   "id": "us",
+   "name": "U.S.",
+   "emoji": "🇺🇸",
+   "default_on": true
+  },
+  {
+   "id": "politics",
+   "name": "Politics",
+   "emoji": "🏛️",
+   "default_on": true
+  },
+  {
+   "id": "world",
+   "name": "World",
+   "emoji": "🌍",
+   "default_on": true
+  },
+  {
+   "id": "tech",
+   "name": "Tech",
+   "emoji": "💻",
+   "default_on": true
+  },
+  {
+   "id": "science",
+   "name": "Science & Health",
+   "emoji": "🔬",
+   "default_on": true
+  },
+  {
+   "id": "business",
+   "name": "Business (light)",
+   "emoji": "💼",
+   "default_on": true
+  },
+  {
+   "id": "sports",
+   "name": "Sports",
+   "emoji": "🏈",
+   "default_on": false
+  },
+  {
+   "id": "culture",
+   "name": "Culture & Entertainment",
+   "emoji": "🎬",
+   "default_on": false
+  }
+ ],
+ "overview": [
+  {
+   "topic": "world",
+   "text": "Spain's Pedro Sánchez lost re-election to conservatives, and the far-right Vox party made big gains and could shape the next government."
+  },
+  {
+   "topic": "world",
+   "text": "Kim Jong Un is set to visit China at Xi Jinping's invitation, amid speculation about a possible meeting with Trump."
+  },
+  {
+   "topic": "world",
+   "text": "Netanyahu and Eisenkot ended unity government talks without a deal."
+  },
+  {
+   "topic": "politics",
+   "text": "Nvidia CEO Jensen Huang is due to testify before Congress this week amid national security concerns over reports of an affair with an alleged Chinese spy."
+  },
+  {
+   "topic": "us",
+   "text": "Southern California faces continuing aftershocks after its largest earthquake in more than a decade."
+  },
+  {
+   "topic": "local",
+   "text": "The Spurs beat the Celtics 126-105, while UTSA coach Jeff Traylor leaves for Baylor."
+  }
+ ],
+ "upcoming": [
+  {
+   "team": "Spurs",
+   "opponent": "Bucks",
+   "home": false,
+   "matchup": "Spurs at Bucks",
+   "time": "7:00 PM",
+   "start": "2026-11-30T19:00:00-06:00",
+   "today": true,
+   "tv": "MyMi, Bucks App",
+   "record": "17-4",
+   "opp_record": "3-18",
+   "live": false
+  },
+  {
+   "team": "Cowboys",
+   "opponent": "Seahawks",
+   "home": false,
+   "matchup": "Cowboys at Seahawks",
+   "time": "7:15 PM",
+   "start": "2026-12-07T19:15:00-06:00",
+   "today": false,
+   "tv": "ESPN, ABC",
+   "record": "5-7",
+   "opp_record": "6-5",
+   "live": false
+  },
+  {
+   "team": "UTSA",
+   "opponent": "North Texas",
+   "home": true,
+   "matchup": "UTSA vs. North Texas",
+   "time": "7:00 PM",
+   "start": "2026-12-05T19:00:00-06:00",
+   "today": false,
+   "tv": "ABC",
+   "record": "10-2",
+   "opp_record": "8-4",
+   "live": false
+  }
+ ],
+ "stories": [
+  {
+   "headline": "✅ Spurs 126, Celtics 105",
+   "summary": "Final · vs. Celtics · Record 17-4",
+   "stat": "Victor Wembanyama: 40 PTS, 10 REB, 7 BLK",
+   "sources": [
+    {
+     "name": "ESPN recap",
+     "url": "https://www.espn.com/nba/recap?gameId=401910052"
+    }
+   ],
+   "id": "team-san-antonio-spurs",
+   "topic": "myteams",
+   "why": ""
+  },
+  {
+   "id": "local-1",
+   "topic": "local",
+   "headline": "Spurs beat Celtics 126-105",
+   "summary": "San Antonio defeated Boston 126-105 on Sunday.",
+   "why": "",
+   "sources": [
+    {
+     "name": "NBA.com",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQWnoxNVpsY3ZpZ0UtSVBBU2diTXlCN2YtSXIxdTJXeWhQQXNfRTRSZW9jMjgyY2hxenQ1Yld5SDZkWUJmQTVzNnY1S0J0WGtQU1FDNFRSYkZPZjZud0JlOXRVckRMLXlyY1J5b3BtZmJ3SHVPeHh6elhOR3lHMDlvRlV2R1k3TWE3OVhqbw?oc=5"
+    },
+    {
+     "name": "ESPN",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBxOEkwcU9QeXdfaHhRS1dneE9DQWNRN3QxZThONDhTR1oxeGUxWG81bzluckRaQmlnVVNFNjVyVUxJNzFYVklLcTlhQVNFRmpZbkhtbEZhcDEybjA?oc=5"
+    },
+    {
+     "name": "Pounding The Rock",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNclZCaTRpbVFOb3BpNmk2eWljd19xSy01QmZNQkdrc3hpSkpTVms1NTR3ZXdXeXZzT1M1QW1VZzFTNmd2bnhmdk1RcGxMLXFzUnYxUWtoTFVXOFRENXR1TlZzb01sUEZNZTZwUHg3VUdmT1hXcG96Z2xUVWNJME1OdXBhUEZ5YzVTR00xX0NPeXk1Vi16UmhSM0MzeldXMmR0Y2NEb0ZKdUp1V0Z6?oc=5"
+    }
+   ],
+   "time": "2026-11-30T11:17:23+00:00"
+  },
+  {
+   "id": "local-8",
+   "topic": "local",
+   "headline": "Baylor hires UTSA coach Jeff Traylor",
+   "summary": "Baylor has officially hired Jeff Traylor away from UTSA, and UTSA officials have bid him farewell.",
+   "why": "Changes leadership of a local university's football program.",
+   "sources": [
+    {
+     "name": "MySA",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOZUlrNUliUEhQSEVnVHpDbktqa0o3ZF9MUWFoY0RreXp4UnZZYXoyRGtIS2dQYWNvMm1WOFEzS1BkSU1LYnhWTl9hM2hsSGF4V1RWc05zenFjWHhVdk1WRG5rd3B1cjczYmFNcHpvVXM5bWF0X2VzZnlPM3gtNlZpVHB3?oc=5"
+    },
+    {
+     "name": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQSG5HOGhaUUR4NW5kMk5yUVNXS3VMd3Biek9mWU5mS0p1Ymd1Wk9ZcmlNLUJnbkNRaFlZYnVDNE9QanRTbnRRXzBXbUdFMlR2MkpsSHFnbWZFN0ltSDg3M1BDb29ZM1B5b1RnVFpCY3FKRWdCY0tUZzI1WFRGVTNVc19kNUR1eWlsakxF?oc=5"
+    }
+   ],
+   "time": "2026-11-30T00:35:00+00:00"
+  },
+  {
+   "id": "local-2",
+   "topic": "local",
+   "headline": "Woman killed in downtown San Antonio hit-and-run",
+   "summary": "A 25-year-old woman died in an early Sunday hit-and-run crash downtown. Police are searching for the driver.",
+   "why": "",
+   "sources": [
+    {
+     "name": "KSAT",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNdG9peUMxckhiWUItRUZVYjgwb2N2TmtNN3FYTnFsMkpBYjg2RkxTRGxvNUxGdzhiM213VThuSnNOZ3RjUzdwQlQ5ckVRaFJ0ejhjY0ZIbTltNU1zUnZ6S1NjVzRCQ3FZYTJiU2padEtXczlIR20wM0h5WGtlS3dFQ2ZMQm5ISVgwZDJtTzFBVFVDVXlfU1dhclEzZnBTaDZTc2tQbndRbFpIUEFFOXFFODA1RFBuNlpIZGtQQQ?oc=5"
+    },
+    {
+     "name": "WOAI",
+     "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxORUdqQjBhN1lidVhNdTFieUM4S0hFQVRVZy1NN2d2cDIzNktKOTZ1WlhwV251clZDdzY4aGdfelVfZVBPWVF4Q0s2d3BKeWdTZzVVYjJSdHV1R3pzNlBIRVVFWTUwYktTNlM1akhJWGo5aHJnUWVYMlN1Q2hvRmhPMTJ2cTBic0xldkJ3VWp3NUZUUkZma0tLbmRSMGJaUXpCaDRqZE1pRy1aZXVZLXRZS2tNd1h6UHF5OTZiOUhkbEp3Y3pUMXZlT0N2d0FwdWt6c2Y2bWhNNEdiOFkwXzdBT0cySzBuUGtTY0JKZ2FqSldoMXQzX2pCMno2Vko1WGFhWXJsUEFXRm83bFV4ZzFvVzVocFNvTzRsSkFQSndsSy13Ykg3QVNXbXNhdHhoczFjWFZSZDlxRmlhUGtrU3VTM2ZR?oc=5"
+    },
+    {
+     "name": "San Antonio Express-News",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZmYtZ3hzNUR2a0JoekN5U0tFWjdWSHNldW1CMGlSMGlITGlOQzh1c296LTAzZzIwSkFsSlFrbFp4Y2J0Vl9lTE5Hd2V2TzEtRTlrNFl3cnQwQ0J3c2hGZ1VRMldaNlNSSkFpdTRXckk1YlZNRDB5ZHBrdHhmMnVlYTRiemJPUWVGek9TbWpVSW1qOHNkS1BJZ2w5amlhUQ?oc=5"
+    }
+   ],
+   "time": "2026-11-29T19:30:45+00:00"
+  },
+  {
+   "id": "us-1",
+   "topic": "us",
+   "headline": "Southern California braces for continued aftershocks after largest quake in a decade",
+   "summary": "Authorities say residents should expect ongoing but diminishing aftershocks following the region's largest earthquake in more than a decade. More than 100 aftershocks have been recorded and no major damage was reported.",
+   "why": "Residents should stay prepared as aftershocks continue.",
+   "sources": [
+    {
+     "name": "ABC News",
+     "url": "https://abcnews.com/US/wireStory/aftershocks-expected-continue-californias-magnitude-5-earthquakes-authorities-138520252"
+    },
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2026/11/30/g-s1-156156/aftershocks-california-earthquakes"
+    }
+   ],
+   "time": "2026-11-30T06:11:20+00:00"
+  },
+  {
+   "id": "us-3",
+   "topic": "us",
+   "headline": "Thanksgiving travel weekend ends amid bad weather and delays",
+   "summary": "More than 17 million passengers were expected to be screened over the holiday period. Foul weather and lingering technology worries affected some travelers heading home.",
+   "why": "Affects return travel plans for millions.",
+   "sources": [
+    {
+     "name": "ABC News",
+     "url": "https://abcnews.com/US/wireStory/thanksgiving-travel-weekend-ends-foul-weather-forecast-areas-138514054"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/us-news/2026/nov/29/thanksgiving-travel-weekend"
+    }
+   ],
+   "time": "2026-11-30T02:58:15+00:00"
+  },
+  {
+   "id": "us-7",
+   "topic": "us",
+   "headline": "MLB faces Tuesday deadline before possible lockout",
+   "summary": "Team owners and the players' union must agree to a new collective bargaining agreement by Tuesday, or a lockout could follow, which could also hurt local businesses.",
+   "why": "",
+   "sources": [
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/video/potential-major-league-baseball-lockout-could-also-impact-local-businesses/"
+    }
+   ],
+   "time": "2026-11-30T00:41:00+00:00"
+  },
+  {
+   "id": "politics-4",
+   "topic": "politics",
+   "headline": "Nvidia's Jensen Huang to testify amid national security concerns",
+   "summary": "Huang is scheduled to appear before Congress this week after reports of an affair with an alleged Chinese spy. Lawmakers from both parties have voiced concern.",
+   "why": "Tests oversight of a key AI chipmaker.",
+   "sources": [
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/video/bipartisan-concern-national-security-ahead-jensen-huangs-testimony/"
+    }
+   ],
+   "time": "2026-11-30T00:27:00+00:00"
+  },
+  {
+   "id": "politics-3",
+   "topic": "politics",
+   "headline": "Challenge to Trump's RNC pick tests his hold on GOP",
+   "summary": "The fight to lead the Republican National Committee after the midterm losses is an early test of whether Republicans will defy President Trump.",
+   "why": "Shows the direction of the party after the midterms.",
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/11/30/us/politics/rnc-chair-race-trump-republicans.html"
+    }
+   ],
+   "time": "2026-11-30T10:04:20+00:00"
+  },
+  {
+   "id": "politics-2",
+   "topic": "politics",
+   "headline": "Trump family ties to Nvidia partners raise conflict concerns",
+   "summary": "The Trump family is invested in data center and AI firms that have partnerships with Nvidia, prompting questions about conflicts of interest.",
+   "why": "",
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/11/30/us/politics/trump-family-nvidia-investments-ai-crypto.html"
+    }
+   ],
+   "time": "2026-11-30T10:04:20+00:00"
+  },
+  {
+   "id": "world-4",
+   "topic": "world",
+   "headline": "Spain swings right as far-right Vox makes big gains",
+   "summary": "Pedro Sánchez lost re-election to conservatives. Vox made large gains and could join a coalition or back the conservative candidate for prime minister.",
+   "why": "Could signal a broader nationalist shift in Europe.",
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/11/30/world/europe/spain-election-results-vox-feijoo.html"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/opinions/2026/11/30/spains-far-right-is-triumphant-but-the-left-is-not-defeated?traffic_source=rss"
+    }
+   ],
+   "time": "2026-11-30T09:16:14+00:00"
+  },
+  {
+   "id": "world-1",
+   "topic": "world",
+   "headline": "Kim Jong Un to visit China at Xi's invitation",
+   "summary": "State media in both countries say Kim will travel to China, possibly by train as soon as Monday, amid renewed speculation about a Trump-Kim meeting.",
+   "why": "",
+   "sources": [
+    {
+     "name": "ABC News",
+     "url": "https://abcnews.com/US/wireStory/north-korea-leader-kim-jong-visit-china-invitation-138522477"
+    },
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2026/11/30/g-s1-156162/china-north-korea-state-visit"
+    }
+   ],
+   "time": "2026-11-30T09:53:36+00:00"
+  },
+  {
+   "id": "world-2",
+   "topic": "world",
+   "headline": "Netanyahu and Eisenkot end unity talks without deal",
+   "summary": "Netanyahu offered to rotate the top job, but Eisenkot appears to have distanced himself from a unity government after their meeting.",
+   "why": "Leaves Israel's political future uncertain.",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2026/11/29/nx-s1-6057115/netanyahu-eisenkot-meet-to-discuss-forming-unity-government"
+    },
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/11/29/world/middleeast/unity-government-talks-netanyahu-eisenkot.html"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/nov/28/benjamin-netanyahu-offers-rotate-israeli-premiership-with-main-rival-gadi-eisenkot"
+    }
+   ],
+   "time": "2026-11-29T18:03:32+00:00"
+  },
+  {
+   "id": "tech-1",
+   "topic": "tech",
+   "headline": "Questions Nvidia's Jensen Huang must answer before Congress",
+   "summary": "The reinstated Nvidia chief will be questioned by US lawmakers behind closed doors about whether he threatened national security.",
+   "why": "",
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "time": "2026-11-30T10:17:10+00:00"
+  },
+  {
+   "id": "tech-3",
+   "topic": "tech",
+   "headline": "Cook County court clerk goes paper-only after cyber incident",
+   "summary": "A cybersecurity incident knocked the Cook County Circuit Court clerk's case management system offline. Staff will process all case types manually from Monday until the issues are resolved.",
+   "why": "",
+   "sources": [
+    {
+     "name": "The Verge",
+     "url": "https://www.theverge.com/tech/1046182/cyberattack-cook-county-court-paper-only-filings"
+    }
+   ],
+   "time": "2026-11-30T10:35:46+00:00"
+  },
+  {
+   "id": "tech-2",
+   "topic": "tech",
+   "headline": "Review: VisionQuest is a satisfying end to WandaVision trilogy",
+   "summary": "Clever production design, wry humor, and stellar performances make this a worthy MCU addition.",
+   "why": "",
+   "sources": [
+    {
+     "name": "Ars Technica",
+     "url": "https://arstechnica.com/culture/2026/11/review-visionquest-is-a-satisfying-end-to-wandavision-trilogy/"
+    }
+   ],
+   "time": "2026-11-29T18:23:27+00:00"
+  },
+  {
+   "id": "science-1",
+   "topic": "science",
+   "headline": "Can Exposure to Black Mold Really Induce Murderous Rage?",
+   "summary": "Social media is filled with people claiming exposure to mold caused psychological symptoms, but doctors say there’s no scientific evidence to support that.",
+   "why": "",
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/11/29/science/toxic-black-mold-syndrome-rage.html"
+    }
+   ],
+   "time": "2026-11-29T10:01:03+00:00"
+  },
+  {
+   "id": "science-2",
+   "topic": "science",
+   "headline": "Democrats won big in Texas. Could they loosen the state's strict bans on abortion?",
+   "summary": "Democrats in Texas won races for Governor, Attorney General and U.S. Senator. Without control of the state senate, making abortion legal entirely again is unlikely, but they can change some things",
+   "why": "",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2026/11/30/nx-s1-6039272/democrats-texas-midterm-abortion-ban-gina-hinojosa-nathan-johnson"
+    }
+   ],
+   "time": "2026-11-30T10:00:00+00:00"
+  },
+  {
+   "id": "science-3",
+   "topic": "science",
+   "headline": "Rail line shut by flooding as heavy rain sweeps across country",
+   "summary": "The line between Kilmarnock and Dumfries is closed as a Met Office weather warning is in place.",
+   "why": "",
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cmgreqerdz75o?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "time": "2026-11-30T11:00:20+00:00"
+  },
+  {
+   "id": "business-1",
+   "topic": "business",
+   "headline": "UK chancellor urges households to consider fixing energy prices",
+   "summary": "John Healey is set to advise households to consider fixing energy prices ahead of a substantial price cap increase in January.",
+   "why": "",
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cm4gnp924ed8o?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "time": "2026-11-30T11:18:12+00:00"
+  },
+  {
+   "id": "business-2",
+   "topic": "business",
+   "headline": "Thriftmas: Holiday shoppers are choosing second-hand stores to save money this year",
+   "summary": "Many shoppers are bucking high prices this holiday season by shopping at thrift stores. NPR's Emily Feng visits Fia Thomas's thrift store in Washington, D.C. with Post reporter Maggie Penman.",
+   "why": "",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2026/11/29/nx-s1-6054130/thriftmas-holiday-shoppers-are-choosing-second-hand-stores-to-save-money-this-year"
+    }
+   ],
+   "time": "2026-11-29T13:31:15+00:00"
+  },
+  {
+   "id": "business-3",
+   "topic": "business",
+   "headline": "In Hotels and on Cruise Ships, Bunk Beds May Be the Cheaper Option",
+   "summary": "Bunk beds aren’t just in hostels. Lately, they can be found in resorts, urban boutique inns and even adults-only cruise ships.",
+   "why": "",
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/11/30/travel/bunk-beds-hotels-cruises.html"
+    }
+   ],
+   "time": "2026-11-30T10:02:35+00:00"
+  },
+  {
+   "id": "sports-1",
+   "topic": "sports",
+   "headline": "Arsenal and Man City draw amid VAR controversy",
+   "summary": "Jurrien Timber scored a late equaliser for Arsenal in a match featuring VAR involvement in several key decisions.",
+   "why": "",
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/sport/football/articles/c9m2j7nxg8kmo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/sports/2026/11/30/what-was-the-arsenal-vs-man-city-handball-controversy-in-the-premier-league?traffic_source=rss"
+    }
+   ],
+   "time": "2026-11-30T09:23:59+00:00"
+  },
+  {
+   "id": "sports-2",
+   "topic": "sports",
+   "headline": "Browns QB Deshaun Watson carted off with knee injury",
+   "summary": "Watson appeared to hyperextend his left knee late in Cleveland's loss to the Raiders and was carted off.",
+   "why": "",
+   "sources": [
+    {
+     "name": "CBS Sports",
+     "url": "https://www.cbssports.com/nfl/news/deshaun-watson-injury-browns-quarterback-carted-off-leg-raiders/"
+    },
+    {
+     "name": "USA TODAY Sports",
+     "url": "https://sports.yahoo.com/nfl/articles/browns-qb-options-deshaun-watson-110723450.html"
+    }
+   ],
+   "time": "2026-11-30T11:07:23+00:00"
+  },
+  {
+   "id": "sports-3",
+   "topic": "sports",
+   "headline": "NFL Week 12 winners and losers: Sam Darnold is sinking Seahawks",
+   "summary": "The Giants' path to the postseason is straightforward, but the Seahawks have work to do after blowing a two-score lead in a divisional rivalry game",
+   "why": "",
+   "sources": [
+    {
+     "name": "USA TODAY Sports",
+     "url": "https://sports.yahoo.com/nfl/articles/nfl-week-12-winners-losers-110647214.html"
+    },
+    {
+     "name": "CBS Sports",
+     "url": "https://www.cbssports.com/nfl/news/nfl-week-12-winners-and-losers-giants-survive-nfc-east-lead-ravens-wild-card-crumble/"
+    }
+   ],
+   "time": "2026-11-30T11:06:47+00:00"
+  },
+  {
+   "id": "culture-1",
+   "topic": "culture",
+   "headline": "Sunday Puzzle: Take two",
+   "summary": "NPR's Emily Feng plays the puzzle along with Weekend Edition Puzzlemaster Will Shortz and WUNC listener Danny Erickson.",
+   "why": "",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2026/11/29/g-s1-155701/sunday-puzzle-take-two"
+    }
+   ],
+   "time": "2026-11-29T13:00:00+00:00"
+  },
+  {
+   "id": "culture-2",
+   "topic": "culture",
+   "headline": "Huw Edwards documentary does him few favours - and leaves questions for Channel 4",
+   "summary": "The BBC's media editor Katie Razzall questions the public interest in the documentary about the disgraced former presenter.",
+   "why": "",
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cqy7re6378k8o?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "time": "2026-11-29T20:01:22+00:00"
+  },
+  {
+   "id": "culture-3",
+   "topic": "culture",
+   "headline": "Navigating a New Body, She Found That a Rave Could Be a Refuge",
+   "summary": "An invitation to the dance floor helped a writer who was coming to terms with grief and disability. What she discovered was possibility.",
+   "why": "",
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/11/30/arts/dance/navigating-a-new-body-she-found-that-a-rave-could-be-a-refuge.html"
+    }
+   ],
+   "time": "2026-11-30T10:01:16+00:00"
+  }
+ ]
+}
