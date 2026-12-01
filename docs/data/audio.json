@@ -1,8 +1,8 @@
 {
- "date": "2026-11-30",
- "generated_at": "2026-11-30T11:24:25+00:00",
- "url": "https://cdn.jsdelivr.net/gh/croyal008/daily-brief@207f9862418f452b2a043f84839c0f4e20ddcf3f/brief-20261130-1126.mp3",
- "duration": 351.9,
+ "date": "2026-12-01",
+ "generated_at": "2026-12-01T12:30:25+00:00",
+ "url": "https://cdn.jsdelivr.net/gh/croyal008/daily-brief@af76850496693c84ff99fac389e3668f3200f1ba/brief-20261201-1232.mp3",
+ "duration": 341.6,
  "voice": "Azure en-US-Phoebe:DragonHDOmniLatestNeural",
  "style": "host",
  "chapters": [
@@ -11,78 +11,71 @@
    "label": "Intro",
    "sid": null,
    "topic": null,
-   "text": "Happy Monday, it's November 30th, and your Spurs are rolling into a very lopsided matchup tonight. Let's get you caught up."
+   "text": "Happy Tuesday, December first. The Spurs dropped one last night, a Nvidia CEO has to explain himself to Congress, and Deion Sanders just got a very expensive vote of confidence. Let's get into it."
   },
   {
-   "t": 7.75,
+   "t": 12.45,
    "label": "🏆 My Teams",
    "sid": "team-san-antonio-spurs",
    "topic": "myteams",
-   "text": "Victor Wembanyama went off last night: 40 points, 10 rebounds and 7 blocks as the Spurs took down the Celtics, 126 to 105. That's 17 and 4 on the season, and it's getting hard to find the ceiling on this team. Tonight they're at Milwaukee against the Bucks at 7 PM. You can catch it on MyMi or the Bucks App. The Bucks are 3 and 18, so this is the kind of game where you spot trouble before you get comfortable. No sleepwalking, boys."
+   "text": "Tough one in Milwaukee. The Spurs lost to the Bucks, 132 to 125, and they're now 17 and 5, which is still a record you'd happily frame. Stephon Castle did his part with 27 points, 11 rebounds and 8 assists, but giving up 132 isn't going to fly. On the bright side, a couple of outlets are saying Victor Wembanyama may not even need to campaign for MVP voters this season, given the numbers he's putting up. Honestly, when your highlight reel is the campaign, you can skip the yard signs."
   },
   {
-   "t": 34.0,
-   "label": "🏈 Sports",
-   "sid": "sports-2",
-   "topic": "sports",
-   "text": "Rough night in Cleveland. Browns quarterback Deshaun Watson was carted off late in a 16 to 13 loss to the Raiders on Sunday Night Football, after his left knee appeared to hyperextend when he planted on the sideline. Coach Todd Monken said it's significant, that it doesn't look good, and that they don't know more yet. Shedeur Sanders came in and threw an incomplete pass on fourth down, and Vegas kneeled out the clock. And the timing stings. Watson, who's 31, was having easily his best season since arriving from Houston five years ago: 2,388 yards, eight touchdowns, four picks, and six game-winning drives, the most in the league. Monken says he has a lot of confidence in Sanders, who made a spot start earlier this year. We'll find out more once the scans come back."
-  },
-  {
-   "t": 74.75,
-   "label": "🏈 Sports",
-   "sid": "sports-1",
-   "topic": "sports",
-   "text": "Arsenal and Manchester City drew two-all at the Emirates, and the referees are the ones who'll be getting the angry emails. Jurrien Timber bundled in a late equalizer for Arsenal, after a first half where he was lucky to stay on the pitch following a hair pull on Jeremy Doku. Was there arm on the goal? Was City's keeper fouled? Then, in the dying seconds, Josko Gvardiol headed a corner toward goal and Viktor Gyokeres blocked it. Handball? The video assistant said no. City's boss Enzo Maresca listed his complaints, and the club says it's writing to Pro Ref on Monday demanding a full explanation. Midfielder Elliott Anderson said they were protected today. Which is a lot of feelings from a club that usually has the league title to console it."
-  },
-  {
-   "t": 115.25,
-   "label": "🇺🇸 U.S.",
-   "sid": "us-7",
-   "topic": "us",
-   "text": "Baseball is staring at a Tuesday deadline. That's when the owners and the players' union need a new collective bargaining agreement, which is the contract that sets how the sport divides its money and runs its business. Miss it and a lockout could follow, meaning owners shut players out and everything freezes. It also hits ordinary people, because local businesses near ballparks live off the games. At its core, it's a bunch of billionaires and a bunch of millionaires arguing over who gets what share of the pie, and meanwhile the hot dog vendor is the one who could lose a season. We'll see what Tuesday brings."
-  },
-  {
-   "t": 146.5,
-   "label": "💻 Tech",
-   "sid": "tech-1",
-   "topic": "tech",
-   "text": "Jensen Huang, the Nvidia boss, is going to Capitol Hill on Tuesday, behind closed doors. That's the same Jensen Huang who was reinstated just eleven days after resigning in disgrace. The mess started with revelations of extramarital affairs, including one with Alice Huang, no relation, who's alleged to be a Chinese spy. She used to run Megaspeed, a Singapore company that's Nvidia's biggest chip customer in Southeast Asia. Beijing denies the espionage claims. The worry is that Megaspeed funneled advanced chips to China around US export limits, and lawmakers will likely ask when the relationship started, how long it lasted, and what they talked about. Which makes this the rare congressional hearing where pillow talk is the actual evidence. Meanwhile, the Trump family has investments in data center and AI firms partnered with Nvidia, so conflict-of-interest questions are circling there too."
-  },
-  {
-   "t": 196.2,
-   "label": "🎬 Culture & Entertainment",
-   "sid": "culture-2",
-   "topic": "culture",
-   "text": "Huw Edwards, the former BBC news anchor and convicted sex offender, is getting a Channel 4 documentary, Huw Edwards, Guilty, airing Tuesday. The BBC's media editor Katie Razzall saw a preview and says it paints him as angry, self-absorbed, vain, and at times delusional. Survivors, charities and politicians have slammed Channel 4 for giving him a platform. Edwards says he owes people a profound apology and isn't after a comeback. But between this, a five-part podcast tied to an interview in the Observer newspaper, and a Channel 5 drama starring Martin Clunes about his downfall, the not-a-comeback is booked solid. Razzall's verdict is that none of it is likely to rehabilitate him, and she questions whether there's any public interest at all."
-  },
-  {
-   "t": 236.05,
+   "t": 40.25,
    "label": "🇺🇸 U.S.",
    "sid": "us-1",
    "topic": "us",
-   "text": "Southern California got shaken on Saturday. A preliminary magnitude 5 earthquake hit about three miles southwest of Manhattan Beach, the biggest in the region since 2014. Caltech seismologist Allen Husker says there have been more than 100 aftershocks, at least three above magnitude 4, and they should keep shrinking, since the first day is always the worst. No injuries have been reported, and the Manhattan Beach pier has reopened. But city inspectors have put red or yellow tags, meaning severe to moderate damage, on multiple properties. Considering that's an affluent beach town, those are some very expensive yellow stickers."
+   "text": "Nvidia CEO Jensen Huang goes to Capitol Hill this week, and it's not a victory lap. He resigned on November twelfth after reports of multiple affairs, including one with Alice Huang, who is no relation, which is a sentence nobody wants to have to say. She used to run Megaspeed, a Singapore-based tech firm and big Nvidia customer. U.S. investigators suspect Megaspeed bought Nvidia chips and sent them on to China, and officials say she's had contact with China's Ministry of State Security. Eleven days after he resigned, the board brought him back after President Trump lobbied for it. Trump told CNBC it was easy once the stock started dropping. Huang denies there was any pressure. He meets House committees privately today, then testifies publicly before the Senate Banking Committee on Thursday at 10 a.m. The big question: what did he know, and was it all pillow talk or export-control violations? Lawmakers have a lot to ask, and with Democrats taking over in January, this is just the opening act."
   },
   {
-   "t": 270.25,
-   "label": "🌍 World",
-   "sid": "world-4",
-   "topic": "world",
-   "text": "Spain just swung right. Prime Minister Pedro Sánchez lost re-election to the conservative People's Party, led by Alberto Núñez Feijóo, who's likely the next prime minister. The big story is Vox, the far-right party that's grown fast over the last decade, and its gains. Vox looks set to enter national government, which would be a first since Spain returned to democracy in the late 1970s. Its leader, Santiago Abascal, rejects the far-right label while openly embracing far-right positions. Trump called Sánchez's defeat great news, after years of clashes over NATO and Spain's refusal to meet its defense spending commitments, and Italy's Giorgia Meloni congratulated her friends. Expect far-right parties in France, Germany and Britain to take notes."
+   "t": 91.9,
+   "label": "🏈 Sports",
+   "sid": "sports-1",
+   "topic": "sports",
+   "text": "Deion Sanders is staying at Colorado for a fifth season, but it was closer than the press release makes it sound. Before the UCF game, Sanders and other coaches were telling players in exit-style meetings they weren't sure he'd be back. There was even chatter that players might follow him if he landed somewhere in Texas. Then Colorado beat UCF on Saturday, the shot at hiring Jason Eck faded because he's headed to TCU, and the buyout got a vote. It's around twenty-five and a half million dollars, and Colorado has one of the lower roster costs in the Big 12. So the deal is, Coach Prime kept the job because firing him was too expensive. That's the most Colorado kind of job security there is. He and the athletic director also talked about reshaping the front office, so expect some changes behind the scenes."
   },
   {
-   "t": 309.8,
+   "t": 133.3,
+   "label": "🏈 Sports",
+   "sid": "sports-3",
+   "topic": "sports",
+   "text": "And speaking of Sanders: his son Shedeur is officially the Browns' starting quarterback. Deshaun Watson is out for the season after hurting his left knee in Sunday night's 16 to 13 loss to the Raiders, and he needs two surgeries, the first today. Coach Todd Monken says the plan is Shedeur, then Dillon Gabriel, then Taylen Green. No veteran coming in, even though Aaron Rodgers and Tua Tagovailoa are sitting right there now that Daniel Jones signed with Atlanta. Monken says that call was made back when he got the job: draft, develop, and see what you've got. It's a bold stance when your plan B is a rookie class and a prayer. But it does mean we find out whether Shedeur can actually play."
+  },
+  {
+   "t": 171.0,
+   "label": "🏛️ Politics",
+   "sid": "politics-1",
+   "topic": "politics",
+   "text": "Senate Democrats vote today behind closed doors on who leads them, and for once it's actually contested. Chuck Schumer, seventy-six, has led the caucus since 2017. Chris Van Hollen of Maryland, sixty-seven, is challenging him, the first contested race for the top job in decades. The weird part is Democrats just flipped nine Senate seats and won a majority, and the first thing they're doing is picking a fight with themselves. Schumer's allies say the win proves he's good at this. Bernie Sanders says the election was about change and won't back him. Van Hollen has public support from six colleagues, and he wants any funding deal to restrict money for the Iran war. Schumer hasn't gone there. He's still the favorite, but the shutdown deadline is December eleventh, so the vote matters."
+  },
+  {
+   "t": 211.85,
+   "label": "🎬 Culture & Entertainment",
+   "sid": "culture-1",
+   "topic": "culture",
+   "text": "Oxford's word of the year is slopaganda. It's slop, meaning cheap AI-generated junk, plus propaganda: low-quality political messaging made with generative AI and spread across social media. It beat doomerism, microdrama and post-literate, which is a pretty bleak shortlist. Oxford says usage jumped thirteen hundred percent in the last year. The president of Oxford Languages says it captures concern about emotionally persuasive content churned out at a scale we've never seen. If you've scrolled lately, you've met it: the fake crying soldier, the fake crowd, the fake outrage. At least we finally have a name for it, though the word itself is barely a step up from the thing it describes."
+  },
+  {
+   "t": 246.95,
+   "label": "🏈 Sports",
+   "sid": "sports-2",
+   "topic": "sports",
+   "text": "Manchester City were found guilty on most of the 115 charges the Premier League brought, and now BBC Sport asked what the players think. The short answer: they didn't see this coming. City spent four hundred and fifty-eight million pounds last summer, and four hundred and fourteen million on fourteen players in the eighteen months before. Sources say the club kept insisting it was innocent and was very convincing that everything would be fine. They pay among the best in Europe, and the contracts don't include relegation pay-cut clauses, which looks like a pretty good deal in hindsight. The appeal will settle whether the club's reassurances were right. If I'm a player, I'm hoping the lawyers are better than the sales pitch."
+  },
+  {
+   "t": 283.6,
    "label": "⚡ Quick hits",
    "sid": null,
    "topic": null,
-   "text": "Quick hits. Baylor has officially hired Jeff Traylor away from UTSA, and the Roadrunners have bid him farewell. In Chicago, the Cook County court clerk's office has gone paper-only after a cyberattack on Thanksgiving Day knocked its case system offline, though hearings will go on as scheduled. Kim Jong Un is headed to China at Xi Jinping's invitation, possibly by train as soon as today, with Trump-Kim meeting speculation swirling. And in Israel, Netanyahu and opposition leader Gadi Eisenkot ended unity talks without a deal, so Eisenkot is pressing on with a government without him. Finally, doctors say there's no scientific evidence that black mold causes murderous rage, whatever social media tells you."
+   "text": "Quick hits. Kim Jong Un rolled into Beijing on his private train for his first state visit to China since taking power fifteen years ago, and held talks with Xi Jinping. It comes two weeks before Xi meets Trump at the G20 in Florida. A federal judge delayed the execution of Fort Hood shooter Nidal Hasan, who was set to face a firing squad Thursday. He now has until June first to file a full challenge. Anthropic found a theoretical way to attack lattice-based encryption, which was thought to be safe even from quantum computers. The company and outside experts say there's no real-world risk right now, and it doesn't touch the RSA encryption most of the internet uses. And Southern California is bracing for a winter storm with flash flood warnings, including evacuations for about two hundred fifteen properties in burn scar areas from last year's fires, days after a 5.0 earthquake near L.A."
   },
   {
-   "t": 347.7,
+   "t": 333.5,
    "label": "Wrapping up",
    "sid": null,
    "topic": null,
-   "text": "That's your Monday. Go Spurs, keep Wemby healthy, and I'll catch you tomorrow."
+   "text": "That's your Tuesday. Go Spurs, bounce back Wednesday. Watch Huang testify Thursday if you like your hearings with a side of scandal. Talk tomorrow."
   }
  ],
- "backup_url": "https://github.com/croyal008/daily-brief/releases/download/podcast/brief-20261130-1126.mp3"
+ "backup_url": "https://github.com/croyal008/daily-brief/releases/download/podcast/brief-20261201-1232.mp3"
 }

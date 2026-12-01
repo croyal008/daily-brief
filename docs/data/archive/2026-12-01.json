@@ -1,0 +1,640 @@
+{
+ "date": "2026-12-01",
+ "generated_at": "2026-12-01T12:30:25+00:00",
+ "ai_summaries": true,
+ "topics": [
+  {
+   "id": "myteams",
+   "name": "My Teams",
+   "emoji": "🏆",
+   "default_on": true
+  },
+  {
+   "id": "local",
+   "name": "Local · San Antonio",
+   "emoji": "📍",
+   "default_on": true
+  },
+  {
+   "id": "us",
+   "name": "U.S.",
+   "emoji": "🇺🇸",
+   "default_on": true
+  },
+  {
+   "id": "politics",
+   "name": "Politics",
+   "emoji": "🏛️",
+   "default_on": true
+  },
+  {
+   "id": "world",
+   "name": "World",
+   "emoji": "🌍",
+   "default_on": true
+  },
+  {
+   "id": "tech",
+   "name": "Tech",
+   "emoji": "💻",
+   "default_on": true
+  },
+  {
+   "id": "science",
+   "name": "Science & Health",
+   "emoji": "🔬",
+   "default_on": true
+  },
+  {
+   "id": "business",
+   "name": "Business (light)",
+   "emoji": "💼",
+   "default_on": true
+  },
+  {
+   "id": "sports",
+   "name": "Sports",
+   "emoji": "🏈",
+   "default_on": false
+  },
+  {
+   "id": "culture",
+   "name": "Culture & Entertainment",
+   "emoji": "🎬",
+   "default_on": false
+  }
+ ],
+ "overview": [
+  {
+   "topic": "politics",
+   "text": "Senate Democrats vote Tuesday on their next leader, with Chuck Schumer challenged by Chris Van Hollen, the first big unity test since the midterms."
+  },
+  {
+   "topic": "politics",
+   "text": "Congress returns with government funding set to expire after Dec. 11, leaving little time to avoid another shutdown."
+  },
+  {
+   "topic": "us",
+   "text": "Nvidia CEO Jensen Huang faces House and Senate questioning this week over how advanced chips reached China and his reinstatement."
+  },
+  {
+   "topic": "world",
+   "text": "Kim Jong Un arrived in Beijing on a surprise state visit and held talks with Xi Jinping."
+  },
+  {
+   "topic": "world",
+   "text": "The UN human rights office says it has reasonable grounds to believe Israel committed crimes against humanity and war crimes in Lebanon."
+  },
+  {
+   "topic": "local",
+   "text": "Spurs star Victor Wembanyama is posting numbers that put him in the MVP conversation, as San Antonio plays on."
+  }
+ ],
+ "upcoming": [
+  {
+   "team": "Spurs",
+   "opponent": "Raptors",
+   "home": true,
+   "matchup": "Spurs vs. Raptors",
+   "time": "7:00 PM",
+   "start": "2026-12-02T19:00:00-06:00",
+   "today": false,
+   "tv": "",
+   "record": "17-5",
+   "opp_record": "8-11",
+   "live": false
+  },
+  {
+   "team": "Cowboys",
+   "opponent": "Seahawks",
+   "home": false,
+   "matchup": "Cowboys at Seahawks",
+   "time": "7:15 PM",
+   "start": "2026-12-07T19:15:00-06:00",
+   "today": false,
+   "tv": "ESPN, ABC",
+   "record": "5-7",
+   "opp_record": "6-5",
+   "live": false
+  },
+  {
+   "team": "UTSA",
+   "opponent": "North Texas",
+   "home": true,
+   "matchup": "UTSA vs. North Texas",
+   "time": "7:00 PM",
+   "start": "2026-12-05T19:00:00-06:00",
+   "today": false,
+   "tv": "ABC",
+   "record": "10-2",
+   "opp_record": "8-4",
+   "live": false
+  }
+ ],
+ "stories": [
+  {
+   "headline": "❌ Spurs 125, Bucks 132",
+   "summary": "Final · at Bucks · Record 17-5",
+   "stat": "Stephon Castle: 27 PTS, 11 REB, 8 AST",
+   "sources": [
+    {
+     "name": "ESPN recap",
+     "url": "https://www.espn.com/nba/recap?gameId=401910066"
+    }
+   ],
+   "id": "team-san-antonio-spurs",
+   "topic": "myteams",
+   "why": ""
+  },
+  {
+   "id": "local-2",
+   "topic": "local",
+   "headline": "Wembanyama's numbers put him in MVP conversation",
+   "summary": "Outlets say Wembanyama may not need to campaign for MVP voters this season given the numbers he is posting for the Spurs.",
+   "why": "Spurs fans are watching a possible MVP season.",
+   "sources": [
+    {
+     "name": "News-Times",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOTThSYk94YzRoUUhZaFhZNmxmeEM4UTA0ZUMtSFZzc054cnZCUHRRME1kRm1QMFNEdVlUT1dxYnRJYVJEUzNYTDZOU0RiT3o0V0FVNUZpa1NKOGE3QkxJeXFiMXV2ODdRaHlwOFhHQ241Y25rYk8wRXAyODJJLWJua09uOGtLZFYxX1hqSWN5R3p0ZTRwLXk1My1YeXQ4VUJ1dHh4MTFB?oc=5"
+    },
+    {
+     "name": "Bozeman Daily Chronicle",
+     "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQX3BialZacTZpaU41aHJycXRITUlleXVxRFpMSjNVdGtQTWctR1BQSERUekxNZWF6MEhScDJoVmt5R3EtOUhTOTZsUzE2ZGFqVHZtSzFXbVRYTXhIQmI5OE9Xbl83SEoyQ0ZISUM5cHoyQXlPMDBWVHByNmxmUjhDZHRDZW1xdXg4S09jN1dVR1BlMzhYazh5dzZXYzQ5ZTdHejhpNWljWFhCaHhwMDNxT0pDRElaUl9VQXNVTndwa2l6RHJNcE9ZZGJwYnBXSTVIRW9hV09fOTUwV19rd2RKMGRYWGd0Q1VBUEszUFdrRE5tWUVHSzNNY0pUWl9fa2Jva1IwZ2lacF9jRWdEczE4YkdR?oc=5"
+    },
+    {
+     "name": "Oskaloosa Herald",
+     "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPVm9aa2dxVFBJa3NQWXVCeWJQWjhWMWV5VGhhUXZLemI1Y2lsNDBZeUhJMGQxMXpZbDN5dGVPRzVZQ2sxWVJlTVRncm5DMGZtVndWbFRnNGozWlVOb0k4b2R5ZnBHY0xscHFqcmUtT0dQU1ZXRDhqd2gxdEwzLVM0VjVUQ1NkVmNJSS1PclBrYXBibloxZ1NWeGFqT1NJUEMzQjlEOGg3d3hKLWJfMmZDRGVIUWRHMU9oczRnWXZFS3Frdko5T3VWMzVwZFNfUjVyX2dRaThTQlM2SUU0SVFYcmlDNDFvTUtwWmhMNUp5dGJaOHJUbXF6WjJiaWRhYnRjVUJQM0FJMzIyZVhwbzY5Nw?oc=5"
+    }
+   ],
+   "time": "2026-12-01T11:12:31+00:00"
+  },
+  {
+   "id": "local-3",
+   "topic": "local",
+   "headline": "What's next for driverless cars in San Antonio",
+   "summary": "The San Antonio Report examines the next steps for driverless vehicles in the city.",
+   "why": "Autonomous vehicles could change how people get around town.",
+   "sources": [
+    {
+     "name": "San Antonio Report",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE93c015Z2RHbWRqVm9YTVQwY1h5NXU4SmtCR2xrVW5PMEFsM0xTV0FCcWZjalhuNDZkSDdGVzRDQUFoam1iaGg2MjIyYklQUzFZWTB1YVJ2Z05VYi1IOHQwbVc4enRFb2JWaFRwN1BoQXo5YjRyS0pJ?oc=5"
+    },
+    {
+     "name": "UT San Antonio Today",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQWlU2QzlCTUNzaEo3Q2xLTE9pTWUtZ0xzVjVsWUdZaXlaZEQ3NXVJc2tvZU1tRUxKWWNDbkUxeWtmMlV2UTVXc0lUVEZ2U3dYaUxkTkg2OWg0dnZNV0RaYkI0ZDEycVU4NzF1cHFFMUkzNlpNVDJ5cDB6RDJrSU1XYjVBamlJVDVVMkJJM1BfbmFSaXVrSmo5T0dXN1FEY0w3d1BJUkFQV0RBN0o2RkFhcnZKaGtyNmM1UlhpeXVR?oc=5"
+    }
+   ],
+   "time": "2026-12-01T11:00:00+00:00"
+  },
+  {
+   "id": "local-9",
+   "topic": "local",
+   "headline": "Possible human remains found in burn pile in Bexar County search",
+   "summary": "Suspected human skull and hand fragments were found in a burn pile during a search for a missing Bexar County woman.",
+   "why": "",
+   "sources": [
+    {
+     "name": "WOAI",
+     "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxNUW5qYTdpdnotb0phVnhWNFRmb0JzVnFlN29neDNYMFdFeElpLWtWMHJqdTRfa3lUcUsteUpyYWEzTnNnTnBvanhQX1JNc21ObEV4SGoxa1NIaFZvczItdzN1RGx4aEhFbTBpZTd6UkM4RFZuU21kejVJTTRqcGR2Z2JJYk45UW9mWXVuazQ0RlBXWWlLelpzNFpaNEdmR3N2QU5PZHlKeThRa2JweC1meFFwRXNLQU9yUU1KR0hfNXUxT0dwSzZ3ZVhoWnhCNXhqUUJjXy1ReVlpb1VoWmpUV25uN05UekxuVXpZLWNtQ1lqRVZRWjVoaW9ySHhpbjhObHBXRWowZXVMbUhDUm9ENVBWcklwM3B5d3d1WlFqekU2b2syTmlFXw?oc=5"
+    },
+    {
+     "name": "KEYE",
+     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQeWUya05xRUxNenNXdzJmcV85MXJQMHktdW1kTmtqQlBvdUhrV1p1akpvY3hNUWVsamRnVlZ4aHltMl9PLTJYRWdoN2dhN0dRX2hUdmc2WTEyVUdFZ2wzb212NmdncFdJVjlLUGxGVEV5TFFza0pOdW5sSTRnT2I1RS1tVnRVYXVPei0tZjRXN19nOXBBNG95NVdkMm5Fc1FaQ0J4aHhhdXVLckFqWDZiT1RzY2NHVzlxMWVVYWJ1T3IyZ0FMZWxmRWhqSG9fRXBq?oc=5"
+    }
+   ],
+   "time": "2026-12-01T09:06:30+00:00"
+  },
+  {
+   "id": "us-1",
+   "topic": "us",
+   "headline": "Nvidia's Jensen Huang to face lawmakers over chips and affair",
+   "summary": "Lawmakers will question Huang about his affair with an alleged Chinese spy and Trump's role in his reinstatement. They also want to know how advanced chips ended up in China.",
+   "why": "It tests U.S. chip export controls and Nvidia's ties to the administration.",
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/01/us/politics/congress-jensen-huang-hearings.html"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/video/what-to-expect-before-jensen-huang-faces-lawmakers/"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/1/nvidias-jensen-huang-to-appear-before-us-congress-what-to-expect?traffic_source=rss"
+    }
+   ],
+   "time": "2026-12-01T10:03:50+00:00"
+  },
+  {
+   "id": "us-2",
+   "topic": "us",
+   "headline": "Judge delays execution of Fort Hood shooter Nidal Hasan",
+   "summary": "Hasan was scheduled to die by firing squad Thursday for the 2009 killing of 13 people. The judge gave him until June 1 to file a full challenge.",
+   "why": "",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2026/11/30/nx-s1-6058085/judge-allows-request-to-postpone-fort-hood-shooter-nidal-hasans-execution"
+    },
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/11/30/us/politics/fort-hood-nidal-hasan-execution.html"
+    },
+    {
+     "name": "San Antonio Report",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOUy1VRkVlVkZPMmpDOGQ4UHI3RmxEWm5aSXNSY2JvaWxReFduc1RibWk4UTVSYUl1REJvSGJTNGRnYkpsQUtxSGdMWjBJM2tKcmpHbkhrcHVmUlNfazZUOHg5MVIwcTQwRFlFUmFEX0xZNGc3OXBJTS1JMVhmOE92cEoyTFhtSjJ0ZmNTWElRNEg2NFZwVWZaVXhWV2FlbHRCMkVJV1JKSVFZZU9tS1lFTA?oc=5"
+    }
+   ],
+   "time": "2026-12-01T01:41:38+00:00"
+  },
+  {
+   "id": "us-5",
+   "topic": "us",
+   "headline": "RFK Jr. ally Sara Brenner named temporary FDA head",
+   "summary": "The Trump administration named Dr. Sara Brenner, who has ties to the White House and Health Secretary Kennedy, to lead the FDA on a temporary basis.",
+   "why": "The FDA oversees drug and food safety decisions.",
+   "sources": [
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/rfk-jr-names-ally-sara-brenner-fda/"
+    },
+    {
+     "name": "ABC News",
+     "url": "https://abcnews.com/US/wireStory/trump-administration-names-rfk-jr-ally-lead-fda-138548590"
+    }
+   ],
+   "time": "2026-12-01T09:38:14+00:00"
+  },
+  {
+   "id": "politics-1",
+   "topic": "politics",
+   "headline": "Senate Democrats vote on leader as Van Hollen challenges Schumer",
+   "summary": "Democratic senators hold a closed-door vote Tuesday for leader, with Chuck Schumer facing a challenge from Chris Van Hollen. It is the first major unity test since the midterm wins.",
+   "why": "The result shapes Democratic strategy in the next Congress.",
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/01/us/politics/schumer-van-hollen-senate-majority-leader-contest.html"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/senate-democrats-schumer-van-hollen-leadership-election/"
+    },
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2026/12/01/nx-s1-6058069/democrats-majority-leader-vote-chuck-schumer-chris-van-hollen"
+    }
+   ],
+   "time": "2026-12-01T11:12:26+00:00"
+  },
+  {
+   "id": "politics-4",
+   "topic": "politics",
+   "headline": "Congress returns with Dec. 11 shutdown deadline",
+   "summary": "Lawmakers are back in Washington with government funding set to expire after Dec. 11.",
+   "why": "A shutdown could disrupt federal services and paychecks.",
+   "sources": [
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/congress-government-shutdown-deadline/"
+    },
+    {
+     "name": "WOAI",
+     "url": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxNYndWdDNneGtQSF9WREZLcEVORENmUWxXR3NRaG9wY1B4b3ZrcjhDLUY4UXR4S2p6Mzk5YnpoWk5UbllLM0lyS3FIT1BlczY2TGxNN0c5S01BanBJRWhraW1WNGJjcEhBdWpCMlNiODlGclhZajZSODJJVmJFc0w1NVZBa1lzTjdHWmxaY0ZqdDhnSUVOaUVkZElvNVYxeDBkdVJmaXJFVF8yVTNMSU15MDhyMV9BeGJyNFptNGMzSVVuTDJvLVA5MU51SHE0dXBSTmZoQkhuQnlhLWRhMDFTeXF5SkFCVXI0WlZJYnlWVWpGZDRaM1MxZG9memdza2h6NkFkMERHLW56M1hyUTZYSXFtNjRRU21EUW9saDZjM0lKbDJBRS0zTFBwVU1HUlA5cWZ6b21jZlptSzhldm1iMWxvSzVnakp3NlFmby1TYmY?oc=5"
+    }
+   ],
+   "time": "2026-12-01T11:56:14+00:00"
+  },
+  {
+   "id": "politics-3",
+   "topic": "politics",
+   "headline": "U.S. strike on suspected Caribbean drug boat kills six",
+   "summary": "The U.S. military says it killed six people in a strike on a suspected drug trafficking boat. At least 246 people have died in such strikes since September 2025.",
+   "why": "",
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/11/30/us/politics/boat-strike-drugs-caribbean.html"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/us-kills-six-people-in-strike-on-suspected-narco-vessel-in-caribbean?traffic_source=rss"
+    }
+   ],
+   "time": "2026-12-01T07:53:19+00:00"
+  },
+  {
+   "id": "world-1",
+   "topic": "world",
+   "headline": "Kim Jong Un makes surprise state visit to Beijing",
+   "summary": "Kim arrived by train and held talks with Xi Jinping on issues of common concern, in his first state visit to China.",
+   "why": "It signals deepening ties between Pyongyang and Beijing.",
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2026/11/30/g-s1-156285/north-koreas-kim-jong-un-heads-to-china-for-first-state-visit"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/1/why-is-north-koreas-kim-jong-un-visiting-china-now?traffic_source=rss"
+    }
+   ],
+   "time": "2026-12-01T11:17:08+00:00"
+  },
+  {
+   "id": "world-3",
+   "topic": "world",
+   "headline": "UN says Israel may have committed crimes against humanity in Lebanon",
+   "summary": "A UN human rights report cites forcible transfer and intentional killing of civilians since March 2026. It also accuses Hezbollah of war crimes.",
+   "why": "",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2026/12/01/g-s1-156302/un-report-israel-lebanon"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/1/who-is-bassam-al-hassan-the-syrian-general-arrested-in-lebanon?traffic_source=rss"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/01/israel-crimes-against-humanity-lebanon-hezbollah-un-report-human-rights"
+    }
+   ],
+   "time": "2026-12-01T11:33:37+00:00"
+  },
+  {
+   "id": "world-2",
+   "topic": "world",
+   "headline": "Israeli extremists set fire to West Bank churches",
+   "summary": "Local officials say three churches were vandalized and burned. The U.S. ambassador blamed \"Israeli terrorists\" and urged Israel to arrest the perpetrators.",
+   "why": "",
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cmn907005893o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/01/world/middleeast/west-bank-settlers-violence.html"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/israeli-settlers-set-fire-to-three-churches-in-west-bank?traffic_source=rss"
+    }
+   ],
+   "time": "2026-12-01T12:00:20+00:00"
+  },
+  {
+   "id": "tech-1",
+   "topic": "tech",
+   "headline": "Canada suspects cyber-attack on public services was AI-enabled",
+   "summary": "Intrusion into the country’s digital networks was found over the past several weeks and comes amid a surge in AI-driven hacking disclosures The Canadian government has said it has detected unauthorised activity in its digital networks,…",
+   "why": "",
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cqpv9dyxm4e3o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/01/canada-public-websites-warning-after-detecting-ai-cyber-attack"
+    },
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/01/world/canada/canada-government-ai-cyberattack.html"
+    }
+   ],
+   "time": "2026-12-01T12:24:50+00:00"
+  },
+  {
+   "id": "tech-2",
+   "topic": "tech",
+   "headline": "Some of the best Sony, LG, and TCL TVs are still over 50 percent off for Cyber Monday",
+   "summary": "Editor’s note: That’s a wrap on our Cyber Monday 2026 coverage!",
+   "why": "",
+   "sources": [
+    {
+     "name": "The Verge",
+     "url": "https://www.theverge.com/gadgets/1042744/best-black-friday-tv-deals-2026"
+    },
+    {
+     "name": "WOAI",
+     "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNM1FYTzE0X0xjNXdHbWtGYmNHS0lQX2R5WmR4a3QzS3pqdF9GdUJyZmNtSGtpOEplMVN0ZnA3T2dnVFdfQm1qWGVMMEdDR3dOdVVXRWJUN1VWaXJwOFlBZlpTQ3NyeG00RXh4UzFTSVcxWEdvTDBLTXJPMTNfbGgwOGIweFBfeU5sdWN1NFlWYUwwc0ZTLS1wOW12amVwdmo0NlNnWGdLU0w4TEREVk5FQmFNclJzRlRNLUdBT1VKdVJFTF9VQ1VVU3IyYWk3X294MllfalBtWldVMWNNRDNNTm9JTTcxRzA3dWlUdzNHZGR0Vm4tSWY1YlAzZF84U0Y1Yk1xNWoxUjNUUQ?oc=5"
+    }
+   ],
+   "time": "2026-12-01T06:15:52+00:00"
+  },
+  {
+   "id": "tech-3",
+   "topic": "tech",
+   "headline": "How Nvidia became a money-making machine worth trillions",
+   "summary": "In just a few years, the chipmaker has grown to become one of the world's most important technology companies. The BBC breaks down its spectacular rise.",
+   "why": "",
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cmlywr43871do?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "time": "2026-12-01T10:22:28+00:00"
+  },
+  {
+   "id": "science-1",
+   "topic": "science",
+   "headline": "Anthropic has found a theoretical way to crack advanced encryption",
+   "summary": "Experts say the attack poses no immediate risk to the public. But it reveals a potential vulnerability that some worry could eventually be exploited.",
+   "why": "",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2026/11/30/nx-s1-6058206/anthropic-ai-lattice-advanced-encryption"
+    },
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/c6y80vl349zko?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/anthropic-claude-theoretical-encryption-crack-internet-security/"
+    }
+   ],
+   "time": "2026-12-01T08:40:34+00:00"
+  },
+  {
+   "id": "science-2",
+   "topic": "science",
+   "headline": "Shoppers and staff rescued from flooded retail park",
+   "summary": "Roads and rail remain disrupted across parts of Scotland after a day of torrential rain and flooding.",
+   "why": "",
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/videos/c6rrgk550yn2o?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "time": "2026-12-01T12:08:11+00:00"
+  },
+  {
+   "id": "science-3",
+   "topic": "science",
+   "headline": "Los Angeles braces for 'life-threatening' storms and flash floods",
+   "summary": "Los Angeles is bracing for a powerful winter storm just days after California was rocked by a powerful earthquake and record-high tidal waves.",
+   "why": "",
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cvze760e47ddo?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "time": "2026-12-01T11:19:10+00:00"
+  },
+  {
+   "id": "business-1",
+   "topic": "business",
+   "headline": "AI is coming for Santa's job. How much is a human ho-ho-ho really worth?",
+   "summary": "\"Elf Annie\" built a business selling live phone calls with Santa. Now she's facing a question familiar to workers far beyond the North Pole. What happens when AI can do your job for less?",
+   "why": "",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/sections/planet-money/2026/12/01/g-s1-155890/ai-is-coming-for-santas-job-how-much-is-a-human-ho-ho-ho-really-worth"
+    }
+   ],
+   "time": "2026-12-01T11:30:00+00:00"
+  },
+  {
+   "id": "business-2",
+   "topic": "business",
+   "headline": "Nvidia Ignored Warning Signs as Chinese Chip Smuggling Fears Rose",
+   "summary": "The Silicon Valley A.I. chip maker favored business as usual over U.S. policies designed to limit China, according to an examination by The New York Times.",
+   "why": "",
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/01/technology/nvidia-huang-china-warning-signs.html"
+    }
+   ],
+   "time": "2026-12-01T10:04:04+00:00"
+  },
+  {
+   "id": "business-3",
+   "topic": "business",
+   "headline": "Nvidia CEO Jensen Huang's week on Capitol Hill kicks off with closed-door hearing",
+   "summary": "The newly reinstated Nvidia CEO is set to testify to House and Senate committees this week, setting up a likely lengthy series of investigations into how the company's top AI chips ended up in China.",
+   "why": "",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2026/12/01/nx-s1-6059384/congress-nvidia-jensen-huang-hearings"
+    }
+   ],
+   "time": "2026-12-01T10:00:00+00:00"
+  },
+  {
+   "id": "sports-1",
+   "topic": "sports",
+   "headline": "Inside the week Deion Sanders' future at Colorado was in doubt",
+   "summary": "Days before Colorado announced Sanders would return, coaches were telling players they weren't sure he'd be back. A win over UCF, a $25.5 million buyout and a fading shot at hiring Jason Eck helped shape the decision",
+   "why": "",
+   "sources": [
+    {
+     "name": "CBS Sports",
+     "url": "https://www.cbssports.com/college-football/news/why-deion-sanders-returning-colorado-football-2027/"
+    },
+    {
+     "name": "Buffaloes Wire",
+     "url": "https://sports.yahoo.com/college-football/articles/why-colorado-made-call-retain-120436048.html"
+    }
+   ],
+   "time": "2026-12-01T12:04:36+00:00"
+  },
+  {
+   "id": "sports-2",
+   "topic": "sports",
+   "headline": "Man City's guilty verdict and the growing concerns of their players",
+   "summary": "BBC Sport speaks to a number of sources connected to the Manchester City squad in an attempt to build a picture of what players are feeling about the club's guilty verdict.",
+   "why": "",
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/sport/football/articles/cm702j22zwp3o?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "time": "2026-12-01T09:20:30+00:00"
+  },
+  {
+   "id": "sports-3",
+   "topic": "sports",
+   "headline": "Todd Monken names Shedeur Sanders his QB1 and reveals the team isn’t looking to sign a veteran such as Aaron Rodgers",
+   "summary": "With Daniel Jones signing Monday with the Falcons, the two remaining readily available veterans are Aaron Rodgers and Tua Tagovailoa.",
+   "why": "",
+   "sources": [
+    {
+     "name": "Cleveland.com",
+     "url": "https://sports.yahoo.com/nfl/articles/todd-monken-names-shedeur-sanders-210318884.html"
+    }
+   ],
+   "time": "2026-12-01T12:20:58+00:00"
+  },
+  {
+   "id": "culture-1",
+   "topic": "culture",
+   "headline": "'Slopaganda' named Oxford word of the year 2026",
+   "summary": "The term — used to describe obviously fake political messaging created with A.I. — beat out “doomerism,” “post-literate” and “microdrama.”",
+   "why": "",
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/c6rrgeevnw8lo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/1/slopaganda-wins-oxford-word-of-the-year-amid-rising-fears-of-ai-influence?traffic_source=rss"
+    },
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/11/30/arts/oxford-word-of-the-year-slopaganda.html"
+    }
+   ],
+   "time": "2026-12-01T12:03:49+00:00"
+  },
+  {
+   "id": "culture-2",
+   "topic": "culture",
+   "headline": "Nandy will demand explanation from Channel 4 if Huw Edwards unchallenged in documentary",
+   "summary": "Channel 4 responds to culture secretary by saying there is public interest in ‘confronting [Edwards] with what he did’ Lisa Nandy , the culture secretary, did not get the chance to talk about it much in her interviews this morning, but she…",
+   "why": "",
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cmd617633dp5o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/politics/live/2026/dec/01/labour-lisa-nandy-huw-edwards-andy-burnham-ai-uk-politics-latest-news"
+    }
+   ],
+   "time": "2026-12-01T11:58:08+00:00"
+  },
+  {
+   "id": "culture-3",
+   "topic": "culture",
+   "headline": "Unpacking BAAJA, the permitting reform bill that both sides say will reshape the U.S.",
+   "summary": "The Senate passed BAAJA, a sweeping permitting reform bill, with little debate. Environmental, historic preservation, public health and tribal groups are urging the House to either improve or kill it.",
+   "why": "",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2026/11/30/nx-s1-6054091/baaja-permitting-reform-bill-controversy"
+    }
+   ],
+   "time": "2026-11-30T12:29:59+00:00"
+  }
+ ]
+}
