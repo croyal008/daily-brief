@@ -1,8 +1,8 @@
 {
- "date": "2026-12-02",
- "generated_at": "2026-12-02T12:25:36+00:00",
- "url": "https://cdn.jsdelivr.net/gh/croyal008/daily-brief@c977c2b08ca5d01e13e539f6cc8c3d565175c9ea/brief-20261202-1228.mp3",
- "duration": 412.4,
+ "date": "2026-12-03",
+ "generated_at": "2026-12-03T12:34:07+00:00",
+ "url": "https://cdn.jsdelivr.net/gh/croyal008/daily-brief@6bd371b5755b3411400a0f621a0fb1f71881e82d/brief-20261203-1236.mp3",
+ "duration": 403.3,
  "voice": "Azure en-US-Phoebe:DragonHDOmniLatestNeural",
  "style": "host",
  "chapters": [
@@ -11,78 +11,85 @@
    "label": "Intro",
    "sid": null,
    "topic": null,
-   "text": "Good morning. It's Wednesday, December 2nd. Baseball just shut itself down, a movie legend has died, and a tech CEO spent twelve hours saying he doesn't recall. Let's get into it."
+   "text": "Morning, it's Thursday, December third. A tech CEO has a very public date with the Senate, Congress agrees on something for once, and John Wayne's name is causing a fight at an airport. Let's get into it."
   },
   {
-   "t": 10.75,
+   "t": 11.15,
    "label": "🌤️ Weather",
    "sid": null,
    "topic": "weather",
-   "text": "Cloudy and breezy in San Antonio today, with a high of 76, a low of 59, and no rain. Gusts hit 30 miles an hour, so secure the patio furniture. It's 62 this morning and climbs to about 75 this afternoon. Drizzle shows up Thursday with a high of 78, Friday gets to 82, and then Monday drops you to a high of 63."
+   "text": "Drizzle is possible today but the odds are low, so don't sweat it. It's 67 this morning, 72 at midday and 74 for the high, with a 29 percent chance of rain overall. Gusts could hit 26 miles an hour. Tonight cools to 67. Friday gets up to 81, then Saturday and Sunday turn drizzly. Monday drops to a high of 64."
   },
   {
-   "t": 30.85,
+   "t": 33.3,
    "label": "🏆 My Teams",
-   "sid": null,
+   "sid": "team-san-antonio-spurs",
    "topic": "myteams",
-   "text": "Spurs tonight against the Raptors at seven. San Antonio is 17 and 5, Toronto is 8 and 12, so this is a game you'd like to see settled by halftime. No getting cute, fellas."
+   "text": "The Spurs beat the Raptors 120 to 109 last night and now sit at 18 and 5. Toronto was shorthanded, and San Antonio mostly strolled past them. Victor Wembanyama did his usual thing with 34 points and 11 rebounds. Eighteen and five is a very nice number to have in early December."
   },
   {
-   "t": 41.5,
+   "t": 51.3,
    "label": "🇺🇸 U.S.",
    "sid": "us-1",
    "topic": "us",
-   "text": "Baseball is shut down. The labor deal expired at 11:59 Tuesday night, and the owners locked the players out about two minutes later. That's the tenth work stoppage since 1972, and the first since the lockout that ran from December 2021 into March. The fight is over a salary cap. Baseball is the only major American sport without one, and the owners want it badly. The players' union says the owners have been planning this for years, while revenue is at record highs, attendance is up and franchise sale prices are soaring. So the billionaires are explaining to the millionaires that money is tight. Until there's a deal, players can't contact their teams or use team facilities. Spring training games are set for February 19, and opening day for March 24, but that 2027 season is now officially in doubt. The ghost in the room is 1994, when players struck in August and the World Series got canceled for the first time ever. Commissioner Rob Manfred says locking out now is how you avoid a repeat. Cold comfort in December."
+   "text": "The Army says Nidal Hasan will be executed by firing squad Saturday at one p.m. Central, at Fort Hood. Hasan is the former Army psychiatrist who killed 13 people and wounded 31 in the 2009 shooting there. A federal judge in Washington had paused the execution late last month, but a three-judge panel of the 10th Circuit Court of Appeals cleared the way, for now. The panel said Hasan hadn't made a strong showing he'd win on his two claims. One was that he should have been allowed to argue his attack protected the Taliban, which the panel called patently frivolous. That's about as close as a federal appeals court gets to an eye roll. The other was that Defense Secretary Pete Hegseth illegally influenced the process. Hasan's lawyers have gone to the Supreme Court with an emergency appeal. The Army says the date was set partly so survivors and families can travel to witness it."
   },
   {
-   "t": 99.6,
-   "label": "🏈 Sports",
-   "sid": "sports-6",
-   "topic": "sports",
-   "text": "Rough night in Texas. Jamaica beat the U.S. women one to nothing in the Concacaf W Championship semifinal, Concacaf being the governing body for North and Central America and the Caribbean. The Reggae Girlz had never scored on the Americans, let alone beaten them. Drew Spence hit a low shot from just outside the box in the 62nd minute, and that was the game. The U.S. had won all six previous meetings by four goals or more, outscoring Jamaica thirty-five to nothing. It's the second-ranked team's first Concacaf loss since a semifinal against Mexico in 2010. Both teams had already clinched spots in next year's World Cup in Brazil, so nothing's lost there, but the regional title is gone. The performance was sloppy, with unforced turnovers, no real cohesion and very little threat. Center back Tierna Davidson sat out. And Spence played for coach Emma Hayes at Chelsea, so Hayes got beaten by her own old pupil. Hayes wants more from Croix Bethune and better chemistry between Mallory Swanson and Sophia Wilson. Plenty of homework before Brazil."
+   "t": 96.85,
+   "label": "🇺🇸 U.S.",
+   "sid": "us-2",
+   "topic": "us",
+   "text": "Congress agreed on something, and by a lot. The Senate passed Epstein Files Transparency Act Two unanimously on Wednesday, a day after the House voted 419 to 4. That's the kind of margin Congress usually saves for naming post offices. The original law, over a year ago, forced the Justice Department to release millions of Epstein files. Survivors and lawmakers say the redactions were backward, leaving survivors' information visible while blacking out names of potential co-conspirators. Ghislaine Maxwell is the only Epstein associate convicted of a crime. The new bill lets states and victims sue for records. Rep. Thomas Massie, a Kentucky Republican, pushed it, and Republicans defied their own leaders to force it to the floor. Now it's on President Trump's desk. Asked if he'd sign it, the White House dodged and said he's done more for victims than anyone. That is not a yes."
   },
   {
-   "t": 158.4,
-   "label": "🎬 Culture & Entertainment",
-   "sid": "culture-1",
-   "topic": "culture",
-   "text": "Sir Michael Caine has died at 93. His family says he went peacefully at home on Tuesday, with his wife Shakira, his children and his grandchildren around him. Over a career of more than a hundred films, he gave us Zulu, Alfie, Get Carter, The Italian Job and Educating Rita, plus Alfred the butler in the three Batman films. He won two Oscars, for Hannah and Her Sisters and The Cider House Rules. The Royal Family's tribute borrowed his famous line from The Italian Job, telling him, you only went and blew the doors off life. Prince William called him a true giant of the big screen. And honestly, Alfred was the one person in Gotham with any sense, and Caine made that look easy."
+   "t": 145.6,
+   "label": "🏛️ Politics",
+   "sid": "politics-2",
+   "topic": "politics",
+   "text": "The Supreme Court heard arguments on whether states and cities can ban AR-15-style rifles. The AR-15 is probably America's most popular rifle. It weighs about seven pounds, has a soft recoil, is very accurate, and can fire 100 bullets a minute. Everytown Research, a gun safety group, says all ten of the deadliest mass shootings of the last decade involved assault weapons with large magazines. Congress banned certain semi-automatics in 1994, and that ban expired ten years later. Now it's states that have the bans. The conservative majority seemed inclined to bar such bans, though neither side got a clean win in the courtroom. A ruling would usually land by early summer, and it could reshape gun law well beyond the AR-15."
   },
   {
-   "t": 193.65,
+   "t": 188.85,
    "label": "💻 Tech",
    "sid": "tech-1",
    "topic": "tech",
-   "text": "Nvidia CEO Jensen Huang spent nearly twelve hours behind closed doors with two House committees, and lawmakers walked out unimpressed. The background is that Nvidia is the chipmaker whose processors power most of the AI boom. Huang admitted an affair with Alice Huang, no relation, a former executive at Megaspeed, a Singapore-based Nvidia customer. She's alleged to be a Chinese intelligence asset, and Megaspeed is suspected of diverting restricted chips to China. Megaspeed and Nvidia deny wrongdoing. Huang says he never gave her anything sensitive or confidential, which is a bold claim about pillow talk. He also says he never believed she was a spy. Republican Brian Mast said the phrase they heard most was, I do not recall, or, I don't know, and called it willful blindness. John Moolenaar, who chairs the House Select Committee on China, said Huang was very regretful but very naive about the Chinese Communist Party. Huang had been forced to resign last month and has since returned. He's due before the Senate Banking Committee on Thursday, so he gets to do it all again."
+   "text": "Nvidia CEO Jensen Huang goes before the Senate Banking Committee at ten this morning, in public. He resigned as CEO after admitting to an affair with Alice Huang, a woman suspected of being a Chinese intelligence asset. She used to work for Megaspeed, a Singapore company suspected of funneling advanced Nvidia chips to China. Less than two weeks later he was reinstated with President Trump's support. His prepared remarks apologize for the affairs and say he didn't believe she was a spy or that Megaspeed was diverting chips. That's a generous reading of someone who allegedly just really liked his chips. He's also expected to promise new compliance executives and chip-tracking tech. Meanwhile, Commerce Secretary Howard Lutnick first refused to testify, then agreed to appear December 17. His post says he has nothing to hide, but the session is a closed-door transcribed interview. Nothing to hide, behind closed doors."
   },
   {
-   "t": 249.85,
-   "label": "💻 Tech",
-   "sid": "tech-12",
-   "topic": "tech",
-   "text": "The most famous unsolved problem in math may have just been solved, and the problem now is who gets paid. The Riemann hypothesis is a 160-year-old puzzle about the hidden patterns in prime numbers, and it matters for cryptography too. Back in 2000, the Clay Mathematics Institute made it one of seven Millennium Prize Problems, with a million dollars for anyone who cracks it. In November, mathematician Levent Alpöge, who works for Anthropic, announced he'd done it with an unreleased version of Anthropic's Claude chatbot. Formal verification isn't finished yet. But the institute's president, Martin Bridson, told the BBC the conversations are ongoing and, quote, we haven't decided. He says the prize rules were drawn up in a pre-AI era. Pretty sure there's no clause for what happens when the co-author is a chatbot with no bank account. Alpöge has been open about how much Claude did, so nobody's accusing him of hiding anything. They just have to work out what credit even means now."
+   "t": 237.05,
+   "label": "🎬 Culture & Entertainment",
+   "sid": "culture-11",
+   "topic": "culture",
+   "text": "Orange County, California, voted three to two to strip John Wayne's name from its airport and go back to Orange County Airport. The reason is a 1971 Playboy interview in which Wayne made racist comments about Black people and Native Americans, and used a homophobic slur. Board chair Doug Chaffee, a Democrat, framed it as simple branding for the county. Republican supervisor Don Wagner called it cancel culture. President Trump chimed in, saying the federal government is 100 percent against the move and will act accordingly. Congressman Ken Calvert has introduced a bill to require the John Wayne name for all federal purposes. The FAA still has to approve the change. There's also a nine-foot bronze statue of the Duke on the arrivals level, so the man isn't going anywhere yet."
   },
   {
-   "t": 299.55,
-   "label": "🏛️ Politics",
-   "sid": "politics-1",
-   "topic": "politics",
-   "text": "The Supreme Court heard arguments today in a major fight over state bans on AR-15-style rifles. It's one of the biggest gun cases since the court expanded gun rights in 2022. The AR-15 is probably the most popular rifle in America. It weighs about seven pounds, has soft recoil and is very accurate. It can also fire a hundred rounds a minute, and Everytown Research, a group that promotes gun safety laws, says all ten of the highest-casualty mass shootings of the past decade involved assault weapons with large-capacity magazines. Congress banned these guns nationally in 1994 after a bruising Senate fight. In one exchange, Larry Craig suggested Dianne Feinstein needed to get more familiar with firearms. She replied that she had become mayor because of an assassination, and that she had found her murdered colleague. The ban expired ten years later. Some states, mostly with big, dense cities, passed their own bans, and lower courts have mostly upheld them. Now the justices decide whether those bans can stand, and a ruling should land by early summer."
+   "t": 277.75,
+   "label": "🏈 Sports",
+   "sid": "sports-12",
+   "topic": "sports",
+   "text": "President Trump has issued a full and complete posthumous pardon to boxing great Joe Louis, over the tax troubles that dogged his later years. Louis reigned as heavyweight champion from 1937 to 1949, with a record 25 consecutive title defenses. His 1938 rematch with Germany's Max Schmeling is still considered one of the most significant fights ever. He came out of retirement in 1950 after learning he owed the IRS more than 500,000 dollars, roughly seven million today, thanks to heavy taxes and bad financial advice. He said he had to keep working to pay taxes. He finished 66 and 3 with 52 knockouts, and still couldn't beat the IRS. He died in 1981, so this pardon took a while."
   },
   {
-   "t": 359.65,
+   "t": 317.2,
+   "label": "🔬 Science & Health",
+   "sid": "science-2",
+   "topic": "science",
+   "text": "The world's largest wildlife crossing opened Wednesday over Highway 101 in Agoura Hills, about 35 miles northwest of downtown Los Angeles. It's the Wallis Annenberg Wildlife Crossing, and about 300,000 cars a day pass underneath it. The bridge stretches 1,250 feet and looks like the surrounding hillside, giving mountain lions, coyotes and deer a safe route to the Santa Monica Mountains. The animals didn't wait for the ceremony. Cameras caught a lone coyote crossing earlier this month, then three young coyotes playing in the brush. The project's leader said they don't care about ribbon cuttings. The price tag grew from 92 million to 114 million dollars, funded partly by 6,000 members of the public. A California construction project running 22 million over budget is the least surprising part of this story."
+  },
+  {
+   "t": 360.25,
    "label": "⚡ Quick hits",
    "sid": null,
    "topic": null,
-   "text": "Quick hits. Chuck Schumer beat challenger Chris Van Hollen in a secret ballot to stay as Senate Democratic leader, and he'll lead them into the majority in January. Warren Buffett has died at 96. He turned Berkshire Hathaway from a textile maker into a trillion-dollar holding company, and Obama and Clinton led the tributes. At the short-course world swimming championships in Beijing, American Claire Curzan broke her own world record in the 100-meter backstroke, going 53.63. Ford will stop building cars at its Cologne plant in Germany in June 2028, affecting about 2,300 jobs, just a few years after spending 1.5 billion pounds turning it into an electric vehicle plant. And Pope Leo called out what he termed racist attacks on Palestinian churches after Israeli settlers set fire to a Catholic church and hit a fourth-century monastery in the West Bank."
+   "text": "San Antonio Marathon is Sunday, so expect road closures, and the forecast says drizzle. A DHS inspector general report found ICE cut its academy from about 72 days to 42 for new hires, and some recruits got through virtual training in under two hours. Ford is recalling more than 704,000 Escape and Bronco Sport vehicles over a carbon monoxide leak possibly linked to two deaths, and the risk is mostly when idling. Actor Chi McBride, from Boston Public, Hawaii Five-0 and Pushing Daisies, has died at 65. And Nepal has declared 3,915 people missing from the August floods dead, so families can claim compensation."
   },
   {
-   "t": 407.0,
+   "t": 396.9,
    "label": "Wrapping up",
    "sid": null,
    "topic": null,
-   "text": "That's your Wednesday. Bring a jacket for the wind, not the rain, and catch the Spurs at seven. Talk tomorrow."
+   "text": "That's your Thursday. Enjoy the drizzle that may or may not show up, and give the Spurs another good one. Talk tomorrow."
   }
  ],
- "backup_url": "https://github.com/croyal008/daily-brief/releases/download/podcast/brief-20261202-1228.mp3"
+ "backup_url": "https://github.com/croyal008/daily-brief/releases/download/podcast/brief-20261203-1236.mp3"
 }

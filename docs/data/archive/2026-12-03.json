@@ -1,0 +1,750 @@
+{
+ "date": "2026-12-03",
+ "generated_at": "2026-12-03T12:34:07+00:00",
+ "ai_summaries": true,
+ "topics": [
+  {
+   "id": "weather",
+   "name": "Weather",
+   "emoji": "🌤️",
+   "default_on": true
+  },
+  {
+   "id": "myteams",
+   "name": "My Teams",
+   "emoji": "🏆",
+   "default_on": true
+  },
+  {
+   "id": "local",
+   "name": "Local · San Antonio",
+   "emoji": "📍",
+   "default_on": true
+  },
+  {
+   "id": "us",
+   "name": "U.S.",
+   "emoji": "🇺🇸",
+   "default_on": true
+  },
+  {
+   "id": "politics",
+   "name": "Politics",
+   "emoji": "🏛️",
+   "default_on": true
+  },
+  {
+   "id": "world",
+   "name": "World",
+   "emoji": "🌍",
+   "default_on": true
+  },
+  {
+   "id": "tech",
+   "name": "Tech",
+   "emoji": "💻",
+   "default_on": true
+  },
+  {
+   "id": "science",
+   "name": "Science & Health",
+   "emoji": "🔬",
+   "default_on": true
+  },
+  {
+   "id": "business",
+   "name": "Business (light)",
+   "emoji": "💼",
+   "default_on": true
+  },
+  {
+   "id": "sports",
+   "name": "Sports",
+   "emoji": "🏈",
+   "default_on": false
+  },
+  {
+   "id": "culture",
+   "name": "Culture & Entertainment",
+   "emoji": "🎬",
+   "default_on": false
+  }
+ ],
+ "overview": [
+  {
+   "topic": "us",
+   "text": "The Army says Nidal Hasan will be executed by firing squad Saturday, after an appeals panel cleared the way."
+  },
+  {
+   "topic": "tech",
+   "text": "Nvidia CEO Jensen Huang testified at a public Senate hearing over allegations that his affair with a Chinese executive created national security risks."
+  },
+  {
+   "topic": "us",
+   "text": "A second Epstein transparency bill, letting states and victims sue for records, passed Congress and now heads to President Trump."
+  },
+  {
+   "topic": "politics",
+   "text": "The Supreme Court seemed inclined to bar state and local bans on AR-15-style rifles, though neither side had a clear win."
+  },
+  {
+   "topic": "world",
+   "text": "Nepal declared thousands of missing flood victims dead, pushing the August disaster's death toll above 5,000."
+  },
+  {
+   "topic": "local",
+   "text": "The Spurs beat the Raptors 120-109, and a woman fell from a moving vehicle on U.S. 281 near Bulverde Road."
+  }
+ ],
+ "upcoming": [
+  {
+   "team": "Spurs",
+   "opponent": "Mavericks",
+   "home": false,
+   "matchup": "Spurs at Mavericks",
+   "time": "8:30 PM",
+   "start": "2026-12-04T20:30:00-06:00",
+   "today": false,
+   "tv": "Prime Video, DAZN SAS",
+   "record": "18-5",
+   "opp_record": "12-9",
+   "live": false
+  },
+  {
+   "team": "Cowboys",
+   "opponent": "Seahawks",
+   "home": false,
+   "matchup": "Cowboys at Seahawks",
+   "time": "7:15 PM",
+   "start": "2026-12-07T19:15:00-06:00",
+   "today": false,
+   "tv": "ESPN, ABC",
+   "record": "5-7",
+   "opp_record": "6-5",
+   "live": false
+  },
+  {
+   "team": "UTSA",
+   "opponent": "North Texas",
+   "home": true,
+   "matchup": "UTSA vs. North Texas",
+   "time": "7:00 PM",
+   "start": "2026-12-05T19:00:00-06:00",
+   "today": false,
+   "tv": "ABC, ERADM",
+   "record": "10-2",
+   "opp_record": "8-4",
+   "live": false
+  }
+ ],
+ "stories": [
+  {
+   "headline": "✅ Spurs 120, Raptors 109",
+   "summary": "Final · vs. Raptors · Record 18-5",
+   "stat": "Victor Wembanyama: 34 PTS, 11 REB",
+   "sources": [
+    {
+     "name": "ESPN recap",
+     "url": "https://www.espn.com/nba/recap?gameId=401910088"
+    }
+   ],
+   "id": "team-san-antonio-spurs",
+   "topic": "myteams",
+   "why": ""
+  },
+  {
+   "id": "local-1",
+   "topic": "local",
+   "headline": "Spurs beat shorthanded Raptors 120-109",
+   "summary": "San Antonio defeated a shorthanded Toronto team 120-109 in a game described as a sleepwalk past the Raptors.",
+   "why": "",
+   "sources": [
+    {
+     "name": "Yahoo Sports",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1DM2k0d2l4RzUxMDZMSW9jd3c1X0lPVlhmSXRXaUduRDNuczFraE1rU3BKWms2ZFB2Q2FqSzVuVEY4LVlVbVpuZTd4THIxek0xTFlQd3NZcnlaQmFFM0F5MDJ5bXFMMGhCOG91WVlwdEdFTEhhd2wwRUsyWkNkTHM?oc=5"
+    },
+    {
+     "name": "Pounding The Rock",
+     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPRG1qWFViOURaMnp1TWJ4SEFndG5mRS1tb3R1YUVUME4yaDhOUG10VnlXeHlGbnFmWTdkcE9KVFRGMklQeXEzcEwyT2hxam5ra3RSa2lhQk81aHV6YW5hSHVHaUFCeW9oMS1tMzBkdUtTaGVPWktBY3p3c3lDSm82ZVBhcC1lQTBhMTNNNWhqT1pCMjA2QVVrMG5HV3MzYmxGeHFNNGRlclFsOURTNmtpblZhSnVJd3R0WHdjSGpqejZ3MUc4bEFvRFVDUmdfYWs?oc=5"
+    },
+    {
+     "name": "NBA.com",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOdDZCN2RTZEMyZ0dBNHhwNUtYb0JXckt3N3p4QV9LWXdlNjdqNktTY0c2cUNpZnpiaUFSUkR3c295S0lpdi1EQjh2dGgxZGFXM21WcVBjMmdUak41TjJJX05rOG55YTVka0ozSVo4c1hOTzNfbFN1RDBPMkpGUXRrdjA5Y0ZIZE5GdkJN?oc=5"
+    }
+   ],
+   "time": "2026-12-03T11:59:32+00:00"
+  },
+  {
+   "id": "local-11",
+   "topic": "local",
+   "headline": "San Antonio Marathon brings road closures Sunday",
+   "summary": "Drivers are being told which roads will be closed for the San Antonio Marathon and what to know before Sunday.",
+   "why": "Closures could affect weekend travel across the city.",
+   "sources": [
+    {
+     "name": "KSAT",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOYWJLUGhudGY1Q2dzN3ZXR282bzJONUZfRlFKSzlnQ0xkN0c5T1BKS2RSdUJESDRyZm9CcmdHREVJc3NnQjFLbzYwbHRmVUVQV1FLb2RCMkxhZ3V3WW9teWt0bklFRENQU2pma2IwLVZOWjQ1NGlOM2lhWmpYRS1mZ0x5QVBfOVVSZ1FVdGxsVFJUTkF5TGJPSU1R?oc=5"
+    },
+    {
+     "name": "kens5.com",
+     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOdVJmRlJLdHBFRUZNeW9MUkhKNjdoTjRDRUNTUVh0aEtBV3E5WUpQTUVVdWtPSmExXzNqUlB4U21wUWRjempTbjJDY3NVSlZzZUYtQU50bW1TOFVWOENtNDNnLWlXWllRYXhIM1hRREFnUElyUHc2anVvOXFWYTNPRGk3QWVIQ2tVR2FHS1JiR2tsRWtZQnphV0pkX3FPWGZjeGl4dHJMRWFGWjJEU21LSG1RTk5OeWtNaWhOWllsWGlaNGF3N0ZvSjFjQk9jMGhyODJLTmVFSTI5UQ?oc=5"
+    }
+   ],
+   "time": "2026-12-02T22:27:12+00:00"
+  },
+  {
+   "id": "local-6",
+   "topic": "local",
+   "headline": "Utility dispute abruptly closes west San Antonio food pantry",
+   "summary": "A west San Antonio food pantry closed suddenly because of a utility dispute, and the nonprofit is searching for a new home.",
+   "why": "Families relying on the pantry lose a source of food.",
+   "sources": [
+    {
+     "name": "kens5.com",
+     "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOV0dnMW41U0o2dkdJcDdpdl9BcnNrRklyYnhWbjZsSXU3MUxqOWFnOENkZWU3LUJHOHUwbUFBWTZSOWl5RGdrbExnMXFFaUFrNFF4SlU2RlZIYVc0RmtXNWMtNUhnZEZNd2hKeU9Hd3BPUzBibnRQRVdxaHc3cEl4T0ZFU203SlR0Yk1GZ0xJeGZYcVR5dXFkb1ZDS0VKN2tiakxtMmtiQlZ1YzNMWXJyc3BNMDk4Sl9KNGdYd3JYQ0RPRXZsN2xrSlRzNUlVX0hoM05YdVVrTGVfYlRqTWhGT2hIcFZ6SFVsWDEwWUNpUF9BaEx2a2k3UTk1bHNobmRlU3dOTWhyWVhla2hIVEQtazZpNElIUQ?oc=5"
+    },
+    {
+     "name": "MySA",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNUlJ1N0NBRUNIUkVmbzJQNkxZa0k1NHJxbl83Z21Uay1iOUx0VlVSQ2pLd0pXRHA2ZVozbWV0S2JxWWU1eS1sb0dESTFJR3ZTbXhiUkp4dU5uZkhpZnpaXy1BNS0tU3lrS1dSNkFTU21NWWZ1TUtiMlJfRnUyWGtQLVVGd20?oc=5"
+    }
+   ],
+   "time": "2026-12-03T00:39:05+00:00"
+  },
+  {
+   "id": "us-1",
+   "topic": "us",
+   "headline": "Army says Fort Hood shooter Nidal Hasan will be executed Saturday",
+   "summary": "The Army announced Hasan's execution by firing squad for Saturday, hours after a three-judge appellate panel cleared the way, for now, overturning a delay.",
+   "why": "",
+   "sources": [
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/fort-hood-shooter-nidal-hasan-execution-firing-squad-appeals-court/"
+    },
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/02/us/politics/nidal-hasan-execution-death-sentence.html"
+    },
+    {
+     "name": "ABC News",
+     "url": "https://abcnews.com/US/wireStory/fort-hood-gunman-nidal-hasans-execution-firing-squad-138615269"
+    }
+   ],
+   "time": "2026-12-03T09:38:20+00:00"
+  },
+  {
+   "id": "us-2",
+   "topic": "us",
+   "headline": "Epstein files enforcement bill clears Congress, heads to Trump",
+   "summary": "Legislation enforcing last year's transparency law passed both chambers after Republicans defied their leaders to force it to the floor. The Senate approved it unanimously, letting states and victims sue for records.",
+   "why": "It could force release of government Epstein records.",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2026/12/02/nx-s1-6061936/jeffrey-epstein-transparency-house-congress"
+    },
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/02/us/politics/senate-epstein-files-bill.html"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/epstein-files-senate-passes-bill-justice-department/"
+    }
+   ],
+   "time": "2026-12-02T23:08:25+00:00"
+  },
+  {
+   "id": "us-3",
+   "topic": "us",
+   "headline": "Watchdog says ICE cut training during hiring spree",
+   "summary": "A report found DHS moved too quickly to hire and train immigration officers, dropping longtime training safeguards to hit expansion targets.",
+   "why": "It raises questions about readiness of a rapidly growing enforcement force.",
+   "sources": [
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/ice-weakened-training-requirements-new-recruits/"
+    },
+    {
+     "name": "ABC News",
+     "url": "https://abcnews.com/US/wireStory/watchdog-finds-ice-weakened-officer-readiness-sharply-cutting-138615849"
+    }
+   ],
+   "time": "2026-12-03T03:41:43+00:00"
+  },
+  {
+   "id": "politics-2",
+   "topic": "politics",
+   "headline": "Supreme Court weighs bans on AR-15-style rifles",
+   "summary": "The justices heard a challenge to state and local bans on AR-15-style guns. The conservative majority appeared inclined to bar such bans, though neither side had a clear win.",
+   "why": "A ruling could reshape gun laws nationwide.",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2026/12/02/nx-s1-6037796/supreme-court-ar-15-semi-automatic-weapon-ban"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/video/supreme-court-considers-bans-ar-15-guns/"
+    }
+   ],
+   "time": "2026-12-03T00:34:31+00:00"
+  },
+  {
+   "id": "politics-3",
+   "topic": "politics",
+   "headline": "Lutnick to testify under oath on Nvidia Dec. 17",
+   "summary": "Commerce Secretary Howard Lutnick will testify to a Senate committee behind closed doors, reversing an earlier refusal.",
+   "why": "",
+   "sources": [
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/howard-lutnick-testify-senate-banking-nvidia-jensen-huang/"
+    },
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/01/business/economy/lutnick-nvidia-testify.html"
+    }
+   ],
+   "time": "2026-12-03T00:25:10+00:00"
+  },
+  {
+   "id": "politics-9",
+   "topic": "politics",
+   "headline": "Iran claims more tankers hit sea mines in Hormuz",
+   "summary": "Iran says another ship struck a sea mine in the Strait of Hormuz despite what it called ineffective U.S. air cover.",
+   "why": "The Hormuz standoff keeps pressure on shipping and energy.",
+   "sources": [
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/live-updates/iran-war-trump-no-need-peace-deal-strait-of-hormuz-attacks-continue/"
+    }
+   ],
+   "time": "2026-12-03T12:26:48+00:00"
+  },
+  {
+   "id": "world-1",
+   "topic": "world",
+   "headline": "Nepal declares thousands of missing flood victims dead",
+   "summary": "Nepali authorities declared dead thousands who went missing in August floods, bringing the toll above 5,000 in one of the country's worst natural disasters.",
+   "why": "",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/3/nepal-declares-dead-thousands-of-people-missing-after-august-floods?traffic_source=rss"
+    },
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/crvg2xldnkk8o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/03/thousands-missing-since-nepal-flood-disaster-declared-dead"
+    }
+   ],
+   "time": "2026-12-03T10:29:57+00:00"
+  },
+  {
+   "id": "world-2",
+   "topic": "world",
+   "headline": "Modi's plan to enlarge India's Parliament passes first test",
+   "summary": "The biggest overhaul in half a century would enlarge the lower house and allocate one-third of seats to women.",
+   "why": "It would reshape politics in the world's most populous country.",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2026/12/02/g-s1-156571/a-bigger-parliament-redrawn-districts-what-modis-plan-could-mean-for-india"
+    },
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/01/world/asia/modi-india-parliament-womens-quota-delimitation.html"
+    },
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/c60qjpp72l3go?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "time": "2026-12-02T12:59:13+00:00"
+  },
+  {
+   "id": "world-3",
+   "topic": "world",
+   "headline": "Rubio warns Ukraine war could spill into other countries",
+   "summary": "Speaking at a NATO summit in Brussels, the secretary of state said the war could spread, as allies worry hostile actions are increasing on NATO territory.",
+   "why": "",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2026/12/03/nx-s1-6062210/marco-rubio-says-russia-ukraine-war-could-spill-into-other-countries"
+    },
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "time": "2026-12-03T11:44:42+00:00"
+  },
+  {
+   "id": "tech-1",
+   "topic": "tech",
+   "headline": "Jensen Huang testifies at public Senate hearing",
+   "summary": "Two dozen senators planned to question Nvidia's CEO over allegations his affair with a Chinese executive created national security risks. Huang planned to say Nvidia didn't knowingly sell chips to firms diverting them to China.",
+   "why": "",
+   "sources": [
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/live-updates/jensen-huang-nvidia-testimony-senate-banking-china-ai-chips/"
+    },
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/03/technology/jensen-huang-nvidia-senate-testimony.html"
+    }
+   ],
+   "time": "2026-12-03T12:16:03+00:00"
+  },
+  {
+   "id": "tech-12",
+   "topic": "tech",
+   "headline": "Major tech firms urge faster move to advanced encryption",
+   "summary": "Amazon, Anthropic, Apple, Google, Microsoft, OpenAI and others urged organizations to adopt stronger encryption standards, backing U.S. government guidance amid AI-related threats.",
+   "why": "Data security standards underpin banking, email and online accounts.",
+   "sources": [
+    {
+     "name": "The Verge",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement"
+    }
+   ],
+   "time": "2026-12-03T10:28:30+00:00"
+  },
+  {
+   "id": "tech-7",
+   "topic": "tech",
+   "headline": "UK plans to ban hospitals, schools from paying ransoms",
+   "summary": "Publicly funded organisations and firms behind national infrastructure could be fined if they pay hackers.",
+   "why": "",
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/c804wv23dk5yo?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "time": "2026-12-03T00:52:38+00:00"
+  },
+  {
+   "id": "science-1",
+   "topic": "science",
+   "headline": "U.S. proposes ultraprocessed food definition and school lunch changes",
+   "summary": "Federal officials released the first proposed definition of ultraprocessed foods and a plan to reform school lunches, cutting sugar and boosting protein.",
+   "why": "It could change what children eat and how food is regulated.",
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/02/well/eat/ultraprocessed-foods-definition-rfk-jr.html"
+    },
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2026/12/02/nx-s1-6062911/trump-administration-proposes-new-school-lunch-rules-and-a-definition-of-ultraprocessed-food"
+    },
+    {
+     "name": "ABC News",
+     "url": "https://abcnews.com/US/wireStory/trump-administration-proposes-new-school-lunch-rules-definition-138613583"
+    }
+   ],
+   "time": "2026-12-03T04:32:36+00:00"
+  },
+  {
+   "id": "science-2",
+   "topic": "science",
+   "headline": "World's largest wildlife crossing opens near Los Angeles",
+   "summary": "The bridge over Highway 101 gives mountain lions, coyotes, deer and other animals safe passage.",
+   "why": "",
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/02/us/wildlife-crossing-los-angeles.html"
+    },
+    {
+     "name": "ABC News",
+     "url": "https://abcnews.com/US/wireStory/freeway-los-angeles-animals-roam-safely-worlds-largest-138608102"
+    }
+   ],
+   "time": "2026-12-03T11:29:00+00:00"
+  },
+  {
+   "id": "science-4",
+   "topic": "science",
+   "headline": "Botswana investigates deaths of over 40 elephants",
+   "summary": "The deaths followed a water pump failure in a country with the world's largest elephant population, over 130,000 animals.",
+   "why": "",
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cmx2905gy18qo?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "time": "2026-12-03T11:58:17+00:00"
+  },
+  {
+   "id": "business-1",
+   "topic": "business",
+   "headline": "Ford recalls over 700,000 vehicles for carbon monoxide leaks",
+   "summary": "Ford is recalling more than 704,000 U.S. vehicles because a carbon monoxide leak into the cabin could cause injury or death.",
+   "why": "Owners should check recall notices for affected models.",
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cq98x906k86go?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/02/business/ford-bronco-recall-exhaust.html"
+    },
+    {
+     "name": "ABC News",
+     "url": "https://abcnews.com/US/wireStory/ford-recalling-704000-vehicles-us-due-potential-carbon-138600180"
+    }
+   ],
+   "time": "2026-12-02T21:35:09+00:00"
+  },
+  {
+   "id": "business-5",
+   "topic": "business",
+   "headline": "UK petrol prices fall 16p in record monthly drop",
+   "summary": "Prices remain much higher than before the U.S.-Israel conflict with Iran.",
+   "why": "",
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/c6jrejp0x2pyo?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "time": "2026-12-03T07:12:58+00:00"
+  },
+  {
+   "id": "business-10",
+   "topic": "business",
+   "headline": "U.S. population to shrink in 2026 on reduced immigration",
+   "summary": "A report finds a small decline, which could have profound effects on the economy and global standing if sustained.",
+   "why": "Population trends affect labor supply and growth.",
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/02/us/us-population-decline-immigration-report.html"
+    }
+   ],
+   "time": "2026-12-02T18:29:43+00:00"
+  },
+  {
+   "id": "sports-12",
+   "topic": "sports",
+   "headline": "Trump issues posthumous pardon to boxer Joe Louis",
+   "summary": "The president granted a full and complete pardon to the heavyweight great for tax issues.",
+   "why": "",
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/sport/boxing/articles/c90k6ejllyeko?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "time": "2026-12-03T07:57:17+00:00"
+  },
+  {
+   "id": "sports-2",
+   "topic": "sports",
+   "headline": "Suns and Pelicans trade Jalen Green for Dejounte Murray",
+   "summary": "The two teams made a guard-for-guard NBA trade involving Dejounte Murray and Jalen Green.",
+   "why": "",
+   "sources": [
+    {
+     "name": "CBS Sports",
+     "url": "https://www.cbssports.com/nba/news/nba-rumors-pelicans-suns-dejounte-murray-jalen-green-trade/"
+    },
+    {
+     "name": "FTW Outdoors",
+     "url": "https://sports.yahoo.com/nba/articles/dejounte-murray-jalen-green-trade-120915682.html"
+    }
+   ],
+   "time": "2026-12-03T12:09:15+00:00"
+  },
+  {
+   "id": "sports-3",
+   "topic": "sports",
+   "headline": "Referees' body admits VAR error in Arsenal-Man City match",
+   "summary": "Pro Ref told Manchester City there should have been an on-field VAR penalty review for Viktor Gyokeres' handball.",
+   "why": "",
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/sport/football/articles/cwq6ev29m383o?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "time": "2026-12-03T11:08:51+00:00"
+  },
+  {
+   "id": "culture-1",
+   "topic": "culture",
+   "headline": "Actor Chi McBride dies at 65",
+   "summary": "The actor known for Boston Public, Hawaii Five-0 and Pushing Daisies died aged 65, his ex-wife confirmed.",
+   "why": "",
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cr3wgzeq9pzeo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/chi-mcbride-boston-public-hawaii-five-0-actor-dies-age-65/"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/tv-and-radio/2026/dec/03/chi-mcbride-dies-aged-65-actor-in-pushing-daisies-house-and-hawaii-five-o"
+    }
+   ],
+   "time": "2026-12-03T10:08:54+00:00"
+  },
+  {
+   "id": "culture-3",
+   "topic": "culture",
+   "headline": "BBC launches review of its Israel-Palestine coverage",
+   "summary": "The BBC board announced an independent review of its reporting on Israel, Gaza, the West Bank and southern Lebanon, chaired by a former top civil servant.",
+   "why": "",
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cj20qg3n0y72o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/media/2026/dec/02/bbc-announces-independent-review-israel-palestine-lebanon-conflict"
+    }
+   ],
+   "time": "2026-12-02T18:06:56+00:00"
+  },
+  {
+   "id": "culture-11",
+   "topic": "culture",
+   "headline": "Trump condemns renaming of John Wayne Airport",
+   "summary": "The president criticized Orange County officials for voting to remove John Wayne's name from the California airport.",
+   "why": "",
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cqj3k8gj8xlgo?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "time": "2026-12-03T03:46:06+00:00"
+  }
+ ],
+ "weather": {
+  "location": "San Antonio, TX",
+  "today": {
+   "date": "2026-12-03",
+   "emoji": "🌦️",
+   "desc": "Light drizzle",
+   "summary": "Light drizzle today, with a high of 74° and a low of 63°. Only a 29% chance of rain.",
+   "high": 74,
+   "low": 63,
+   "rain": 29,
+   "feels_high": 80,
+   "feels_low": 66,
+   "precip_in": 0.03,
+   "wind": 10,
+   "gust": 26,
+   "uv": 3,
+   "sunrise": "7:12 AM",
+   "sunset": "5:35 PM",
+   "slots": [
+    {
+     "label": "Morning",
+     "temp": 67,
+     "emoji": "⛅",
+     "desc": "Partly cloudy",
+     "rain": 6
+    },
+    {
+     "label": "Midday",
+     "temp": 72,
+     "emoji": "☁️",
+     "desc": "Cloudy",
+     "rain": 8
+    },
+    {
+     "label": "Afternoon",
+     "temp": 74,
+     "emoji": "⛅",
+     "desc": "Partly cloudy",
+     "rain": 1
+    },
+    {
+     "label": "Evening",
+     "temp": 67,
+     "emoji": "🌙",
+     "desc": "Clear",
+     "rain": 0
+    }
+   ]
+  },
+  "days": [
+   {
+    "date": "2026-12-04",
+    "emoji": "☁️",
+    "desc": "Cloudy",
+    "high": 81,
+    "low": 57,
+    "rain": 1
+   },
+   {
+    "date": "2026-12-05",
+    "emoji": "🌦️",
+    "desc": "Light drizzle",
+    "high": 77,
+    "low": 66,
+    "rain": 23
+   },
+   {
+    "date": "2026-12-06",
+    "emoji": "🌧️",
+    "desc": "Heavy drizzle",
+    "high": 77,
+    "low": 56,
+    "rain": 33
+   },
+   {
+    "date": "2026-12-07",
+    "emoji": "🌤️",
+    "desc": "Mostly clear",
+    "high": 64,
+    "low": 50,
+    "rain": 2
+   },
+   {
+    "date": "2026-12-08",
+    "emoji": "☁️",
+    "desc": "Cloudy",
+    "high": 65,
+    "low": 47,
+    "rain": 5
+   },
+   {
+    "date": "2026-12-09",
+    "emoji": "🌦️",
+    "desc": "Light drizzle",
+    "high": 57,
+    "low": 53,
+    "rain": 15
+   },
+   {
+    "date": "2026-12-10",
+    "emoji": "☀️",
+    "desc": "Clear",
+    "high": 67,
+    "low": 50,
+    "rain": 4
+   }
+  ]
+ }
+}
