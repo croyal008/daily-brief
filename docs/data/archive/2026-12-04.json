@@ -1,0 +1,720 @@
+{
+ "date": "2026-12-04",
+ "generated_at": "2026-12-04T11:15:33+00:00",
+ "ai_summaries": true,
+ "topics": [
+  {
+   "id": "weather",
+   "name": "Weather",
+   "emoji": "🌤️",
+   "default_on": true
+  },
+  {
+   "id": "myteams",
+   "name": "My Teams",
+   "emoji": "🏆",
+   "default_on": true
+  },
+  {
+   "id": "local",
+   "name": "Local · San Antonio",
+   "emoji": "📍",
+   "default_on": true
+  },
+  {
+   "id": "us",
+   "name": "U.S.",
+   "emoji": "🇺🇸",
+   "default_on": true
+  },
+  {
+   "id": "politics",
+   "name": "Politics",
+   "emoji": "🏛️",
+   "default_on": true
+  },
+  {
+   "id": "world",
+   "name": "World",
+   "emoji": "🌍",
+   "default_on": true
+  },
+  {
+   "id": "tech",
+   "name": "Tech",
+   "emoji": "💻",
+   "default_on": true
+  },
+  {
+   "id": "science",
+   "name": "Science & Health",
+   "emoji": "🔬",
+   "default_on": true
+  },
+  {
+   "id": "business",
+   "name": "Business (light)",
+   "emoji": "💼",
+   "default_on": true
+  },
+  {
+   "id": "sports",
+   "name": "Sports",
+   "emoji": "🏈",
+   "default_on": false
+  },
+  {
+   "id": "culture",
+   "name": "Culture & Entertainment",
+   "emoji": "🎬",
+   "default_on": false
+  }
+ ],
+ "overview": [
+  {
+   "topic": "us",
+   "text": "Democrat Jake Johnson won a Minnesota House seat after a recount, giving Democrats 260 seats."
+  },
+  {
+   "topic": "politics",
+   "text": "Nvidia's Jensen Huang acknowledged in Senate testimony that advanced AI chips were smuggled to China, and discussed his affair with a woman allegedly tied to Chinese intelligence."
+  },
+  {
+   "topic": "us",
+   "text": "The Army says Fort Hood shooter Nidal Hasan will be executed by firing squad Saturday after an appeals panel cleared the way."
+  },
+  {
+   "topic": "world",
+   "text": "Venezuela's exiled opposition leader Edmundo González returned home after more than two years abroad."
+  },
+  {
+   "topic": "politics",
+   "text": "A federal judge extended her block on Trump's proposed 250-foot arch in Washington."
+  },
+  {
+   "topic": "local",
+   "text": "San Antonio's City Council approved an expanded state legislative wish list, and two local chambers of commerce are merging."
+  }
+ ],
+ "upcoming": [
+  {
+   "team": "Spurs",
+   "opponent": "Mavericks",
+   "home": false,
+   "matchup": "Spurs at Mavericks",
+   "time": "8:30 PM",
+   "start": "2026-12-04T20:30:00-06:00",
+   "today": true,
+   "tv": "Prime Video, DAZN SAS",
+   "record": "18-5",
+   "opp_record": "12-9",
+   "live": false
+  },
+  {
+   "team": "Cowboys",
+   "opponent": "Seahawks",
+   "home": false,
+   "matchup": "Cowboys at Seahawks",
+   "time": "7:15 PM",
+   "start": "2026-12-07T19:15:00-06:00",
+   "today": false,
+   "tv": "ESPN, ABC",
+   "record": "5-7",
+   "opp_record": "6-5",
+   "live": false
+  },
+  {
+   "team": "UTSA",
+   "opponent": "North Texas",
+   "home": true,
+   "matchup": "UTSA vs. North Texas",
+   "time": "7:00 PM",
+   "start": "2026-12-05T19:00:00-06:00",
+   "today": false,
+   "tv": "ABC, ERADM",
+   "record": "10-2",
+   "opp_record": "8-4",
+   "live": false
+  }
+ ],
+ "stories": [
+  {
+   "id": "local-5",
+   "topic": "local",
+   "headline": "San Antonio council approves expanded legislative priorities",
+   "summary": "The City Council approved a much larger legislative wish list, including support for a higher minimum wage, Medicaid and voter access, along with abortion and marijuana policy.",
+   "why": "It shows what the city will lobby the state for.",
+   "sources": [
+    {
+     "name": "KSAT",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQN1dvVTVmelBEZXF2aDlvNVFjYlNzVFJpbl9BUnZiWW5vMlU0Yjh3MDJfeWNoaFM5eUdDUl9PU2JrYVhJOXpmQjFHaGhTTW9OdU45MEZBSTNNMjlLcTFxcWR4OHYxSHJuaWJUb3pnV054M2dfcGxHUTdIR0RDMjBFMDNwMVljQ1EtcHNMdGx3aU8wTmVGS0s0b2ZYdmRWOEl6RGpFUGlQNHRIRWJGU2pMT1pWZjNjY21iRXA0ZUxUamlCM1Q0Q3dF?oc=5"
+    },
+    {
+     "name": "kens5.com",
+     "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxQUm41TzBsQUhudXIxeHlLWW9KS0YxUm9EQ2g0c3lNMlVnTDJYWmtPemhGTXZQYW5OdG1hUGJteDA1dmhWc2lzWVRlY28yV3R5cFhxVlc3RmhNaUFlUW90T24zNmpYZDR5bGdYX1VCSU10VkZMc3FsWG1kRC1jZkhFYk1wU0p0ZXNueVItRTNTazlyRHZtNnloSHFPT084MWtIdnp0T05EVHBhWUYtdG1TYm9NeVp6RVgwelBzdkt1Q1p1Umo1NWNETWhDMFVhRWk2M2RQMTgwZWd5d2ZULVR6UmNVeW9rcUNEVnBzRHI1VVd2T0M5LXdjbDJWbGZuN0lDM3VVaXBscVpiRXVTQjNXMEEzN3lNU0Z0ZFJFYVV6V2tISkFS?oc=5"
+    },
+    {
+     "name": "San Antonio Express-News",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZkZMaEdUdGY2cXAxaDRoNFdTaUNJVWlkWTlGYk9LTFhmNFNfZ3JmSFNIRGdPMUJkc3REd2lXS1VpV2NxQzN6dUdhM0stXzhGcUI5NVk0RTdOQjBtNTNKazYxVWcxb05yeUo0MHhwVVlaSDdpSl8xLVV0SVRlRHI2SjYzbUYtSEViSWFLYl9aRFFPT1JrWkM1RXg5TC1QR09i?oc=5"
+    }
+   ],
+   "time": "2026-12-04T01:44:48+00:00"
+  },
+  {
+   "id": "local-8",
+   "topic": "local",
+   "headline": "Greater San Antonio and Metro SA chambers merge",
+   "summary": "The two business groups have merged and named a CEO for the combined organization.",
+   "why": "It consolidates the region's business advocacy.",
+   "sources": [
+    {
+     "name": "The Business Journals",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQWlQwOU41Xy1mS2Z2Zmtra2ZyS2tqeDU2Z0taVjFsT2ZEM0pXVkNXdGpTRi1jdTE4TEtkQ0JBZGNSV3Y5QzdLZ0YwWnFJUTkwUUJzUHlJQW5OYUxEeW80TkYybkNZZFJnRnl3NFVONGE3bHZDaXRoV2RCTDI1WUFwZG1mVV9ic3paNFF2RTRyd2Q5akJkSnc?oc=5"
+    },
+    {
+     "name": "San Antonio Express-News",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPSF84bkhia2FJNTZjMUpGYW8tWVV5WUx3VE5XUUc5Sk5vY0twVDl6OUpGbVlpQ05PeGhlVi1xSEtTcThhUGQzR21DZjhDNXFFUXc1R1l4dHczR2FPWmpSbFR1aWVBTFFEcHg0OUNJblZXLVRfc2xFUXB0TVhGeTMtZUJTVEhMRS15WU16YTB3MVJnYWwyWDVfMWZQZEZaWEJUMlE?oc=5"
+    }
+   ],
+   "time": "2026-12-03T23:18:03+00:00"
+  },
+  {
+   "id": "local-3",
+   "topic": "local",
+   "headline": "San Antonio plans paid internships for justice-involved youth",
+   "summary": "The city will launch a paid, second-chance internship program for at-risk and justice-involved young people.",
+   "why": "",
+   "sources": [
+    {
+     "name": "Texas Public Radio | TPR",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOeURKempkOWhwU3NzZzIwanVxcGFCcXZGdXV6VG8zYlJ3Wkd2REhmOFAwcUs0MEQwRlJEUk9nbEVOd2trTEt1bEZhdnJBU3JUc1FENnMxU3N2U0psRTEwN21lT1Fhbm9CSnE5azdNRlo1YmFSbkFnTDdQdFJoTHJUNFZxYjJ4aDFab0R0cm4zYW9DbkVXcmdOODBfNXU1SmdhdFRxYVdYdVI3OXFpazFPeDNEc3NxY3F5eTd1X2ZXcUtSMjMxek1MQXRCWQ?oc=5"
+    },
+    {
+     "name": "KSAT",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQdTh2YUwtVjlxS3FDOWFiMDZDdy1SZXp4T3IwUkpjNXZ1TmFoUnQ0al9tdzZfODRMUkF0d2Zqb2haZS1KYTdtNkxKTUpiMEZhTFNjbWozS2FiLUF5SGduOXZEb0hCZC0xWDJfb2M2cWNiVzcxOE44YkpqLVcyRGNpSU4xVEVpdXdsUHlBbTZ6RnJkVDJSNmQzSjR3?oc=5"
+    },
+    {
+     "name": "San Antonio Current",
+     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPODg3RDhBZHNhUFhXbW9wYWZ1a015OFljRHZjWmd2WkhBcnBFNy1QZGhIZldNZHJGVDZObndNeDhJZVFQY1JTb01tbkdFSFczVGRsVTNteXFscnNOanNaRGpqaVUzcHhfLXFZb09QTmtQTExIN0czYXphWVBodFAwRWVWa1puM3hRU0dGN0RWdjhUVnpJVHJZNWl3a3FJNmFJWnpNdXZrbW5tNnFzdWY2bE1DMThXZkhSSWJpVUpVaHFlLVZVMXRDSHZsR25PUQ?oc=5"
+    }
+   ],
+   "time": "2026-12-04T01:47:25+00:00"
+  },
+  {
+   "id": "us-2",
+   "topic": "us",
+   "headline": "Democrat Jake Johnson wins Minnesota House seat after recount",
+   "summary": "A recount confirmed Johnson's narrow win over Republican Rep. Brad Finstad in Minnesota's 1st District, flipping the seat. Democrats now hold 260 House seats.",
+   "why": "It widens the Democratic House majority.",
+   "sources": [
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/jake-johnson-democrat-first-congressional-district/"
+    },
+    {
+     "name": "ABC News",
+     "url": "https://abcnews.com/US/wireStory/democrat-jake-johnson-wins-minnesota-us-house-district-138652832"
+    },
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/03/us/politics/democrats-260-house-seats-minnesota-jake-johnson.html"
+    }
+   ],
+   "time": "2026-12-04T05:02:09+00:00"
+  },
+  {
+   "id": "us-6",
+   "topic": "us",
+   "headline": "Fort Hood shooter Nidal Hasan to be executed Saturday",
+   "summary": "The Army announced the firing squad execution date hours after a three-judge appellate panel cleared the way, for now. Details of the plans remain undisclosed.",
+   "why": "",
+   "sources": [
+    {
+     "name": "ABC News",
+     "url": "https://abcnews.com/US/wireStory/armys-plans-fort-hood-shooter-nidal-hasans-firing-138648622"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/fort-hood-shooter-nidal-hasan-execution-firing-squad-appeals-court/"
+    }
+   ],
+   "time": "2026-12-04T07:26:01+00:00"
+  },
+  {
+   "id": "us-3",
+   "topic": "us",
+   "headline": "Trump to visit Arizona chip factory after Nvidia headlines",
+   "summary": "The president plans to tour a Taiwan Semiconductor plant to highlight U.S. expansion and AI-related jobs, following a week of bruising Nvidia news.",
+   "why": "",
+   "sources": [
+    {
+     "name": "ABC News",
+     "url": "https://abcnews.com/US/wireStory/trump-heads-arizona-highlight-jobs-tied-ai-boom-138656587"
+    },
+    {
+     "name": "MySA",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOcjdmd0Q0bnNwU19IOWNsdjdxUVZCT3pCOTVVZnVsOXMtZmRvcC1TckxsQjBEcmlKUmhlclYwNXppUVVRckZnTmVrNDB4NFVqUndvb2l3R3NyZ1p0TGlpZEstY2Y2ckduUGhCYmYzaGZfeXlLdnRGalYzRGRtak1XQ2ZDTTk1em94dW41S2lHOEk5dERhSTZOQ3FVTHZvRVhUV00tUGtncVBpUjQ?oc=5"
+    }
+   ],
+   "time": "2026-12-04T08:27:38+00:00"
+  },
+  {
+   "id": "politics-1",
+   "topic": "politics",
+   "headline": "Huang admits Nvidia chips were smuggled to China",
+   "summary": "In Senate testimony, Huang acknowledged for the first time that advanced AI chips reached China by smuggling. He also described his affair with a woman allegedly tied to Chinese intelligence.",
+   "why": "It bears on AI chip export security.",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2026/12/03/nx-s1-6062183/takeaways-nvidia-jensen-huang-senate-testimony"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/nvidia-jensen-huang-senate-hearing-takeaways/"
+    }
+   ],
+   "time": "2026-12-04T00:23:19+00:00"
+  },
+  {
+   "id": "politics-4",
+   "topic": "politics",
+   "headline": "Judge extends block on Trump-backed triumphal arch",
+   "summary": "A federal judge sided with city and state governments, Vietnam War veterans and Kennedy family members, extending her block on the 250-foot arch.",
+   "why": "",
+   "sources": [
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/judge-extends-block-trump-triumphal-arch-veterans-kennedy-family/"
+    }
+   ],
+   "time": "2026-12-04T07:38:32+00:00"
+  },
+  {
+   "id": "politics-5",
+   "topic": "politics",
+   "headline": "Supreme Court majority skeptical of semi-automatic weapon bans",
+   "summary": "The conservative majority appears inclined to bar state and local governments from banning semi-automatic weapons, according to NPR's reading of the argument.",
+   "why": "A ruling could upend gun laws across many states.",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2026/12/03/g-s1-156758/up-first-newsletter-ar-15-scotus-faa-duffy-jensen-huang-nolan-wells"
+    }
+   ],
+   "time": "2026-12-03T12:24:02+00:00"
+  },
+  {
+   "id": "world-1",
+   "topic": "world",
+   "headline": "Venezuelan opposition leader Edmundo González returns from exile",
+   "summary": "González, widely recognized as winner of Venezuela's last presidential election, returned Thursday more than two years after leaving to avoid arrest.",
+   "why": "",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2026/12/04/nx-s1-6064742/edmundo-gonzalez-venezuela-return"
+    },
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/c3702117kdj5o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/03/world/americas/edmundo-gonzalez-venezuela-return.html"
+    }
+   ],
+   "time": "2026-12-04T07:45:53+00:00"
+  },
+  {
+   "id": "world-4",
+   "topic": "world",
+   "headline": "Norway ousts Nobel Peace Prize committee chair",
+   "summary": "Norway's governing party declined to give the chair a second term, a rare move that follows Trump's claims that the prize is political.",
+   "why": "",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2026/12/04/nx-s1-6064747/head-nobel-peace-prize-ousted"
+    },
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cw987n7qrqnyo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/02/world/europe/norway-nobel-committee.html"
+    }
+   ],
+   "time": "2026-12-04T07:12:34+00:00"
+  },
+  {
+   "id": "world-5",
+   "topic": "world",
+   "headline": "Carney abandons Canada's 2030 emissions target",
+   "summary": "Canada's prime minister said the country will miss the target and unveiled a plan favoring infrastructure investment and incentives over regulation, as the House passed a bill to fast-track projects.",
+   "why": "",
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cmdx1jkl51wlo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/04/canada-2030-emissions-target-ditched-mark-carney-canadian-politics"
+    }
+   ],
+   "time": "2026-12-04T05:24:32+00:00"
+  },
+  {
+   "id": "tech-1",
+   "topic": "tech",
+   "headline": "Silicon Valley, is this your king?",
+   "summary": "You know, I was told by a lot of AI-boosters that Jensen Huang was an indispensable genius, that Nvidia - no, the entire AI industry - couldn't possibly do without him, that he was ferociously competent and had negotiated supply chain deals no one else possibly could.",
+   "why": "",
+   "sources": [
+    {
+     "name": "The Verge",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress"
+    },
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/03/technology/jensen-huang-nvidia.html"
+    }
+   ],
+   "time": "2026-12-03T23:34:16+00:00"
+  },
+  {
+   "id": "tech-2",
+   "topic": "tech",
+   "headline": "Congress to Jensen: Seriously?",
+   "summary": "In his first public hearing since his affair with a suspected Chinese spy came to light, Nvidia CEO Jensen Huang presented himself as a chastened man.",
+   "why": "",
+   "sources": [
+    {
+     "name": "The Verge",
+     "url": "https://www.theverge.com/policy/1049918/jensen-huang-nvidia-senate-banking-hearing"
+    },
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/02/business/economy/jensen-huang-testimony-contradiction.html"
+    }
+   ],
+   "time": "2026-12-03T21:36:56+00:00"
+  },
+  {
+   "id": "tech-3",
+   "topic": "tech",
+   "headline": "What is the threat to online security and how worried should we be?",
+   "summary": "The US government warns firms should upgrade their cyber-security in response to advances in technology.",
+   "why": "",
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/c6wy4gxvxnj1o?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "time": "2026-12-03T17:33:59+00:00"
+  },
+  {
+   "id": "science-1",
+   "topic": "science",
+   "headline": "NASA Contractor Steals Moon Rover Wheel to Sell It on Facebook",
+   "summary": "Authorities said Thursday that a former NASA contractor admitted to stealing a lunar rover wheel and listing it on Facebook Marketplace",
+   "why": "",
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/03/science/space/nasa-contractor-stolen-lunar-rover-wheel.html"
+    },
+    {
+     "name": "ABC News",
+     "url": "https://abcnews.com/US/wireStory/former-nasa-contractor-admits-stealing-lunar-rover-wheel-138645331"
+    },
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/c6rmgld3l4p1o?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "time": "2026-12-04T01:41:14+00:00"
+  },
+  {
+   "id": "science-2",
+   "topic": "science",
+   "headline": "There's a better way to FaceTime with your grandkids",
+   "summary": "Video chatting with little kids can be chaotic for everyone involved. Here's how to make it a more pleasant and meaningful experience.",
+   "why": "",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2026/12/03/g-s1-156611/theres-a-better-way-to-facetime-with-your-grandkids"
+    }
+   ],
+   "time": "2026-12-03T15:28:16+00:00"
+  },
+  {
+   "id": "science-3",
+   "topic": "science",
+   "headline": "Refinery closing 'proves' Scotland needs carbon capture, says new boss",
+   "summary": "The new owners of Scotland's Acorn carbon capture and storage project say it could re-industrialise areas.",
+   "why": "",
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/c933g8e8zpzro?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "time": "2026-12-04T06:28:28+00:00"
+  },
+  {
+   "id": "business-1",
+   "topic": "business",
+   "headline": "The biggest revelations of Jensen Huang's week in Washington",
+   "summary": "The Nvidia boss was questioned for many hours by lawmakers in public and private hearings.",
+   "why": "",
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "time": "2026-12-03T22:51:27+00:00"
+  },
+  {
+   "id": "business-2",
+   "topic": "business",
+   "headline": "AI agents can save you money — but this is what you have to give up",
+   "summary": "Getting the most out of agents requires handing over more privacy to tech companies with a mixed record on user data.",
+   "why": "",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2026/12/04/nx-s1-6037745/ai-agents-chatbots-muse-shopping"
+    }
+   ],
+   "time": "2026-12-04T10:00:00+00:00"
+  },
+  {
+   "id": "business-3",
+   "topic": "business",
+   "headline": "OECD upgrades UK growth outlook but says inflation risks remain",
+   "summary": "The research organisation says higher energy costs and weather volatility could undermine growth next year.",
+   "why": "",
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/ckj05n9p4v3mo?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "time": "2026-12-04T10:51:22+00:00"
+  },
+  {
+   "id": "sports-1",
+   "topic": "sports",
+   "headline": "Verstappen heads Ferraris in Abu Dhabi practice",
+   "summary": "More rivals, less battery power, a dream of racing at Daytona. Formula 1 drivers have plenty on their holiday wish lists as the 2026 season draws to a close this week at the Abu Dhabi Grand Prix with little left to fight for on the track.",
+   "why": "",
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/sport/formula1/articles/cm3vgey1evpxo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "Associated Press",
+     "url": "https://sports.yahoo.com/f1/articles/eyes-2027-f1-heads-abu-105724410.html"
+    },
+    {
+     "name": "dpa international",
+     "url": "https://sports.yahoo.com/f1/articles/verstappen-tops-first-practice-season-104830575.html"
+    }
+   ],
+   "time": "2026-12-04T10:57:24+00:00"
+  },
+  {
+   "id": "sports-2",
+   "topic": "sports",
+   "headline": "Olympic champion Barker announces retirement from professional cycling",
+   "summary": "Olympic champion Elinor Barker has announced her retirement from professional cycling after struggling to overcome the impact of a training crash.",
+   "why": "",
+   "sources": [
+    {
+     "name": "dpa international",
+     "url": "https://sports.yahoo.com/cycling/articles/olympic-champion-barker-announces-retirement-110401779.html"
+    },
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/sport/olympics/articles/cq2d970k769po?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "time": "2026-12-04T11:04:01+00:00"
+  },
+  {
+   "id": "sports-3",
+   "topic": "sports",
+   "headline": "The quickest FA Cup goal that will never be watched again",
+   "summary": "Gareth Morris holds a special place in FA Cup folklore after scoring what is believed to be the quickest goal ever scored in the competition.",
+   "why": "",
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/sport/football/articles/c6z0knpdzvpyo?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "time": "2026-12-04T06:35:58+00:00"
+  },
+  {
+   "id": "culture-1",
+   "topic": "culture",
+   "headline": "10 Best Video Games of 2026: G.T.A. 6 and More",
+   "summary": "Many of the year’s standout games, including G.T.A. VI and Big Walk, are deeply concerned with relationships and what it means to find connection.",
+   "why": "",
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/04/arts/best-video-games-2026.html"
+    },
+    {
+     "name": "CBS Sports",
+     "url": "https://www.cbssports.com/betting/news/motor-sports/"
+    }
+   ],
+   "time": "2026-12-04T10:00:45+00:00"
+  },
+  {
+   "id": "culture-2",
+   "topic": "culture",
+   "headline": "BBC boss warns of 'real jeopardy' for UK media amid BBC funding debate",
+   "summary": "There has been a backlash against extending the TV licence to cover streaming services.",
+   "why": "",
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cm5y1526nr29o?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "time": "2026-12-04T11:09:58+00:00"
+  },
+  {
+   "id": "culture-3",
+   "topic": "culture",
+   "headline": "How a solar Hanukkah project brought light to a village in Uganda",
+   "summary": "The project carries particular significance because of the Jewish holiday's connection to light.",
+   "why": "",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2026/12/04/nx-s1-6040275/how-a-solar-hanukkah-project-brought-light-to-a-village-in-uganda"
+    }
+   ],
+   "time": "2026-12-04T10:00:00+00:00"
+  }
+ ],
+ "weather": {
+  "location": "San Antonio, TX",
+  "today": {
+   "date": "2026-12-04",
+   "emoji": "☁️",
+   "desc": "Cloudy",
+   "summary": "Cloudy today, with a high of 85° and a low of 56°. No rain expected. Big swing from morning to afternoon, so dress in layers.",
+   "high": 85,
+   "low": 56,
+   "rain": 1,
+   "feels_high": 82,
+   "feels_low": 52,
+   "precip_in": 0,
+   "wind": 9,
+   "gust": 14,
+   "uv": 5,
+   "sunrise": "7:13 AM",
+   "sunset": "5:35 PM",
+   "slots": [
+    {
+     "label": "Morning",
+     "temp": 58,
+     "emoji": "☀️",
+     "desc": "Clear",
+     "rain": 0
+    },
+    {
+     "label": "Midday",
+     "temp": 83,
+     "emoji": "☀️",
+     "desc": "Clear",
+     "rain": 0
+    },
+    {
+     "label": "Afternoon",
+     "temp": 82,
+     "emoji": "☀️",
+     "desc": "Clear",
+     "rain": 0
+    },
+    {
+     "label": "Evening",
+     "temp": 72,
+     "emoji": "☁️",
+     "desc": "Cloudy",
+     "rain": 1
+    }
+   ]
+  },
+  "days": [
+   {
+    "date": "2026-12-05",
+    "emoji": "🌫️",
+    "desc": "Foggy",
+    "high": 78,
+    "low": 69,
+    "rain": 33
+   },
+   {
+    "date": "2026-12-06",
+    "emoji": "🌦️",
+    "desc": "Showers",
+    "high": 75,
+    "low": 57,
+    "rain": 30
+   },
+   {
+    "date": "2026-12-07",
+    "emoji": "☀️",
+    "desc": "Clear",
+    "high": 63,
+    "low": 48,
+    "rain": 0
+   },
+   {
+    "date": "2026-12-08",
+    "emoji": "☁️",
+    "desc": "Cloudy",
+    "high": 64,
+    "low": 47,
+    "rain": 4
+   },
+   {
+    "date": "2026-12-09",
+    "emoji": "☁️",
+    "desc": "Cloudy",
+    "high": 59,
+    "low": 53,
+    "rain": 13
+   },
+   {
+    "date": "2026-12-10",
+    "emoji": "🌤️",
+    "desc": "Mostly clear",
+    "high": 68,
+    "low": 50,
+    "rain": 4
+   },
+   {
+    "date": "2026-12-11",
+    "emoji": "☀️",
+    "desc": "Clear",
+    "high": 68,
+    "low": 49,
+    "rain": 1
+   }
+  ]
+ }
+}

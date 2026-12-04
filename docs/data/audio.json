@@ -1,8 +1,8 @@
 {
- "date": "2026-12-03",
- "generated_at": "2026-12-03T12:34:07+00:00",
- "url": "https://cdn.jsdelivr.net/gh/croyal008/daily-brief@6bd371b5755b3411400a0f621a0fb1f71881e82d/brief-20261203-1236.mp3",
- "duration": 403.3,
+ "date": "2026-12-04",
+ "generated_at": "2026-12-04T11:15:33+00:00",
+ "url": "https://cdn.jsdelivr.net/gh/croyal008/daily-brief@203674fcac907de6fbaad2d63a9ad4c658669b3a/brief-20261204-1117.mp3",
+ "duration": 376.2,
  "voice": "Azure en-US-Phoebe:DragonHDOmniLatestNeural",
  "style": "host",
  "chapters": [
@@ -11,85 +11,78 @@
    "label": "Intro",
    "sid": null,
    "topic": null,
-   "text": "Morning, it's Thursday, December third. A tech CEO has a very public date with the Senate, Congress agrees on something for once, and John Wayne's name is causing a fight at an airport. Let's get into it."
+   "text": "Happy Friday, it's December fourth. Tonight the Spurs play in Dallas, and this week one billionaire tech CEO had a very long afternoon in front of the Senate. Let's get into it."
   },
   {
-   "t": 11.15,
+   "t": 11.3,
    "label": "🌤️ Weather",
    "sid": null,
    "topic": "weather",
-   "text": "Drizzle is possible today but the odds are low, so don't sweat it. It's 67 this morning, 72 at midday and 74 for the high, with a 29 percent chance of rain overall. Gusts could hit 26 miles an hour. Tonight cools to 67. Friday gets up to 81, then Saturday and Sunday turn drizzly. Monday drops to a high of 64."
+   "text": "Cloudy today, high of 85, low of 56, no rain. You start out around 58 and it feels more like the low fifties, then it climbs to the low eighties by midday, so dress in layers. Saturday is warm and foggy with a 33 percent chance of rain, Sunday brings showers, and by Monday the bottom drops out: clear, with a high of only 63."
   },
   {
-   "t": 33.3,
+   "t": 32.5,
    "label": "🏆 My Teams",
-   "sid": "team-san-antonio-spurs",
+   "sid": null,
    "topic": "myteams",
-   "text": "The Spurs beat the Raptors 120 to 109 last night and now sit at 18 and 5. Toronto was shorthanded, and San Antonio mostly strolled past them. Victor Wembanyama did his usual thing with 34 points and 11 rebounds. Eighteen and five is a very nice number to have in early December."
+   "text": "Spurs at the Mavericks tonight, 8:30, on Prime Video, and it's also streaming on DAZN. San Antonio is 18 and 5, Dallas is 12 and 9, and the only acceptable outcome is the one where we drive home grinning. Go get it."
   },
   {
-   "t": 51.3,
-   "label": "🇺🇸 U.S.",
-   "sid": "us-1",
-   "topic": "us",
-   "text": "The Army says Nidal Hasan will be executed by firing squad Saturday at one p.m. Central, at Fort Hood. Hasan is the former Army psychiatrist who killed 13 people and wounded 31 in the 2009 shooting there. A federal judge in Washington had paused the execution late last month, but a three-judge panel of the 10th Circuit Court of Appeals cleared the way, for now. The panel said Hasan hadn't made a strong showing he'd win on his two claims. One was that he should have been allowed to argue his attack protected the Taliban, which the panel called patently frivolous. That's about as close as a federal appeals court gets to an eye roll. The other was that Defense Secretary Pete Hegseth illegally influenced the process. Hasan's lawyers have gone to the Supreme Court with an emergency appeal. The Army says the date was set partly so survivors and families can travel to witness it."
-  },
-  {
-   "t": 96.85,
-   "label": "🇺🇸 U.S.",
-   "sid": "us-2",
-   "topic": "us",
-   "text": "Congress agreed on something, and by a lot. The Senate passed Epstein Files Transparency Act Two unanimously on Wednesday, a day after the House voted 419 to 4. That's the kind of margin Congress usually saves for naming post offices. The original law, over a year ago, forced the Justice Department to release millions of Epstein files. Survivors and lawmakers say the redactions were backward, leaving survivors' information visible while blacking out names of potential co-conspirators. Ghislaine Maxwell is the only Epstein associate convicted of a crime. The new bill lets states and victims sue for records. Rep. Thomas Massie, a Kentucky Republican, pushed it, and Republicans defied their own leaders to force it to the floor. Now it's on President Trump's desk. Asked if he'd sign it, the White House dodged and said he's done more for victims than anyone. That is not a yes."
-  },
-  {
-   "t": 145.6,
+   "t": 45.65,
    "label": "🏛️ Politics",
-   "sid": "politics-2",
+   "sid": "politics-1",
    "topic": "politics",
-   "text": "The Supreme Court heard arguments on whether states and cities can ban AR-15-style rifles. The AR-15 is probably America's most popular rifle. It weighs about seven pounds, has a soft recoil, is very accurate, and can fire 100 bullets a minute. Everytown Research, a gun safety group, says all ten of the deadliest mass shootings of the last decade involved assault weapons with large magazines. Congress banned certain semi-automatics in 1994, and that ban expired ten years later. Now it's states that have the bans. The conservative majority seemed inclined to bar such bans, though neither side got a clean win in the courtroom. A ruling would usually land by early summer, and it could reshape gun law well beyond the AR-15."
+   "text": "Nvidia CEO Jensen Huang spent about three hours Thursday in front of the Senate Banking Committee, and for the first time he admitted that his company's advanced AI chips have been smuggled into China. Last year he called that idea fake news, so that's a pivot. The hearing also covered his affairs, including one with Alice Huang, no relation, an executive at a Nvidia customer that's under investigation for chip smuggling, and who U.S. officials say had contact with a Chinese spy agency. He also had an affair with a direct report at Nvidia. His defense was basically that he didn't grasp Nvidia's place in geopolitics. Senator Catherine Cortez Masto said she couldn't tell whether that was willful blindness or plain incompetence. Senator John Kennedy asked if he also thinks Elvis is still alive. Chairman Tim Scott told him he could be part of the cleanup crew or the cover-up. Huang says the company he runs is not the one he built. Honestly, that's the most believable thing he said all day. More hearings look likely."
   },
   {
-   "t": 188.85,
-   "label": "💻 Tech",
-   "sid": "tech-1",
-   "topic": "tech",
-   "text": "Nvidia CEO Jensen Huang goes before the Senate Banking Committee at ten this morning, in public. He resigned as CEO after admitting to an affair with Alice Huang, a woman suspected of being a Chinese intelligence asset. She used to work for Megaspeed, a Singapore company suspected of funneling advanced Nvidia chips to China. Less than two weeks later he was reinstated with President Trump's support. His prepared remarks apologize for the affairs and say he didn't believe she was a spy or that Megaspeed was diverting chips. That's a generous reading of someone who allegedly just really liked his chips. He's also expected to promise new compliance executives and chip-tracking tech. Meanwhile, Commerce Secretary Howard Lutnick first refused to testify, then agreed to appear December 17. His post says he has nothing to hide, but the session is a closed-door transcribed interview. Nothing to hide, behind closed doors."
+   "t": 98.1,
+   "label": "🇺🇸 U.S.",
+   "sid": "us-3",
+   "topic": "us",
+   "text": "And today the president heads to Phoenix for a groundbreaking at a Taiwan Semiconductor Manufacturing Company plant, the chipmaker that's been expanding in Arizona since it bought land there in 2020 and builds chips for Nvidia, among others. The pitch is jobs, the economy, and beating China in the AI race, which Trump has staked a lot on. The timing is the fun part. This is meant to pull the conversation back to the good news after a week of bipartisan grilling over Nvidia. Trump is the one who urged Nvidia's board to bring Huang back after he was ousted, saying the guy was essential to the whole industry. So the reset button is a factory tour of the company that makes the chips at the center of the scandal. Bold way to change the subject."
   },
   {
-   "t": 237.05,
-   "label": "🎬 Culture & Entertainment",
-   "sid": "culture-11",
-   "topic": "culture",
-   "text": "Orange County, California, voted three to two to strip John Wayne's name from its airport and go back to Orange County Airport. The reason is a 1971 Playboy interview in which Wayne made racist comments about Black people and Native Americans, and used a homophobic slur. Board chair Doug Chaffee, a Democrat, framed it as simple branding for the county. Republican supervisor Don Wagner called it cancel culture. President Trump chimed in, saying the federal government is 100 percent against the move and will act accordingly. Congressman Ken Calvert has introduced a bill to require the John Wayne name for all federal purposes. The FAA still has to approve the change. There's also a nine-foot bronze statue of the Duke on the arrivals level, so the man isn't going anywhere yet."
+   "t": 136.55,
+   "label": "🏛️ Politics",
+   "sid": "politics-4",
+   "topic": "politics",
+   "text": "A federal judge just told the Trump-backed 250-foot triumphal arch to hold its horses. Judge Tanya Chutkan issued a preliminary injunction late Thursday, meaning no construction while the lawsuit plays out. The arch is planned for a traffic circle across the Potomac from the Lincoln Memorial, near Arlington National Cemetery. The challengers are an odd, powerful bunch: the city of D.C., Vietnam veterans, and members of the Kennedy family. Her 69-page opinion opens with a Frederick Douglass speech honoring those buried at Arlington, and then gets to the point that Congress never authorized this and was never even asked. The administration leaned on a 1925 law that mentioned two stately columns. That's like claiming your lease approves a swimming pool because it mentions water. A Virginia judge blocked the arch last month too, so the administration is now zero for two, at least."
   },
   {
-   "t": 277.75,
-   "label": "🏈 Sports",
-   "sid": "sports-12",
-   "topic": "sports",
-   "text": "President Trump has issued a full and complete posthumous pardon to boxing great Joe Louis, over the tax troubles that dogged his later years. Louis reigned as heavyweight champion from 1937 to 1949, with a record 25 consecutive title defenses. His 1938 rematch with Germany's Max Schmeling is still considered one of the most significant fights ever. He came out of retirement in 1950 after learning he owed the IRS more than 500,000 dollars, roughly seven million today, thanks to heavy taxes and bad financial advice. He said he had to keep working to pay taxes. He finished 66 and 3 with 52 knockouts, and still couldn't beat the IRS. He died in 1981, so this pardon took a while."
+   "t": 183.7,
+   "label": "🌍 World",
+   "sid": "world-4",
+   "topic": "world",
+   "text": "Norway has a Nobel problem, and it's the kind that looks awful on a week like this. The governing Labour Party declined to nominate Jørgen Watne Frydnes for a second term as chair of the Nobel Peace Prize committee, and put forward a theologian, Sturla Stålsett, instead. His term ends December thirty-first. Frydnes has faced accusations of financial mismanagement at a nonprofit that rebuilt Utoya Island after the 2011 attacks, which he denies. The committee itself reportedly warned lawmakers not to make a political appointment that looks like caving to outside pressure. The backdrop is Donald Trump, who has spent years insisting the prize is political and tied to the Norwegian government, and who badly wants one. So Norway's answer to the claim that its prize is political was a political decision about its prize. Elegant."
   },
   {
-   "t": 317.2,
+   "t": 230.4,
+   "label": "🇺🇸 U.S.",
+   "sid": "us-6",
+   "topic": "us",
+   "text": "The Army says former Major Nidal Hasan will be executed by firing squad Saturday at Fort Hood in Texas. He's the man behind the 2009 shooting there that killed thirteen people. It would be the first U.S. military execution in decades, and an appellate panel cleared the way only hours before the date was announced, though that clearance is described as for now. What's odd is how little anyone knows. The Army hasn't said how many soldiers are on the squad, where on the base it will happen, how many witnesses there will be, what weapons they'll use, or from what distance. Military rules don't require it. A few weeks ago the administration backed off plans to livestream it after backlash. Amherst's Austin Sarat points out the irony: they wanted it seen, and now, two days out, we don't know the who, the how, or the how many."
+  },
+  {
+   "t": 275.15,
    "label": "🔬 Science & Health",
-   "sid": "science-2",
+   "sid": "science-1",
    "topic": "science",
-   "text": "The world's largest wildlife crossing opened Wednesday over Highway 101 in Agoura Hills, about 35 miles northwest of downtown Los Angeles. It's the Wallis Annenberg Wildlife Crossing, and about 300,000 cars a day pass underneath it. The bridge stretches 1,250 feet and looks like the surrounding hillside, giving mountain lions, coyotes and deer a safe route to the Santa Monica Mountains. The animals didn't wait for the ceremony. Cameras caught a lone coyote crossing earlier this month, then three young coyotes playing in the brush. The project's leader said they don't care about ribbon cuttings. The price tag grew from 92 million to 114 million dollars, funded partly by 6,000 members of the public. A California construction project running 22 million over budget is the least surprising part of this story."
+   "text": "A former NASA contractor has pleaded guilty to stealing a wheel off a moon rover and trying to sell it on Facebook Marketplace. Christopher Garcia, 28, a Louisiana resident and former Air Force reservist, listed the wheel in June 2025 for two thousand dollars. It's from the VIPER rover program, the one built to hunt for ice on the moon, and it's valued at more than forty thousand. Asking five percent of the price is not what you'd call playing it cool. A NASA employee scrolling Marketplace spotted the listing and reported it, which is a heck of a way to end up doing work on a Friday night. Garcia faces up to ten years in federal prison and a fine of up to 250 thousand dollars, with sentencing in late February. The rover itself is still scheduled for the moon in late 2027, presumably with all four wheels."
   },
   {
-   "t": 360.25,
+   "t": 319.75,
    "label": "⚡ Quick hits",
    "sid": null,
    "topic": null,
-   "text": "San Antonio Marathon is Sunday, so expect road closures, and the forecast says drizzle. A DHS inspector general report found ICE cut its academy from about 72 days to 42 for new hires, and some recruits got through virtual training in under two hours. Ford is recalling more than 704,000 Escape and Bronco Sport vehicles over a carbon monoxide leak possibly linked to two deaths, and the risk is mostly when idling. Actor Chi McBride, from Boston Public, Hawaii Five-0 and Pushing Daisies, has died at 65. And Nepal has declared 3,915 people missing from the August floods dead, so families can claim compensation."
+   "text": "Quick hits. Democrat Jake Johnson, a high school math teacher, held on to flip Minnesota's First District after a hand recount, winning by 317 votes, and Democrats are projected to hold a 260 to 173 House majority in January. At the Supreme Court, the conservative majority seemed ready to bar states from banning semi-automatic rifles like the AR-15, in a case over Illinois and Connecticut laws. In Venezuela, opposition figure Edmundo González came home from exile in Spain to cheering crowds, more than two years after he fled to avoid arrest. Canada's Mark Carney says the country will miss its 2030 emissions target, as the House narrowly passed a bill to fast-track projects like pipelines. And in England, a window fitter named Gareth Morris is believed to hold the FA Cup record for fastest goal: four seconds, from his own half, back in 2001."
   },
   {
-   "t": 396.9,
+   "t": 367.95,
    "label": "Wrapping up",
    "sid": null,
    "topic": null,
-   "text": "That's your Thursday. Enjoy the drizzle that may or may not show up, and give the Spurs another good one. Talk tomorrow."
+   "text": "That's your Friday. Wear layers, enjoy the Spurs tonight, and if you see a moon rover wheel for sale online, maybe don't ask questions. Talk to you Monday."
   }
  ],
- "backup_url": "https://github.com/croyal008/daily-brief/releases/download/podcast/brief-20261203-1236.mp3"
+ "backup_url": "https://github.com/croyal008/daily-brief/releases/download/podcast/brief-20261204-1117.mp3"
 }
