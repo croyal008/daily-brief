@@ -1,0 +1,694 @@
+{
+ "date": "2026-12-05",
+ "generated_at": "2026-12-05T11:10:00+00:00",
+ "ai_summaries": true,
+ "topics": [
+  {
+   "id": "weather",
+   "name": "Weather",
+   "emoji": "🌤️",
+   "default_on": true
+  },
+  {
+   "id": "myteams",
+   "name": "My Teams",
+   "emoji": "🏆",
+   "default_on": true
+  },
+  {
+   "id": "local",
+   "name": "Local · San Antonio",
+   "emoji": "📍",
+   "default_on": true
+  },
+  {
+   "id": "us",
+   "name": "U.S.",
+   "emoji": "🇺🇸",
+   "default_on": true
+  },
+  {
+   "id": "politics",
+   "name": "Politics",
+   "emoji": "🏛️",
+   "default_on": true
+  },
+  {
+   "id": "world",
+   "name": "World",
+   "emoji": "🌍",
+   "default_on": true
+  },
+  {
+   "id": "tech",
+   "name": "Tech",
+   "emoji": "💻",
+   "default_on": true
+  },
+  {
+   "id": "science",
+   "name": "Science & Health",
+   "emoji": "🔬",
+   "default_on": true
+  },
+  {
+   "id": "business",
+   "name": "Business (light)",
+   "emoji": "💼",
+   "default_on": true
+  },
+  {
+   "id": "sports",
+   "name": "Sports",
+   "emoji": "🏈",
+   "default_on": false
+  },
+  {
+   "id": "culture",
+   "name": "Culture & Entertainment",
+   "emoji": "🎬",
+   "default_on": false
+  }
+ ],
+ "overview": [
+  {
+   "topic": "local",
+   "text": "An ICE officer shot a man in San Antonio on Friday; he was reported hospitalized, and the mayor and a witness suggested he was shot while fleeing."
+  },
+  {
+   "topic": "politics",
+   "text": "A U.S. F-16 pilot was rescued after ejecting near the Strait of Hormuz; Iran says it will not soften its conditions for reopening the strait."
+  },
+  {
+   "topic": "politics",
+   "text": "John Bolton was sentenced to six months in prison for retaining classified information, far less than the five years prosecutors sought."
+  },
+  {
+   "topic": "world",
+   "text": "Israel's Gadi Eisenkot is racing to form a coalition before a Sunday deadline, aiming to unseat Netanyahu."
+  },
+  {
+   "topic": "business",
+   "text": "The U.S. unexpectedly lost 6,000 jobs in November, far short of the 90,000 economists expected, ahead of a Fed rate decision."
+  },
+  {
+   "topic": "tech",
+   "text": "Trump joined tech leaders at the groundbreaking of TSMC's fifth Arizona chip plant."
+  }
+ ],
+ "upcoming": [
+  {
+   "team": "Spurs",
+   "opponent": "Clippers",
+   "home": true,
+   "matchup": "Spurs vs. Clippers",
+   "time": "6:00 PM",
+   "start": "2026-12-13T18:00:00-06:00",
+   "today": false,
+   "tv": "DAZN SAS, ClipperVision",
+   "record": "19-5",
+   "opp_record": "5-16",
+   "live": false
+  },
+  {
+   "team": "Cowboys",
+   "opponent": "Seahawks",
+   "home": false,
+   "matchup": "Cowboys at Seahawks",
+   "time": "7:15 PM",
+   "start": "2026-12-07T19:15:00-06:00",
+   "today": false,
+   "tv": "ESPN, ABC",
+   "record": "5-7",
+   "opp_record": "6-5",
+   "live": false
+  },
+  {
+   "team": "UTSA",
+   "opponent": "North Texas",
+   "home": true,
+   "matchup": "UTSA vs. North Texas",
+   "time": "7:00 PM",
+   "start": "2026-12-05T19:00:00-06:00",
+   "today": true,
+   "tv": "ABC, ERADM",
+   "record": "10-2",
+   "opp_record": "8-4",
+   "live": false
+  }
+ ],
+ "stories": [
+  {
+   "headline": "✅ Spurs 129, Mavericks 122",
+   "summary": "Final · at Mavericks · Record 19-5",
+   "stat": "Victor Wembanyama: 40 PTS, 6 REB",
+   "sources": [
+    {
+     "name": "ESPN recap",
+     "url": "https://www.espn.com/nba/recap?gameId=401909451"
+    }
+   ],
+   "id": "team-san-antonio-spurs",
+   "topic": "myteams",
+   "why": ""
+  },
+  {
+   "id": "local-3",
+   "topic": "local",
+   "headline": "ICE officer shoots man in San Antonio",
+   "summary": "A man was shot by a U.S. Immigration and Customs Enforcement officer in San Antonio on Friday. Officials said he was in surgery. A witness and the mayor suggested he was shot in the back while fleeing.",
+   "why": "Latest in a series of violent encounters involving federal agents in Texas.",
+   "sources": [
+    {
+     "name": "PBS",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxObExCSUVDZms1bDhGLUhVelFCUndIQVljbnFqa2ZNOW91ODVWbGxUTGpjSWpvenNpOTcyNGU0b0QyVHgxcHlUNXdJRWQtMkZFRDBwNzVqWENvQVlxZlNwdVB4Qk9ialpXYncwX1o2MVlGbVhtNzFFMFpNak9EQXMxbnFWeURIV0pMaGY3Y2dYY0VCMXhhY1FhdzA3cFlGanB5TF9qdjltWWJYNld5S25VV2hFMVF4LUNMUUJMVy1LcFMtUVE?oc=5"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/man-shot-ice-san-antonio/"
+    },
+    {
+     "name": "The New York Times",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9jOU1qdHhjVjQ5TzNCVGtvbHlUZEIxNTJzSGZ3QjBfTWpLQnQ1U2JqZ3hMRXBJeVBCSXJUNHo0bmo4MG5UQlhRV2dCNXM2Ym9OX2hfYnlUTC1LZHRrTzh5ZktHVTdtUnIxMGU3elJCQ3FrRE95VFE?oc=5"
+    }
+   ],
+   "time": "2026-12-05T06:03:00+00:00"
+  },
+  {
+   "id": "local-10",
+   "topic": "local",
+   "headline": "Suspect turns himself in over fatal San Antonio scooter hit-and-run",
+   "summary": "A suspect turned himself in after a teen was killed in a scooter hit-and-run in San Antonio.",
+   "why": "",
+   "sources": [
+    {
+     "name": "WOAI",
+     "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOYlpMRDNBSlRVUHh1bng0NzN3WnhWUUxkNDUtUEtDMlpIaTNjMWltcTNPdlVIZGJqUVB3eDFGXzlJeDhYenEwSnprQ2NlYUEzbzYtNlltcndoQ1lOMXpWWEFqU3JRRHMtYjB0ekNvNnlEYXVfRk5hdE4yRFg2ZjBXSzJBYm9mOGp4MXd1YkdlOHRzWjMtSEU4TGdMUWw4alkwTTQwRjhSQWZzQmJEQzUtZE9zTWJGd1U2WGJPWENKWEdKaWVuYU5hR1pRVm4yRnNiX1NUZ0NzT3pDcXRoRU9ORXZrdncwNVpqV2pSNk9wVjBMN0VXY3F4STBKRHk2QzJnX0JERXRrb2xXZw?oc=5"
+    }
+   ],
+   "time": "2026-12-04T18:07:55+00:00"
+  },
+  {
+   "id": "local-12",
+   "topic": "local",
+   "headline": "Robert E. Lee sign to come down from downtown apartments",
+   "summary": "The Robert E. Lee sign will be removed from a downtown San Antonio apartment building as part of a $27 million remodel.",
+   "why": "",
+   "sources": [
+    {
+     "name": "KSAT",
+     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPOG5SUTlKY1l4aEhYbmFSUGhNUjlKaVF1MTdMcEQ5ek9MSVRxQ2I1YWh5NENQVkFwTU40LVNIUW5seDFIVUtiMDN3a244WUFQX2o4ZlBzQ2YtYWVQYkJFUGJsdDBUaWxDTVBYVzBUelBreE1ZRG1CLUEtUFFNZUYtX0w3MTltMlJERE8yNHM4Z21uQjBsVl9od254UEZrVDVzYmd1Z0ozdVRmVEJHTjZCUU56TWZXbXUwLWNta2xsdFd2djluQWFlSk04cGN3aHpkRjRv?oc=5"
+    }
+   ],
+   "time": "2026-12-04T02:05:50+00:00"
+  },
+  {
+   "id": "us-1",
+   "topic": "us",
+   "headline": "Trump to rename San Bernardino National Forest after John Wayne",
+   "summary": "Trump said he will rename the Southern California forest for John Wayne, days after Orange County removed the actor's name from its airport.",
+   "why": "",
+   "sources": [
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/trump-rename-san-bernardino-national-forest-santiago-peak-john-wayne/"
+    },
+    {
+     "name": "ABC News",
+     "url": "https://abcnews.com/US/wireStory/trump-renames-california-national-forest-after-john-wayne-138681997"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/trump-mocks-california-county-renames-forest-after-john-wayne?traffic_source=rss"
+    }
+   ],
+   "time": "2026-12-05T05:40:17+00:00"
+  },
+  {
+   "id": "us-5",
+   "topic": "us",
+   "headline": "Cities prepare disaster-style plans for Medicaid cuts",
+   "summary": "Several cities are using emergency incident-command protocols to manage steep Medicaid cuts. Boston officials say health coverage for 40,000 residents is at stake.",
+   "why": "Shows how local governments expect the cuts to affect health coverage.",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2026/12/05/nx-s1-6062429/medicaid-work-boston-portland-disaster-incident-command"
+    }
+   ],
+   "time": "2026-12-05T10:00:00+00:00"
+  },
+  {
+   "id": "us-4",
+   "topic": "us",
+   "headline": "Woman details ICE detention with her father at Seattle airport",
+   "summary": "In a court declaration, a woman says she and her father were detained by immigration agents on a jet bridge at Seattle's airport after two plainclothes men appeared to tail them.",
+   "why": "",
+   "sources": [
+    {
+     "name": "ABC News",
+     "url": "https://abcnews.com/US/wireStory/woman-detained-father-ice-seattle-airport-details-confrontation-138653942"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/woman-detained-ice-seattle-airport-caught-on-video-i-was-terrified/"
+    }
+   ],
+   "time": "2026-12-04T15:32:08+00:00"
+  },
+  {
+   "id": "politics-1",
+   "topic": "politics",
+   "headline": "U.S. F-16 downed near Strait of Hormuz, pilot rescued",
+   "summary": "Central Command said the pilot ejected near Oman's coast and was rescued in good condition. The cause of the crash is unknown.",
+   "why": "Adds risk to an already tense standoff over the strait.",
+   "sources": [
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/f-16-downed-strait-of-hormuz-pilot-rescued-iran/"
+    },
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/04/us/politics/air-force-pilot-rescued-crash-strait-of-hormuz.html"
+    }
+   ],
+   "time": "2026-12-05T10:48:16+00:00"
+  },
+  {
+   "id": "politics-4",
+   "topic": "politics",
+   "headline": "John Bolton sentenced to six months for retaining classified information",
+   "summary": "The former Trump national security adviser pleaded guilty and received six months in prison plus supervised release. Prosecutors had sought five years.",
+   "why": "",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2026/12/04/nx-s1-6065515/john-bolton-sentenced-prison-classified-material"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/john-bolton-sentencing-classified-info-book-trump-critic/"
+    }
+   ],
+   "time": "2026-12-04T19:33:51+00:00"
+  },
+  {
+   "id": "politics-6",
+   "topic": "politics",
+   "headline": "Iran holds firm on conditions to reopen Hormuz",
+   "summary": "Iran says there will be no exceptions or discounts on its terms for reopening the strait, as Trump says new Israeli strikes would make sense.",
+   "why": "Signals the war and shipping disruption may continue.",
+   "sources": [
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/live-updates/iran-war-donald-trump-strait-of-hormuz-israel-strikes-doubles-down-demands/"
+    }
+   ],
+   "time": "2026-12-05T10:04:35+00:00"
+  },
+  {
+   "id": "world-3",
+   "topic": "world",
+   "headline": "Eisenkot races to form Israeli government before Sunday deadline",
+   "summary": "Gadi Eisenkot, whose party was endorsed by 67 lawmakers, has made deals with Arab and ultra-Orthodox parties to build a coalition to unseat Netanyahu.",
+   "why": "",
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/04/world/middleeast/eisenkot-israel-government-coalition-talks-paused-sabbath.html"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/04/israel-eisenkot-races-to-form-government-before-sunday-deadline"
+    }
+   ],
+   "time": "2026-12-04T17:47:35+00:00"
+  },
+  {
+   "id": "world-9",
+   "topic": "world",
+   "headline": "Gunmen attack Pakistan mining camp, hold hostages",
+   "summary": "Attackers in Balochistan killed four civilians and a security force member. About two dozen people, including foreigners, are still held hostage.",
+   "why": "",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2026/12/05/g-s1-157664/pakistani-official-says-5-killed-in-balochistan-mine-camp-attack-and-many-held-hostage"
+    }
+   ],
+   "time": "2026-12-05T10:43:08+00:00"
+  },
+  {
+   "id": "world-6",
+   "topic": "world",
+   "headline": "Highway tunnel fire in China kills 26",
+   "summary": "A truck caught fire inside a highway tunnel in a southern province, killing 26 people. The driver has been arrested.",
+   "why": "",
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cmg46g5657e6o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/5/fire-breaks-out-in-chinese-traffic-tunnel-kills-26?traffic_source=rss"
+    }
+   ],
+   "time": "2026-12-05T06:05:38+00:00"
+  },
+  {
+   "id": "tech-8",
+   "topic": "tech",
+   "headline": "TSMC breaks ground on fifth Arizona chip plant with Trump",
+   "summary": "Trump joined tech executives at the Phoenix groundbreaking for TSMC's fifth Arizona chipmaking facility.",
+   "why": "Shows continued U.S. chip manufacturing expansion.",
+   "sources": [
+    {
+     "name": "The Verge",
+     "url": "https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm"
+    }
+   ],
+   "time": "2026-12-04T22:57:28+00:00"
+  },
+  {
+   "id": "tech-2",
+   "topic": "tech",
+   "headline": "California will let customers demand a human agent from 2027",
+   "summary": "Large companies must offer a real person within 15 minutes or schedule a call.",
+   "why": "Could ease dealing with automated customer service.",
+   "sources": [
+    {
+     "name": "Ars Technica",
+     "url": "https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/"
+    }
+   ],
+   "time": "2026-12-04T22:52:03+00:00"
+  },
+  {
+   "id": "tech-3",
+   "topic": "tech",
+   "headline": "Chamberlain changes terms to claim permanent license to user data",
+   "summary": "Starting Jan. 6, 2027, the maker of LiftMaster and MyQ garage openers is revising its terms and may use customer data to train AI.",
+   "why": "Affects owners of most U.S. garage door openers.",
+   "sources": [
+    {
+     "name": "The Verge",
+     "url": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license"
+    }
+   ],
+   "time": "2026-12-05T06:21:39+00:00"
+  },
+  {
+   "id": "science-1",
+   "topic": "science",
+   "headline": "Trump and Kennedy overruled FDA scientists on product safety",
+   "summary": "The New York Times reports the actions show an unusual level of political interference in an agency meant to be driven by science.",
+   "why": "",
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/04/health/fda-trump-kennedy-interference.html"
+    }
+   ],
+   "time": "2026-12-04T17:26:04+00:00"
+  },
+  {
+   "id": "science-5",
+   "topic": "science",
+   "headline": "Record El Niño is driving extreme weather worldwide",
+   "summary": "The strongest El Niño on record is helping fuel floods, wildfires and other weather extremes around the world.",
+   "why": "",
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/weather/articles/cvlyj1px1kggo?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "time": "2026-12-05T10:09:33+00:00"
+  },
+  {
+   "id": "science-3",
+   "topic": "science",
+   "headline": "Death raises questions about gene therapy for brain diseases",
+   "summary": "A patient's death highlights the blood-brain barrier problem, and doctors aren't sure what to try next.",
+   "why": "",
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/04/science/brain-gene-therapy-death.html"
+    }
+   ],
+   "time": "2026-12-04T14:31:38+00:00"
+  },
+  {
+   "id": "business-6",
+   "topic": "business",
+   "headline": "U.S. loses 6,000 jobs in November, defying forecasts",
+   "summary": "Economists had expected 90,000 jobs added. The surprise drop comes ahead of the Federal Reserve's rate decision.",
+   "why": "Weak hiring could influence interest rates and job security.",
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "time": "2026-12-04T14:59:42+00:00"
+  },
+  {
+   "id": "business-2",
+   "topic": "business",
+   "headline": "New Medicare Advantage caps shut out some older Americans",
+   "summary": "Limits on membership in some private Medicare plans forced people to find alternatives ahead of Monday's enrollment deadline.",
+   "why": "Affects coverage choices for seniors with a deadline Monday.",
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/05/business/medicare-advantage-caps-enrollment.html"
+    }
+   ],
+   "time": "2026-12-05T10:02:06+00:00"
+  },
+  {
+   "id": "business-8",
+   "topic": "business",
+   "headline": "UK state pension and child maintenance sites back after cyber-attack",
+   "summary": "Services pulled offline affecting millions are being slowly restored.",
+   "why": "",
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/c64gnrgdxex7o?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "time": "2026-12-04T19:29:18+00:00"
+  },
+  {
+   "id": "sports-1",
+   "topic": "sports",
+   "headline": "NBA Cup: Wembanyama-Cooper duel delivers; 76ers' clutch streak ends",
+   "summary": "CBS Sports rounds up winners and losers from NBA Cup play, including a Wembanyama-Cooper duel and the end of the 76ers' perfect clutch record.",
+   "why": "",
+   "sources": [
+    {
+     "name": "CBS Sports",
+     "url": "https://www.cbssports.com/nba/news/nba-cup-quarterfinals-winner-and-losers-76ers-hawks/"
+    },
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cm868vjl9502o?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "time": "2026-12-05T06:41:56+00:00"
+  },
+  {
+   "id": "sports-7",
+   "topic": "sports",
+   "headline": "Illinois routs UConn 90-68",
+   "summary": "Danny Hurley called the Illini this season's national championship favorite after Friday's win.",
+   "why": "",
+   "sources": [
+    {
+     "name": "CBS Sports",
+     "url": "https://www.cbssports.com/college-basketball/news/illinois-uconn-david-mirkovic-united-center-national-championship-favorite/"
+    }
+   ],
+   "time": "2026-12-05T05:43:52+00:00"
+  },
+  {
+   "id": "sports-3",
+   "topic": "sports",
+   "headline": "Wilfried Nancy named LAFC head coach",
+   "summary": "The Frenchman returns to MLS, out of work since leaving Celtic in January.",
+   "why": "",
+   "sources": [
+    {
+     "name": "CBS Sports",
+     "url": "https://www.cbssports.com/soccer/news/wilfried-nancy-joins-lafc-as-head-coach-in-return-to-mls/"
+    },
+    {
+     "name": "Get French Football News",
+     "url": "https://sports.yahoo.com/soccer/articles/official-wilfried-nancy-named-lafc-104900994.html"
+    }
+   ],
+   "time": "2026-12-05T10:49:00+00:00"
+  },
+  {
+   "id": "culture-1",
+   "topic": "culture",
+   "headline": "Judge allows Kennedy Center to close for two years of renovation",
+   "summary": "A federal judge approved closing the main building, saying its facilities and finances are in a deeply regrettable state.",
+   "why": "",
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/04/arts/kennedy-center-closure-renovation-allowed.html"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/judge-kennedy-center-renovations-close/"
+    }
+   ],
+   "time": "2026-12-04T20:52:45+00:00"
+  },
+  {
+   "id": "culture-6",
+   "topic": "culture",
+   "headline": "Celine Dion announces first UK concerts in eight years",
+   "summary": "The singer recently made an acclaimed comeback after health problems.",
+   "why": "",
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cm702lg869j1o?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "time": "2026-12-04T12:01:14+00:00"
+  },
+  {
+   "id": "culture-10",
+   "topic": "culture",
+   "headline": "NPR remembers Michael Caine",
+   "summary": "Caine died Dec. 1 after appearing in more than 100 films.",
+   "why": "",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2026/12/04/nx-s1-6063485/remembering-oscar-winning-actor-michael-caine"
+    }
+   ],
+   "time": "2026-12-04T15:33:28+00:00"
+  }
+ ],
+ "weather": {
+  "location": "San Antonio, TX",
+  "today": {
+   "date": "2026-12-05",
+   "emoji": "🌦️",
+   "desc": "Light drizzle",
+   "summary": "Light drizzle today, with a high of 81° and a low of 70°. Some chance of rain (32%), most likely in the morning.",
+   "high": 81,
+   "low": 70,
+   "rain": 32,
+   "feels_high": 82,
+   "feels_low": 74,
+   "precip_in": 0.02,
+   "wind": 14,
+   "gust": 26,
+   "uv": 1,
+   "sunrise": "7:14 AM",
+   "sunset": "5:35 PM",
+   "slots": [
+    {
+     "label": "Morning",
+     "temp": 72,
+     "emoji": "☁️",
+     "desc": "Cloudy",
+     "rain": 15
+    },
+    {
+     "label": "Midday",
+     "temp": 77,
+     "emoji": "⛅",
+     "desc": "Partly cloudy",
+     "rain": 12
+    },
+    {
+     "label": "Afternoon",
+     "temp": 80,
+     "emoji": "🌤️",
+     "desc": "Mostly clear",
+     "rain": 0
+    },
+    {
+     "label": "Evening",
+     "temp": 72,
+     "emoji": "☁️",
+     "desc": "Cloudy",
+     "rain": 0
+    }
+   ]
+  },
+  "days": [
+   {
+    "date": "2026-12-06",
+    "emoji": "🌦️",
+    "desc": "Light drizzle",
+    "high": 73,
+    "low": 55,
+    "rain": 52
+   },
+   {
+    "date": "2026-12-07",
+    "emoji": "☀️",
+    "desc": "Clear",
+    "high": 64,
+    "low": 48,
+    "rain": 0
+   },
+   {
+    "date": "2026-12-08",
+    "emoji": "☁️",
+    "desc": "Cloudy",
+    "high": 63,
+    "low": 48,
+    "rain": 1
+   },
+   {
+    "date": "2026-12-09",
+    "emoji": "☁️",
+    "desc": "Cloudy",
+    "high": 70,
+    "low": 53,
+    "rain": 12
+   },
+   {
+    "date": "2026-12-10",
+    "emoji": "☀️",
+    "desc": "Clear",
+    "high": 69,
+    "low": 50,
+    "rain": 13
+   },
+   {
+    "date": "2026-12-11",
+    "emoji": "☀️",
+    "desc": "Clear",
+    "high": 68,
+    "low": 50,
+    "rain": 3
+   },
+   {
+    "date": "2026-12-12",
+    "emoji": "☁️",
+    "desc": "Cloudy",
+    "high": 72,
+    "low": 54,
+    "rain": 0
+   }
+  ]
+ }
+}

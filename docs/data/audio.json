@@ -1,8 +1,8 @@
 {
- "date": "2026-12-04",
- "generated_at": "2026-12-04T11:15:33+00:00",
- "url": "https://cdn.jsdelivr.net/gh/croyal008/daily-brief@203674fcac907de6fbaad2d63a9ad4c658669b3a/brief-20261204-1117.mp3",
- "duration": 376.2,
+ "date": "2026-12-05",
+ "generated_at": "2026-12-05T11:10:00+00:00",
+ "url": "https://cdn.jsdelivr.net/gh/croyal008/daily-brief@04e9e136da528e8363b810c86c4c71c7e036377b/brief-20261205-1112.mp3",
+ "duration": 307.6,
  "voice": "Azure en-US-Phoebe:DragonHDOmniLatestNeural",
  "style": "host",
  "chapters": [
@@ -11,78 +11,85 @@
    "label": "Intro",
    "sid": null,
    "topic": null,
-   "text": "Happy Friday, it's December fourth. Tonight the Spurs play in Dallas, and this week one billionaire tech CEO had a very long afternoon in front of the Senate. Let's get into it."
+   "text": "Happy Saturday, it's December fifth. We've got a Spurs win, a football game tonight, a downed jet, and a national forest with a new name. Let's get into it."
   },
   {
-   "t": 11.3,
+   "t": 9.1,
    "label": "🌤️ Weather",
    "sid": null,
    "topic": "weather",
-   "text": "Cloudy today, high of 85, low of 56, no rain. You start out around 58 and it feels more like the low fifties, then it climbs to the low eighties by midday, so dress in layers. Saturday is warm and foggy with a 33 percent chance of rain, Sunday brings showers, and by Monday the bottom drops out: clear, with a high of only 63."
+   "text": "San Antonio gets light drizzle this morning, around a fifteen percent chance, then it dries out. It's muggy for December: seventy-two to start, a high of eighty-one, feeling like seventy-four to eighty-two. Breezy, with gusts up to twenty-six. Tonight's dry and in the seventies. Sunday brings more drizzle, then Monday is clear with a high of sixty-four. Bring the jacket Monday."
   },
   {
-   "t": 32.5,
+   "t": 30.85,
+   "label": "🏆 My Teams",
+   "sid": "team-san-antonio-spurs",
+   "topic": "myteams",
+   "text": "The Spurs beat the Mavericks one twenty-nine to one twenty-two in the NBA Cup quarterfinals, and they're now nineteen and five. Victor Wembanyama dropped forty with six rebounds, his seventh forty-point game of the season. He had six all of last year. Cooper Flagg answered with thirty-eight for Dallas, so it was a real show, but Dallas is out and the Spurs wait on the Portland-Memphis winner in the semis."
+  },
+  {
+   "t": 52.95,
    "label": "🏆 My Teams",
    "sid": null,
    "topic": "myteams",
-   "text": "Spurs at the Mavericks tonight, 8:30, on Prime Video, and it's also streaming on DAZN. San Antonio is 18 and 5, Dallas is 12 and 9, and the only acceptable outcome is the one where we drive home grinning. Go get it."
+   "text": "Football tonight: UTSA, ten and two, plays North Texas, eight and four, at seven on ABC. The Roadrunners have had a great year, so go ahead and get loud about it."
   },
   {
-   "t": 45.65,
+   "t": 62.0,
+   "label": "📍 Local · San Antonio",
+   "sid": "local-3",
+   "topic": "local",
+   "text": "A man is in surgery after an ICE officer shot him in San Antonio on Friday. Police Chief Jesse Salame said two agents were chasing the man when one fired, hitting him in the torso, and that he was in critical condition. ICE says the man, a target it says re-entered the country after deportation, fled on foot after a vehicle stop and got into a physical fight with one officer, and that a second officer fired. ICE also says he was shot in the shoulder and is stable. Torso and critical versus shoulder and stable is quite a gap. A gym owner says he was part of a painting crew her gym hired, and she saw it happen. A witness and the mayor suggest he was shot in the back while running away. Homeland Security Investigations is leading the probe, and San Antonio police are running their own."
+  },
+  {
+   "t": 103.1,
    "label": "🏛️ Politics",
    "sid": "politics-1",
    "topic": "politics",
-   "text": "Nvidia CEO Jensen Huang spent about three hours Thursday in front of the Senate Banking Committee, and for the first time he admitted that his company's advanced AI chips have been smuggled into China. Last year he called that idea fake news, so that's a pivot. The hearing also covered his affairs, including one with Alice Huang, no relation, an executive at a Nvidia customer that's under investigation for chip smuggling, and who U.S. officials say had contact with a Chinese spy agency. He also had an affair with a direct report at Nvidia. His defense was basically that he didn't grasp Nvidia's place in geopolitics. Senator Catherine Cortez Masto said she couldn't tell whether that was willful blindness or plain incompetence. Senator John Kennedy asked if he also thinks Elvis is still alive. Chairman Tim Scott told him he could be part of the cleanup crew or the cover-up. Huang says the company he runs is not the one he built. Honestly, that's the most believable thing he said all day. More hearings look likely."
+   "text": "An American F-16 went down near the Strait of Hormuz on Friday, and the pilot ejected near Oman's coast and was picked up by an unmanned boat. Central Command says he's in good condition. One official says the jet was likely hit by a surface-to-air missile. Iran's story is a mess: one outlet says its air defenses did it, then its military command says another American F-16 shot it down. Pick one, fellas. Meanwhile, two tankers were hit off the UAE coast this weekend, one catching fire, and Iran says its terms for reopening Hormuz come with no discounts and no exceptions. Trump says new Israeli strikes would make sense. So that's the vibe."
   },
   {
-   "t": 98.1,
+   "t": 136.65,
    "label": "🇺🇸 U.S.",
-   "sid": "us-3",
+   "sid": "us-1",
    "topic": "us",
-   "text": "And today the president heads to Phoenix for a groundbreaking at a Taiwan Semiconductor Manufacturing Company plant, the chipmaker that's been expanding in Arizona since it bought land there in 2020 and builds chips for Nvidia, among others. The pitch is jobs, the economy, and beating China in the AI race, which Trump has staked a lot on. The timing is the fun part. This is meant to pull the conversation back to the good news after a week of bipartisan grilling over Nvidia. Trump is the one who urged Nvidia's board to bring Huang back after he was ousted, saying the guy was essential to the whole industry. So the reset button is a factory tour of the company that makes the chips at the center of the scandal. Bold way to change the subject."
+   "text": "Orange County, California, voted three to two this week to take John Wayne's name off its airport, going back to the original Orange County Airport. Democrats there had cited his 1971 Playboy interview, where he said he believed in white supremacy. Trump's response, at the Reagan Library, was to sign an order renaming the San Bernardino National Forest as John Wayne National Forest, plus Santiago Peak, the county's highest point, as John Wayne Peak. So the Duke loses a terminal and gains a mountain range's worth of acreage. Transportation Secretary Sean Duffy says the FAA will keep using Wayne's name for the airport anyway, so the airport may be the only place still confused about this."
   },
   {
-   "t": 136.55,
-   "label": "🏛️ Politics",
-   "sid": "politics-4",
-   "topic": "politics",
-   "text": "A federal judge just told the Trump-backed 250-foot triumphal arch to hold its horses. Judge Tanya Chutkan issued a preliminary injunction late Thursday, meaning no construction while the lawsuit plays out. The arch is planned for a traffic circle across the Potomac from the Lincoln Memorial, near Arlington National Cemetery. The challengers are an odd, powerful bunch: the city of D.C., Vietnam veterans, and members of the Kennedy family. Her 69-page opinion opens with a Frederick Douglass speech honoring those buried at Arlington, and then gets to the point that Congress never authorized this and was never even asked. The administration leaned on a 1925 law that mentioned two stately columns. That's like claiming your lease approves a swimming pool because it mentions water. A Virginia judge blocked the arch last month too, so the administration is now zero for two, at least."
+   "t": 172.55,
+   "label": "🎬 Culture & Entertainment",
+   "sid": "culture-1",
+   "topic": "culture",
+   "text": "A federal judge says the Kennedy Center can close its main building for two years of renovations. Judge Chris Cooper said the building's condition is bad and won't improve soon, and that dragging out the bloodletting over four years would make the patient worse. No performances are currently scheduled in the main hall anyway. Trump called it a big win. But the judge left in place the part of his order barring the board from putting Trump's name on the building. So the president gets the renovation but not the monogram."
   },
   {
-   "t": 183.7,
-   "label": "🌍 World",
-   "sid": "world-4",
-   "topic": "world",
-   "text": "Norway has a Nobel problem, and it's the kind that looks awful on a week like this. The governing Labour Party declined to nominate Jørgen Watne Frydnes for a second term as chair of the Nobel Peace Prize committee, and put forward a theologian, Sturla Stålsett, instead. His term ends December thirty-first. Frydnes has faced accusations of financial mismanagement at a nonprofit that rebuilt Utoya Island after the 2011 attacks, which he denies. The committee itself reportedly warned lawmakers not to make a political appointment that looks like caving to outside pressure. The backdrop is Donald Trump, who has spent years insisting the prize is political and tied to the Norwegian government, and who badly wants one. So Norway's answer to the claim that its prize is political was a political decision about its prize. Elegant."
+   "t": 199.3,
+   "label": "💻 Tech",
+   "sid": "tech-2",
+   "topic": "tech",
+   "text": "Starting January first, 2027, Californians get a legal right to a real human being. Under Assembly Bill 1609, large companies, meaning those with at least five hundred million dollars in revenue, must connect you to a person within fifteen minutes, or schedule one within a business day. Chatbots also can't pretend to be human. Fines run five thousand dollars for a first violation, ten thousand for each one after. The bill's author, Rick Chavez Zbur, says it may be the most popular bill he's ever had, because everyone has a customer-service horror story. Tech and trade groups fought it. Somewhere, a chatbot just asked if there's anything else it can help with."
   },
   {
-   "t": 230.4,
-   "label": "🇺🇸 U.S.",
-   "sid": "us-6",
-   "topic": "us",
-   "text": "The Army says former Major Nidal Hasan will be executed by firing squad Saturday at Fort Hood in Texas. He's the man behind the 2009 shooting there that killed thirteen people. It would be the first U.S. military execution in decades, and an appellate panel cleared the way only hours before the date was announced, though that clearance is described as for now. What's odd is how little anyone knows. The Army hasn't said how many soldiers are on the squad, where on the base it will happen, how many witnesses there will be, what weapons they'll use, or from what distance. Military rules don't require it. A few weeks ago the administration backed off plans to livestream it after backlash. Amherst's Austin Sarat points out the irony: they wanted it seen, and now, two days out, we don't know the who, the how, or the how many."
+   "t": 235.2,
+   "label": "🏈 Sports",
+   "sid": "sports-7",
+   "topic": "sports",
+   "text": "Number four Illinois flattened number sixteen UConn, ninety to sixty-eight, at the United Center in Chicago. That's two weeks after winning at Duke by twenty-one. It also avenged a 2024 Elite Eight loss, when UConn went on a thirty-to-nothing run. UConn coach Dan Hurley called the Huskies fragile, with Nik Khamenia out after foot surgery and Solo Ball out with a hamstring injury. His line was that he was Daniel in the lion's den, only it didn't go the way it did in the Bible. He also called Illinois the national championship favorite."
   },
   {
-   "t": 275.15,
-   "label": "🔬 Science & Health",
-   "sid": "science-1",
-   "topic": "science",
-   "text": "A former NASA contractor has pleaded guilty to stealing a wheel off a moon rover and trying to sell it on Facebook Marketplace. Christopher Garcia, 28, a Louisiana resident and former Air Force reservist, listed the wheel in June 2025 for two thousand dollars. It's from the VIPER rover program, the one built to hunt for ice on the moon, and it's valued at more than forty thousand. Asking five percent of the price is not what you'd call playing it cool. A NASA employee scrolling Marketplace spotted the listing and reported it, which is a heck of a way to end up doing work on a Friday night. Garcia faces up to ten years in federal prison and a fine of up to 250 thousand dollars, with sentencing in late February. The rover itself is still scheduled for the moon in late 2027, presumably with all four wheels."
-  },
-  {
-   "t": 319.75,
+   "t": 262.95,
    "label": "⚡ Quick hits",
    "sid": null,
    "topic": null,
-   "text": "Quick hits. Democrat Jake Johnson, a high school math teacher, held on to flip Minnesota's First District after a hand recount, winning by 317 votes, and Democrats are projected to hold a 260 to 173 House majority in January. At the Supreme Court, the conservative majority seemed ready to bar states from banning semi-automatic rifles like the AR-15, in a case over Illinois and Connecticut laws. In Venezuela, opposition figure Edmundo González came home from exile in Spain to cheering crowds, more than two years after he fled to avoid arrest. Canada's Mark Carney says the country will miss its 2030 emissions target, as the House narrowly passed a bill to fast-track projects like pipelines. And in England, a window fitter named Gareth Morris is believed to hold the FA Cup record for fastest goal: four seconds, from his own half, back in 2001."
+   "text": "John Bolton, Trump's former national security adviser, got six months in prison for retaining national defense information. Prosecutors wanted five years, and Trump's reaction was a single word: Good. The economy lost six thousand jobs in November when economists expected ninety thousand added, though unemployment dipped to four percent. In China, a truck fire in a highway tunnel in Fujian province killed twenty-six people, and the driver has been arrested. Celine Dion announced two London dates at Hyde Park, July eighth and ninth, 2027, her first UK shows in eight years. And Michael Caine has died at ninety-three, after more than a hundred films, from Alfie to the Dark Knight Batman movies."
   },
   {
-   "t": 367.95,
+   "t": 301.1,
    "label": "Wrapping up",
    "sid": null,
    "topic": null,
-   "text": "That's your Friday. Wear layers, enjoy the Spurs tonight, and if you see a moon rover wheel for sale online, maybe don't ask questions. Talk to you Monday."
+   "text": "That's the Saturday rundown. Enjoy the sticky weather while it lasts, and I'll see you tonight for UTSA on ABC. Talk tomorrow."
   }
  ],
- "backup_url": "https://github.com/croyal008/daily-brief/releases/download/podcast/brief-20261204-1117.mp3"
+ "backup_url": "https://github.com/croyal008/daily-brief/releases/download/podcast/brief-20261205-1112.mp3"
 }
