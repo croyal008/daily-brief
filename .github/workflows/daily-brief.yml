@@ -2,12 +2,12 @@ name: Daily brief
 
 on:
   schedule:
-    # Every day at 10:15 UTC = 4:15 AM Central (5:15 AM during daylight time).
-    # GitHub sometimes runs scheduled jobs late or skips them, so two backup times follow;
-    # a backup run stops right away if today's brief is already out.
-    - cron: "15 10 * * *"
-    - cron: "45 11 * * *"
-    - cron: "30 13 * * *"
+    # 3:17, 4:17 and 5:17 AM Central (an hour later during daylight time). GitHub often starts
+    # scheduled jobs late or skips them, so the later two are backups: a backup run stops right
+    # away if today's brief is already out. Off the top of the hour, when GitHub is busiest.
+    - cron: "17 9 * * *"
+    - cron: "17 10 * * *"
+    - cron: "17 11 * * *"
   workflow_dispatch:      # lets you run it by hand from the Actions tab
     inputs:
       podcast:
