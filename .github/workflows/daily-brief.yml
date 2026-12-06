@@ -3,7 +3,11 @@ name: Daily brief
 on:
   schedule:
     # Every day at 10:15 UTC = 4:15 AM Central (5:15 AM during daylight time).
+    # GitHub sometimes runs scheduled jobs late or skips them, so two backup times follow;
+    # a backup run stops right away if today's brief is already out.
     - cron: "15 10 * * *"
+    - cron: "45 11 * * *"
+    - cron: "30 13 * * *"
   workflow_dispatch:      # lets you run it by hand from the Actions tab
     inputs:
       podcast:
@@ -19,7 +23,31 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  check:
+    runs-on: ubuntu-latest
+    outputs:
+      run: ${{ steps.check.outputs.run }}
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: main   # the newest copy, in case an earlier run just saved today's brief
+      - id: check
+        env:
+          EVENT: ${{ github.event_name }}
+          BRIEF_TIMEZONE: ${{ vars.BRIEF_TIMEZONE }}
+        run: |
+          today=$(TZ="${BRIEF_TIMEZONE:-America/Chicago}" date +%F)
+          have=$(python3 -c "import json; print(json.load(open('docs/data/latest.json')).get('date', ''))" 2>/dev/null || true)
+          if [ "$EVENT" = "schedule" ] && [ "$have" = "$today" ]; then
+            echo "Today's brief ($today) is already out; nothing to do."
+            echo "run=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "run=true" >> "$GITHUB_OUTPUT"
+          fi
+
   build:
+    needs: check
+    if: needs.check.outputs.run == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
