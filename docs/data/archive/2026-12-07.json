@@ -1,0 +1,716 @@
+{
+ "date": "2026-12-07",
+ "generated_at": "2026-12-07T13:26:59+00:00",
+ "ai_summaries": true,
+ "topics": [
+  {
+   "id": "weather",
+   "name": "Weather",
+   "emoji": "🌤️",
+   "default_on": true
+  },
+  {
+   "id": "myteams",
+   "name": "My Teams",
+   "emoji": "🏆",
+   "default_on": true
+  },
+  {
+   "id": "local",
+   "name": "Local · San Antonio",
+   "emoji": "📍",
+   "default_on": true
+  },
+  {
+   "id": "us",
+   "name": "U.S.",
+   "emoji": "🇺🇸",
+   "default_on": true
+  },
+  {
+   "id": "politics",
+   "name": "Politics",
+   "emoji": "🏛️",
+   "default_on": true
+  },
+  {
+   "id": "world",
+   "name": "World",
+   "emoji": "🌍",
+   "default_on": true
+  },
+  {
+   "id": "tech",
+   "name": "Tech",
+   "emoji": "💻",
+   "default_on": true
+  },
+  {
+   "id": "science",
+   "name": "Science & Health",
+   "emoji": "🔬",
+   "default_on": true
+  },
+  {
+   "id": "business",
+   "name": "Business (light)",
+   "emoji": "💼",
+   "default_on": true
+  },
+  {
+   "id": "sports",
+   "name": "Sports",
+   "emoji": "🏈",
+   "default_on": false
+  },
+  {
+   "id": "culture",
+   "name": "Culture & Entertainment",
+   "emoji": "🎬",
+   "default_on": false
+  }
+ ],
+ "overview": [
+  {
+   "topic": "world",
+   "text": "Israel's Gadi Eisenkot says he has the votes to form a government, setting up a confidence vote that could end Netanyahu's tenure."
+  },
+  {
+   "topic": "world",
+   "text": "The U.S. military says an F-16 downed near the Strait of Hormuz was hit by another U.S. aircraft; the pilot was rescued."
+  },
+  {
+   "topic": "politics",
+   "text": "Senate Democratic leader Chuck Schumer says he will not seek re-election in 2028, ending a nearly half-century career."
+  },
+  {
+   "topic": "local",
+   "text": "A San Antonio ICE shooting is drawing calls for accountability and questions about use of force."
+  },
+  {
+   "topic": "politics",
+   "text": "The New York Times reports the Trump administration used $300 million from the TikTok settlement to fund the D.C. arch and White House ballroom."
+  },
+  {
+   "topic": "business",
+   "text": "Tesla and SpaceX have called off merger talks after failing to agree, with valuation a sticking point."
+  }
+ ],
+ "upcoming": [
+  {
+   "team": "Spurs",
+   "opponent": "Grizzlies",
+   "home": false,
+   "matchup": "Spurs at Grizzlies",
+   "time": "8:30 PM",
+   "start": "2026-12-08T20:30:00-06:00",
+   "today": false,
+   "tv": "Prime Video",
+   "record": "19-5",
+   "opp_record": "16-8",
+   "live": false
+  },
+  {
+   "team": "Cowboys",
+   "opponent": "Seahawks",
+   "home": false,
+   "matchup": "Cowboys at Seahawks",
+   "time": "7:15 PM",
+   "start": "2026-12-07T19:15:00-06:00",
+   "today": true,
+   "tv": "ESPN, ABC",
+   "record": "5-7",
+   "opp_record": "6-5",
+   "live": false
+  },
+  {
+   "team": "UTSA",
+   "opponent": "Air Force",
+   "home": false,
+   "matchup": "UTSA at Air Force",
+   "time": "4:30 PM",
+   "start": "2026-12-23T16:30:00-06:00",
+   "today": false,
+   "tv": "ESPN",
+   "record": "11-2",
+   "opp_record": "9-3",
+   "live": false
+  }
+ ],
+ "stories": [
+  {
+   "id": "local-1",
+   "topic": "local",
+   "headline": "San Antonio ICE shooting prompts calls for accountability",
+   "summary": "An ICE officer's shooting of a man in San Antonio has raised questions about use of force. Local and state Democrats, including Hinojosa and Talarico, have called for accountability.",
+   "why": "It concerns federal enforcement and use of force in your city.",
+   "sources": [
+    {
+     "name": "The Texas Tribune",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNT3BTSk9QNjJ2NzROdHFZTGdJNmh3ZTl6VzRLQTRHN0x3YWx3MHlSeWljZnRQRHN6NkJGbll4WEcyNGRRWkVERE9NZzhreUJfZkRBZllWaU1OQVotb2YyaGRMUnVELVVTRDYwcktRcGNqLVIxOFV6MVNVcldvS1lBV0piS01FUnNFUHRtOHFB?oc=5"
+    },
+    {
+     "name": "Axios",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxON3pvTFRLZXdBejRyQ1EzWEl4MVdXVmhyTmwwaGNUbVZOZWtMOTY5ZTEwbWx1QUlNM0hwMUlINEV3UHdVVWlSTVhsdU5ycmRyZGM1bEctSFB6S1dGMWJPU3lYLS1fSndrOVViMnd3bWxELVA2dWpQdlVLM3V4M2c1bEpqMzlpNzJpTzVGMXpvR3ZISzhpVURWNUhSR3E1Zw?oc=5"
+    },
+    {
+     "name": "kens5.com",
+     "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQUXBmUnlubEpqb1RuT001ZkhzdDQwOG9vUF9TSXFzaHF5OGt6ajJST1VPd0Q5Q2x0ZGR1eGRzOGIya0M2Nm9jZ2ZfN2lqZTVTQWJTVEM2VEw2aWthaVY2a3ZRSU9EODVJdm1IS2N4ai1ERVdjZm1HOXEtOGZZQTBsekpUblZGYnZOY0NRMzNqMmNRZlRXS3gydkxCOFBLTkVmSzM0OVBWeHJKTTg0TEp2YXVlVEhIeVhPT0dNUmxoOFpiRVRDQ0FqSjRzR2pLVGNaeHRuaXh1WXgxR3IzelZxTFo1c3RyWnN6cUU4Z0luRUlsWmdhOC02QVlYRUxEZw?oc=5"
+    }
+   ],
+   "time": "2026-12-07T05:41:44+00:00"
+  },
+  {
+   "id": "local-12",
+   "topic": "local",
+   "headline": "San Antonio council to gain bigger role in annual budget",
+   "summary": "After approving the city's first property tax rate increase in decades, the City Council will have a larger role in shaping the annual budget.",
+   "why": "It affects how city money and your property taxes are decided.",
+   "sources": [
+    {
+     "name": "kens5.com",
+     "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxOM04taFdhZE1YYThiN1NjY3Z0V2tPVFlMcVZrbzBMN0NlVFVyZEpUY0JsQWt6ekxiMkZQTWJlVldNNVI0YjhqYUFYblRiZDRTTHRBSmNraGRHT3o1VTktSC1IMGpObGMtX1VfT3h6RUhhVzNVV1RmS1p2RVE0QlR0WjZCdXJOdXZrQU42eHh1akFIOWw2YWxkWGRkVGk2bElPR0V3Z2dJWFI0LVV0QjdHaW1rbnJjbWpGVDdHa3pFMDlXWUw2dHlPZWZySEN5S1UxdUVlaEFINmQ5cEV0dXNFUWxuRjVjRV9pSFFQNkxndnd3VmtvdXJyUy1LN0lvZDl4ZVpjVXBZMjVkQThQdHQyQjh2aUIyNFZ1?oc=5"
+    }
+   ],
+   "time": "2026-12-07T00:55:04+00:00"
+  },
+  {
+   "id": "local-8",
+   "topic": "local",
+   "headline": "Cold air arrives in San Antonio, with 30s ahead",
+   "summary": "Cold air is arriving, and temperatures in San Antonio are forecast to reach the 30s.",
+   "why": "",
+   "sources": [
+    {
+     "name": "San Antonio Express-News",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOZnQtbU5hM2dJeHRtRWRQNTNPM2g3WC1VY01MZHIxWldHWGZ6UEdVOS1QUGp0QW9wWjVIZllnYndDblFwcUU5cnN6a01TTUwxamdzMGxrLXRZOTI0M2hRc3BpS1ZrYzY2UE1hUWhFc1IybU11cW5hcXBQMXp3SDRlemhhMjBUX1hTQTlxbHVEMTN6bXFrdzFQZ2c1ZkR0RGJPQXBSOG8xVWlxTWxoQXFwSFFVTGhlOFVGd3hIQU5RSQ?oc=5"
+    },
+    {
+     "name": "Joint Base San Antonio (.mil)",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQNk5tRFM4YkUzU2lJVDlUcm1zenZKR1dPU0JTeTZuNWxmemxuYW5QY29Ic2M4bTF4WHpESFZRY0FnT2tKQ0VBV1l4MGNyQ2MwTnM4bXlCZ3lCR1JtVVE3VWdoUERIeHpteVd1QlFDN3NXbVVlazFzWWk0M3d0QkNGb3FaWkZKWFU0azltMFljWUJSSTBZd2Z6RWVjYkwwb1ZFdVdzc04tZF91dkJFR1pN?oc=5"
+    }
+   ],
+   "time": "2026-12-07T10:12:58+00:00"
+  },
+  {
+   "id": "us-5",
+   "topic": "us",
+   "headline": "Tornado injures at least 25 in Arkansas",
+   "summary": "A tornado tore through a small Arkansas community in the early hours, injuring more than two dozen people as a storm system pushed across the South.",
+   "why": "",
+   "sources": [
+    {
+     "name": "ABC News",
+     "url": "https://abcnews.com/US/wireStory/tornado-injures-25-arkansas-dangerous-storm-system-pushes-138701635"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/severe-weather-tornado-arkansas-louisiana-texas/"
+    }
+   ],
+   "time": "2026-12-07T04:16:36+00:00"
+  },
+  {
+   "id": "us-4",
+   "topic": "us",
+   "headline": "U.S. strike on alleged drug boat kills two",
+   "summary": "The U.S. military killed two people in a strike on an alleged drug boat in the Caribbean. At least 248 people have died in such strikes since September 2025.",
+   "why": "",
+   "sources": [
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/u-s-military-strike-alleged-drug-boat-caribbean-killing-2-people/"
+    },
+    {
+     "name": "ABC News",
+     "url": "https://abcnews.com/US/wireStory/us-military-kills-2-strike-alleged-drug-boat-138709461"
+    }
+   ],
+   "time": "2026-12-07T11:20:54+00:00"
+  },
+  {
+   "id": "us-1",
+   "topic": "us",
+   "headline": "Thomas Begay, one of the last surviving Navajo Code Talkers from World War II, has died",
+   "summary": "Thomas Begay used his then-unwritten language to send secret battle messages that could not be deciphered by Japan Thomas Begay, one of the last surviving Navajo code talkers who used their language to communicate military secrets during the second world war, has died.",
+   "why": "",
+   "sources": [
+    {
+     "name": "ABC News",
+     "url": "https://abcnews.com/US/wireStory/thomas-begay-surviving-navajo-code-talkers-world-war-138714542"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/thomas-begay-dies-navajo-code-talker-wwii-one-surviving-member/"
+    },
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cqvg20m43ld3o?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "time": "2026-12-07T12:52:39+00:00"
+  },
+  {
+   "id": "politics-4",
+   "topic": "politics",
+   "headline": "Chuck Schumer won't seek re-election in 2028",
+   "summary": "The Senate Democratic leader said he will retire at the end of 2028. He had refused to commit until securing the post of majority leader for the next Congress.",
+   "why": "It opens a major Senate seat and reshapes Democratic leadership.",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2026/12/06/g-s1-157724/senate-democratic-leader-chuck-schumer-says-he-will-not-seek-reelection-in-2028"
+    },
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/06/us/politics/chuck-schumer-retiring-2028.html"
+    }
+   ],
+   "time": "2026-12-06T20:34:44+00:00"
+  },
+  {
+   "id": "politics-1",
+   "topic": "politics",
+   "headline": "Report: TikTok settlement money funded Trump's D.C. projects",
+   "summary": "The New York Times reports the administration used $300 million from the TikTok settlement for the stalled arch and White House ballroom. Such settlements normally go to the Treasury or directly to groups.",
+   "why": "It raises questions about how settlement money is spent.",
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/06/us/politics/trump-tiktok-settlement-dc-makeover.html"
+    },
+    {
+     "name": "The Verge",
+     "url": "https://www.theverge.com/policy/1051105/trump-tiktok-settlement-fund-dc-makeover"
+    }
+   ],
+   "time": "2026-12-07T08:24:52+00:00"
+  },
+  {
+   "id": "politics-3",
+   "topic": "politics",
+   "headline": "Pentagon to drop 'friendly fire' term after F-16 downing",
+   "summary": "The Pentagon will stop using the term 'friendly fire' after what it calls incorrect targeting of a U.S. fighter jet near Hormuz.",
+   "why": "",
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/06/us/politics/f16-iran.html"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/us-news/live/2026/dec/07/chuck-schumer-jd-vance-iran-war-politics-latest-news-updates"
+    }
+   ],
+   "time": "2026-12-07T12:59:52+00:00"
+  },
+  {
+   "id": "world-1",
+   "topic": "world",
+   "headline": "Eisenkot says he has votes to form Israeli government",
+   "summary": "Gadi Eisenkot announced he has the votes needed to be sworn in, paving the way for the end of Netanyahu's tenure. A confidence vote in Parliament must be held within the next week.",
+   "why": "A change of Israeli leadership could shift the course of the region's wars.",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2026/12/07/g-s1-157811/up-first-newsletter-gadi-eisenkot-israel-chuck-schumer-government-shutdown-nvidia-mike-waltz"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/video/why-chuck-schumer-says-hes-not-running-reelection-2028/"
+    },
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/06/us/politics/chuck-schumer-retire-senate.html"
+    }
+   ],
+   "time": "2026-12-07T12:09:08+00:00"
+  },
+  {
+   "id": "world-2",
+   "topic": "world",
+   "headline": "U.S. confirms F-16 near Hormuz was hit by friendly fire",
+   "summary": "The U.S. military says another American aircraft accidentally targeted the F-16. The pilot ejected and was rescued by a drone boat.",
+   "why": "",
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/us-f-16-fighter-friendly-fire-confirmed-strait-of-hormuz/"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/us-admits-f-16-shot-down-by-friendly-3?traffic_source=rss"
+    }
+   ],
+   "time": "2026-12-07T10:49:32+00:00"
+  },
+  {
+   "id": "world-8",
+   "topic": "world",
+   "headline": "Houthis hit skyscraper in Saudi capital Riyadh",
+   "summary": "Iran-backed Houthis based in Yemen struck a skyscraper in Riyadh on Sunday, the latest high-profile attack in the Iran war.",
+   "why": "It shows the Iran conflict widening to new fronts.",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis"
+    },
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/06/world/middleeast/houthi-riyadh-tower-strike.html"
+    }
+   ],
+   "time": "2026-12-06T23:01:32+00:00"
+  },
+  {
+   "id": "tech-1",
+   "topic": "tech",
+   "headline": "It's been a long wait, but here's the Beyond the Spider-Verse trailer",
+   "summary": "The first trailer for Spider-Man: Beyond the Spider-Verse has arrived, and instead of focusing on the film's sprawling multiverse of Spider-Men, it's more interested in what happens when Miles Morales meets himself.",
+   "why": "",
+   "sources": [
+    {
+     "name": "Ars Technica",
+     "url": "https://arstechnica.com/culture/2026/12/its-been-a-long-wait-but-heres-the-beyond-the-spider-verse-trailer/"
+    },
+    {
+     "name": "The Verge",
+     "url": "https://www.theverge.com/entertainment/1051110/beyond-the-spider-verses-first-trailer-asks-what-makes-miles-a-hero"
+    }
+   ],
+   "time": "2026-12-07T12:18:49+00:00"
+  },
+  {
+   "id": "tech-2",
+   "topic": "tech",
+   "headline": "OpenAI boss says US government wants closer ties with AI firms over security risks",
+   "summary": "The comments follow a statement by OpenAI and Anthropic that their AI models found flaws in security systems.",
+   "why": "",
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/c60mdjxzvrero?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "time": "2026-12-07T10:47:52+00:00"
+  },
+  {
+   "id": "tech-3",
+   "topic": "tech",
+   "headline": "India wants to be a chip powerhouse. What's standing in its way?",
+   "summary": "Despite a government push, catching up with Taiwan or South Korea will take time, say experts.",
+   "why": "",
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/c54gn3mwgx8no?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "time": "2026-12-07T00:28:13+00:00"
+  },
+  {
+   "id": "science-1",
+   "topic": "science",
+   "headline": "Otters returning to Welsh rivers after 50 years",
+   "summary": "Recovery is driven by legal protections, reduced pollution and wider conservation, an environmental body says.",
+   "why": "",
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/videos/cwx2e37m525lo?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "time": "2026-12-07T10:51:08+00:00"
+  },
+  {
+   "id": "science-2",
+   "topic": "science",
+   "headline": "Could a new treatment for West Nile and dengue come from… iguanas?",
+   "summary": "An immune protein found in Iguanas has strong anti-dengue/yellow fever/west nile virus capabilities. It's a long way from being used in humans, but there's value in looking for antivirals in nature.",
+   "why": "",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2026/12/06/nx-s1-6066552/new-treatment-virus-west-nile-dengue-iguanas"
+    }
+   ],
+   "time": "2026-12-06T12:00:00+00:00"
+  },
+  {
+   "id": "science-3",
+   "topic": "science",
+   "headline": "Holidays have you feeling bloated? Read this before reaching for supplements",
+   "summary": "Gastroenterologists say social media has brought the common issue of bloating into the spotlight. Many ads and influencers praise supplements that promise better gut health and digestion.",
+   "why": "",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2026/12/07/nx-s1-6048781/bloating-supplement-stomach-gas-research"
+    }
+   ],
+   "time": "2026-12-07T10:00:00+00:00"
+  },
+  {
+   "id": "business-1",
+   "topic": "business",
+   "headline": "Tesla and SpaceX call off merger talks",
+   "summary": "Tesla said in a filing the companies were unable to reach agreement, with valuation a sticking point.",
+   "why": "",
+   "sources": [
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/tesla-spacex-call-off-merger-discussions/"
+    },
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/07/business/dealbook/tesla-spacex-merger-end.html"
+    }
+   ],
+   "time": "2026-12-07T13:18:48+00:00"
+  },
+  {
+   "id": "business-7",
+   "topic": "business",
+   "headline": "Fed prepares another rate hike as 2027 pace debated",
+   "summary": "As the Fed prepares to raise rates again, chairman Kevin Warsh's reluctance to share policy preferences has stoked uncertainty about the 2027 pace.",
+   "why": "Rate moves affect loan costs and inflation.",
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/07/business/economy/federal-reserve-interest-rates.html"
+    }
+   ],
+   "time": "2026-12-07T10:03:01+00:00"
+  },
+  {
+   "id": "business-4",
+   "topic": "business",
+   "headline": "Warning airfares will rise if more budget airlines fail",
+   "summary": "Airlines face a deep, sustained rise in fuel costs from the Middle East conflict, and ticket prices will rise if more budget carriers collapse.",
+   "why": "Higher fares could hit travel budgets.",
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cklyew7pg22go?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "time": "2026-12-07T09:09:20+00:00"
+  },
+  {
+   "id": "sports-1",
+   "topic": "sports",
+   "headline": "Shedeur Sanders high-steps into Browns history in upset of Bengals",
+   "summary": "Sanders kept Cleveland inside the AFC playoff picture in his first start since Deshaun Watson's season-ending leg injury",
+   "why": "",
+   "sources": [
+    {
+     "name": "CBS Sports",
+     "url": "https://www.cbssports.com/nfl/news/shedeur-sanders-browns-history-bengals-upset-nfl-playoffs/"
+    },
+    {
+     "name": "Buffaloes Wire",
+     "url": "https://sports.yahoo.com/nfl/articles/shedeur-sanders-stars-cleveland-browns-130204124.html"
+    }
+   ],
+   "time": "2026-12-07T13:02:04+00:00"
+  },
+  {
+   "id": "sports-2",
+   "topic": "sports",
+   "headline": "Who are the nine Man City officials in 'sham' funding 'circle of trust'?",
+   "summary": "BBC Sport looks at the nine Manchester City officials who the independent commission found played a central role in the club's financial breaches.",
+   "why": "",
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/sport/football/articles/c6pv9x1yzwlzo?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "time": "2026-12-07T13:02:57+00:00"
+  },
+  {
+   "id": "sports-3",
+   "topic": "sports",
+   "headline": "Has being the NFL's highest-paid kicker changed Cowboys' Brandon Aubrey? Why Dallas doesn't think so",
+   "summary": "Aubrey's six missed field goals are one shy of his career high from 2024, but there's belief in Aubrey's mentality amid field goal team's struggles",
+   "why": "",
+   "sources": [
+    {
+     "name": "CBS Sports",
+     "url": "https://www.cbssports.com/nfl/news/has-being-nfls-highest-paid-kicker-changed-cowboys-brandon-aubrey/"
+    }
+   ],
+   "time": "2026-12-07T12:17:08+00:00"
+  },
+  {
+   "id": "culture-1",
+   "topic": "culture",
+   "headline": "Kennedy Center Honors moves to different venue for this year's ceremony",
+   "summary": "According to people who worked with the Kennedy Center, artists, donors and audiences have disappeared since President Trump became chairman of the board. And that was even before the center was closed in September.",
+   "why": "",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2026/12/07/nx-s1-6060821/kennedy-center-honors-moves-to-different-venue-for-this-years-ceremony"
+    },
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/07/arts/kennedy-center-honors-controversy.html"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/video/can-the-kennedy-center-be-saved/"
+    }
+   ],
+   "time": "2026-12-07T10:02:24+00:00"
+  },
+  {
+   "id": "culture-2",
+   "topic": "culture",
+   "headline": "Chicago Med star Marlyne Barrett dies aged 48",
+   "summary": "The TV actress, who also appeared in The Wire, died after a \"brief illness\", a representative told People magazine.",
+   "why": "",
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/c6vg2j2x92dno?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/05/arts/television/marylyne-barrett-dead.html"
+    }
+   ],
+   "time": "2026-12-06T12:09:52+00:00"
+  },
+  {
+   "id": "culture-3",
+   "topic": "culture",
+   "headline": "New plot lines and corners of Hogwarts – Harry Potter cast on the new TV show",
+   "summary": "The BBC sits down on set with the stars of the new Harry Potter TV series.",
+   "why": "",
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cq39g790rmngo?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "time": "2026-12-07T01:20:04+00:00"
+  }
+ ],
+ "weather": {
+  "location": "San Antonio, TX",
+  "today": {
+   "date": "2026-12-07",
+   "emoji": "☁️",
+   "desc": "Cloudy",
+   "summary": "Cloudy today, with a high of 62° and a low of 46°. No rain expected. Windy, with gusts up to 30 mph.",
+   "high": 62,
+   "low": 46,
+   "rain": 0,
+   "feels_high": 56,
+   "feels_low": 43,
+   "precip_in": 0,
+   "wind": 13,
+   "gust": 30,
+   "uv": 5,
+   "sunrise": "7:15 AM",
+   "sunset": "5:35 PM",
+   "slots": [
+    {
+     "label": "Morning",
+     "temp": 50,
+     "emoji": "☀️",
+     "desc": "Clear",
+     "rain": 0
+    },
+    {
+     "label": "Midday",
+     "temp": 58,
+     "emoji": "☀️",
+     "desc": "Clear",
+     "rain": 0
+    },
+    {
+     "label": "Afternoon",
+     "temp": 62,
+     "emoji": "☀️",
+     "desc": "Clear",
+     "rain": 0
+    },
+    {
+     "label": "Evening",
+     "temp": 53,
+     "emoji": "⛅",
+     "desc": "Partly cloudy",
+     "rain": 0
+    }
+   ]
+  },
+  "days": [
+   {
+    "date": "2026-12-08",
+    "emoji": "☁️",
+    "desc": "Cloudy",
+    "high": 60,
+    "low": 44,
+    "rain": 21
+   },
+   {
+    "date": "2026-12-09",
+    "emoji": "🌦️",
+    "desc": "Drizzle",
+    "high": 70,
+    "low": 54,
+    "rain": 22
+   },
+   {
+    "date": "2026-12-10",
+    "emoji": "☀️",
+    "desc": "Clear",
+    "high": 69,
+    "low": 49,
+    "rain": 1
+   },
+   {
+    "date": "2026-12-11",
+    "emoji": "🌤️",
+    "desc": "Mostly clear",
+    "high": 69,
+    "low": 47,
+    "rain": 0
+   },
+   {
+    "date": "2026-12-12",
+    "emoji": "☁️",
+    "desc": "Cloudy",
+    "high": 71,
+    "low": 57,
+    "rain": 2
+   },
+   {
+    "date": "2026-12-13",
+    "emoji": "⛅",
+    "desc": "Partly cloudy",
+    "high": 67,
+    "low": 53,
+    "rain": 11
+   },
+   {
+    "date": "2026-12-14",
+    "emoji": "☁️",
+    "desc": "Cloudy",
+    "high": 65,
+    "low": 48,
+    "rain": 15
+   }
+  ]
+ }
+}

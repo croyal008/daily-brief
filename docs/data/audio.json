@@ -1,8 +1,8 @@
 {
- "date": "2026-12-05",
- "generated_at": "2026-12-05T11:10:00+00:00",
- "url": "https://cdn.jsdelivr.net/gh/croyal008/daily-brief@04e9e136da528e8363b810c86c4c71c7e036377b/brief-20261205-1112.mp3",
- "duration": 307.6,
+ "date": "2026-12-07",
+ "generated_at": "2026-12-07T13:26:59+00:00",
+ "url": "https://cdn.jsdelivr.net/gh/croyal008/daily-brief@fe67dff0bf8c03b03f3ca033f6eee3d100e365ba/brief-20261207-1329.mp3",
+ "duration": 435.4,
  "voice": "Azure en-US-Phoebe:DragonHDOmniLatestNeural",
  "style": "host",
  "chapters": [
@@ -11,85 +11,85 @@
    "label": "Intro",
    "sid": null,
    "topic": null,
-   "text": "Happy Saturday, it's December fifth. We've got a Spurs win, a football game tonight, a downed jet, and a national forest with a new name. Let's get into it."
+   "text": "Morning. It's Monday, December seventh, and the Cowboys play tonight, a Schumer exit is on the books, and the Pentagon has decided the problem with shooting your own jet down is the vocabulary. Let's get into it."
   },
   {
-   "t": 9.1,
+   "t": 11.15,
    "label": "🌤️ Weather",
    "sid": null,
    "topic": "weather",
-   "text": "San Antonio gets light drizzle this morning, around a fifteen percent chance, then it dries out. It's muggy for December: seventy-two to start, a high of eighty-one, feeling like seventy-four to eighty-two. Breezy, with gusts up to twenty-six. Tonight's dry and in the seventies. Sunday brings more drizzle, then Monday is clear with a high of sixty-four. Bring the jacket Monday."
+   "text": "San Antonio gets a cloudy, windy one today. It starts at 50, climbs to 62 this afternoon, then drops to 53 by evening, and it feels more like 43 to 56 with gusts up to 30 miles an hour. So bring a jacket, and maybe hold onto your hat. No rain. Tuesday stays cloudy at 60, Wednesday brings drizzle and 70, then Thursday and Friday go clear and mild."
   },
   {
-   "t": 30.85,
-   "label": "🏆 My Teams",
-   "sid": "team-san-antonio-spurs",
-   "topic": "myteams",
-   "text": "The Spurs beat the Mavericks one twenty-nine to one twenty-two in the NBA Cup quarterfinals, and they're now nineteen and five. Victor Wembanyama dropped forty with six rebounds, his seventh forty-point game of the season. He had six all of last year. Cooper Flagg answered with thirty-eight for Dallas, so it was a real show, but Dallas is out and the Spurs wait on the Portland-Memphis winner in the semis."
+   "t": 35.2,
+   "label": "🏈 Sports",
+   "sid": "sports-3",
+   "topic": "sports",
+   "text": "The Cowboys, five and seven, are at the Seahawks, six and five, tonight at 7:15 on ESPN and ABC. The big question is the kicker. Brandon Aubrey is the highest-paid kicker in the league on a four-year, 28 million dollar extension, and he's missed six field goals through twelve weeks, one shy of his career high. He's 21 of 27 with two blocked, and not every miss is his fault. But the Thanksgiving one stings. Dallas led Philly 31 to 10, lost 39 to 38, and Aubrey missed a 40-yarder with 3:27 left. His take: he just watches the film. Fine. Let's hope the film gets a happier ending tonight."
   },
   {
-   "t": 52.95,
-   "label": "🏆 My Teams",
-   "sid": null,
-   "topic": "myteams",
-   "text": "Football tonight: UTSA, ten and two, plays North Texas, eight and four, at seven on ABC. The Roadrunners have had a great year, so go ahead and get loud about it."
+   "t": 73.15,
+   "label": "🏈 Sports",
+   "sid": "sports-1",
+   "topic": "sports",
+   "text": "Shedeur Sanders high-stepped the Browns into the playoff conversation. Cleveland upset the AFC North-leading Bengals 27 to 10 to go to seven and five, in Sanders' first start since Deshaun Watson went down with a season-ending leg injury. Sanders threw for 209 yards and two touchdowns with no picks, and ran for a game-high 75. Only Josh Allen and Lamar Jackson, both former MVPs, have had a game like that since 2023. He's also the first Browns player with 200 passing and 70 rushing yards in a game since Otto Graham in the 1950 championship. Yes, 1950. And the 66-yard touchdown to KC Concepcion was a laser on third and ten, which answers some of the questions about his arm. Cleveland hasn't made the playoffs since 2023, so suddenly they're allowed to dream."
   },
   {
-   "t": 62.0,
-   "label": "📍 Local · San Antonio",
-   "sid": "local-3",
-   "topic": "local",
-   "text": "A man is in surgery after an ICE officer shot him in San Antonio on Friday. Police Chief Jesse Salame said two agents were chasing the man when one fired, hitting him in the torso, and that he was in critical condition. ICE says the man, a target it says re-entered the country after deportation, fled on foot after a vehicle stop and got into a physical fight with one officer, and that a second officer fired. ICE also says he was shot in the shoulder and is stable. Torso and critical versus shoulder and stable is quite a gap. A gym owner says he was part of a painting crew her gym hired, and she saw it happen. A witness and the mayor suggest he was shot in the back while running away. Homeland Security Investigations is leading the probe, and San Antonio police are running their own."
+   "t": 117.4,
+   "label": "🏈 Sports",
+   "sid": "sports-2",
+   "topic": "sports",
+   "text": "Manchester City just had their homework published, all 958 pages of it. In September an independent commission found the club guilty of all but one of the financial charges. Now the unredacted report names nine officials in what it calls a circle of trust, people who knew about the disguised funding scheme and how it worked. Chairman Khaldoon Al Mubarak, chief executive Ferran Soriano and director Simon Pearce are among them. The report says sham contracts inflated the club's finances by 920 million pounds, 830 million of it through sponsorship deals, plus 90 million in hidden expenses, including payments to Roberto Mancini and Yaya Toure. Now the football regulator says it has concerns about whether those individuals are suitable to run a club, and it can remove directors. City deny everything and call the ruling unsafe. Their appeal could start as soon as the week of December fourteenth, with a decision in the new year."
   },
   {
-   "t": 103.1,
+   "t": 166.8,
+   "label": "🌍 World",
+   "sid": "world-2",
+   "topic": "world",
+   "text": "Last Friday an American F-16 went down near the Strait of Hormuz, and it turns out another American aircraft shot at it. The pilot ejected and a drone boat picked him up. He's in good condition, and nobody is disputing that part. The Pentagon's response was to announce it's retiring the phrase friendly fire in favor of incorrect targeting, because as spokesman Sean Parnell put it, there's nothing friendly about it. Sure. The jet is in the sea either way, but now the paperwork sounds better. Iran's foreign ministry spokesman couldn't resist, saying it wouldn't claim credit for such a display of skill and hoping it gets repeated more often. There's also a political side. Gulf mediators are urging Democrats not to oppose the Iran war in a way that makes Tehran think the pressure is easing, while Democrats threaten to defund it, including the naval blockade, when the new Congress arrives."
+  },
+  {
+   "t": 212.9,
    "label": "🏛️ Politics",
    "sid": "politics-1",
    "topic": "politics",
-   "text": "An American F-16 went down near the Strait of Hormuz on Friday, and the pilot ejected near Oman's coast and was picked up by an unmanned boat. Central Command says he's in good condition. One official says the jet was likely hit by a surface-to-air missile. Iran's story is a mess: one outlet says its air defenses did it, then its military command says another American F-16 shot it down. Pick one, fellas. Meanwhile, two tankers were hit off the UAE coast this weekend, one catching fire, and Iran says its terms for reopening Hormuz come with no discounts and no exceptions. Trump says new Israeli strikes would make sense. So that's the vibe."
+   "text": "Here's an odd one from The New York Times. In 2024, TikTok agreed to pay 400 million dollars over accusations it violated children's privacy rules. Settlements like that normally go to the Treasury or to people who were harmed. Instead, 300 million of it ended up in a National Park Service account set up to collect anonymous donations for Trump's projects in Washington, including the stalled arch and the White House ballroom. The settlement only said the money would go to the Treasurer of the United States, and nobody announced the detour. The Justice Department acknowledged it only after the Times noticed a mysterious 300 million dollars in the donations account and started tracing it. So a fine for mishandling kids' data is paying for a ballroom. As anonymous donations go, that one was involuntary. TikTok didn't respond to requests for comment."
   },
   {
-   "t": 136.65,
+   "t": 258.75,
+   "label": "🏛️ Politics",
+   "sid": "politics-4",
+   "topic": "politics",
+   "text": "Chuck Schumer says he won't run again in 2028. He's 76, he got into politics at 24 in the New York State Assembly, and he announced it Sunday after more than fifty years. The timing is the interesting part. Last week he won another term as top Senate Democrat, beating back a challenge from Chris Van Hollen despite a pledge from many incoming members not to back him. He'd refused to say it would be his last term until he'd locked down the leader job on his own terms. So: get the promotion first, then give your notice. Brian Schatz of Hawaii, his deputy, is seen as the likely heir. But Schumer has a nearer problem. He has to help keep the government open before the Friday funding deadline."
+  },
+  {
+   "t": 295.8,
    "label": "🇺🇸 U.S.",
-   "sid": "us-1",
+   "sid": "us-5",
    "topic": "us",
-   "text": "Orange County, California, voted three to two this week to take John Wayne's name off its airport, going back to the original Orange County Airport. Democrats there had cited his 1971 Playboy interview, where he said he believed in white supremacy. Trump's response, at the Reagan Library, was to sign an order renaming the San Bernardino National Forest as John Wayne National Forest, plus Santiago Peak, the county's highest point, as John Wayne Peak. So the Duke loses a terminal and gains a mountain range's worth of acreage. Transportation Secretary Sean Duffy says the FAA will keep using Wayne's name for the airport anyway, so the airport may be the only place still confused about this."
+   "text": "A strong tornado hit Siloam Springs, Arkansas, a city of under 25,000 near the Oklahoma line, in the early hours of Sunday. The National Weather Service says the damage fits an EF3, with winds of 136 to 165 miles an hour. More than 200 buildings were destroyed or damaged, and between 25 and 30 people were taken for treatment. No deaths were reported. Resident Denise Flores-Wendt woke around midnight to what she called the most ominous-sounding wind tunnel you could imagine. The tornado passed just down her street, and she later found a duplex completely gone and roofs blown off several homes. The same storm system also spun up twisters in Alabama, Louisiana, Texas and Mississippi."
   },
   {
-   "t": 172.55,
-   "label": "🎬 Culture & Entertainment",
-   "sid": "culture-1",
-   "topic": "culture",
-   "text": "A federal judge says the Kennedy Center can close its main building for two years of renovations. Judge Chris Cooper said the building's condition is bad and won't improve soon, and that dragging out the bloodletting over four years would make the patient worse. No performances are currently scheduled in the main hall anyway. Trump called it a big win. But the judge left in place the part of his order barring the board from putting Trump's name on the building. So the president gets the renovation but not the monogram."
-  },
-  {
-   "t": 199.3,
+   "t": 334.9,
    "label": "💻 Tech",
-   "sid": "tech-2",
+   "sid": "tech-1",
    "topic": "tech",
-   "text": "Starting January first, 2027, Californians get a legal right to a real human being. Under Assembly Bill 1609, large companies, meaning those with at least five hundred million dollars in revenue, must connect you to a person within fifteen minutes, or schedule one within a business day. Chatbots also can't pretend to be human. Fines run five thousand dollars for a first violation, ten thousand for each one after. The bill's author, Rick Chavez Zbur, says it may be the most popular bill he's ever had, because everyone has a customer-service horror story. Tech and trade groups fought it. Somewhere, a chatbot just asked if there's anything else it can help with."
+   "text": "The first trailer for Spider-Man: Beyond the Spider-Verse is out, after a long wait since the 2023 cliffhanger. It went out in theaters first, with the re-release of Spider-Man: Brand New Day, and now it's online. Miles Morales is on the run from Miguel O'Hara's Spider Society, the army of Spider-People from across the multiverse. He's also stuck in a universe where he meets the Prowler, a version of himself who never became Spider-Man. His father's life is at stake, and he has to find his way home. So the multiverse is mostly background, and the real fight is Miles against Miles, which is the cheapest therapy-session-turned-action-movie premise there is. Shameik Moore is back, along with Jharrel Jerome, Hailee Steinfeld, Brian Tyree Henry and Oscar Isaac."
   },
   {
-   "t": 235.2,
-   "label": "🏈 Sports",
-   "sid": "sports-7",
-   "topic": "sports",
-   "text": "Number four Illinois flattened number sixteen UConn, ninety to sixty-eight, at the United Center in Chicago. That's two weeks after winning at Duke by twenty-one. It also avenged a 2024 Elite Eight loss, when UConn went on a thirty-to-nothing run. UConn coach Dan Hurley called the Huskies fragile, with Nik Khamenia out after foot surgery and Solo Ball out with a hamstring injury. His line was that he was Daniel in the lion's den, only it didn't go the way it did in the Bible. He also called Illinois the national championship favorite."
-  },
-  {
-   "t": 262.95,
+   "t": 375.1,
    "label": "⚡ Quick hits",
    "sid": null,
    "topic": null,
-   "text": "John Bolton, Trump's former national security adviser, got six months in prison for retaining national defense information. Prosecutors wanted five years, and Trump's reaction was a single word: Good. The economy lost six thousand jobs in November when economists expected ninety thousand added, though unemployment dipped to four percent. In China, a truck fire in a highway tunnel in Fujian province killed twenty-six people, and the driver has been arrested. Celine Dion announced two London dates at Hyde Park, July eighth and ninth, 2027, her first UK shows in eight years. And Michael Caine has died at ninety-three, after more than a hundred films, from Alfie to the Dark Knight Batman movies."
+   "text": "Quick hits. Israel's opposition leader Gadi Eisenkot says he has the votes to form a government and end Netanyahu's run. His post said simply, I did it, and a confidence vote must happen within the week. Tesla and SpaceX called off merger talks because they couldn't agree on terms, mainly valuation, and Tesla shares fell about eight and a half percent before the market opened. A deal like that would have been the biggest in corporate history. Thomas Begay, one of the last surviving Navajo Code Talkers, has died at about 101. He was among some 400 Navajo Marines whose language became a code the Japanese never cracked. The HBO Max Harry Potter series starts Christmas Day, and Janet McTeer says all the teachers have fallen in their robes on the moving staircases. And the military says it blew up another alleged drug boat in the Caribbean, killing two, bringing the toll to at least 248 since September 2025, with no evidence of drugs offered this time either."
   },
   {
-   "t": 301.1,
+   "t": 427.25,
    "label": "Wrapping up",
    "sid": null,
    "topic": null,
-   "text": "That's the Saturday rundown. Enjoy the sticky weather while it lasts, and I'll see you tonight for UTSA on ABC. Talk tomorrow."
+   "text": "That's your Monday. Enjoy the wind, keep an eye on Seattle tonight, and if you see a kicker lining up with the game on the line, maybe look away. Talk tomorrow."
   }
  ],
- "backup_url": "https://github.com/croyal008/daily-brief/releases/download/podcast/brief-20261205-1112.mp3"
+ "backup_url": "https://github.com/croyal008/daily-brief/releases/download/podcast/brief-20261207-1329.mp3"
 }
