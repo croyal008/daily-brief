@@ -1,0 +1,672 @@
+{
+ "date": "2026-12-08",
+ "generated_at": "2026-12-08T12:01:13+00:00",
+ "ai_summaries": true,
+ "topics": [
+  {
+   "id": "weather",
+   "name": "Weather",
+   "emoji": "🌤️",
+   "default_on": true
+  },
+  {
+   "id": "myteams",
+   "name": "My Teams",
+   "emoji": "🏆",
+   "default_on": true
+  },
+  {
+   "id": "local",
+   "name": "Local · San Antonio",
+   "emoji": "📍",
+   "default_on": true
+  },
+  {
+   "id": "us",
+   "name": "U.S.",
+   "emoji": "🇺🇸",
+   "default_on": true
+  },
+  {
+   "id": "politics",
+   "name": "Politics",
+   "emoji": "🏛️",
+   "default_on": true
+  },
+  {
+   "id": "world",
+   "name": "World",
+   "emoji": "🌍",
+   "default_on": true
+  },
+  {
+   "id": "tech",
+   "name": "Tech",
+   "emoji": "💻",
+   "default_on": true
+  },
+  {
+   "id": "science",
+   "name": "Science & Health",
+   "emoji": "🔬",
+   "default_on": true
+  },
+  {
+   "id": "business",
+   "name": "Business (light)",
+   "emoji": "💼",
+   "default_on": true
+  },
+  {
+   "id": "sports",
+   "name": "Sports",
+   "emoji": "🏈",
+   "default_on": false
+  },
+  {
+   "id": "culture",
+   "name": "Culture & Entertainment",
+   "emoji": "🎬",
+   "default_on": false
+  }
+ ],
+ "overview": [
+  {
+   "topic": "politics",
+   "text": "Hegseth has drafted an order to halt U.S. military support for Ukraine and redeploy some troops from Europe if the government shuts down."
+  },
+  {
+   "topic": "world",
+   "text": "Germany's far-right AfD won a vote to take power in Saxony-Anhalt, the first far-right state government since 1945."
+  },
+  {
+   "topic": "politics",
+   "text": "The Supreme Court hears arguments Tuesday on Arizona laws, including a proof-of-citizenship requirement for registering to vote."
+  },
+  {
+   "topic": "tech",
+   "text": "NASA released the first images from the Roman Space Telescope, including a 10-gigapixel view of the Milky Way's center."
+  },
+  {
+   "topic": "us",
+   "text": "Teens face murder charges over the fatal subway beating of Chinese immigrant and chef Jacky Liang in New York."
+  },
+  {
+   "topic": "tech",
+   "text": "The New York Times sued Musk's SpaceX AI unit, alleging Grok was trained on millions of its articles without permission."
+  }
+ ],
+ "upcoming": [
+  {
+   "team": "Spurs",
+   "opponent": "Grizzlies",
+   "home": false,
+   "matchup": "Spurs at Grizzlies",
+   "time": "8:30 PM",
+   "start": "2026-12-08T20:30:00-06:00",
+   "today": true,
+   "tv": "Prime Video, ERADM",
+   "record": "19-5",
+   "opp_record": "16-8",
+   "live": false
+  },
+  {
+   "team": "Cowboys",
+   "opponent": "Rams",
+   "home": false,
+   "matchup": "Cowboys at Rams",
+   "time": "3:25 PM",
+   "start": "2026-12-20T15:25:00-06:00",
+   "today": false,
+   "tv": "CBS",
+   "record": "5-8",
+   "opp_record": "7-5",
+   "live": false
+  },
+  {
+   "team": "UTSA",
+   "opponent": "Air Force",
+   "home": false,
+   "matchup": "UTSA at Air Force",
+   "time": "4:30 PM",
+   "start": "2026-12-23T16:30:00-06:00",
+   "today": false,
+   "tv": "ESPN",
+   "record": "11-2",
+   "opp_record": "9-3",
+   "live": false
+  }
+ ],
+ "stories": [
+  {
+   "headline": "❌ Cowboys 10, Seahawks 36",
+   "summary": "Final · at Seahawks · Record 5-8",
+   "stat": "",
+   "sources": [
+    {
+     "name": "ESPN recap",
+     "url": "https://www.espn.com/nfl/recap?gameId=401873108"
+    }
+   ],
+   "id": "team-dallas-cowboys",
+   "topic": "myteams",
+   "why": ""
+  },
+  {
+   "id": "us-2",
+   "topic": "us",
+   "headline": "Teens charged with murder in NYC subway beating of immigrant",
+   "summary": "Teenagers face murder charges in the fatal subway beating of Chinese immigrant and chef Jacky Liang. Grief and outrage are growing, as is shock over the suspects' ages.",
+   "why": "",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2026/12/07/nx-s1-6068180/death-of-chinese-immigrant-attacked-on-nyc-subway-sparks-outcry"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/video/teens-charged-murder-alleged-nyc-subway-beating-death-immigrant/"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/new-york-subway-teens-face-murder-over-chinese-immigrant-death?traffic_source=rss"
+    }
+   ],
+   "time": "2026-12-08T04:08:12+00:00"
+  },
+  {
+   "id": "us-3",
+   "topic": "us",
+   "headline": "Vietnam unveils $919 million Trump Tower plan amid tariff talks",
+   "summary": "Facing steep U.S. tariffs again and seeking a trade deal, Vietnam is favoring a Hanoi project that enriches the Trump family, on land linked to a Trump golf course developer.",
+   "why": "Shows how foreign trade talks may intersect with the president's family business interests.",
+   "sources": [
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/vietnam-trump-tower-trade-deal-tariffs/"
+    },
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/07/world/asia/vietnam-trump-tower-hanoi.html"
+    }
+   ],
+   "time": "2026-12-08T10:41:19+00:00"
+  },
+  {
+   "id": "us-6",
+   "topic": "us",
+   "headline": "DOJ finds no ongoing violations at Mississippi sheriff's department",
+   "summary": "The Justice Department says it found no ongoing civil rights violations by a Mississippi sheriff's department whose deputies tortured two Black men in a racist attack.",
+   "why": "",
+   "sources": [
+    {
+     "name": "ABC News",
+     "url": "https://abcnews.com/US/wireStory/doj-finds-ongoing-civil-rights-violations-sheriffs-department-138734003"
+    }
+   ],
+   "time": "2026-12-07T20:47:38+00:00"
+  },
+  {
+   "id": "politics-1",
+   "topic": "politics",
+   "headline": "Hegseth drafts order to halt Ukraine support if government shuts down",
+   "summary": "Pete Hegseth has drafted an order to halt U.S. military support for Ukraine and redeploy some troops from Europe if the U.S. government shuts down.",
+   "why": "A shutdown could directly alter U.S. military commitments in Europe and to Ukraine.",
+   "sources": [
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/hegseth-ukraine-aid-troops-europe-if-government-shutdown/"
+    },
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/07/us/politics/trump-government-shutdown-ukraine-aid.html"
+    }
+   ],
+   "time": "2026-12-08T11:44:33+00:00"
+  },
+  {
+   "id": "politics-2",
+   "topic": "politics",
+   "headline": "Supreme Court hears challenge to Arizona voter registration laws",
+   "summary": "The justices hear arguments Tuesday over Arizona voting laws, including one requiring proof of citizenship when registering with a state form.",
+   "why": "The ruling could define how much power states have over voter registration.",
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/08/us/politics/supreme-court-arizona-voter-registration.html"
+    },
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2026/12/08/nx-s1-6065568/supreme-court-rnc-mi-familia-vota-republican"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/supreme-court-to-hear-fight-over-arizona-voting-laws/"
+    }
+   ],
+   "time": "2026-12-08T10:03:35+00:00"
+  },
+  {
+   "id": "politics-4",
+   "topic": "politics",
+   "headline": "Two Guardians pitchers convicted in gambling conspiracy case",
+   "summary": "A jury found three-time All-Star closer Emmanuel Clase guilty on all charges tied to a scheme to rig pitches for bettors. A second pitcher was also convicted.",
+   "why": "",
+   "sources": [
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/cleveland-guardians-pitcher-emmanuel-clase-bribes-luiz-ortiz/"
+    },
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cwjd78p4v98zo?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "time": "2026-12-07T23:54:09+00:00"
+  },
+  {
+   "id": "world-6",
+   "topic": "world",
+   "headline": "Far-right AfD wins power in German state for first time since 1945",
+   "summary": "The Alternative for Germany won a vote to formally take power in Saxony-Anhalt, breaking the blockade against far-right parties since the end of the Nazi era.",
+   "why": "A major break in postwar German politics, with resistance already mobilizing.",
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/live/2026/12/08/world/germany-afd-far-right"
+    }
+   ],
+   "time": "2026-12-08T11:56:20+00:00"
+  },
+  {
+   "id": "world-2",
+   "topic": "world",
+   "headline": "Israel nears new government as Eisenkot faces remaining hurdles",
+   "summary": "Gadi Eisenkot says he is ready to form the next government, but hurdles remain, including the role of ultra-Orthodox parties and the military conscription issue.",
+   "why": "",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/how-israels-ultra-orthodox-parties-hold-spotlight-in-new-government?traffic_source=rss"
+    },
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cmkgv00kdye3o?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "time": "2026-12-08T10:35:51+00:00"
+  },
+  {
+   "id": "world-3",
+   "topic": "world",
+   "headline": "Australian man arrested on suspicion of spying for China",
+   "summary": "Police say the 40-year-old Sydney man compiled dossiers on Hong Kong democracy activists, religious leaders and Australian officials for China's top spy agency.",
+   "why": "",
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/07/world/asia/australia-china-spy-arrest.html"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/australian-man-arrested-on-suspicion-of-spying-for-china?traffic_source=rss"
+    }
+   ],
+   "time": "2026-12-08T08:37:19+00:00"
+  },
+  {
+   "id": "tech-1",
+   "topic": "tech",
+   "headline": "NASA's Roman telescope releases its first images",
+   "summary": "NASA released seven images from the Roman Space Telescope, including a 10-gigapixel view of the Milky Way's center and a billion-pixel image of the Carina Nebula Complex.",
+   "why": "",
+   "sources": [
+    {
+     "name": "Ars Technica",
+     "url": "https://arstechnica.com/space/2026/12/nasas-roman-telescope-opens-its-eyes-to-an-infinitude-of-galactic-wonders/"
+    },
+    {
+     "name": "The Verge",
+     "url": "https://www.theverge.com/science/1051726/nasa-roman-space-telescope-photos"
+    },
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cq782zn2p104o?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "time": "2026-12-08T02:25:21+00:00"
+  },
+  {
+   "id": "tech-2",
+   "topic": "tech",
+   "headline": "New York Times sues SpaceX AI unit over Grok copyright",
+   "summary": "The Times sued in San Francisco federal court, seeking billions in damages. It claims millions of its articles trained Grok, which allegedly recites Times content verbatim.",
+   "why": "A key test of how AI firms may use copyrighted journalism.",
+   "sources": [
+    {
+     "name": "The Verge",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright"
+    },
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/08/business/media/spacex-ai-new-york-times.html"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/science/2026/dec/08/new-york-times-sues-elon-musks-ai-company-for-copyright-infringement"
+    }
+   ],
+   "time": "2026-12-08T11:35:34+00:00"
+  },
+  {
+   "id": "tech-3",
+   "topic": "tech",
+   "headline": "UK to ban social media for under-16s from May",
+   "summary": "The government estimates about 200 services could meet the criteria, including YouTube, Facebook, Instagram, Snapchat and TikTok.",
+   "why": "",
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/ckn90qz0e4lyo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/8/uk-to-enforce-under-16-social-media-ban-from-may-2027?traffic_source=rss"
+    }
+   ],
+   "time": "2026-12-08T09:59:39+00:00"
+  },
+  {
+   "id": "science-6",
+   "topic": "science",
+   "headline": "State epidemiologists adopt new definition of measles-related death",
+   "summary": "A group of state epidemiologists voted Monday on a definition of measles-related deaths, a significant step in the states' disagreement with the CDC over what counts.",
+   "why": "Affects how measles deaths are counted and tracked nationwide.",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2026/12/08/nx-s1-6068167/public-health-group-releases-new-definition-for-measles-related-death"
+    }
+   ],
+   "time": "2026-12-08T09:45:39+00:00"
+  },
+  {
+   "id": "science-4",
+   "topic": "science",
+   "headline": "BBC finds AI gave step-by-step pipe bomb instructions",
+   "summary": "A BBC investigation found AI provided detailed steps to make and detonate a pipe bomb.",
+   "why": "Highlights gaps in AI safety safeguards.",
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/ck20v51z3zlzo?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "time": "2026-12-08T11:52:41+00:00"
+  },
+  {
+   "id": "science-9",
+   "topic": "science",
+   "headline": "Federal court blocks posting of unredacted 'USAID files'",
+   "summary": "A court ruled Monday against the Trump administration posting unredacted USAID emails and communications that included names of agency employees and partners.",
+   "why": "",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2026/12/07/g-s1-157890/trump-administration-usaid"
+    }
+   ],
+   "time": "2026-12-07T22:59:54+00:00"
+  },
+  {
+   "id": "business-11",
+   "topic": "business",
+   "headline": "Funding cuts force housing watchdog to end 150 fraud probes",
+   "summary": "Budget cuts by FHFA director Bill Pulte have caused a pullback in mortgage fraud investigations, according to the agency's inspector general.",
+   "why": "Less oversight of mortgage fraud affects the housing finance system.",
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/07/business/economy/housing-watchdog-fraud-pulte.html"
+    }
+   ],
+   "time": "2026-12-07T23:32:10+00:00"
+  },
+  {
+   "id": "business-6",
+   "topic": "business",
+   "headline": "Warren poised to lead Senate Banking Committee",
+   "summary": "The Massachusetts Democrat is expected to lead the panel and examine AI risks and the Trump administration's rollback of regulations.",
+   "why": "",
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/07/us/politics/elizabeth-warren-banking-committee-trump-huang.html"
+    }
+   ],
+   "time": "2026-12-07T18:24:16+00:00"
+  },
+  {
+   "id": "business-5",
+   "topic": "business",
+   "headline": "Chinese electric cars gain ground in Europe",
+   "summary": "In Italy, Leapmotor's tiny T03 arrived about 27 months ago and has become the country's best-selling electric vehicle.",
+   "why": "Signals a shift in the global auto market.",
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/08/business/leapmotor-stellantis-fiat-ev-china.html"
+    }
+   ],
+   "time": "2026-12-08T10:01:46+00:00"
+  },
+  {
+   "id": "sports-1",
+   "topic": "sports",
+   "headline": "Messi to decide on retirement 'year by year'",
+   "summary": "Lionel Messi says he will decide on his future annually as he seeks to rediscover his love of the game after six very difficult months.",
+   "why": "",
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/sport/football/articles/c6rrgpldlqk9o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/sports/2026/12/8/lionel-messi-argentina-football-future-inter-miami-major-league-soccer-mls?traffic_source=rss"
+    }
+   ],
+   "time": "2026-12-08T07:22:25+00:00"
+  },
+  {
+   "id": "sports-2",
+   "topic": "sports",
+   "headline": "Ethiopian athlete Firehiwot Gesese found killed at home",
+   "summary": "The 20-year-old steeplechaser was found dead in Addis Ababa. Her husband is named as a suspect and police say he took his own life.",
+   "why": "",
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/c9ly4rkzg0d8o?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "time": "2026-12-08T11:15:45+00:00"
+  },
+  {
+   "id": "sports-3",
+   "topic": "sports",
+   "headline": "Pochettino's attacking tactics need time but early signs impressive",
+   "summary": "Manchester United's Premier League win against Coventry was their best performance under Mauricio Pochettino - so what did he do differently?",
+   "why": "",
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/sport/football/articles/cwj3k78d4pepo?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "time": "2026-12-08T06:50:32+00:00"
+  },
+  {
+   "id": "culture-2",
+   "topic": "culture",
+   "headline": "Kennedy Center Honors held off-site for first time",
+   "summary": "Monday's ceremony, the first outside the Kennedy Center, honored David Mamet, Andy Garcia and Paul Anka, among others.",
+   "why": "",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2026/12/08/nx-s1-6060822/kennedy-center-honors-celebrates-paul-anka-david-foster-and-more"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/trump-kennedy-center-construction-renovation-renderings/"
+    },
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/07/arts/kennedy-center-honors-controversy.html"
+    }
+   ],
+   "time": "2026-12-08T09:43:12+00:00"
+  },
+  {
+   "id": "culture-1",
+   "topic": "culture",
+   "headline": "Best Classical Music Performances and Albums of 2026",
+   "summary": "A one-night-only Yo-Yo Ma performance, a “The Wealth of Nations” oratorio and Mitsuko Uchida’s final recording of Beethoven sonatas were among this year’s highlights.",
+   "why": "",
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/08/arts/music/best-opera-classical-music-2026.html"
+    }
+   ],
+   "time": "2026-12-08T10:00:51+00:00"
+  },
+  {
+   "id": "culture-3",
+   "topic": "culture",
+   "headline": "I'm A Celebrity 2026 winner crowned in series final",
+   "summary": "Leigh Francis, Chloe Burrows and Wayne Rooney did battle to be crowned king or queen of the jungle.",
+   "why": "",
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cm8x07r10gd4o?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "time": "2026-12-07T22:47:03+00:00"
+  }
+ ],
+ "weather": {
+  "location": "San Antonio, TX",
+  "today": {
+   "date": "2026-12-08",
+   "emoji": "☁️",
+   "desc": "Cloudy",
+   "summary": "Cloudy today, with a high of 56° and a low of 41°. No rain expected.",
+   "high": 56,
+   "low": 41,
+   "rain": 6,
+   "feels_high": 49,
+   "feels_low": 36,
+   "precip_in": 0,
+   "wind": 8,
+   "gust": 16,
+   "uv": 2,
+   "sunrise": "7:16 AM",
+   "sunset": "5:35 PM",
+   "slots": [
+    {
+     "label": "Morning",
+     "temp": 44,
+     "emoji": "☁️",
+     "desc": "Cloudy",
+     "rain": 1
+    },
+    {
+     "label": "Midday",
+     "temp": 53,
+     "emoji": "☁️",
+     "desc": "Cloudy",
+     "rain": 3
+    },
+    {
+     "label": "Afternoon",
+     "temp": 56,
+     "emoji": "☁️",
+     "desc": "Cloudy",
+     "rain": 1
+    },
+    {
+     "label": "Evening",
+     "temp": 52,
+     "emoji": "☁️",
+     "desc": "Cloudy",
+     "rain": 2
+    }
+   ]
+  },
+  "days": [
+   {
+    "date": "2026-12-09",
+    "emoji": "🌦️",
+    "desc": "Light drizzle",
+    "high": 56,
+    "low": 46,
+    "rain": 26
+   },
+   {
+    "date": "2026-12-10",
+    "emoji": "☀️",
+    "desc": "Clear",
+    "high": 69,
+    "low": 50,
+    "rain": 0
+   },
+   {
+    "date": "2026-12-11",
+    "emoji": "☁️",
+    "desc": "Cloudy",
+    "high": 69,
+    "low": 47,
+    "rain": 7
+   },
+   {
+    "date": "2026-12-12",
+    "emoji": "☁️",
+    "desc": "Cloudy",
+    "high": 73,
+    "low": 58,
+    "rain": 7
+   },
+   {
+    "date": "2026-12-13",
+    "emoji": "🌦️",
+    "desc": "Showers",
+    "high": 77,
+    "low": 52,
+    "rain": 19
+   },
+   {
+    "date": "2026-12-14",
+    "emoji": "☀️",
+    "desc": "Clear",
+    "high": 58,
+    "low": 45,
+    "rain": 8
+   },
+   {
+    "date": "2026-12-15",
+    "emoji": "☁️",
+    "desc": "Cloudy",
+    "high": 63,
+    "low": 45,
+    "rain": 4
+   }
+  ]
+ }
+}

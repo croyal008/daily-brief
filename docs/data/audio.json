@@ -1,8 +1,8 @@
 {
- "date": "2026-12-07",
- "generated_at": "2026-12-07T13:26:59+00:00",
- "url": "https://cdn.jsdelivr.net/gh/croyal008/daily-brief@fe67dff0bf8c03b03f3ca033f6eee3d100e365ba/brief-20261207-1329.mp3",
- "duration": 435.4,
+ "date": "2026-12-08",
+ "generated_at": "2026-12-08T12:01:13+00:00",
+ "url": "https://cdn.jsdelivr.net/gh/croyal008/daily-brief@588caac5828de53bbc8148d2bb01abac7477afe4/brief-20261208-1203.mp3",
+ "duration": 337.8,
  "voice": "Azure en-US-Phoebe:DragonHDOmniLatestNeural",
  "style": "host",
  "chapters": [
@@ -11,85 +11,85 @@
    "label": "Intro",
    "sid": null,
    "topic": null,
-   "text": "Morning. It's Monday, December seventh, and the Cowboys play tonight, a Schumer exit is on the books, and the Pentagon has decided the problem with shooting your own jet down is the vocabulary. Let's get into it."
+   "text": "Morning. It's Tuesday, December 8th, and we've got a pitching scandal, a jungle king, a very tall Trump-branded building, and a Spurs game tonight. Let's get into it."
   },
   {
-   "t": 11.15,
+   "t": 10.35,
    "label": "🌤️ Weather",
    "sid": null,
    "topic": "weather",
-   "text": "San Antonio gets a cloudy, windy one today. It starts at 50, climbs to 62 this afternoon, then drops to 53 by evening, and it feels more like 43 to 56 with gusts up to 30 miles an hour. So bring a jacket, and maybe hold onto your hat. No rain. Tuesday stays cloudy at 60, Wednesday brings drizzle and 70, then Thursday and Friday go clear and mild."
+   "text": "San Antonio is cloudy and chilly today. It starts around 44 and feels more like the mid-30s, tops out at 56, and there's no rain, just a light breeze. Grab a jacket for the morning. Wednesday brings some drizzle, then Thursday clears up and hits 69. Saturday gets to 73, and Sunday's the warmest at 77 with a few showers."
   },
   {
-   "t": 35.2,
-   "label": "🏈 Sports",
-   "sid": "sports-3",
-   "topic": "sports",
-   "text": "The Cowboys, five and seven, are at the Seahawks, six and five, tonight at 7:15 on ESPN and ABC. The big question is the kicker. Brandon Aubrey is the highest-paid kicker in the league on a four-year, 28 million dollar extension, and he's missed six field goals through twelve weeks, one shy of his career high. He's 21 of 27 with two blocked, and not every miss is his fault. But the Thanksgiving one stings. Dallas led Philly 31 to 10, lost 39 to 38, and Aubrey missed a 40-yarder with 3:27 left. His take: he just watches the film. Fine. Let's hope the film gets a happier ending tonight."
+   "t": 32.6,
+   "label": "🏆 My Teams",
+   "sid": "team-dallas-cowboys",
+   "topic": "myteams",
+   "text": "Cowboys fans, I'm sorry. Dallas got run out of Seattle, 36 to 10, and now sits at 5 and 8. That's not a loss so much as a public exit interview. Playoff math is basically a ghost story at this point."
   },
   {
-   "t": 73.15,
-   "label": "🏈 Sports",
-   "sid": "sports-1",
-   "topic": "sports",
-   "text": "Shedeur Sanders high-stepped the Browns into the playoff conversation. Cleveland upset the AFC North-leading Bengals 27 to 10 to go to seven and five, in Sanders' first start since Deshaun Watson went down with a season-ending leg injury. Sanders threw for 209 yards and two touchdowns with no picks, and ran for a game-high 75. Only Josh Allen and Lamar Jackson, both former MVPs, have had a game like that since 2023. He's also the first Browns player with 200 passing and 70 rushing yards in a game since Otto Graham in the 1950 championship. Yes, 1950. And the 66-yard touchdown to KC Concepcion was a laser on third and ten, which answers some of the questions about his arm. Cleveland hasn't made the playoffs since 2023, so suddenly they're allowed to dream."
+   "t": 44.9,
+   "label": "🏆 My Teams",
+   "sid": null,
+   "topic": "myteams",
+   "text": "Better news for tonight. The Spurs, 19 and 5, head to Memphis to face the Grizzlies, who are 16 and 8, so this is a real test. Tip is 8:30 and it's on Prime Video."
   },
   {
-   "t": 117.4,
-   "label": "🏈 Sports",
-   "sid": "sports-2",
-   "topic": "sports",
-   "text": "Manchester City just had their homework published, all 958 pages of it. In September an independent commission found the club guilty of all but one of the financial charges. Now the unredacted report names nine officials in what it calls a circle of trust, people who knew about the disguised funding scheme and how it worked. Chairman Khaldoon Al Mubarak, chief executive Ferran Soriano and director Simon Pearce are among them. The report says sham contracts inflated the club's finances by 920 million pounds, 830 million of it through sponsorship deals, plus 90 million in hidden expenses, including payments to Roberto Mancini and Yaya Toure. Now the football regulator says it has concerns about whether those individuals are suitable to run a club, and it can remove directors. City deny everything and call the ruling unsafe. Their appeal could start as soon as the week of December fourteenth, with a decision in the new year."
-  },
-  {
-   "t": 166.8,
-   "label": "🌍 World",
-   "sid": "world-2",
-   "topic": "world",
-   "text": "Last Friday an American F-16 went down near the Strait of Hormuz, and it turns out another American aircraft shot at it. The pilot ejected and a drone boat picked him up. He's in good condition, and nobody is disputing that part. The Pentagon's response was to announce it's retiring the phrase friendly fire in favor of incorrect targeting, because as spokesman Sean Parnell put it, there's nothing friendly about it. Sure. The jet is in the sea either way, but now the paperwork sounds better. Iran's foreign ministry spokesman couldn't resist, saying it wouldn't claim credit for such a display of skill and hoping it gets repeated more often. There's also a political side. Gulf mediators are urging Democrats not to oppose the Iran war in a way that makes Tehran think the pressure is easing, while Democrats threaten to defund it, including the naval blockade, when the new Congress arrives."
-  },
-  {
-   "t": 212.9,
-   "label": "🏛️ Politics",
-   "sid": "politics-1",
-   "topic": "politics",
-   "text": "Here's an odd one from The New York Times. In 2024, TikTok agreed to pay 400 million dollars over accusations it violated children's privacy rules. Settlements like that normally go to the Treasury or to people who were harmed. Instead, 300 million of it ended up in a National Park Service account set up to collect anonymous donations for Trump's projects in Washington, including the stalled arch and the White House ballroom. The settlement only said the money would go to the Treasurer of the United States, and nobody announced the detour. The Justice Department acknowledged it only after the Times noticed a mysterious 300 million dollars in the donations account and started tracing it. So a fine for mishandling kids' data is paying for a ballroom. As anonymous donations go, that one was involuntary. TikTok didn't respond to requests for comment."
-  },
-  {
-   "t": 258.75,
+   "t": 54.75,
    "label": "🏛️ Politics",
    "sid": "politics-4",
    "topic": "politics",
-   "text": "Chuck Schumer says he won't run again in 2028. He's 76, he got into politics at 24 in the New York State Assembly, and he announced it Sunday after more than fifty years. The timing is the interesting part. Last week he won another term as top Senate Democrat, beating back a challenge from Chris Van Hollen despite a pledge from many incoming members not to back him. He'd refused to say it would be his last term until he'd locked down the leader job on his own terms. So: get the promotion first, then give your notice. Brian Schatz of Hawaii, his deputy, is seen as the likely heir. But Schumer has a nearer problem. He has to help keep the government open before the Friday funding deadline."
+   "text": "For the first time ever, Major League Baseball players have been convicted of crimes tied to sports betting. A federal jury found Cleveland Guardians closer Emmanuel Clase, a three-time All-Star, guilty on every charge. His teammate Luis Ortiz was convicted of money laundering and acquitted on the rest. The case was about prop bets, where you wager on one player's tiny moment, like whether a single pitch is a ball or a strike. Prosecutors said Clase fixed eighteen pitches and Ortiz two, in exchange for kickbacks. The bettors texted about pitches as chickens and roosters, which is a bold code for people whose whole plan was throwing balls on purpose. Sportsbooks flagged the suspicious bets, and MLB sent both pitchers home without pay back in July 2025."
   },
   {
-   "t": 295.8,
+   "t": 93.25,
+   "label": "🎬 Culture & Entertainment",
+   "sid": "culture-3",
+   "topic": "culture",
+   "text": "Wayne Rooney is the king of the jungle. The former England captain won I'm A Celebrity, beating comedian Leigh Francis and Love Island alum Chloe Burrows in the final. His trophy case already had a Champions League and five Premier League titles from Manchester United, but apparently this was the one missing. He went in saying he wanted to bring the title back to the Rooney household, because his wife Coleen finished second two years ago. So he's now one up on Coleen, and I'd guess that comes up at dinner for the rest of their lives. The show's other big drama was between Mariella Frostrup and AJ Odudu. Almost 900 people complained to Ofcom, Britain's media regulator, about alleged bullying."
+  },
+  {
+   "t": 129.1,
+   "label": "🎬 Culture & Entertainment",
+   "sid": "culture-2",
+   "topic": "culture",
+   "text": "The Kennedy Center Honors went ahead last night, but not at the Kennedy Center. For the first time, it was held off-site, at the Capital One Arena downtown, honoring David Mamet, Andy Garcia and Paul Anka, among others. That's because a federal judge ruled Friday that the center can close its main building for renovations. The same judge kept a block on putting Trump's name on the building, so he gets the demolition crew but not the lettering. Trump says construction starts in the not-too-distant future and calls it fully financed. He originally said the building would close for two years. So the nation's top arts honor spent a night at the arena where basketball and hockey teams play. Sure, why not."
+  },
+  {
+   "t": 164.0,
    "label": "🇺🇸 U.S.",
-   "sid": "us-5",
+   "sid": "us-3",
    "topic": "us",
-   "text": "A strong tornado hit Siloam Springs, Arkansas, a city of under 25,000 near the Oklahoma line, in the early hours of Sunday. The National Weather Service says the damage fits an EF3, with winds of 136 to 165 miles an hour. More than 200 buildings were destroyed or damaged, and between 25 and 30 people were taken for treatment. No deaths were reported. Resident Denise Flores-Wendt woke around midnight to what she called the most ominous-sounding wind tunnel you could imagine. The tornado passed just down her street, and she later found a duplex completely gone and roofs blown off several homes. The same storm system also spun up twisters in Alabama, Louisiana, Texas and Mississippi."
+   "text": "Vietnam has unveiled plans for an 86-story Trump Tower in Hanoi. It would be the tallest building in the city, at about 1,181 feet and 919 million dollars, going up near the city's West Lake. Construction is due to start in 2027 and wrap in 2033. The documents say the investor will be picked under special circumstances, and I think we can guess one of them. Timing is the interesting part. Vietnam is negotiating with Washington to avoid tariffs of up to 35 percent, which could drop to 20 if a deal lands. The watchdog group Citizens for Responsibility and Ethics in Washington counts 23 Trump-branded projects abroad this term and says they create massive conflicts of interest. Nothing says trade talks like a very tall thank-you note."
   },
   {
-   "t": 334.9,
+   "t": 207.35,
+   "label": "🏛️ Politics",
+   "sid": "politics-1",
+   "topic": "politics",
+   "text": "Defense Secretary Pete Hegseth has drafted a memo to halt all U.S. military support for Ukraine and pull some forces out of Europe if Congress can't agree on funding and the government shuts down. Trump said the same on Truth Social, adding that all foreign aid would stop. There are roughly 80,000 U.S. troops in Europe, and the memo doesn't say how many would move or where. A shutdown normally means closed national parks and late paychecks, not a war getting defunded. Ukrainian President Volodymyr Zelenskyy, speaking in Finland, said this isn't the first time Washington has threatened to cut aid and that Ukraine has found a way through before. He still hopes it doesn't come to that."
+  },
+  {
+   "t": 242.3,
    "label": "💻 Tech",
-   "sid": "tech-1",
+   "sid": "tech-2",
    "topic": "tech",
-   "text": "The first trailer for Spider-Man: Beyond the Spider-Verse is out, after a long wait since the 2023 cliffhanger. It went out in theaters first, with the re-release of Spider-Man: Brand New Day, and now it's online. Miles Morales is on the run from Miguel O'Hara's Spider Society, the army of Spider-People from across the multiverse. He's also stuck in a universe where he meets the Prowler, a version of himself who never became Spider-Man. His father's life is at stake, and he has to find his way home. So the multiverse is mostly background, and the real fight is Miles against Miles, which is the cheapest therapy-session-turned-action-movie premise there is. Shameik Moore is back, along with Jharrel Jerome, Hailee Steinfeld, Brian Tyree Henry and Oscar Isaac."
+   "text": "The New York Times is suing Elon Musk's SpaceX, which now houses his AI unit, over Grok, the chatbot. The suit, filed in San Francisco federal court, says Grok was trained on millions of Times articles and sometimes spits out verbatim chunks. The paper says that's a great reason not to subscribe, and it's seeking billions in damages. SpaceX never asked permission or paid, the Times says, despite a well-established market for licensing news content. This is the Times' latest AI lawsuit. It already sued Microsoft and OpenAI in 2023, then Perplexity, and last month it went after the company behind the Brave browser. Apparently, to Grok, a paywall is more of a suggestion."
   },
   {
-   "t": 375.1,
+   "t": 279.45,
    "label": "⚡ Quick hits",
    "sid": null,
    "topic": null,
-   "text": "Quick hits. Israel's opposition leader Gadi Eisenkot says he has the votes to form a government and end Netanyahu's run. His post said simply, I did it, and a confidence vote must happen within the week. Tesla and SpaceX called off merger talks because they couldn't agree on terms, mainly valuation, and Tesla shares fell about eight and a half percent before the market opened. A deal like that would have been the biggest in corporate history. Thomas Begay, one of the last surviving Navajo Code Talkers, has died at about 101. He was among some 400 Navajo Marines whose language became a code the Japanese never cracked. The HBO Max Harry Potter series starts Christmas Day, and Janet McTeer says all the teachers have fallen in their robes on the moving staircases. And the military says it blew up another alleged drug boat in the Caribbean, killing two, bringing the toll to at least 248 since September 2025, with no evidence of drugs offered this time either."
+   "text": "A few quick ones. NASA released the first seven images from its new Roman Space Telescope, including a ten-gigapixel view of the center of the Milky Way. Its field of view is a hundred times wider than Hubble's, and science operations begin in early January. Britain will ban social media for under-16s starting May 26th, covering YouTube, Instagram, Snapchat, TikTok and more, while WhatsApp, Spotify and Duolingo are exempt. Lionel Messi, 39, says he'll decide on retirement year by year after six very difficult months that included the death of his father in August. In New York, three teenagers are charged with murder in the subway beating of Jacky Liang, a 42-year-old Chinese immigrant and chef who was heading home from an eleven-hour shift. He died last Friday, and thousands rallied over the weekend. And in Israel, former military chief Gadi Eisenkot says he's ready to form a government, but it would be a minority one, and the confidence vote won't come before Thursday."
   },
   {
-   "t": 427.25,
+   "t": 333.15,
    "label": "Wrapping up",
    "sid": null,
    "topic": null,
-   "text": "That's your Monday. Enjoy the wind, keep an eye on Seattle tonight, and if you see a kicker lining up with the game on the line, maybe look away. Talk tomorrow."
+   "text": "That's your Tuesday. Bundle up this morning, and go Spurs tonight. See you tomorrow."
   }
  ],
- "backup_url": "https://github.com/croyal008/daily-brief/releases/download/podcast/brief-20261207-1329.mp3"
+ "backup_url": "https://github.com/croyal008/daily-brief/releases/download/podcast/brief-20261208-1203.mp3"
 }
