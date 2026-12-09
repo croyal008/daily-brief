@@ -1,8 +1,8 @@
 {
- "date": "2026-12-08",
- "generated_at": "2026-12-08T12:01:13+00:00",
- "url": "https://cdn.jsdelivr.net/gh/croyal008/daily-brief@588caac5828de53bbc8148d2bb01abac7477afe4/brief-20261208-1203.mp3",
- "duration": 337.8,
+ "date": "2026-12-09",
+ "generated_at": "2026-12-09T11:44:15+00:00",
+ "url": "https://cdn.jsdelivr.net/gh/croyal008/daily-brief@bc897c34bfb302a6ea35ddc6b3114dbefaeda9a0/brief-20261209-1146.mp3",
+ "duration": 376.2,
  "voice": "Azure en-US-Phoebe:DragonHDOmniLatestNeural",
  "style": "host",
  "chapters": [
@@ -11,85 +11,85 @@
    "label": "Intro",
    "sid": null,
    "topic": null,
-   "text": "Morning. It's Tuesday, December 8th, and we've got a pitching scandal, a jungle king, a very tall Trump-branded building, and a Spurs game tonight. Let's get into it."
+   "text": "Morning. It's Wednesday, December ninth. The Spurs are headed to a final, an ICE shooting has San Antonio's city council reaching for the biggest lever it can find, and the CEO of Nvidia is having a very awkward hearing season. Let's get into it."
   },
   {
-   "t": 10.35,
+   "t": 15.05,
    "label": "🌤️ Weather",
    "sid": null,
    "topic": "weather",
-   "text": "San Antonio is cloudy and chilly today. It starts around 44 and feels more like the mid-30s, tops out at 56, and there's no rain, just a light breeze. Grab a jacket for the morning. Wednesday brings some drizzle, then Thursday clears up and hits 69. Saturday gets to 73, and Sunday's the warmest at 77 with a few showers."
+   "text": "Cloudy all day in San Antonio, high of 68, low of 48, and no rain. You start the morning around 52, hit 66 by midday, then slide to 56 in the evening. With a light breeze it feels more like 45 to 63, so grab a light jacket. Thursday dips to 42 overnight, Friday brings a little drizzle, and Saturday jumps to 77."
   },
   {
-   "t": 32.6,
+   "t": 36.7,
    "label": "🏆 My Teams",
-   "sid": "team-dallas-cowboys",
+   "sid": "team-san-antonio-spurs",
    "topic": "myteams",
-   "text": "Cowboys fans, I'm sorry. Dallas got run out of Seattle, 36 to 10, and now sits at 5 and 8. That's not a loss so much as a public exit interview. Playoff math is basically a ghost story at this point."
-  },
-  {
-   "t": 44.9,
-   "label": "🏆 My Teams",
-   "sid": null,
-   "topic": "myteams",
-   "text": "Better news for tonight. The Spurs, 19 and 5, head to Memphis to face the Grizzlies, who are 16 and 8, so this is a real test. Tip is 8:30 and it's on Prime Video."
+   "text": "Spurs 109, Grizzlies 91, and that makes them 20 and 5. Victor Wembanyama had 35 points, 14 rebounds and 3 blocks, which is starting to look like his standard order. The win punches San Antonio's ticket to the NBA Cup final, Friday against the Celtics at Hinkle Fieldhouse in Indianapolis."
   },
   {
    "t": 54.75,
-   "label": "🏛️ Politics",
-   "sid": "politics-4",
-   "topic": "politics",
-   "text": "For the first time ever, Major League Baseball players have been convicted of crimes tied to sports betting. A federal jury found Cleveland Guardians closer Emmanuel Clase, a three-time All-Star, guilty on every charge. His teammate Luis Ortiz was convicted of money laundering and acquitted on the rest. The case was about prop bets, where you wager on one player's tiny moment, like whether a single pitch is a ball or a strike. Prosecutors said Clase fixed eighteen pitches and Ortiz two, in exchange for kickbacks. The bettors texted about pitches as chickens and roosters, which is a bold code for people whose whole plan was throwing balls on purpose. Sportsbooks flagged the suspicious bets, and MLB sent both pitchers home without pay back in July 2025."
+   "label": "🏈 Sports",
+   "sid": "sports-1",
+   "topic": "sports",
+   "text": "So, Friday. Boston got there by beating Atlanta 111 to 97, with Jayson Tatum putting up 33 points and 10 rebounds. The Spurs are in this final for the second year running, and last year they lost it to the Knicks and then lost to the Knicks again in the Finals, so they'd like a different ending. Wemby is the reason to like their chances. Over his last seven games he's averaging nearly 40 points, 13 rebounds and just over three blocks, shooting 41 percent from three. Against Memphis he scored 20 in the first quarter and outscored the Grizzlies by himself. He's nearly seven and a half feet tall and spinning baseline for dunks that look like Kobe Bryant's. There should be a rule against that. CBS says he's taken control of the MVP race, and it's hard to argue."
   },
   {
-   "t": 93.25,
-   "label": "🎬 Culture & Entertainment",
-   "sid": "culture-3",
-   "topic": "culture",
-   "text": "Wayne Rooney is the king of the jungle. The former England captain won I'm A Celebrity, beating comedian Leigh Francis and Love Island alum Chloe Burrows in the final. His trophy case already had a Champions League and five Premier League titles from Manchester United, but apparently this was the one missing. He went in saying he wanted to bring the title back to the Rooney household, because his wife Coleen finished second two years ago. So he's now one up on Coleen, and I'd guess that comes up at dinner for the rest of their lives. The show's other big drama was between Mariella Frostrup and AJ Odudu. Almost 900 people complained to Ofcom, Britain's media regulator, about alleged bullying."
+   "t": 95.85,
+   "label": "📍 Local · San Antonio",
+   "sid": "local-1",
+   "topic": "local",
+   "text": "Now to the ICE shooting near a San Antonio strip mall, where the story keeps getting more uncomfortable. A source at SAPD says the ICE officer claimed he meant to draw his Taser and pulled his gun instead. Neither ICE officer turned on a body camera, so for now that account is the one we've got. City council members responded by filing a resolution asking the federal government to abolish ICE and overhaul the immigration system. A city council can't actually shut down a federal agency, so think of it as a very loud letter. Meanwhile, Texas Governor-elect Gina Hinojosa was in town meeting local leaders on disaster preparedness, and she also got into ICE, those 1,500 dollar checks she's promised, and education."
   },
   {
-   "t": 129.1,
-   "label": "🎬 Culture & Entertainment",
-   "sid": "culture-2",
-   "topic": "culture",
-   "text": "The Kennedy Center Honors went ahead last night, but not at the Kennedy Center. For the first time, it was held off-site, at the Capital One Arena downtown, honoring David Mamet, Andy Garcia and Paul Anka, among others. That's because a federal judge ruled Friday that the center can close its main building for renovations. The same judge kept a block on putting Trump's name on the building, so he gets the demolition crew but not the lettering. Trump says construction starts in the not-too-distant future and calls it fully financed. He originally said the building would close for two years. So the nation's top arts honor spent a night at the arena where basketball and hockey teams play. Sure, why not."
+   "t": 134.95,
+   "label": "💼 Business (light)",
+   "sid": "business-1",
+   "topic": "business",
+   "text": "Jensen Huang, the CEO of Nvidia, has now seen the Justice Department indict a Chinese electronics executive named Shuwei Shao. Prosecutors say Shao worked with Megaspeed, a Singapore data center company, to funnel servers packed with Nvidia chips to China in violation of export controls. Prosecutors also say he owns another company that makes parts for Chinese missile and radar systems. Here's the juicy part. Huang has admitted to an extramarital affair with a former Megaspeed executive, Alice Huang, who is accused of acting as an agent for China to get those chips. Megaspeed denies wrongdoing, and China denies she's one of its assets. Huang told the Senate Banking Committee he doesn't believe Megaspeed diverted chips, quote, to the best of my knowledge. That's a lot of weight on a phrase from a man who was sleeping with the executive in question. Nvidia says it's cooperating."
   },
   {
-   "t": 164.0,
-   "label": "🇺🇸 U.S.",
-   "sid": "us-3",
-   "topic": "us",
-   "text": "Vietnam has unveiled plans for an 86-story Trump Tower in Hanoi. It would be the tallest building in the city, at about 1,181 feet and 919 million dollars, going up near the city's West Lake. Construction is due to start in 2027 and wrap in 2033. The documents say the investor will be picked under special circumstances, and I think we can guess one of them. Timing is the interesting part. Vietnam is negotiating with Washington to avoid tariffs of up to 35 percent, which could drop to 20 if a deal lands. The watchdog group Citizens for Responsibility and Ethics in Washington counts 23 Trump-branded projects abroad this term and says they create massive conflicts of interest. Nothing says trade talks like a very tall thank-you note."
-  },
-  {
-   "t": 207.35,
+   "t": 182.1,
    "label": "🏛️ Politics",
    "sid": "politics-1",
    "topic": "politics",
-   "text": "Defense Secretary Pete Hegseth has drafted a memo to halt all U.S. military support for Ukraine and pull some forces out of Europe if Congress can't agree on funding and the government shuts down. Trump said the same on Truth Social, adding that all foreign aid would stop. There are roughly 80,000 U.S. troops in Europe, and the memo doesn't say how many would move or where. A shutdown normally means closed national parks and late paychecks, not a war getting defunded. Ukrainian President Volodymyr Zelenskyy, speaking in Finland, said this isn't the first time Washington has threatened to cut aid and that Ukraine has found a way through before. He still hopes it doesn't come to that."
+   "text": "Alexandria Ocasio-Cortez is running for the Senate in 2028. She announced it Tuesday in a short video shot at a restaurant in her Queens district, just days after Chuck Schumer said he's retiring. Funny how that works. She reminded everyone that eight years ago she was a 28-year-old first-time candidate who knocked off a senior Democratic incumbent, and the pitch hasn't changed much: the rich get richer, and the working class gets squeezed. The bigger news may be what she isn't doing. By picking the Senate, she's skipping a presidential run, which leaves the Democratic 2028 field wide open. Oh, and Nancy Pelosi also said her goodbyes to Congress this week, so New York Democrats are having a very busy Tuesday."
   },
   {
-   "t": 242.3,
-   "label": "💻 Tech",
-   "sid": "tech-2",
-   "topic": "tech",
-   "text": "The New York Times is suing Elon Musk's SpaceX, which now houses his AI unit, over Grok, the chatbot. The suit, filed in San Francisco federal court, says Grok was trained on millions of Times articles and sometimes spits out verbatim chunks. The paper says that's a great reason not to subscribe, and it's seeking billions in damages. SpaceX never asked permission or paid, the Times says, despite a well-established market for licensing news content. This is the Times' latest AI lawsuit. It already sued Microsoft and OpenAI in 2023, then Perplexity, and last month it went after the company behind the Brave browser. Apparently, to Grok, a paywall is more of a suggestion."
+   "t": 220.45,
+   "label": "🌍 World",
+   "sid": "world-3",
+   "topic": "world",
+   "text": "In eastern Germany, the far-right AfD, the Alternative for Germany, just took the keys to a state. Ulrich Siegmund was elected premier of Saxony-Anhalt, the first far-right leader of a German state since the Nazi era. He got 44 votes in a secret ballot, which means five lawmakers from other parties backed him. Mainstream parties had long promised a firewall against working with the AfD, and Siegmund declared in a victory video that it no longer exists. The swearing-in was interrupted by a fire alarm, which is the most on-the-nose thing a building has ever done. Chancellor Friedrich Merz called it a profound turning point but insisted German democracy is strong. The outgoing premier, Sven Schulze, said through tears that he hopes the five defectors regret it for the rest of their lives."
   },
   {
-   "t": 279.45,
+   "t": 264.0,
+   "label": "🇺🇸 U.S.",
+   "sid": "us-1",
+   "topic": "us",
+   "text": "The Supreme Court is hearing a case about sending migrants to countries that aren't theirs. Advocates say more than 29,000 people have been deported to at least 31 third countries since January 2025, most to Mexico, but a growing number to African nations, including the Central African Republic and South Sudan. The Homeland Security policy at issue lets officials do it without telling the person where they're going or letting them fight it, as long as the receiving country gives blanket assurances it won't harm them. Basically the honor system, with an invoice. Senate Democrats say the administration has committed at least 410 million dollars to make these deals work, including 81 million in direct payments. Lower courts have found the policy violates due process, and now the justices get to weigh in."
+  },
+  {
+   "t": 305.85,
+   "label": "🎬 Culture & Entertainment",
+   "sid": "culture-1",
+   "topic": "culture",
+   "text": "Frank Miller has died at 69. He's the comic writer and artist behind Batman: The Dark Knight Returns, Sin City and 300, and he wrote some of the most influential Daredevil stories ever, including creating The Hand, the ninja clan that just showed up in this year's Spider-Man movie. His family says the cause was atherosclerotic cardiovascular disease. He was working professionally as a teenager and ended up defining the hard-boiled, noir look of modern comics. His brother Steve shared a room with him for 17 years in Vermont and said, quote, I had several hobbies. He had one."
+  },
+  {
+   "t": 337.55,
    "label": "⚡ Quick hits",
    "sid": null,
    "topic": null,
-   "text": "A few quick ones. NASA released the first seven images from its new Roman Space Telescope, including a ten-gigapixel view of the center of the Milky Way. Its field of view is a hundred times wider than Hubble's, and science operations begin in early January. Britain will ban social media for under-16s starting May 26th, covering YouTube, Instagram, Snapchat, TikTok and more, while WhatsApp, Spotify and Duolingo are exempt. Lionel Messi, 39, says he'll decide on retirement year by year after six very difficult months that included the death of his father in August. In New York, three teenagers are charged with murder in the subway beating of Jacky Liang, a 42-year-old Chinese immigrant and chef who was heading home from an eleven-hour shift. He died last Friday, and thousands rallied over the weekend. And in Israel, former military chief Gadi Eisenkot says he's ready to form a government, but it would be a minority one, and the confidence vote won't come before Thursday."
+   "text": "Quick hits. The House unveiled a stopgap bill funding the government through March 19 to dodge a Friday midnight shutdown, while the Senate chases a bigger deal. The Senate also failed 49 to 50 to block Trump's 30-year nuclear technology deal with Saudi Arabia. The Fed is widely expected to hike rates a quarter point today, with inflation still stubbornly high. Anthropic now bars Claude from research aimed at finding new ways to break the cryptography that secures the internet. And James Taylor's Massachusetts home burned down in a fire, but he and his family and their pets are safe."
   },
   {
-   "t": 333.15,
+   "t": 368.4,
    "label": "Wrapping up",
    "sid": null,
    "topic": null,
-   "text": "That's your Tuesday. Bundle up this morning, and go Spurs tonight. See you tomorrow."
+   "text": "That's your Wednesday. Enjoy the cloudy and mild weather, and save your energy for Friday, because the Spurs have a trophy to chase. Talk tomorrow."
   }
  ],
- "backup_url": "https://github.com/croyal008/daily-brief/releases/download/podcast/brief-20261208-1203.mp3"
+ "backup_url": "https://github.com/croyal008/daily-brief/releases/download/podcast/brief-20261209-1146.mp3"
 }
