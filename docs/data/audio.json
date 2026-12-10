@@ -1,8 +1,8 @@
 {
- "date": "2026-12-09",
- "generated_at": "2026-12-09T11:44:15+00:00",
- "url": "https://cdn.jsdelivr.net/gh/croyal008/daily-brief@bc897c34bfb302a6ea35ddc6b3114dbefaeda9a0/brief-20261209-1146.mp3",
- "duration": 376.2,
+ "date": "2026-12-10",
+ "generated_at": "2026-12-10T11:44:12+00:00",
+ "url": "https://cdn.jsdelivr.net/gh/croyal008/daily-brief@29ee7ad73412c3ab30cf674357e5993c5e3bd0bf/brief-20261210-1146.mp3",
+ "duration": 339.3,
  "voice": "Azure en-US-Phoebe:DragonHDOmniLatestNeural",
  "style": "host",
  "chapters": [
@@ -11,85 +11,71 @@
    "label": "Intro",
    "sid": null,
    "topic": null,
-   "text": "Morning. It's Wednesday, December ninth. The Spurs are headed to a final, an ICE shooting has San Antonio's city council reaching for the biggest lever it can find, and the CEO of Nvidia is having a very awkward hearing season. Let's get into it."
+   "text": "Happy Thursday. It's December tenth, and today we've got a CEO with a very awkward week, a dress that outsold most houses, and the FBI director's surprise trip to Moscow. Let's get into it."
   },
   {
-   "t": 15.05,
+   "t": 11.6,
    "label": "🌤️ Weather",
    "sid": null,
    "topic": "weather",
-   "text": "Cloudy all day in San Antonio, high of 68, low of 48, and no rain. You start the morning around 52, hit 66 by midday, then slide to 56 in the evening. With a light breeze it feels more like 45 to 63, so grab a light jacket. Thursday dips to 42 overnight, Friday brings a little drizzle, and Saturday jumps to 77."
+   "text": "Chilly start, nice finish. You're waking up to about 43, but it climbs to a high of 70 this afternoon with partly cloudy skies and zero chance of rain. It feels like 36 out there early, so grab a jacket and shed it by lunch. Wind gusts hit 25. Saturday and Sunday bring light drizzle and highs in the upper 70s, then Monday drops to 58."
   },
   {
-   "t": 36.7,
-   "label": "🏆 My Teams",
-   "sid": "team-san-antonio-spurs",
-   "topic": "myteams",
-   "text": "Spurs 109, Grizzlies 91, and that makes them 20 and 5. Victor Wembanyama had 35 points, 14 rebounds and 3 blocks, which is starting to look like his standard order. The win punches San Antonio's ticket to the NBA Cup final, Friday against the Celtics at Hinkle Fieldhouse in Indianapolis."
-  },
-  {
-   "t": 54.75,
-   "label": "🏈 Sports",
-   "sid": "sports-1",
-   "topic": "sports",
-   "text": "So, Friday. Boston got there by beating Atlanta 111 to 97, with Jayson Tatum putting up 33 points and 10 rebounds. The Spurs are in this final for the second year running, and last year they lost it to the Knicks and then lost to the Knicks again in the Finals, so they'd like a different ending. Wemby is the reason to like their chances. Over his last seven games he's averaging nearly 40 points, 13 rebounds and just over three blocks, shooting 41 percent from three. Against Memphis he scored 20 in the first quarter and outscored the Grizzlies by himself. He's nearly seven and a half feet tall and spinning baseline for dunks that look like Kobe Bryant's. There should be a rule against that. CBS says he's taken control of the MVP race, and it's hard to argue."
-  },
-  {
-   "t": 95.85,
-   "label": "📍 Local · San Antonio",
-   "sid": "local-1",
-   "topic": "local",
-   "text": "Now to the ICE shooting near a San Antonio strip mall, where the story keeps getting more uncomfortable. A source at SAPD says the ICE officer claimed he meant to draw his Taser and pulled his gun instead. Neither ICE officer turned on a body camera, so for now that account is the one we've got. City council members responded by filing a resolution asking the federal government to abolish ICE and overhaul the immigration system. A city council can't actually shut down a federal agency, so think of it as a very loud letter. Meanwhile, Texas Governor-elect Gina Hinojosa was in town meeting local leaders on disaster preparedness, and she also got into ICE, those 1,500 dollar checks she's promised, and education."
-  },
-  {
-   "t": 134.95,
-   "label": "💼 Business (light)",
-   "sid": "business-1",
-   "topic": "business",
-   "text": "Jensen Huang, the CEO of Nvidia, has now seen the Justice Department indict a Chinese electronics executive named Shuwei Shao. Prosecutors say Shao worked with Megaspeed, a Singapore data center company, to funnel servers packed with Nvidia chips to China in violation of export controls. Prosecutors also say he owns another company that makes parts for Chinese missile and radar systems. Here's the juicy part. Huang has admitted to an extramarital affair with a former Megaspeed executive, Alice Huang, who is accused of acting as an agent for China to get those chips. Megaspeed denies wrongdoing, and China denies she's one of its assets. Huang told the Senate Banking Committee he doesn't believe Megaspeed diverted chips, quote, to the best of my knowledge. That's a lot of weight on a phrase from a man who was sleeping with the executive in question. Nvidia says it's cooperating."
-  },
-  {
-   "t": 182.1,
+   "t": 31.8,
    "label": "🏛️ Politics",
    "sid": "politics-1",
    "topic": "politics",
-   "text": "Alexandria Ocasio-Cortez is running for the Senate in 2028. She announced it Tuesday in a short video shot at a restaurant in her Queens district, just days after Chuck Schumer said he's retiring. Funny how that works. She reminded everyone that eight years ago she was a 28-year-old first-time candidate who knocked off a senior Democratic incumbent, and the pitch hasn't changed much: the rich get richer, and the working class gets squeezed. The bigger news may be what she isn't doing. By picking the Senate, she's skipping a presidential run, which leaves the Democratic 2028 field wide open. Oh, and Nancy Pelosi also said her goodbyes to Congress this week, so New York Democrats are having a very busy Tuesday."
+   "text": "Nvidia CEO Jensen Huang is back on Capitol Hill today for a classified hearing with the House Intelligence Committee. That comes after about fifteen hours of questioning last week. The core issue is his affair with Alice Huang, no relation, a former executive at a Singapore cloud company called Megaspeed, who's suspected of being a Chinese intelligence asset. Huang has told lawmakers he knew little about her, which is a bold claim about someone you were sleeping with. Meanwhile, federal prosecutors charged a man named Shuwei Sam Shao with diverting Nvidia chips to China on Megaspeed's behalf, though Megaspeed says it never authorized him to act for it. Nvidia has also warned of possible big fines, and Huang is taking a one dollar base salary, down from one and a half million, with no bonuses until 2028. He also gave up one hundred eighty-nine million dollars in share awards when he briefly quit. He's worth over a hundred billion, so the dollar stings less than the hearings."
   },
   {
-   "t": 220.45,
-   "label": "🌍 World",
-   "sid": "world-3",
-   "topic": "world",
-   "text": "In eastern Germany, the far-right AfD, the Alternative for Germany, just took the keys to a state. Ulrich Siegmund was elected premier of Saxony-Anhalt, the first far-right leader of a German state since the Nazi era. He got 44 votes in a secret ballot, which means five lawmakers from other parties backed him. Mainstream parties had long promised a firewall against working with the AfD, and Siegmund declared in a victory video that it no longer exists. The swearing-in was interrupted by a fire alarm, which is the most on-the-nose thing a building has ever done. Chancellor Friedrich Merz called it a profound turning point but insisted German democracy is strong. The outgoing premier, Sven Schulze, said through tears that he hopes the five defectors regret it for the rest of their lives."
+   "t": 83.1,
+   "label": "🏈 Sports",
+   "sid": "sports-1",
+   "topic": "sports",
+   "text": "Kylian Mbappe went to the Emirates and made Arsenal's defense look like it was standing in wet cement. Real Madrid beat the Gunners four to two in the Champions League, and all six goals came in the first half. Mbappe scored twice, his second a burst past Ezri Konsa that ended with Konsa basically getting moved out of the way. That was his seventy-eighth career Champions League goal, which breaks Messi's record for most before turning twenty-eight. Madrid also became the first team ever to score four first-half goals at an English club's ground in this competition. It ended Arsenal's twenty-match unbeaten run in regular time, so Mikel Arteta's halftime speech must have been a quiet one."
   },
   {
-   "t": 264.0,
-   "label": "🇺🇸 U.S.",
-   "sid": "us-1",
-   "topic": "us",
-   "text": "The Supreme Court is hearing a case about sending migrants to countries that aren't theirs. Advocates say more than 29,000 people have been deported to at least 31 third countries since January 2025, most to Mexico, but a growing number to African nations, including the Central African Republic and South Sudan. The Homeland Security policy at issue lets officials do it without telling the person where they're going or letting them fight it, as long as the receiving country gives blanket assurances it won't harm them. Basically the honor system, with an invoice. Senate Democrats say the administration has committed at least 410 million dollars to make these deals work, including 81 million in direct payments. Lower courts have found the policy violates due process, and now the justices get to weigh in."
-  },
-  {
-   "t": 305.85,
+   "t": 117.85,
    "label": "🎬 Culture & Entertainment",
    "sid": "culture-1",
    "topic": "culture",
-   "text": "Frank Miller has died at 69. He's the comic writer and artist behind Batman: The Dark Knight Returns, Sin City and 300, and he wrote some of the most influential Daredevil stories ever, including creating The Hand, the ninja clan that just showed up in this year's Spider-Man movie. His family says the cause was atherosclerotic cardiovascular disease. He was working professionally as a teenager and ended up defining the hard-boiled, noir look of modern comics. His brother Steve shared a room with him for 17 years in Vermont and said, quote, I had several hobbies. He had one."
+   "text": "Princess Diana's revenge dress just sold at Sotheby's in New York for five point eight million dollars, or seven point two million once the buyer's premium is added. Sotheby's said that's a record for any fashion garment, and it was estimated at up to three hundred thousand. Quick refresher: in 1994, hours after Prince Charles publicly admitted to cheating, Diana walked into a Serpentine Gallery gala in this off-the-shoulder black number and owned every front page. More than ten bidders went at it for about fifteen minutes, with the room gasping at each jump. The winner is an institution that plans to preserve it. So Charles confessed to adultery and got upstaged by a dress, and thirty-two years later the dress is still winning."
   },
   {
-   "t": 337.55,
+   "t": 156.25,
+   "label": "🌍 World",
+   "sid": "world-1",
+   "topic": "world",
+   "text": "FBI Director Kash Patel quietly flew to Moscow over the weekend, the first FBI director to visit Russia since Robert Mueller in 2013, when they worked together on the Boston Marathon bombing. Axios reports Patel met Alexander Bortnikov, who runs Russia's FSB, the country's main security service. Attorney General Todd Blanche says it was coordination on cybersecurity and antiterrorism. The FBI officially classifies Russia as a major intelligence threat, so this is a bit like the fire marshal popping over to chat with the arsonist. A Ukrainian official told the Kyiv Independent that Washington asked Ukraine not to attack Moscow while Patel was in town. And cybersecurity is a fun topic for a bureau where Representative Jamie Raskin says a hack exposed at least one hundred thousand people's data, and accuses Patel of covering up the details."
+  },
+  {
+   "t": 202.2,
+   "label": "🇺🇸 U.S.",
+   "sid": "us-1",
+   "topic": "us",
+   "text": "The Supreme Court heard arguments yesterday on the administration's policy of deporting migrants to countries where they have no ties. Human rights groups say nearly thirty thousand people have been sent to third countries since last year, mostly Mexico, but also elsewhere in Latin America and Africa. Many had lived in the U.S. for years. Lower courts said the government has to give people notice and a real chance to argue they'd face danger there. Advocates warn of torture and abuse. Solicitor General John Sauer countered that judges are encroaching on executive prerogatives and that time is of the essence. The court has mostly sided with President Trump on immigration, but NPR's Carrie Johnson says justices across the spectrum asked pointed questions this time. A ruling will decide who gets a say in where people are sent."
+  },
+  {
+   "t": 244.55,
+   "label": "🇺🇸 U.S.",
+   "sid": "us-7",
+   "topic": "us",
+   "text": "Unemployment websites in at least eight states went dark Wednesday, including Texas, Maryland, New Jersey, Kansas, Pennsylvania, South Dakota, South Carolina and Wisconsin, amid fears of AI-powered cyberattacks. The explanations varied. Kansas cited a technical incident, Wisconsin said maintenance, and Maryland took its system offline for a cybersecurity incident. Governor Wes Moore said multiple states are dealing with outages. Wisconsin says it pulled its portal to protect claimants' information, and that claims are still being processed. For anyone filing today, check your state's site and be patient, because the outages haven't been fully explained."
+  },
+  {
+   "t": 282.05,
    "label": "⚡ Quick hits",
    "sid": null,
    "topic": null,
-   "text": "Quick hits. The House unveiled a stopgap bill funding the government through March 19 to dodge a Friday midnight shutdown, while the Senate chases a bigger deal. The Senate also failed 49 to 50 to block Trump's 30-year nuclear technology deal with Saudi Arabia. The Fed is widely expected to hike rates a quarter point today, with inflation still stubbornly high. Anthropic now bars Claude from research aimed at finding new ways to break the cryptography that secures the internet. And James Taylor's Massachusetts home burned down in a fire, but he and his family and their pets are safe."
+   "text": "Quick hits. In Israel, former general Gadi Eisenkot faces a confidence vote in the Knesset at five thirty local time, and he's expected to narrowly win, which would end Netanyahu's run as caretaker prime minister. The Federal Reserve raised rates a quarter point to a range of four to four and a quarter percent, unanimously, and expects two more hikes in 2027, despite Trump demanding cuts. The Met Office in Britain says 2027 will almost surely be the hottest year on record, with a super El Niño on top of human-caused warming. Pediatricians now say babies six to eleven months old should get an early measles shot, called dose zero, if they'll be traveling on buses, trains or planes. And closer to home, Governor-elect Gina Hinojosa says plans are coming to limit ICE's role in Texas, while questions linger about why body cameras were off in a recent officer-involved shooting."
   },
   {
-   "t": 368.4,
+   "t": 330.45,
    "label": "Wrapping up",
    "sid": null,
    "topic": null,
-   "text": "That's your Wednesday. Enjoy the cloudy and mild weather, and save your energy for Friday, because the Spurs have a trophy to chase. Talk tomorrow."
+   "text": "That's your Thursday. Wear layers, check your unemployment portal if you need it, and if you're ever invited to a classified hearing, maybe don't mention the affair. Talk tomorrow."
   }
  ],
- "backup_url": "https://github.com/croyal008/daily-brief/releases/download/podcast/brief-20261209-1146.mp3"
+ "backup_url": "https://github.com/croyal008/daily-brief/releases/download/podcast/brief-20261210-1146.mp3"
 }
