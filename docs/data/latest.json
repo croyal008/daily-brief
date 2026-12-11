@@ -1,6 +1,6 @@
 {
- "date": "2026-12-10",
- "generated_at": "2026-12-10T11:44:12+00:00",
+ "date": "2026-12-11",
+ "generated_at": "2026-12-11T11:44:06+00:00",
  "ai_summaries": true,
  "topics": [
   {
@@ -73,27 +73,27 @@
  "overview": [
   {
    "topic": "world",
-   "text": "Israel's Knesset votes Thursday on a new government led by Gadi Eisenkot, set to replace Netanyahu after a deal with an ultra-Orthodox party."
+   "text": "Gadi Eisenkot was sworn in as Israel's prime minister after winning a Knesset confidence vote, ousting Benjamin Netanyahu."
   },
   {
-   "topic": "business",
-   "text": "The Federal Reserve raised its benchmark rate by a quarter point despite Trump's calls for cuts, and signaled more increases likely in 2027."
+   "topic": "politics",
+   "text": "Senate leaders plan a vote on the House funding bill as hopes grow that a government shutdown can be avoided."
+  },
+  {
+   "topic": "politics",
+   "text": "The House passed another measure to end the Iran war with four Republican votes, as senators pressed an Army general over the Kuwait attack."
   },
   {
    "topic": "us",
-   "text": "The Supreme Court heard arguments on the Trump administration's policy of deporting people to third countries where they have no ties."
+   "text": "Suspected AI-driven cyberattacks reportedly hit at least 17 states' unemployment systems, with seven taking portals offline."
   },
   {
    "topic": "tech",
-   "text": "The first criminal charges have been filed in the Nvidia chip-diversion case, as Megaspeed distances itself from the accused Chinese executive."
-  },
-  {
-   "topic": "world",
-   "text": "FBI Director Kash Patel made an unannounced trip to Moscow and reportedly met the head of Russia's FSB."
+   "text": "Nvidia's Jensen Huang pledged to retain ownership of AI systems supplied to cloud providers to stop chip smuggling, but lawmakers remained angry."
   },
   {
    "topic": "local",
-   "text": "Texas Gov.-elect Hinojosa says plans are coming to rein in ICE's role in Texas after the San Antonio shooting."
+   "text": "An ICE pursuit led to a multi-vehicle crash on San Antonio's East Side."
   }
  ],
  "upcoming": [
@@ -104,7 +104,7 @@
    "matchup": "Spurs at Celtics",
    "time": "7:00 PM",
    "start": "2026-12-11T19:00:00-06:00",
-   "today": false,
+   "today": true,
    "tv": "Prime Video, ERADM",
    "record": "",
    "opp_record": "",
@@ -139,589 +139,573 @@
  ],
  "stories": [
   {
-   "id": "local-2",
-   "topic": "local",
-   "headline": "Hinojosa vows to rein in ICE's role in Texas",
-   "summary": "Gov.-elect Gina Hinojosa, visiting San Antonio, said plans are coming to limit ICE's role in the state after the officer-involved shooting. Questions persist over why body cameras were off.",
-   "why": "Signals possible changes to immigration enforcement in Texas under the incoming governor.",
-   "sources": [
-    {
-     "name": "KSAT",
-     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQRXczeTI5azhTU29FeTRhUHFmTHFOd1dfWUNTRllSMGg2WExveGZjc1RiVVg5ZmJIbFAzM1U1OXVReVB0dzFnUzRvODZteTJkT3dPVzYtZzZtWlZGOGFkajRHakMtWWFodlpIQWdUSC1veEdNaV9qVk5GRFNSVGpPV1RwTW5iOHVjRXF1N3A3Ti1qTFdDQTVIUkxNS0JYNTFKMEVseV9aZENsOV9hblZ1TWh3N2FuQXFsMnFJY0RkUXNIWjllTFhrcUM3dzVEYkVIVGxsX1M5TQ?oc=5"
-    },
-    {
-     "name": "San Antonio Report",
-     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQY0NEUllqQm8xZ21VN0dKWTF1RXhuV29aTEs3ZE1nV2RWcnc4NElFeXFZNVRYb2pTRXNNODc5dXhYX1FyQTh4eTZNYXY2ekZ0dms3V3VBbTdraGQyMG1SQ2VQX09pa1pLZHZocDZoZHYzaG12b2RncWVNZHgyeS13SW5KUV8?oc=5"
-    },
-    {
-     "name": "WOAI",
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMTRNOXE1RU5zOTdPR1A1YnE4c3AtT3ltUEFERkJhX3VkWVA0QXJoQXZpZkZwNGhEaFZDT1NoMVY5RHcxV2pqZlYwMjNDZ3lOTDRuMEVnOW9oV1BKV3NFaXBaM3NudjBrOWhsQVJyS3VmZVJwdW81UlZDR05KcGdacmhzWnIzZUlMOXR1XzJqYjBuQ1Y4U0VMWnhrQlQ5WDF6MHgzalRaUTVSWWROMUxV?oc=5"
-    }
-   ],
-   "time": "2026-12-10T04:34:18+00:00"
-  },
-  {
    "id": "local-1",
    "topic": "local",
-   "headline": "ICE arrests man accused of driving truck through San Antonio school",
-   "summary": "Homeland Security Investigations says ICE arrested a man accused of driving a pickup truck through a San Antonio elementary school. Incidents at the school are under investigation.",
-   "why": "",
+   "headline": "ICE pursuit ends in multi-vehicle crash on San Antonio's East Side",
+   "summary": "Authorities say ICE officers tried to stop a vehicle over an alleged illegal re-entry just before the crash in east San Antonio.",
+   "why": "Adds to ongoing local scrutiny of ICE enforcement in the city.",
    "sources": [
     {
      "name": "kens5.com",
-     "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQWk5BTTFhc1oyTmpXOHdGZ1E0cl9zX2o2UHcwNk9XLVBheHg2M1lFbjdpVlVyOE4yenhXa1JpQThKWkU5SEpzOTNsaWNCR256dVdUYy1Bb29ZeW44aUtjQXlXRVlFQTh0b2p3cklIUkhHeGE3OU01b1phQkRxU0U1LXpaV0pDRDhfVzhubHFzMG5qVXRsRy1CcHhXX2xnOG1PZTdNWUJjWUh2QTFTcnpUUmpXd2hTSjljYmZvdlc0VWFTSTk3cTduVGJtbkIzZVozdkdtYVZUSzRlME9IY2tYTmNRRmo3bGN5X0hzbWZhWWViajNxdTFLRExn?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxNdTlOV0ttUjRoZ1dfa0NwTU9VZUtqRS1lRlVDV1l2YzBpbF9ydEhvMXhxdGZMQzVSU1hEc0EyQWNpaTJ6cF9DRmk1QnRDV0IxWDZ6YlZvTEptTTNOSFZqSnVFeXhmbG5TT2d1T1BGY0dqSlFLTGpkRVVKZWtqLTR1QURDMnd2SXhxTWhTaUtPLV9KODhsS09DenN1ano1czRfR1JVMDMyTTBkLWdaaDllYjh6UmZuREs5TnhfOWRUV0xxTElLQk4zME5JQ2gzRHgxWE5ud3g5TThnT1kxeWNpWVFjSUhOczFaSlc3aHdmN2IyeWdVSGlmZ3Q5a2xuVjVYb2tDOGJFZGMyYVdUbkh2MHNCcFFvZ3luamNLaVJQbmNwaFV3a3ZkYQ?oc=5"
     },
     {
-     "name": "FOX 7 Austin",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQZk1LZUs4N3dvLXFmN25NMVE3clZSU0FsQ3pJa1VJWEc5X1gzdGc4MVJKRjdRTEZZXzJleDA0VDVLT1Jvbk1YVl9fXzZJWFYzQlRFNkpoWER2cmVxaHFnMUc5YnZ0RnVuVExhZkhDdEVhWHppaW5IcDFyTHVVd0JGYXJsVDNyNWxVSEHSAY8BQVVfeXFMUHNkWG0tQTBiRElSUFZKLXk1WlRicHYwZXFZc2lLekxKTU0xR0wycXh3b0Y4ZDZYeDBfNFFWbS1xdVMzTWw4ZUNIRy15UmtGa0w1ZU91MXNtNkRWMzBxUVFlRXpleTZDRThKS29saXpMcDQ4UnpOY1N4ZkFWSzdmaDlLajZJTldUVzNySVNjVnc?oc=5"
+     "name": "San Antonio Current",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOaGhtNVpKWlViY3BOZnNEaHNKbkc4a0Y5VGNMbGE4NWhQTVlUeU5hZjlxQUdvMUpYY0t6YjZxbTg0ZS10LUp6V1JjWEpFTDI0LW5lSVRGOGY5VzN0MmhUTWdZeDdycldKTTlET0Z6bkJVQkVMSnZCOWprUE5PSmpxUGp5dFk4cXF6UnBmcm1mLW5ac0JsNFllNFNnNEtnRFlRTWM5X0k5X3pyczNrdU92SkdsQm0tbHpPUlJXTQ?oc=5"
     },
     {
-     "name": "San Antonio Express-News",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPbjdUVVNEVkcycGJ2cW5oTkdUWnFPWmI2MkpqelJSZXpkaURadEFkZW9mRW9FMjZYWHhSek5VdFktMGUwbFp4RDhWdFZqdjQxc2tfVno3VmV2cGNyS2xWeUlQXzkxQXdDcUZVX2RneFFiQ1lFenpXRzV2eUJkUmo5UDlvdUR5dHdtSi0yOHNya2NlOF9VU1ZnNG5B?oc=5"
+     "name": "KABB",
+     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNVTVjSENJMl92SzRMNHZ0MDZzbS1TQ3hWUTlFWmNkQ1ZyR2Jia0dqbXV2UTdJa2xzR1E5andheWdWYnRscTBWa1N0anVyRWxvdlM3STRuQ1RYZXo3UG9VVjM3THhWeGxNU0ctZDExTVlxOU1CeHFIeS1OM09RTzMycXZDVWM1VmNMR19nT011bWNfOHZSREZoNloyYlhpeUN1SGVsV3FKQTNSOWxaLXNWLUxpQ20ycXZSSU1iNjVjUlNzZFQxY1EyZmFtandYVFdP?oc=5"
     }
    ],
-   "time": "2026-12-10T05:23:22+00:00"
+   "time": "2026-12-11T03:28:32+00:00"
   },
   {
    "id": "local-3",
    "topic": "local",
-   "headline": "San Antonio police fatally shoot man with knife on train tracks",
-   "summary": "SAPD says officers used a beanbag gun before fatally shooting a man wielding a large kitchen knife on train tracks in southwest San Antonio.",
-   "why": "",
+   "headline": "New elevated lanes open along I-35 in northeast San Antonio",
+   "summary": "New elevated lanes are opening along I-35 in northeast San Antonio.",
+   "why": "May change commute times on a major local corridor.",
    "sources": [
     {
      "name": "kens5.com",
-     "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNQU9GZXBVQ3BEMWtWaC1Rc3Bqei1ycHFuX2hBeFFQQkFORFBTUXBGN3MxQXhzTDZiN21VUk1BZTJsNUxYQXpIa05mTUhJZXptQkRsT3AyS1RyTE1nX001X001R1BwYmJlM0N6YjE0TFVCci1PVzVkcFJyZVJxYjRsUElaZEhlbDVTcWEwU2pDYUNpSlhjaXJLdk1SUEZEZXBKcUNJYzE3MmwzR1p2SUlDVmZrS1hRSHJLSXFwdVJwR2NrUzdvMEVRR09BREIwOUozVjQ1TEtiMm8wNE1KMDVJb1pRajMycXVmSVpyMXhHNm1IX1QzbXc?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNX2NnOS1xOE1FMC1yWDNrVzFDRWVKWFhOdV80bVIzcVZ3STg5TmRZZEc3WThUeEpMeHlpaEpoY0cwNFNqTXFFc21CQkotZzlKSUM0dTZySXp0MW5jUlFPUVZhWkdVeUVQVnMwVG9RR2N4TTBJVGFQMldsek1mcFZoRV9lYThxZmlOb2I4MXp1Z1BsLXFMdDE0SjFadXJyWGRPMldpZHA3VWI3bDZFTm05RzdTa3N2VmY4SzcwbW96aXFoQzRUNDY2UFZPTnJOSkhxdW5SeG85czZsRzJzcXJiSA?oc=5"
     },
     {
-     "name": "San Antonio Express-News",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMTJWNjZhclNNaEdacDNLTFVScnV4blc5MkpYM1ZZMWh6V3E3elpkYmhUbTBkNnRSSGlqMkJCNEJDa2pTTWRNNENoY3NtT2dNWTdEa3piMWI1OGV4LW9NUmhIYnlKanZaeEQ3ZzRicmxfYlV5VGtMZ0xUYUxDYTRQRk5VMzllNWNaN0xmS1B0bXV3ZklkdzZEOVRabHF0dmdqT1RLQTlB?oc=5"
+     "name": "Coinbase",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9oSE5lOHVfRlh2alhHY0I1Q2MxUnFyU0wyYXowZGdqSmpmc3VYaUJ1VGlCWmZfbjBXX3VlU2FEcmY4Z0xGSEdBbmN0RjhYUm5MekFSakNreS1pM2VEVEI4V0hJRVppR09LVjRFYUFKSFhGVUtm?oc=5"
     }
    ],
-   "time": "2026-12-10T03:05:35+00:00"
+   "time": "2026-12-11T06:43:26+00:00"
   },
   {
-   "id": "us-1",
-   "topic": "us",
-   "headline": "Supreme Court weighs Trump's third-country deportation policy",
-   "summary": "The justices heard arguments on the administration's policy of sending deportees to countries where they have no ties. Immigration advocates warn of torture and abuse; the White House says judges shouldn't decide destinations.",
-   "why": "The ruling could reshape how U.S. immigration enforcement removes people.",
+   "id": "local-2",
+   "topic": "local",
+   "headline": "Owner arrested after pit bull attack injures woman in Bexar County",
+   "summary": "The dog's owner was charged after a woman was seriously injured in northeast Bexar County. She is stable, and the dog is still missing.",
+   "why": "An unrecovered dog is a safety concern in the area.",
    "sources": [
     {
-     "name": "NPR",
-     "url": "https://www.npr.org/2026/12/09/nx-s1-6070629/trump-administration-faces-supreme-court-questions-on-third-country-deportations"
+     "name": "WOAI",
+     "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQNUNOQ1ZuUmxqNTRfbHNiNDVGX2xyQU1fTUVQRmw0ZUw5TGtqZjlBRGxNU2ZFVmdyUFZQWDBielVvR2Jfck5RbExmcFNicm9Fb0dDd2phMF9ubEQtSEVhYWx0eF9BenBvRHhmX2NvQkRGdE9DUGFyeHFHSEh0MVJrck51b3RJNUZXU0FwYnl3bDd3OW9WeVVLaW9vaVhneUU5MGNMNHlhUFVEeWZ0ZVJyTmt1cTNWVjY1RnFwUjRxN25ENDFPVU5wSkk3N3FENExxTjd5UW9QU1VnY3BuZ3B2ZE9DMzl5OEZqS19pVjJJTWlmLWhnZ3dzaVBobE4yZkxuT0xVTWxuWQ?oc=5"
+    },
+    {
+     "name": "kens5.com",
+     "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPYlZqYl9LSmx0amVBREd3Q1hBeEdIVlZDSFdjS3M0VWZvYUN3UUlJd0RrdWtRZlRILUVTZG5sTFVxMk4xbHhLZzQ1TUZURWhkYWlKMlhxRlVIbVJERXNGa0VmWGZOUF95TzNjUlpCSkd1QTZMM3JiOUN3cW94ZUFMaEZFRVdkN1I1R0FDalhBdkxRaG9mWkZjS1RudFFXdXZwOTVaWGFZVUlKbTdxSGl5MmREbE5pOHZMM0Exemhlc1RxckNBazdvcmJDcHluVG9vd2V3X2dCRjctTFZUeGNhQ0w4REc3YndYVU94d3pLMnd5aFE4eHc?oc=5"
+    },
+    {
+     "name": "KABB",
+     "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPYmJlZGY5Y1RxallWR0hEYzk4TXVFcTg2VF9CaXhhNktMa0pZVlBlTGVodlpaY3lDNERQeU9fdTBMY1pEX2Q0Y08zNVhBSE1XN2tmTURBTVhWSDN2YVFsaU5kY3lHT2MtYlRzV2NaakRnelVpRnJma1V4YlpJTW5IRXZKdVUwNHl5X1FIUXdLTDJFRG9URTlxdWFDVlFhRFVvbTYzRThxaVpPX2FFVW5VekhPZTByNnd2TDhLR0hMc1h0VS1tVkpxci1hWV9GdW5OVDBhVXFYem5GS2tLV2tBODZxXzkxVzlhVkw5ZWZ5d2JKWWZX?oc=5"
+    }
+   ],
+   "time": "2026-12-11T06:15:03+00:00"
+  },
+  {
+   "id": "us-3",
+   "topic": "us",
+   "headline": "Cyberattacks hit unemployment systems in at least 17 states",
+   "summary": "Maryland officials say the incident affects multiple states. An AP source says suspected AI attacks hit at least 17 states and seven took portals offline.",
+   "why": "Could delay benefits for jobless workers.",
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/10/business/economy/ai-attack-unemployment-states.html"
     },
     {
      "name": "ABC News",
-     "url": "https://abcnews.com/US/wireStory/supreme-court-weigh-trump-administration-deportations-countries-immigrants-138777069"
+     "url": "https://abcnews.com/US/wireStory/ai-attacks-hit-17-states-unemployment-systems-7-138804384"
     },
-    {
-     "name": "CBS News",
-     "url": "https://www.cbsnews.com/news/supreme-court-third-country-deportations/"
-    }
-   ],
-   "time": "2026-12-09T23:35:59+00:00"
-  },
-  {
-   "id": "us-7",
-   "topic": "us",
-   "headline": "Suspected AI cyberattacks hit several state unemployment websites",
-   "summary": "Maryland officials say a cybersecurity incident affecting its unemployment insurance system is widespread, hitting multiple states across the country.",
-   "why": "Could delay benefits and expose personal data for jobless workers.",
-   "sources": [
     {
      "name": "CBS News",
      "url": "https://www.cbsnews.com/news/outages-hit-multiple-state-unemployment-websites/"
     }
    ],
-   "time": "2026-12-10T09:21:49+00:00"
+   "time": "2026-12-10T23:45:31+00:00"
   },
   {
-   "id": "us-3",
+   "id": "us-5",
    "topic": "us",
-   "headline": "Water facility hacks wider than previously thought",
-   "summary": "Researchers say hackers who compromised hundreds of U.S. water treatment facilities this summer hit thousands of industrial devices in more than two dozen countries.",
-   "why": "Shows how exposed critical infrastructure is to cyberattacks.",
+   "headline": "Judge lets Mangione state murder case proceed",
+   "summary": "A judge rejected Luigi Mangione's double jeopardy argument, so the state case continues. He faces federal sentencing next week after pleading guilty in the UnitedHealthcare CEO killing.",
+   "why": "",
+   "sources": [
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/video/mangiones-state-murder-case-will-continue-judge-rules-rejecting-double-jeopardy-argument/"
+    },
+    {
+     "name": "ABC News",
+     "url": "https://abcnews.com/US/wireStory/judge-set-decide-future-luigi-mangiones-state-murder-138808288"
+    }
+   ],
+   "time": "2026-12-11T00:44:21+00:00"
+  },
+  {
+   "id": "us-6",
+   "topic": "us",
+   "headline": "Federal ban on hemp-derived THC products takes effect",
+   "summary": "A new federal ban closes a loophole that created a booming market for cannabis drinks and edibles.",
+   "why": "Affects customers and businesses selling these products.",
    "sources": [
     {
      "name": "NPR",
-     "url": "https://www.npr.org/2026/12/09/nx-s1-6069939/cyberattack-water-facilities-research"
-    },
-    {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/09/science/velociraptors-new-species.html"
+     "url": "https://www.npr.org/2026/12/11/nx-s1-6065813/federal-thc-ban-north-carolina"
     }
    ],
-   "time": "2026-12-09T14:40:18+00:00"
+   "time": "2026-12-11T10:00:00+00:00"
   },
   {
    "id": "politics-1",
    "topic": "politics",
-   "headline": "Nvidia's Jensen Huang faces classified House intelligence hearing",
-   "summary": "Huang testifies in a closed-door hearing amid scrutiny over an alleged espionage scandal involving a businesswoman suspected of helping smuggle Nvidia chips to China.",
-   "why": "Tests how Washington handles chip export controls and national security.",
+   "headline": "Senate to vote on House bill to avoid shutdown",
+   "summary": "Thune says the Senate will vote on the House funding bill. Hopes of avoiding a shutdown grew after Republican leaders dropped plans for a broader spending package.",
+   "why": "A shutdown would disrupt federal services and workers.",
    "sources": [
     {
+     "name": "NPR",
+     "url": "https://www.npr.org/2026/12/11/nx-s1-6071977/government-funding-shutdown-deadline-senate-vote"
+    },
+    {
      "name": "CBS News",
-     "url": "https://www.cbsnews.com/news/nvidia-jensen-huang-house-intelligence-committee-classified-hearing/"
+     "url": "https://www.cbsnews.com/news/government-shutdown-thune-senate-house-bill/"
     },
     {
      "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/10/technology/jensen-huang-house-intelligence-committee-hearing.html"
-    },
-    {
-     "name": "The Guardian",
-     "url": "https://www.theguardian.com/technology/2026/dec/10/jensen-huang-testify-house-intelligence-committee"
+     "url": "https://www.nytimes.com/2026/12/10/us/politics/shutdown-senate-spending-iran-farm-bills.html"
     }
    ],
-   "time": "2026-12-10T11:00:15+00:00"
+   "time": "2026-12-11T11:18:02+00:00"
   },
   {
-   "id": "politics-6",
+   "id": "politics-4",
    "topic": "politics",
-   "headline": "FBI hack compromised data of at least 100,000, lawmaker says",
-   "summary": "Rep. Jamie Raskin says the ShinyHunters hack of the FBI exposed at least 100,000 people's data and accuses Director Kash Patel of trying to cover up details.",
+   "headline": "House again votes to end Iran war with four GOP votes",
+   "summary": "Four Republicans joined Democrats in backing the measure, as lawmakers also push to cut funding for the war.",
    "why": "",
    "sources": [
     {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/10/us/politics/fbi-hack-shinyhunters-data.html"
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/house-war-powers-iran-resolution-vote/"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/11/us-house-votes-again-to-end-war-on-iran-with-support-of-four-republicans?traffic_source=rss"
     }
    ],
-   "time": "2026-12-10T09:45:05+00:00"
+   "time": "2026-12-11T04:16:11+00:00"
   },
   {
-   "id": "politics-9",
+   "id": "politics-2",
    "topic": "politics",
-   "headline": "Attorney General presses New York to accept federal agents on subways",
-   "summary": "In a letter to Mayor Zohran Mamdani, the attorney general said a surge of federal law enforcement is the only path forward on subway crime, echoing Trump's offer.",
-   "why": "Sets up a federal-city clash over policing in New York.",
+   "headline": "Senators press general over early Iran war Kuwait attack",
+   "summary": "Lt. Gen. Patrick Frank was grilled over his review of the Kuwait attack. The Republican Armed Services chairman said he had dodged a question three times.",
+   "why": "Shows growing bipartisan frustration over the Iran war's conduct.",
    "sources": [
     {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/09/us/politics/new-york-subway-attack-blanche-mamdani.html"
-    }
-   ],
-   "time": "2026-12-10T03:35:32+00:00"
-  },
-  {
-   "id": "world-3",
-   "topic": "world",
-   "headline": "Israel's Knesset votes on Eisenkot government Thursday",
-   "summary": "Israel's opposition repealed key parts of Netanyahu's judicial overhaul and tabled a confidence vote for Thursday. Gadi Eisenkot secured his path with an ultra-Orthodox party deal.",
-   "why": "Ends Netanyahu's tenure and reshapes Israeli politics.",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/10/ahead-of-eisenkots-vote-of-confidence-who-stands-where-in-the-knesset?traffic_source=rss"
-    },
-    {
-     "name": "The Guardian",
-     "url": "https://www.theguardian.com/world/2026/dec/09/knesset-vote-new-israel-government-gadi-eisenkot-netanyahu"
-    },
-    {
-     "name": "MySA",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQV1BXbC1mQ1RtUzgxOXRpbHd2amk4cVVzZjg3V3FIYnp2VF9NUjlCaV9OQ2dYWFpHUENxcjRhS2FYT2l3alh0eEdyMzdVSXd6RDFZLWJhYkxVejZaRWRYVFVsS1BJdmhCT2N0VWVqUzRWRjNXOXZ3QjZxblBLcl8xQ3BFd01Bb1phLUpxSjBhRllmMlM1RWRTOE5HQk5EZw?oc=5"
-    }
-   ],
-   "time": "2026-12-10T11:22:15+00:00"
-  },
-  {
-   "id": "world-1",
-   "topic": "world",
-   "headline": "FBI Director Patel made unannounced trip to Moscow",
-   "summary": "The U.S. confirmed Kash Patel visited Russia on Sunday, the first FBI director to do so in over a decade. Axios reported he met FSB director Alexander Bortnikov.",
-   "why": "An unusual U.S.-Russia contact with unclear purpose.",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/10/us-confirms-fbis-patel-made-unannounced-trip-to-russia?traffic_source=rss"
-    },
-    {
-     "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/c9m2jrd2re1lo?at_medium=RSS&at_campaign=rss"
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/top-general-grilled-by-senators-about-deadly-kuwait-attack-early-in-iran-war/"
     },
     {
      "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/09/us/politics/kash-patel-fbi-russia-visit.html"
+     "url": "https://www.nytimes.com/2026/12/10/us/politics/senate-hearing-iran-war.html"
     }
    ],
-   "time": "2026-12-10T11:20:41+00:00"
+   "time": "2026-12-11T00:10:57+00:00"
   },
   {
    "id": "world-2",
    "topic": "world",
-   "headline": "Colombian president says helicopter targeted in drone attack",
-   "summary": "President Abelardo de la Espriella called it a terrorist attack in Pasto. One woman was killed and another person seriously injured.",
+   "headline": "Eisenkot sworn in as Israel's prime minister, ousting Netanyahu",
+   "summary": "Gadi Eisenkot won a Knesset confidence vote and formed a minority government. Trump congratulated him while Netanyahu vowed to fight on.",
+   "why": "Marks a major shift in Israeli leadership and U.S. relations.",
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/can-eisenkot-match-netanyahus-closeness-to?traffic_source=rss"
+    }
+   ],
+   "time": "2026-12-11T11:40:39+00:00"
+  },
+  {
+   "id": "world-1",
+   "topic": "world",
+   "headline": "Colombia says airstrike killed 20 rebels after drone attack on helicopter",
+   "summary": "President Abelardo de la Espriella said a strike on a Gulf Clan camp killed 20 Farc dissidents, a day after he said his helicopter was targeted by a drone.",
    "why": "",
    "sources": [
     {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/11/colombia-20-farc-dissidents-killed-airstrike-camp"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/11/colombias-president-declares-20-farc-rebels-killed-in-gang-camp-strike?traffic_source=rss"
+    },
+    {
      "name": "CBS News",
      "url": "https://www.cbsnews.com/news/colombian-president-chopper-targeted-drone-strike-abelardo-de-la-espriella/"
-    },
-    {
-     "name": "The Guardian",
-     "url": "https://www.theguardian.com/world/2026/dec/10/colombia-president-says-his-helicopter-targeted-in-drone-attack"
-    },
-    {
-     "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/cmjwjg0w0d3jo?at_medium=RSS&at_campaign=rss"
     }
    ],
-   "time": "2026-12-10T08:24:59+00:00"
+   "time": "2026-12-11T09:57:12+00:00"
+  },
+  {
+   "id": "world-6",
+   "topic": "world",
+   "headline": "Canada is building its first foreign spy service",
+   "summary": "Prime Minister Carney says Canada has been quietly creating a foreign intelligence agency, part of a plan to modernize intelligence as ties with the U.S. sour.",
+   "why": "",
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cmqj51yddq10o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/10/world/canada/canada-intelligence-spy-agency.html"
+    }
+   ],
+   "time": "2026-12-10T20:36:03+00:00"
   },
   {
    "id": "tech-1",
    "topic": "tech",
-   "headline": "Megaspeed denies ties to executive accused in Nvidia chip scheme",
-   "summary": "Megaspeed distanced itself from a Chinese executive accused of diverting Nvidia chips to China, in the first criminal charges since the Nvidia CEO scandal emerged.",
-   "why": "Shows U.S. enforcement of chip export rules is moving to prosecutions.",
-   "sources": [
-    {
-     "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/c6jd7pvllve8o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "name": "ABC News",
-     "url": "https://abcnews.com/US/wireStory/megaspeed-distances-chinese-ceo-accused-scheme-divert-nvidia-138793055"
-    },
-    {
-     "name": "CBS News",
-     "url": "https://www.cbsnews.com/news/chinese-executive-indictment-megaspeed-diverting-chips-china/"
-    }
-   ],
-   "time": "2026-12-09T17:48:29+00:00"
-  },
-  {
-   "id": "tech-8",
-   "topic": "tech",
-   "headline": "House votes to ban sales of Chinese cars in U.S.",
-   "summary": "The bill now moves to the Senate. Critics warn it could hinder American automakers' ability to compete internationally.",
-   "why": "Could limit car choices and prices for American buyers.",
+   "headline": "Huang says Nvidia will keep ownership of AI cloud systems",
+   "summary": "In prepared remarks for a closed-door House hearing, Jensen Huang said Nvidia will retain ownership of systems supplied to regional cloud providers to combat chip smuggling.",
+   "why": "Signals tighter controls on exports of advanced AI chips.",
    "sources": [
     {
      "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/09/business/congress-china-car-ban.html"
+     "url": "https://www.nytimes.com/2026/12/10/technology/nvidia-ceo-jensen-huang-hearing.html"
+    },
+    {
+     "name": "The Verge",
+     "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing"
     }
    ],
-   "time": "2026-12-10T09:40:33+00:00"
+   "time": "2026-12-10T23:03:46+00:00"
   },
   {
-   "id": "tech-12",
+   "id": "tech-6",
    "topic": "tech",
-   "headline": "Pediatricians suggest extra measles shot for some babies",
-   "summary": "With measles spreading widely, pediatricians recommend a \"dose zero\" for babies 6 to 11 months old in certain circumstances.",
-   "why": "Directly relevant to parents of infants.",
+   "headline": "Border system flaws exposed passport data of world leaders",
+   "summary": "A security researcher says flaws in six countries' immigration systems exposed millions of passports and visas, including those of officials and celebrities.",
+   "why": "Sensitive travel data of millions may be at risk.",
    "sources": [
     {
      "name": "Ars Technica",
-     "url": "https://arstechnica.com/health/2026/12/pediatricians-say-more-babies-should-get-extra-measles-shot-as-outbreaks-rage/"
+     "url": "https://arstechnica.com/security/2026/12/the-passport-data-of-world-leaders-was-exposed-by-flaws-in-border-systems/"
     }
    ],
-   "time": "2026-12-09T21:49:28+00:00"
+   "time": "2026-12-11T11:00:59+00:00"
   },
   {
-   "id": "science-1",
-   "topic": "science",
-   "headline": "Met Office: 2027 virtually certain to be hottest year on record",
-   "summary": "El Niño on top of human-caused warming is forecast to push global temperatures to unprecedented levels in 2027.",
+   "id": "tech-10",
+   "topic": "tech",
+   "headline": "NIH director says Havana syndrome research was manipulated",
+   "summary": "Jay Bhattacharya called the research manipulated and unethical, and said another investigation will be conducted outside NIH.",
    "why": "",
    "sources": [
     {
-     "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/cmp3v6yr055no?at_medium=RSS&at_campaign=rss"
+     "name": "Ars Technica",
+     "url": "https://arstechnica.com/health/2026/12/nih-director-says-havana-syndrome-research-was-manipulated-unethical/"
     }
    ],
-   "time": "2026-12-10T11:22:42+00:00"
+   "time": "2026-12-10T22:31:22+00:00"
   },
   {
    "id": "science-10",
    "topic": "science",
-   "headline": "First study measures HIV deaths after USAID cuts",
-   "summary": "Researchers gathered actual numbers on HIV deaths following aid cuts, after many studies had only projected the possible impact.",
-   "why": "Gives real evidence of the human toll of aid cuts.",
+   "headline": "Winter respiratory virus season arrives with COVID surge",
+   "summary": "Flu season started early, common colds have returned, and the annual winter COVID-19 surge appears to have begun.",
+   "why": "Useful for planning precautions and vaccinations.",
    "sources": [
     {
      "name": "NPR",
-     "url": "https://www.npr.org/2026/12/09/g-s1-158076/hiv-aids-usaid-zambia"
+     "url": "https://www.npr.org/2026/12/11/nx-s1-6067990/annual-respiratory-virus-season-is-here"
     }
    ],
-   "time": "2026-12-09T00:00:54+00:00"
+   "time": "2026-12-11T09:38:22+00:00"
   },
   {
-   "id": "science-5",
+   "id": "science-6",
    "topic": "science",
-   "headline": "Severe cannabis side effects rising among teens",
-   "summary": "Fewer teens try cannabis, but more use it daily and develop insomnia, uncontrollable vomiting and psychosis. Few dedicated treatment programs exist.",
+   "headline": "CVS plans to split pharmacy from insurance business",
+   "summary": "After spending billions to build a healthcare empire, CVS now wants to separate its retail pharmacy from its health insurance side.",
+   "why": "Could reshape how Americans get care and coverage.",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2026/12/11/nx-s1-6068140/what-does-cvs-breakup-say-about-the-state-of-u-s-healthcare"
+    }
+   ],
+   "time": "2026-12-11T09:41:41+00:00"
+  },
+  {
+   "id": "science-8",
+   "topic": "science",
+   "headline": "More than 6,000 new objects found in solar system",
+   "summary": "Discoveries include an asteroid considered potentially hazardous to Earth and an object that could be a comet.",
    "why": "",
    "sources": [
     {
      "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/09/health/cannabis-teens-treatment.html"
+     "url": "https://www.nytimes.com/2026/12/10/science/space/6000-new-objects-rubin-b612.html"
     }
    ],
-   "time": "2026-12-09T16:55:01+00:00"
+   "time": "2026-12-10T19:10:51+00:00"
   },
   {
-   "id": "business-8",
+   "id": "business-9",
    "topic": "business",
-   "headline": "Fed raises rates a quarter point despite Trump's pressure",
-   "summary": "The Federal Reserve raised its benchmark rate by 0.25 percentage points to curb rising prices and signaled further rises likely in 2027. Trump had called for lower rates.",
-   "why": "Higher rates affect loans, mortgages and savings costs.",
+   "headline": "Inflation holds at 3.7% in November as gas prices fall",
+   "summary": "Falling gasoline prices gave drivers some relief, but the overall cost of living is still climbing, the Labor Department reported. Another report says price increases remain widespread despite easing.",
+   "why": "Prices still squeeze household budgets.",
    "sources": [
     {
      "name": "NPR",
-     "url": "https://www.npr.org/2026/12/09/nx-s1-6068232/federal-reserve-trump-interest-rate-inflation"
+     "url": "https://www.npr.org/2026/12/10/nx-s1-6068281/inflation-consumer-prices-economy-federal-reserve"
     }
    ],
-   "time": "2026-12-09T19:05:41+00:00"
+   "time": "2026-12-10T13:40:28+00:00"
   },
   {
-   "id": "business-1",
+   "id": "business-11",
    "topic": "business",
-   "headline": "Nvidia cuts Jensen Huang's salary to $1 amid China scandal",
-   "summary": "Nvidia said in an SEC filing that Huang agreed to cut his base pay from $1.5 million to $1 and take no bonuses until 2028. The company also warned of potential fines.",
+   "headline": "Edison International CEO linked to Eaton Fire to retire",
+   "summary": "Pedro Pizarro, who led the parent of Southern California Edison for a decade, will retire. The company's tenure included the fire that destroyed Altadena.",
    "why": "",
    "sources": [
     {
-     "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/10/nvidia-cuts-jensen-huangs-salary-to-1-how-will-he-get-by?traffic_source=rss"
-    },
-    {
-     "name": "NPR",
-     "url": "https://www.npr.org/2026/12/09/nx-s1-6071012/nvidia-jensen-huang-salary"
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/10/business/energy-environment/southern-california-ediso-ceo-eaton-fire.html"
     }
    ],
-   "time": "2026-12-10T10:35:26+00:00"
+   "time": "2026-12-10T21:07:53+00:00"
   },
   {
-   "id": "business-5",
+   "id": "business-7",
    "topic": "business",
-   "headline": "Thousands sleep out for homelessness awareness as criminalization rises",
-   "summary": "The 15th annual sleep-out raised money and awareness for efforts to reduce homelessness, even as efforts to criminalize homelessness have grown this year.",
+   "headline": "James Cameron to direct two films for Skydance",
+   "summary": "The filmmaker made a deal with David Ellison's company, raising questions about Disney's Avatar franchise.",
    "why": "",
    "sources": [
     {
-     "name": "NPR",
-     "url": "https://www.npr.org/2026/12/09/nx-s1-6049612/thousands-sleep-out-in-solidarity-with-homeless-this-year"
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/10/business/media/james-cameron-skydance-david-ellison.html"
     }
    ],
-   "time": "2026-12-09T10:00:00+00:00"
+   "time": "2026-12-10T21:40:13+00:00"
   },
   {
-   "id": "sports-1",
+   "id": "sports-12",
    "topic": "sports",
-   "headline": "Real Madrid beat Arsenal 4-2 in Champions League",
-   "summary": "Real Madrid won a six-goal thriller, ending Arsenal's 20-match unbeaten run in Champions League regular time.",
+   "headline": "Celtics and Spurs meet in NBA Cup final Friday",
+   "summary": "The Celtics face the Spurs in a building that holds major significance for coach Brad Stevens.",
    "why": "",
    "sources": [
-    {
-     "name": "BBC",
-     "url": "https://www.bbc.co.uk/sport/football/videos/cmx2rvl9n63xo?at_medium=RSS&at_campaign=rss"
-    },
     {
      "name": "CBS Sports",
-     "url": "https://www.cbssports.com/soccer/news/watch-real-madrid-star-kylian-mbappe-scores-stunning-goal-against-arsenal-in-champions-league/"
+     "url": "https://www.cbssports.com/nba/news/paul-george-brad-stevens-celtics-spurs-nba-cup/"
     }
    ],
-   "time": "2026-12-10T00:00:32+00:00"
+   "time": "2026-12-11T01:29:26+00:00"
   },
   {
    "id": "sports-3",
    "topic": "sports",
-   "headline": "NFL suspends Tyreek Hill for rest of 2026 season",
-   "summary": "The free agent is suspended through the playoffs for violating the league's personal conduct policy.",
+   "headline": "Fury-Joshua fight billed as British boxing's biggest in a generation",
+   "summary": "Tyson Fury will fight Anthony Joshua in a bout seen as shaping boxing's future.",
    "why": "",
    "sources": [
     {
      "name": "BBC",
-     "url": "https://www.bbc.co.uk/sport/american-football/articles/c9rkgpk1ky15o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "name": "CBS Sports",
-     "url": "https://www.cbssports.com/nfl/news/tyreek-hill-suspended-nfl-for-2026-season-violating-personal-conduct-policy/"
+     "url": "https://www.bbc.co.uk/sport/boxing/articles/cw62p18q0mzjo?at_medium=RSS&at_campaign=rss"
     }
    ],
-   "time": "2026-12-09T23:57:31+00:00"
+   "time": "2026-12-11T00:00:15+00:00"
   },
   {
-   "id": "sports-5",
+   "id": "sports-1",
    "topic": "sports",
-   "headline": "Unai Emery signs Aston Villa contract through 2031",
-   "summary": "The 55-year-old Villa manager has signed a new long-term deal as his name is linked with other jobs.",
+   "headline": "Man City face possible points deduction if appeal fails",
+   "summary": "Manchester City could face punishment if their appeal against profit and sustainability breaches fails.",
    "why": "",
    "sources": [
     {
      "name": "BBC",
-     "url": "https://www.bbc.co.uk/sport/football/articles/c6z0v0r9n5vko?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "name": "dpa international",
-     "url": "https://sports.yahoo.com/soccer/articles/aston-villa-boss-emery-signs-111909064.html"
+     "url": "https://www.bbc.co.uk/sport/football/articles/cw7725yz0pvzo?at_medium=RSS&at_campaign=rss"
     }
    ],
-   "time": "2026-12-10T11:19:09+00:00"
+   "time": "2026-12-11T09:48:36+00:00"
   },
   {
    "id": "culture-1",
    "topic": "culture",
-   "headline": "Princess Diana's 'revenge dress' sells for nearly $7.2 million",
-   "summary": "The black dress Diana wore the day her husband's infidelity became public sold at auction for a record price.",
+   "headline": "GTA 6 sweeps The Game Awards with eight wins",
+   "summary": "Rockstar's Grand Theft Auto VI won eight categories, including game of the year, and Lady Gaga made a surprise appearance.",
    "why": "",
    "sources": [
-    {
-     "name": "NPR",
-     "url": "https://www.npr.org/2026/12/10/nx-s1-6070767/princess-dianas-revenge-dress-sells-at-auction-for-record-breaking-7-2m"
-    },
     {
      "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/cq8e083wdly0o?at_medium=RSS&at_campaign=rss"
+     "url": "https://www.bbc.co.uk/news/articles/cwz0k2rrz3g3o?at_medium=RSS&at_campaign=rss"
     },
     {
-     "name": "ABC News",
-     "url": "https://abcnews.com/US/wireStory/princess-dianas-iconic-black-revenge-dress-sells-auction-138791738"
-    }
-   ],
-   "time": "2026-12-10T09:44:25+00:00"
-  },
-  {
-   "id": "culture-10",
-   "topic": "culture",
-   "headline": "National Film Registry adds '9 to 5' and 'The Avengers'",
-   "summary": "The Library of Congress named 25 films for cultural importance, including 'Coming to America'.",
-   "why": "",
-   "sources": [
+     "name": "The Verge",
+     "url": "https://www.theverge.com/entertainment/1053900/the-game-awards-2026-news-trailers-announcements"
+    },
     {
      "name": "NPR",
-     "url": "https://www.npr.org/2026/12/09/nx-s1-6070587/films-added-to-the-library-of-congress-film-registry-2026"
+     "url": "https://www.npr.org/2026/12/10/g-s1-158848/game-awards-2026-winners-nominees"
     }
    ],
-   "time": "2026-12-09T21:24:46+00:00"
+   "time": "2026-12-11T11:14:40+00:00"
   },
   {
    "id": "culture-3",
    "topic": "culture",
-   "headline": "BBC faces existential funding crisis",
-   "summary": "The BBC's last week marked a real threat to its future, though some insiders hope it could still pull off a deal.",
+   "headline": "Simeon Barclay wins Turner Prize with spoken-word performance",
+   "summary": "His performance narrating a journey along the M62 is the first performance artwork to win the prestigious British art award.",
    "why": "",
    "sources": [
     {
      "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/cqj3kpkxyp08o?at_medium=RSS&at_campaign=rss"
+     "url": "https://www.bbc.co.uk/news/articles/c65y1z0rmxdgo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/10/arts/design/turner-prize-winner-simeon-barclay.html"
     }
    ],
-   "time": "2026-12-09T21:52:36+00:00"
+   "time": "2026-12-10T23:02:57+00:00"
+  },
+  {
+   "id": "culture-9",
+   "topic": "culture",
+   "headline": "Broadcaster Eamonn Holmes dies at 67",
+   "summary": "Holmes died Thursday while recovering from a stroke he suffered in April 2026.",
+   "why": "",
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cmn0d778rdxro?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "time": "2026-12-11T10:07:10+00:00"
   }
  ],
  "weather": {
   "location": "San Antonio, TX",
   "today": {
-   "date": "2026-12-10",
-   "emoji": "⛅",
-   "desc": "Partly cloudy",
-   "summary": "Partly cloudy today, with a high of 70° and a low of 41°. No rain expected. Big swing from morning to afternoon, so dress in layers.",
-   "high": 70,
-   "low": 41,
-   "rain": 0,
-   "feels_high": 63,
-   "feels_low": 36,
+   "date": "2026-12-11",
+   "emoji": "☁️",
+   "desc": "Cloudy",
+   "summary": "Cloudy today, with a high of 69° and a low of 37°. No rain expected. Big swing from morning to afternoon, so dress in layers.",
+   "high": 69,
+   "low": 37,
+   "rain": 7,
+   "feels_high": 61,
+   "feels_low": 30,
    "precip_in": 0,
-   "wind": 10,
-   "gust": 25,
+   "wind": 12,
+   "gust": 21,
    "uv": 4,
-   "sunrise": "7:17 AM",
-   "sunset": "5:35 PM",
+   "sunrise": "7:18 AM",
+   "sunset": "5:36 PM",
    "slots": [
     {
      "label": "Morning",
-     "temp": 43,
+     "temp": 39,
      "emoji": "☀️",
      "desc": "Clear",
      "rain": 0
     },
     {
      "label": "Midday",
-     "temp": 67,
+     "temp": 64,
      "emoji": "☀️",
      "desc": "Clear",
      "rain": 0
     },
     {
      "label": "Afternoon",
-     "temp": 70,
-     "emoji": "☀️",
-     "desc": "Clear",
-     "rain": 0
+     "temp": 68,
+     "emoji": "☁️",
+     "desc": "Cloudy",
+     "rain": 4
     },
     {
      "label": "Evening",
-     "temp": 55,
+     "temp": 58,
      "emoji": "🌙",
      "desc": "Clear",
-     "rain": 0
+     "rain": 1
     }
    ]
   },
   "days": [
    {
-    "date": "2026-12-11",
-    "emoji": "☁️",
-    "desc": "Cloudy",
-    "high": 69,
-    "low": 42,
-    "rain": 18
-   },
-   {
     "date": "2026-12-12",
-    "emoji": "🌦️",
-    "desc": "Light drizzle",
-    "high": 76,
-    "low": 55,
-    "rain": 18
+    "emoji": "🌫️",
+    "desc": "Foggy",
+    "high": 72,
+    "low": 51,
+    "rain": 1
    },
    {
     "date": "2026-12-13",
     "emoji": "🌦️",
     "desc": "Light drizzle",
-    "high": 77,
-    "low": 46,
-    "rain": 14
+    "high": 73,
+    "low": 54,
+    "rain": 23
    },
    {
     "date": "2026-12-14",
     "emoji": "☀️",
     "desc": "Clear",
-    "high": 58,
-    "low": 41,
-    "rain": 2
+    "high": 60,
+    "low": 44,
+    "rain": 10
    },
    {
     "date": "2026-12-15",
-    "emoji": "⛅",
-    "desc": "Partly cloudy",
-    "high": 64,
-    "low": 42,
+    "emoji": "☀️",
+    "desc": "Clear",
+    "high": 63,
+    "low": 44,
     "rain": 0
    },
    {
     "date": "2026-12-16",
-    "emoji": "🌦️",
-    "desc": "Light drizzle",
-    "high": 67,
-    "low": 48,
-    "rain": 0
+    "emoji": "☁️",
+    "desc": "Cloudy",
+    "high": 66,
+    "low": 47,
+    "rain": 2
    },
    {
     "date": "2026-12-17",
-    "emoji": "🌦️",
-    "desc": "Drizzle",
+    "emoji": "☁️",
+    "desc": "Cloudy",
     "high": 70,
-    "low": 60,
-    "rain": 3
+    "low": 56,
+    "rain": 7
+   },
+   {
+    "date": "2026-12-18",
+    "emoji": "🌦️",
+    "desc": "Light drizzle",
+    "high": 63,
+    "low": 56,
+    "rain": 18
    }
   ]
  }

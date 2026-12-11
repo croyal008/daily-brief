@@ -1,8 +1,8 @@
 {
- "date": "2026-12-10",
- "generated_at": "2026-12-10T11:44:12+00:00",
- "url": "https://cdn.jsdelivr.net/gh/croyal008/daily-brief@29ee7ad73412c3ab30cf674357e5993c5e3bd0bf/brief-20261210-1146.mp3",
- "duration": 339.3,
+ "date": "2026-12-11",
+ "generated_at": "2026-12-11T11:44:06+00:00",
+ "url": "https://cdn.jsdelivr.net/gh/croyal008/daily-brief@9d5e4602a8b6395d58e1d6da545e5ddcc101659b/brief-20261211-1146.mp3",
+ "duration": 369.3,
  "voice": "Azure en-US-Phoebe:DragonHDOmniLatestNeural",
  "style": "host",
  "chapters": [
@@ -11,71 +11,78 @@
    "label": "Intro",
    "sid": null,
    "topic": null,
-   "text": "Happy Thursday. It's December tenth, and today we've got a CEO with a very awkward week, a dress that outsold most houses, and the FBI director's surprise trip to Moscow. Let's get into it."
+   "text": "Morning. It's Friday, December eleventh, and we've got an NBA final with your Spurs, a video game that cleaned up at its own Oscars, and a Nvidia CEO whose problems keep leaking in every direction. Let's get into it."
   },
   {
-   "t": 11.6,
+   "t": 13.5,
    "label": "🌤️ Weather",
    "sid": null,
    "topic": "weather",
-   "text": "Chilly start, nice finish. You're waking up to about 43, but it climbs to a high of 70 this afternoon with partly cloudy skies and zero chance of rain. It feels like 36 out there early, so grab a jacket and shed it by lunch. Wind gusts hit 25. Saturday and Sunday bring light drizzle and highs in the upper 70s, then Monday drops to 58."
+   "text": "Dress in layers today in San Antonio. You're starting around 39 and the wind chill makes it feel closer to 30. By midday it's 64, the afternoon tops out at 69 under cloud, and it's back down to 58 by evening. No rain. Saturday turns foggy and mild, Sunday brings a light drizzle, and Monday clears out cooler."
   },
   {
-   "t": 31.8,
-   "label": "🏛️ Politics",
-   "sid": "politics-1",
-   "topic": "politics",
-   "text": "Nvidia CEO Jensen Huang is back on Capitol Hill today for a classified hearing with the House Intelligence Committee. That comes after about fifteen hours of questioning last week. The core issue is his affair with Alice Huang, no relation, a former executive at a Singapore cloud company called Megaspeed, who's suspected of being a Chinese intelligence asset. Huang has told lawmakers he knew little about her, which is a bold claim about someone you were sleeping with. Meanwhile, federal prosecutors charged a man named Shuwei Sam Shao with diverting Nvidia chips to China on Megaspeed's behalf, though Megaspeed says it never authorized him to act for it. Nvidia has also warned of possible big fines, and Huang is taking a one dollar base salary, down from one and a half million, with no bonuses until 2028. He also gave up one hundred eighty-nine million dollars in share awards when he briefly quit. He's worth over a hundred billion, so the dollar stings less than the hearings."
+   "t": 32.45,
+   "label": "🏆 My Teams",
+   "sid": null,
+   "topic": "myteams",
+   "text": "Spurs night, and it's a trophy game. The NBA Cup final tips at seven on Prime Video. The listing says Spurs at Celtics, but it's actually in Indianapolis, at Hinkle Fieldhouse on the Butler campus. That's Brad Stevens territory. He coached Butler there for years, took the Bulldogs to back-to-back national title games in 2010 and 2011, and now he runs the Celtics' front office. Paul George is openly saying he wants to win this one for Stevens, who took heat for trading Jaylen Brown to get him. So Boston has the sentimental story. We'd like the banner, thanks. Go Spurs."
   },
   {
-   "t": 83.1,
-   "label": "🏈 Sports",
-   "sid": "sports-1",
-   "topic": "sports",
-   "text": "Kylian Mbappe went to the Emirates and made Arsenal's defense look like it was standing in wet cement. Real Madrid beat the Gunners four to two in the Champions League, and all six goals came in the first half. Mbappe scored twice, his second a burst past Ezri Konsa that ended with Konsa basically getting moved out of the way. That was his seventy-eighth career Champions League goal, which breaks Messi's record for most before turning twenty-eight. Madrid also became the first team ever to score four first-half goals at an English club's ground in this competition. It ended Arsenal's twenty-match unbeaten run in regular time, so Mikel Arteta's halftime speech must have been a quiet one."
-  },
-  {
-   "t": 117.85,
+   "t": 65.05,
    "label": "🎬 Culture & Entertainment",
    "sid": "culture-1",
    "topic": "culture",
-   "text": "Princess Diana's revenge dress just sold at Sotheby's in New York for five point eight million dollars, or seven point two million once the buyer's premium is added. Sotheby's said that's a record for any fashion garment, and it was estimated at up to three hundred thousand. Quick refresher: in 1994, hours after Prince Charles publicly admitted to cheating, Diana walked into a Serpentine Gallery gala in this off-the-shoulder black number and owned every front page. More than ten bidders went at it for about fifteen minutes, with the room gasping at each jump. The winner is an institution that plans to preserve it. So Charles confessed to adultery and got upstaged by a dress, and thirty-two years later the dress is still winning."
+   "text": "Grand Theft Auto VI went eight for eight at The Game Awards in Los Angeles, including game of the year, best score, best narrative and best audio design. Manni L Perez won best performance for playing Lucia, one of the two protagonists. The show opened with The Weeknd leading into Michael McDonald singing the game's theme, Starting from Zero. That's the Doobie Brothers voice crooning the soundtrack to a game about grand theft, which is the smoothest crime spree imaginable. Resident Evil Requiem, Control Resonant and the James Bond game 007 First Light all went home empty-handed. The reveals were fun too: a remake of The Simpsons: Hit and Run, a Bioshock sequel, and Lady Gaga in the next Witcher game. Nostalgia and a Gaga cameo. Your wallet never stood a chance."
   },
   {
-   "t": 156.25,
+   "t": 107.6,
+   "label": "💻 Tech",
+   "sid": "tech-1",
+   "topic": "tech",
+   "text": "Nvidia CEO Jensen Huang is back in front of Congress, his third hearing, and this time he's bringing a fix. In prepared remarks for a closed-door House Intelligence Committee session, he says Nvidia will keep ownership of the AI systems it supplies to regional cloud providers. The logic: a cloud provider can't resell what it doesn't own. This comes after federal prosecutors tied a provider called Megaspeed to an alleged scheme funneling Nvidia chips to China. Nvidia will also do physical inspections, and only these providers will get access to the new Vera Rubin chip under the framework. Huang promises visibility into where every system is and who's using it. That's a standard he apparently didn't apply to his own life, given the reports of affairs, including one with a former Megaspeed executive accused of being a Chinese spy. Complexity explains diversion, he says. It sure does."
+  },
+  {
+   "t": 152.9,
+   "label": "🇺🇸 U.S.",
+   "sid": "us-5",
+   "topic": "us",
+   "text": "Luigi Mangione's long-shot legal move didn't work. A New York judge rejected his double jeopardy argument, so the state murder case over the killing of UnitedHealthcare CEO Brian Thompson goes forward. Here's the backstory. Mangione pleaded guilty in August to federal stalking charges and admitted in court that he gunned down Thompson outside a Manhattan hotel on December fourth, 2024. His lawyers immediately argued he was a pawn in parallel prosecutions being punished twice for the same conduct. Manhattan prosecutors said the cases involve different harms and different crimes. The catch for the defense is that his federal admissions could now be used against him at a state trial. Federal sentencing comes up next week, so the one case that's already settled is about to get its ending."
+  },
+  {
+   "t": 195.65,
    "label": "🌍 World",
-   "sid": "world-1",
+   "sid": "world-2",
    "topic": "world",
-   "text": "FBI Director Kash Patel quietly flew to Moscow over the weekend, the first FBI director to visit Russia since Robert Mueller in 2013, when they worked together on the Boston Marathon bombing. Axios reports Patel met Alexander Bortnikov, who runs Russia's FSB, the country's main security service. Attorney General Todd Blanche says it was coordination on cybersecurity and antiterrorism. The FBI officially classifies Russia as a major intelligence threat, so this is a bit like the fire marshal popping over to chat with the arsonist. A Ukrainian official told the Kyiv Independent that Washington asked Ukraine not to attack Moscow while Patel was in town. And cybersecurity is a fun topic for a bureau where Representative Jamie Raskin says a hack exposed at least one hundred thousand people's data, and accuses Patel of covering up the details."
+   "text": "Israel has a new prime minister, and it's not Benjamin Netanyahu. Gadi Eisenkot, a former army chief, won a Knesset confidence vote 58 to 50, six weeks after the election, and now leads a minority government. That ends the run of the longest-serving prime minister in Israeli history. Eisenkot is 66, the son of working-class Moroccan Jewish immigrants, and the country's first Mizrahi prime minister, meaning a Jew with roots in the Middle East or North Africa. His coalition stretches from right-wing to ultra-Orthodox to centrist to left, which is less a coalition than a group chat where everyone's one argument from leaving. Trump called him a really nice guy and invited him to the White House. Netanyahu called him dishonest and in league with extremists, and vowed to fight on. Hundreds celebrated in Tel Aviv."
   },
   {
-   "t": 202.2,
+   "t": 238.75,
    "label": "🇺🇸 U.S.",
-   "sid": "us-1",
+   "sid": "us-6",
    "topic": "us",
-   "text": "The Supreme Court heard arguments yesterday on the administration's policy of deporting migrants to countries where they have no ties. Human rights groups say nearly thirty thousand people have been sent to third countries since last year, mostly Mexico, but also elsewhere in Latin America and Africa. Many had lived in the U.S. for years. Lower courts said the government has to give people notice and a real chance to argue they'd face danger there. Advocates warn of torture and abuse. Solicitor General John Sauer countered that judges are encroaching on executive prerogatives and that time is of the essence. The court has mostly sided with President Trump on immigration, but NPR's Carrie Johnson says justices across the spectrum asked pointed questions this time. A ruling will decide who gets a say in where people are sent."
+   "text": "The hemp loophole is closed. Starting today, a federal ban takes effect on hemp-derived products with more than 0.4 milligrams of THC. That loophole is what built the booming business of THC seltzers, gummies and drinks sold well outside dispensaries. NPR visited Plant Bar in Asheville, North Carolina, a cafe-dispensary hybrid where people pick up a cappuccino or wait for a table at the Indian restaurant next door. Their lowest-strength THC drink has five milligrams, so it sits more than twelve times over the new limit. Customers like Zoe Schmidt, who drinks a cannabis seltzer for anxiety and chronic back pain, were enjoying them legally until about a week ago. Now a whole industry has to reformulate or find a new line of work, which is a hard pivot when your product is built to make you stop caring."
   },
   {
-   "t": 244.55,
-   "label": "🇺🇸 U.S.",
-   "sid": "us-7",
-   "topic": "us",
-   "text": "Unemployment websites in at least eight states went dark Wednesday, including Texas, Maryland, New Jersey, Kansas, Pennsylvania, South Dakota, South Carolina and Wisconsin, amid fears of AI-powered cyberattacks. The explanations varied. Kansas cited a technical incident, Wisconsin said maintenance, and Maryland took its system offline for a cybersecurity incident. Governor Wes Moore said multiple states are dealing with outages. Wisconsin says it pulled its portal to protect claimants' information, and that claims are still being processed. For anyone filing today, check your state's site and be patient, because the outages haven't been fully explained."
+   "t": 280.95,
+   "label": "🏈 Sports",
+   "sid": "sports-3",
+   "topic": "sports",
+   "text": "Tyson Fury versus Anthony Joshua is finally happening, in Cardiff, and it's being billed as British boxing's biggest fight in a generation. Netflix has the live rights, which is the real story. Their sports exec says about 125 million people watched Tyson versus Jake Paul live, while the biggest pay-per-view fights ever sold three or four million buys. Joshua insisted on staging it in the UK even though he'd reportedly have made millions more in the US. So it's happening in the early hours of Saturday to suit American primetime. Cardiff is drafting in hundreds of extra police and stewards, laying on late-night trains, and warning fans they could be breathalysed on arrival. A fight that starts that late needs a sobriety check at the door."
   },
   {
-   "t": 282.05,
+   "t": 320.5,
    "label": "⚡ Quick hits",
    "sid": null,
    "topic": null,
-   "text": "Quick hits. In Israel, former general Gadi Eisenkot faces a confidence vote in the Knesset at five thirty local time, and he's expected to narrowly win, which would end Netanyahu's run as caretaker prime minister. The Federal Reserve raised rates a quarter point to a range of four to four and a quarter percent, unanimously, and expects two more hikes in 2027, despite Trump demanding cuts. The Met Office in Britain says 2027 will almost surely be the hottest year on record, with a super El Niño on top of human-caused warming. Pediatricians now say babies six to eleven months old should get an early measles shot, called dose zero, if they'll be traveling on buses, trains or planes. And closer to home, Governor-elect Gina Hinojosa says plans are coming to limit ICE's role in Texas, while questions linger about why body cameras were off in a recent officer-involved shooting."
+   "text": "Quick hits. The Senate is expected to vote today on a House-passed bill funding the government through March nineteenth, hours before the deadline, to avoid what would be the third shutdown of 2026. Cyberattacks believed to involve AI have hit at least seventeen states' unemployment systems, with at least seven taking portals offline, and Texas was among the states with sites down. New elevated lanes are opening along I-35 in northeast San Antonio. Canada is quietly building its first foreign spy service, Prime Minister Mark Carney says, leaving it as the last G7 country without one. And Simeon Barclay won the Turner Prize with The Ruin, an hour-long spoken-word poem about a night drive along the M62, the first performance work ever to win."
   },
   {
-   "t": 330.45,
+   "t": 361.25,
    "label": "Wrapping up",
    "sid": null,
    "topic": null,
-   "text": "That's your Thursday. Wear layers, check your unemployment portal if you need it, and if you're ever invited to a classified hearing, maybe don't mention the affair. Talk tomorrow."
+   "text": "That's the rundown. Layer up this morning, strip down by afternoon, and be on the couch by seven for the Spurs. Bring the good energy. Back with you tomorrow."
   }
  ],
- "backup_url": "https://github.com/croyal008/daily-brief/releases/download/podcast/brief-20261210-1146.mp3"
+ "backup_url": "https://github.com/croyal008/daily-brief/releases/download/podcast/brief-20261211-1146.mp3"
 }
