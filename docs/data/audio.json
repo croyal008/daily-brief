@@ -1,8 +1,8 @@
 {
- "date": "2026-12-11",
- "generated_at": "2026-12-11T11:44:06+00:00",
- "url": "https://cdn.jsdelivr.net/gh/croyal008/daily-brief@9d5e4602a8b6395d58e1d6da545e5ddcc101659b/brief-20261211-1146.mp3",
- "duration": 369.3,
+ "date": "2026-12-12",
+ "generated_at": "2026-12-12T11:44:36+00:00",
+ "url": "https://cdn.jsdelivr.net/gh/croyal008/daily-brief@66e793e63f8f4d78a6f8da5f5ef0d71246c04665/brief-20261212-1146.mp3",
+ "duration": 357.0,
  "voice": "Azure en-US-Phoebe:DragonHDOmniLatestNeural",
  "style": "host",
  "chapters": [
@@ -11,78 +11,78 @@
    "label": "Intro",
    "sid": null,
    "topic": null,
-   "text": "Morning. It's Friday, December eleventh, and we've got an NBA final with your Spurs, a video game that cleaned up at its own Oscars, and a Nvidia CEO whose problems keep leaking in every direction. Let's get into it."
+   "text": "Good morning. It's Saturday, December twelfth, and I've got a Spurs heartbreaker, a heavyweight fight nobody asked for in this form, and one very awkward day on Capitol Hill for a chip CEO. Let's get into it."
   },
   {
-   "t": 13.5,
+   "t": 11.3,
    "label": "🌤️ Weather",
    "sid": null,
    "topic": "weather",
-   "text": "Dress in layers today in San Antonio. You're starting around 39 and the wind chill makes it feel closer to 30. By midday it's 64, the afternoon tops out at 69 under cloud, and it's back down to 58 by evening. No rain. Saturday turns foggy and mild, Sunday brings a light drizzle, and Monday clears out cooler."
+   "text": "San Antonio, you'll want layers. It starts around 51 and climbs to a high of 76 this afternoon, so you'll go from jacket to short sleeves by lunch. Cloudy, no rain, and a bit gusty up to 18 miles an hour. By evening you're back to 64. Sunday cools to 67 with a 37 percent shot at rain, and Monday only reaches 56."
   },
   {
-   "t": 32.45,
+   "t": 32.9,
    "label": "🏆 My Teams",
-   "sid": null,
+   "sid": "team-san-antonio-spurs",
    "topic": "myteams",
-   "text": "Spurs night, and it's a trophy game. The NBA Cup final tips at seven on Prime Video. The listing says Spurs at Celtics, but it's actually in Indianapolis, at Hinkle Fieldhouse on the Butler campus. That's Brad Stevens territory. He coached Butler there for years, took the Bulldogs to back-to-back national title games in 2010 and 2011, and now he runs the Celtics' front office. Paul George is openly saying he wants to win this one for Stevens, who took heat for trading Jaylen Brown to get him. So Boston has the sentimental story. We'd like the banner, thanks. Go Spurs."
+   "text": "Rough one in Indianapolis. The Spurs lost the NBA Cup final to the Celtics, 94 to 84, in the cozy old Hinkle Fieldhouse, the gym from the movie Hoosiers, which deserved a better ending for us. Victor Wembanyama was the only Spur who really showed up, with 30 points and 14 rebounds. Everybody else looked like they'd been told the trophy was in the other building. Boston's Paul George and Jayson Tatum led the way. The game doesn't count toward the regular season standings, so no harm to the record, but a trophy is a trophy, and we don't have it. Shake it off, Spurs."
   },
   {
-   "t": 65.05,
-   "label": "🎬 Culture & Entertainment",
-   "sid": "culture-1",
-   "topic": "culture",
-   "text": "Grand Theft Auto VI went eight for eight at The Game Awards in Los Angeles, including game of the year, best score, best narrative and best audio design. Manni L Perez won best performance for playing Lucia, one of the two protagonists. The show opened with The Weeknd leading into Michael McDonald singing the game's theme, Starting from Zero. That's the Doobie Brothers voice crooning the soundtrack to a game about grand theft, which is the smoothest crime spree imaginable. Resident Evil Requiem, Control Resonant and the James Bond game 007 First Light all went home empty-handed. The reveals were fun too: a remake of The Simpsons: Hit and Run, a Bioshock sequel, and Lady Gaga in the next Witcher game. Nostalgia and a Gaga cameo. Your wallet never stood a chance."
+   "t": 63.1,
+   "label": "🏈 Sports",
+   "sid": "sports-1",
+   "topic": "sports",
+   "text": "Ten years. That's how long British boxing waited for Anthony Joshua against Tyson Fury, and what we got in Cardiff was a long, awkward hug. Joshua won a majority decision, 116 to 112 on two cards, with a third judge somehow calling it a draw at 114 each, to become a three-time heavyweight champion at 37. Fury spent most of the night tying him up in clinches, so the referee kept begging them to fight. Over 74,000 people at the Principality Stadium jeered. Fury admitted afterward, 'He held me and I couldn't get him off,' which is a funny thing for a man to say about the one he was clinching. The belt is the vacant WBA super title, and Joshua's record is now 31 wins and four losses. A decade of foreplay, and it ended with cuddling."
   },
   {
-   "t": 107.6,
+   "t": 104.55,
    "label": "💻 Tech",
-   "sid": "tech-1",
+   "sid": "tech-10",
    "topic": "tech",
-   "text": "Nvidia CEO Jensen Huang is back in front of Congress, his third hearing, and this time he's bringing a fix. In prepared remarks for a closed-door House Intelligence Committee session, he says Nvidia will keep ownership of the AI systems it supplies to regional cloud providers. The logic: a cloud provider can't resell what it doesn't own. This comes after federal prosecutors tied a provider called Megaspeed to an alleged scheme funneling Nvidia chips to China. Nvidia will also do physical inspections, and only these providers will get access to the new Vera Rubin chip under the framework. Huang promises visibility into where every system is and who's using it. That's a standard he apparently didn't apply to his own life, given the reports of affairs, including one with a former Megaspeed executive accused of being a Chinese spy. Complexity explains diversion, he says. It sure does."
+   "text": "Nvidia CEO Jensen Huang went back to Capitol Hill this week, and somehow made Republicans and Democrats agree on something. Huang is back in the chief executive job after resigning in November over his affairs, including one with a woman suspected of being a Chinese spy. Before the House Intelligence Committee he apologized and promised to overhaul how Nvidia sells AI chips overseas, keeping ownership of the systems and tracking where the chips end up. Congressman Pat Fallon, a Republican, said he got sick to his stomach and wondered whether this was criminal activity or just incredible negligence. Democrat Ami Bera said the testimony raised more questions than answers, and more Nvidia witnesses are coming. So the man who couldn't keep track of who he was sleeping with now vows to keep track of every chip. Nvidia's stock dipped below its November low on Friday."
   },
   {
-   "t": 152.9,
-   "label": "🇺🇸 U.S.",
-   "sid": "us-5",
-   "topic": "us",
-   "text": "Luigi Mangione's long-shot legal move didn't work. A New York judge rejected his double jeopardy argument, so the state murder case over the killing of UnitedHealthcare CEO Brian Thompson goes forward. Here's the backstory. Mangione pleaded guilty in August to federal stalking charges and admitted in court that he gunned down Thompson outside a Manhattan hotel on December fourth, 2024. His lawyers immediately argued he was a pawn in parallel prosecutions being punished twice for the same conduct. Manhattan prosecutors said the cases involve different harms and different crimes. The catch for the defense is that his federal admissions could now be used against him at a state trial. Federal sentencing comes up next week, so the one case that's already settled is about to get its ending."
+   "t": 149.85,
+   "label": "🏛️ Politics",
+   "sid": "politics-1",
+   "topic": "politics",
+   "text": "Senator Mark Kelly just won a round against the Pentagon. Kelly is a retired Navy captain and a Democrat from Arizona. Last year he and five other Democratic lawmakers posted a video urging service members to refuse illegal orders. Defense Secretary Pete Hegseth's Pentagon then moved to downgrade Kelly's retired rank and pay. A federal appeals court in Washington ruled two to one that this likely violated his First Amendment rights. Judge Florence Pan wrote that the government's position is 'legally and factually unsupportable,' noting that its logic would force any retiree who criticizes the government to give up his pension first. Judge Karen Henderson dissented. The ruling backs up a lower court order from Judge Richard Leon in February. Kelly sued back in January, and the Pentagon may keep fighting. Turns out you can still say what you want after you retire."
   },
   {
-   "t": 195.65,
+   "t": 196.05,
    "label": "🌍 World",
    "sid": "world-2",
    "topic": "world",
-   "text": "Israel has a new prime minister, and it's not Benjamin Netanyahu. Gadi Eisenkot, a former army chief, won a Knesset confidence vote 58 to 50, six weeks after the election, and now leads a minority government. That ends the run of the longest-serving prime minister in Israeli history. Eisenkot is 66, the son of working-class Moroccan Jewish immigrants, and the country's first Mizrahi prime minister, meaning a Jew with roots in the Middle East or North Africa. His coalition stretches from right-wing to ultra-Orthodox to centrist to left, which is less a coalition than a group chat where everyone's one argument from leaving. Trump called him a really nice guy and invited him to the White House. Netanyahu called him dishonest and in league with extremists, and vowed to fight on. Hundreds celebrated in Tel Aviv."
+   "text": "Trump says he and Vladimir Putin talked Friday and agreed to two holiday cease-fires in Ukraine: December 31 through January 2, and again January 6 through 8, to cover New Year's and Orthodox Christmas. A pause on December 24 through 26 is, in his words, being considered by both sides. So the war now runs on a custody schedule. They also finalized a prisoner swap, from talks in Abu Dhabi, that would send home 3,404 people, half from each side. Putin said Trump committed to freeing a Russian journalist, Mikhail Akinchenko, arrested by Homeland Security earlier this month. Zelensky says he backs the pause. The same day, though, a car bomb in central Kyiv killed four people, including three senior Ukrainian military officers, which is a first for the capital."
   },
   {
-   "t": 238.75,
+   "t": 237.7,
    "label": "🇺🇸 U.S.",
-   "sid": "us-6",
+   "sid": "us-1",
    "topic": "us",
-   "text": "The hemp loophole is closed. Starting today, a federal ban takes effect on hemp-derived products with more than 0.4 milligrams of THC. That loophole is what built the booming business of THC seltzers, gummies and drinks sold well outside dispensaries. NPR visited Plant Bar in Asheville, North Carolina, a cafe-dispensary hybrid where people pick up a cappuccino or wait for a table at the Indian restaurant next door. Their lowest-strength THC drink has five milligrams, so it sits more than twelve times over the new limit. Customers like Zoe Schmidt, who drinks a cannabis seltzer for anxiety and chronic back pain, were enjoying them legally until about a week ago. Now a whole industry has to reformulate or find a new line of work, which is a hard pivot when your product is built to make you stop caring."
+   "text": "In Milwaukee, a 19-year-old gunman opened fire outside the Islamic Da'wa Center during a prayer session, killing one person and wounding another. Police call it a targeted attack on the Muslim community. An armed security guard shot the attacker, who later died, and people there are calling the guard a hero. Officers recovered AR-style rifles and body armor marked with a swastika. The FBI is now investigating, and the suspect hasn't been publicly identified. Mayor Cavalier Johnson said the violence was not just aimed at the Muslim community but at the whole city, and that it isn't who Milwaukee is. The mosque is a close-knit community, and today it is grieving."
   },
   {
-   "t": 280.95,
-   "label": "🏈 Sports",
-   "sid": "sports-3",
-   "topic": "sports",
-   "text": "Tyson Fury versus Anthony Joshua is finally happening, in Cardiff, and it's being billed as British boxing's biggest fight in a generation. Netflix has the live rights, which is the real story. Their sports exec says about 125 million people watched Tyson versus Jake Paul live, while the biggest pay-per-view fights ever sold three or four million buys. Joshua insisted on staging it in the UK even though he'd reportedly have made millions more in the US. So it's happening in the early hours of Saturday to suit American primetime. Cardiff is drafting in hundreds of extra police and stewards, laying on late-night trains, and warning fans they could be breathalysed on arrival. A fight that starts that late needs a sobriety check at the door."
+   "t": 273.4,
+   "label": "🎬 Culture & Entertainment",
+   "sid": "culture-1",
+   "topic": "culture",
+   "text": "Don McLean, who wrote and sang 'American Pie,' died Thursday at 81 from cardiac arrest brought on by heart disease. He made more than 20 albums and also gave us 'Vincent,' but he'll always be the guy who turned the 1959 plane crash that killed Buddy Holly, Ritchie Valens and the Big Bopper into an eight-and-a-half-minute epic about a decade of lost American innocence. For fifty years people argued over who the Jester and the King were, and he never told them. The song stayed the longest number one in Hot 100 history until Taylor Swift's 'All Too Well' topped it in 2021. Somewhere out there, a thousand college seminars are about to lose their favorite open question."
   },
   {
-   "t": 320.5,
+   "t": 308.5,
    "label": "⚡ Quick hits",
    "sid": null,
    "topic": null,
-   "text": "Quick hits. The Senate is expected to vote today on a House-passed bill funding the government through March nineteenth, hours before the deadline, to avoid what would be the third shutdown of 2026. Cyberattacks believed to involve AI have hit at least seventeen states' unemployment systems, with at least seven taking portals offline, and Texas was among the states with sites down. New elevated lanes are opening along I-35 in northeast San Antonio. Canada is quietly building its first foreign spy service, Prime Minister Mark Carney says, leaving it as the last G7 country without one. And Simeon Barclay won the Turner Prize with The Ruin, an hour-long spoken-word poem about a night drive along the M62, the first performance work ever to win."
+   "text": "A few quick ones. A huge blast at the Prva Iskra explosives factory near Belgrade, around 3 a.m., injured at least 700 people in the town of Baric. The death toll isn't known, and residents were told to evacuate. Maryland Governor Wes Moore declared an emergency over suspected AI-assisted cyberattacks hitting state websites, and the state's unemployment portal is down. Justice Elena Kagan temporarily paused a court order that could have restored deportation protections for Venezuelan migrants, with a response due December 18. The Guggenheim Abu Dhabi, designed by the late Frank Gehry, opened Friday, and it can reportedly hold 4,000 elephants, in case you were wondering. And Alabama poached Charlie Weis Jr. from LSU as offensive coordinator, a nice little middle finger to Lane Kiffin."
   },
   {
-   "t": 361.25,
+   "t": 350.15,
    "label": "Wrapping up",
    "sid": null,
    "topic": null,
-   "text": "That's the rundown. Layer up this morning, strip down by afternoon, and be on the couch by seven for the Spurs. Bring the good energy. Back with you tomorrow."
+   "text": "That's the news for Saturday. Wear layers, keep an eye on your retirement account, and if you see Wemby, tell him we're proud. Talk tomorrow."
   }
  ],
- "backup_url": "https://github.com/croyal008/daily-brief/releases/download/podcast/brief-20261211-1146.mp3"
+ "backup_url": "https://github.com/croyal008/daily-brief/releases/download/podcast/brief-20261212-1146.mp3"
 }

@@ -1,0 +1,734 @@
+{
+ "date": "2026-12-12",
+ "generated_at": "2026-12-12T11:44:36+00:00",
+ "ai_summaries": true,
+ "topics": [
+  {
+   "id": "weather",
+   "name": "Weather",
+   "emoji": "🌤️",
+   "default_on": true
+  },
+  {
+   "id": "myteams",
+   "name": "My Teams",
+   "emoji": "🏆",
+   "default_on": true
+  },
+  {
+   "id": "local",
+   "name": "Local · San Antonio",
+   "emoji": "📍",
+   "default_on": true
+  },
+  {
+   "id": "us",
+   "name": "U.S.",
+   "emoji": "🇺🇸",
+   "default_on": true
+  },
+  {
+   "id": "politics",
+   "name": "Politics",
+   "emoji": "🏛️",
+   "default_on": true
+  },
+  {
+   "id": "world",
+   "name": "World",
+   "emoji": "🌍",
+   "default_on": true
+  },
+  {
+   "id": "tech",
+   "name": "Tech",
+   "emoji": "💻",
+   "default_on": true
+  },
+  {
+   "id": "science",
+   "name": "Science & Health",
+   "emoji": "🔬",
+   "default_on": true
+  },
+  {
+   "id": "business",
+   "name": "Business (light)",
+   "emoji": "💼",
+   "default_on": true
+  },
+  {
+   "id": "sports",
+   "name": "Sports",
+   "emoji": "🏈",
+   "default_on": false
+  },
+  {
+   "id": "culture",
+   "name": "Culture & Entertainment",
+   "emoji": "🎬",
+   "default_on": false
+  }
+ ],
+ "overview": [
+  {
+   "topic": "us",
+   "text": "A 19-year-old gunman wearing swastika-marked armor killed one person at a Milwaukee Islamic center in what police call a targeted attack on Muslims."
+  },
+  {
+   "topic": "world",
+   "text": "Trump and Putin announced a holiday cease-fire in Ukraine and a large prisoner swap; Zelensky said he supports the pause."
+  },
+  {
+   "topic": "world",
+   "text": "A blast at a Serbian explosives factory near Belgrade injured at least 700 people and killed an unknown number."
+  },
+  {
+   "topic": "politics",
+   "text": "An appeals court ruled the Pentagon's efforts to punish Sen. Mark Kelly were unlawful, and the Supreme Court will review Trump's acting U.S. attorney appointments."
+  },
+  {
+   "topic": "business",
+   "text": "Maryland declared a state of emergency over cyberattacks on government websites, while millions remain locked out of retirement accounts at Principal."
+  },
+  {
+   "topic": "local",
+   "text": "The Celtics beat the Spurs 94-84 in the NBA Cup final, and relatives who witnessed the San Antonio ICE shooting were released."
+  }
+ ],
+ "upcoming": [
+  {
+   "team": "Spurs",
+   "opponent": "Clippers",
+   "home": true,
+   "matchup": "Spurs vs. Clippers",
+   "time": "6:00 PM",
+   "start": "2026-12-13T18:00:00-06:00",
+   "today": false,
+   "tv": "DAZN SAS, ClipperVision",
+   "record": "20-5",
+   "opp_record": "5-18",
+   "live": false
+  },
+  {
+   "team": "Cowboys",
+   "opponent": "Rams",
+   "home": false,
+   "matchup": "Cowboys at Rams",
+   "time": "3:25 PM",
+   "start": "2026-12-20T15:25:00-06:00",
+   "today": false,
+   "tv": "CBS",
+   "record": "5-8",
+   "opp_record": "7-5",
+   "live": false
+  },
+  {
+   "team": "UTSA",
+   "opponent": "Air Force",
+   "home": false,
+   "matchup": "UTSA at Air Force",
+   "time": "4:30 PM",
+   "start": "2026-12-23T16:30:00-06:00",
+   "today": false,
+   "tv": "ESPN",
+   "record": "11-2",
+   "opp_record": "9-3",
+   "live": false
+  }
+ ],
+ "stories": [
+  {
+   "headline": "❌ Spurs 84, Celtics 94",
+   "summary": "Final · at Celtics",
+   "stat": "Victor Wembanyama: 30 PTS, 14 REB",
+   "sources": [
+    {
+     "name": "ESPN recap",
+     "url": "https://www.espn.com/nba/recap?gameId=401909456"
+    }
+   ],
+   "id": "team-san-antonio-spurs",
+   "topic": "myteams",
+   "why": ""
+  },
+  {
+   "id": "local-2",
+   "topic": "local",
+   "headline": "Man shot by ICE in San Antonio sues over lack of access",
+   "summary": "The Honduran man shot by an ICE agent filed a federal lawsuit accusing the agency of stonewalling his attorneys. ICE released his family members.",
+   "why": "Raises questions over a federal shooting in the city.",
+   "sources": [
+    {
+     "name": "KSAT",
+     "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNR3ZKSU82dUptV2VlclpmYUZDUzI4UEllMENaakJzMEpidjA2SVNnU0hybVl5Zk9CSlMyZGswOFpoLXpUdGxKVmpCeWZLeGJaczh0Wm5LODdmUGYtVVQxZFlaYTdPaFlpcjVpRFNwYl9YSF9KeWkwWGZzUDI4V19jeUR2V000V0VqWEcxOVpmNXhNSVNPMVY0SzZhNFF5UURENDhDbU5UeDBPR19leU9ZSXZhR1pPZTZVVVplczlvc29RWXExNjhTLWZBdXR5Q0o4NnVlcXA3ZF90NHlyTWZLTDZNcGw?oc=5"
+    },
+    {
+     "name": "The Texas Tribune",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNOEFTNDdMTlcyZWlVQldqVmZ4NVN1T0FvNHVtSWsySEtWTmpQYnU1TUtCSEtVUUJqYnR0UWR1MGhzZ0Rza0ZEWTR6WndQQkt1Q2ZqWURuNC1Kam1sdk01OGtYbWxxaW1Ka2RwbzVxLThoakJMYTRjc2lFeUtWc09HcmczTTcyMkw5?oc=5"
+    },
+    {
+     "name": "San Antonio Express-News",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPU3E1djFmT1B3SFNWaDBsTXkteVdGcHowMnRXaTZvTjB6YkFsR2xqd2dlMHNrYnVVSnFPcnE0dkFlbzdieDhMcGFhSFJvYjZKUjI0WjluY2NTNWdTdmtHdU5tcXQ5WkZJQ1k4c2lHdTdsdFhsaE9NZExNM2d2cDMyX0FFSlZXZFBsZDAxYnFFclhITTQ0YzdMckpmT1gxdHFraENSTlBJNA?oc=5"
+    }
+   ],
+   "time": "2026-12-12T06:35:17+00:00"
+  },
+  {
+   "id": "local-1",
+   "topic": "local",
+   "headline": "Celtics beat Spurs 94-84 in NBA Cup final",
+   "summary": "Boston won the NBA Cup, beating San Antonio by 10. Paul George and Jayson Tatum led the Celtics, while Victor Wembanyama was the only Spur to stand out.",
+   "why": "",
+   "sources": [
+    {
+     "name": "NBA.com",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE51T292VGVldVpDTjdXZWxGSTFaVFV2M1lseTdSTXhYUjQtNnF6YjFQbUlXUWFCV1pSRlc2ZzBxWG90VzRNZFNjbEhKZ3NKU3JVRUlkV3o0R29aUQ?oc=5"
+    },
+    {
+     "name": "ABC News",
+     "url": "https://abcnews.com/US/wireStory/boston-celtics-win-nba-cup-beating-san-antonio-138865937"
+    },
+    {
+     "name": "Pounding The Rock",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPcHpNY19pWjM0YVJoc3NQTV9NVTItLUd6VkRKNmlTX2MwVlpPbWE3a3RfM0l5bGFfM3pQbG1pc083SDNmR3d0ZW85c0I2ZXYwVDFJVUlCNUdaTGNaMWJsYXdLSFByUUhCaVpTSE9GWThrVHZiZHVKT2tzbktod1FLYTVCU2FOMG5MWERrcGJfRG5aX01OZmxza0hTMzg0Vkw5MkVhS190M1NVNXdpMFpRaFZid3RyeGQ0ZjFVNklMcDdjNHVqY3JNQkdEYw?oc=5"
+    }
+   ],
+   "time": "2026-12-12T10:25:18+00:00"
+  },
+  {
+   "id": "local-3",
+   "topic": "local",
+   "headline": "Cold front may bring San Antonio's first freeze Sunday",
+   "summary": "A cold front is heading for San Antonio, with temperatures set to plunge sharply and possibly bring the first freeze of the season.",
+   "why": "Time to prepare for cold, including pipes and pets.",
+   "sources": [
+    {
+     "name": "MySA",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNM2xqT09zT216UG5VM2l6Z3VfXzVSMk1Md29UOWlIajR5a0ZpbTdSQjBuWUVsa240bDVLakJlWnR0b0RMUHQxRnZyWjhGX0g2VkpsV2dCS2daQy1pbWliaEpkUXhzdHo2RHhGTkFiRzZDT0ViTGtmRXl3WTJUX2pKNldROHo0NXE0RnJhVUhUYw?oc=5"
+    },
+    {
+     "name": "San Antonio Express-News",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxORk5Yd0RPRzd3SFM3UzRJYzZEeF9yMTJtbU4zcElmSEhReFk5UXJuTVZSOE1KVlJWblFhMHRwYmZwUnlFS2pybFNpcmtHQ0NHTFJXRzZyWFgyMHcyeWxMZEJRUWQzRHp1el9TVWZxOWNCdVIySFJLcUxWTXkwaGRSNnE5bnFya3RtazJUZ2RndlpKWnNTUXVWaXF5TjJlcVRDZ2RpTUdiRjJZQ3NpVlBhamMtVjFCNW5pLW5Raw?oc=5"
+    },
+    {
+     "name": "Texas Public Radio | TPR",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQcTZCN19DNFhYbDFFSXFfV3hHZnVJRk5VMy1rZ3BYdXAzMlFsZkFhdTBETW1BcjBRVWNuXzlvUTZUakZ4TG1XeG9vT2xiQVZDbjlmMEF2QVZ6bmg3OGh6Ny13UHFOdkFVX2NuQVFaWTJJVzN0Yjc4U2VSSTRPVWtoOGY4Y01BNTJhNlBUQ01WdFkxamU0dkloSDd4NXhmOWYyM3RXVGtZdXR5SXlFU1ZB?oc=5"
+    }
+   ],
+   "time": "2026-12-12T10:12:43+00:00"
+  },
+  {
+   "id": "us-1",
+   "topic": "us",
+   "headline": "Gunman kills one at Milwaukee Islamic center in targeted attack",
+   "summary": "A 19-year-old wearing armor with a swastika attacked the Islamic Da'wa Center, killing one and wounding another. Police say he was shot by an armed individual and call it a targeted attack on the Muslim community.",
+   "why": "A violent attack on a house of worship with apparent hate motive.",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2026/12/11/nx-s1-6076311/two-people-dead-including-suspect-in-shooting-at-a-milwaukee-mosque"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/milwaukee-shooting-islamic-dawa-center-police/"
+    },
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/12/us/milwaukee-shooting-islamic-center-mosque.html"
+    }
+   ],
+   "time": "2026-12-12T10:15:05+00:00"
+  },
+  {
+   "id": "us-3",
+   "topic": "us",
+   "headline": "Supreme Court to review Trump's acting U.S. attorney appointments",
+   "summary": "The justices will decide whether appointing allies as acting U.S. attorneys, including in New York and Nevada, without Senate approval violates federal vacancy law.",
+   "why": "It could limit how presidents fill key prosecutor posts.",
+   "sources": [
+    {
+     "name": "ABC News",
+     "url": "https://abcnews.com/US/wireStory/supreme-court-weigh-trump-bid-us-attorneys-power-138859405"
+    },
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/11/us/politics/supreme-court-trump-us-attorney.html"
+    }
+   ],
+   "time": "2026-12-11T22:44:54+00:00"
+  },
+  {
+   "id": "us-4",
+   "topic": "us",
+   "headline": "Supreme Court pauses order restoring protections for Venezuelan migrants",
+   "summary": "The court temporarily halted an order that could have restored deportation protections for hundreds of thousands of Venezuelan migrants.",
+   "why": "Affects the legal status of hundreds of thousands of people.",
+   "sources": [
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/supreme-court-halts-venezuelan-tps-deportation-protections/"
+    }
+   ],
+   "time": "2026-12-12T03:35:00+00:00"
+  },
+  {
+   "id": "politics-1",
+   "topic": "politics",
+   "headline": "Appeals court rules Pentagon's effort to punish Mark Kelly unlawful",
+   "summary": "A divided three-judge panel found the retired Navy captain's message to troops was not a directive to disobey lawful orders, siding with Kelly against the Pentagon.",
+   "why": "Tests limits on the military disciplining a sitting senator's speech.",
+   "sources": [
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/appeals-court-sen-mark-kelly-pentagon-downgrade-rank-pay/"
+    },
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/11/us/politics/pentagon-kelly-trump-appeals-ruling.html"
+    }
+   ],
+   "time": "2026-12-11T23:22:50+00:00"
+  },
+  {
+   "id": "politics-7",
+   "topic": "politics",
+   "headline": "Congress gives Trump power over Copyright Office",
+   "summary": "A Republican-written provision empowers the White House to shape intellectual property regulation, raising Democratic worries about how it will treat A.I.",
+   "why": "Shapes rules for creators and A.I. companies.",
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/11/us/politics/congress-gives-trump-power-over-copyright-office.html"
+    }
+   ],
+   "time": "2026-12-12T02:18:53+00:00"
+  },
+  {
+   "id": "politics-11",
+   "topic": "politics",
+   "headline": "Court orders Trump administration to release California highway funds",
+   "summary": "An appeals court found the Transportation Department acted contrary to law by withholding funds in a dispute over trucking licenses for noncitizens.",
+   "why": "Affects state road funding and federal leverage over states.",
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/11/us/politics/trump-administration-california-highway-funds.html"
+    }
+   ],
+   "time": "2026-12-11T21:42:44+00:00"
+  },
+  {
+   "id": "world-2",
+   "topic": "world",
+   "headline": "Trump and Putin announce holiday cease-fire in Ukraine",
+   "summary": "The Kremlin and Trump announced a temporary holiday cease-fire and details of a large prisoner swap. Zelensky said he supports the pause in fighting.",
+   "why": "A rare pause in the war, though temporary.",
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/11/world/europe/trump-putin-russian-journalist-ceasefire.html"
+    },
+    {
+     "name": "ABC News",
+     "url": "https://abcnews.com/US/wireStory/trump-putin-agreed-2-holiday-ceasefires-ukraine-finalized-138851513"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/trump-putin-russia-ukraine-ceasefire-prisoner-swap/"
+    }
+   ],
+   "time": "2026-12-11T21:05:26+00:00"
+  },
+  {
+   "id": "world-1",
+   "topic": "world",
+   "headline": "Explosives factory blast near Belgrade injures at least 700",
+   "summary": "A powerful blast around 3am at the Prva Iskra defense factory ripped through homes in an industrial area. The number of dead is unknown, and evacuations were ordered.",
+   "why": "",
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/videos/c9772gv4elk3o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/12/serbia-live-explosion-at-serbia-defence-facility-injures-700?traffic_source=rss"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/world/live/2026/dec/12/serbia-explosvies-factory-blast-belgrade-baric-explosion-latest-news-updates"
+    }
+   ],
+   "time": "2026-12-12T11:33:13+00:00"
+  },
+  {
+   "id": "world-5",
+   "topic": "world",
+   "headline": "Car bomb in Kyiv kills four, including Ukrainian military chiefs",
+   "summary": "An apparent targeted car bomb attack, a first in the Ukrainian capital, killed four people, including military chiefs.",
+   "why": "Signals a new kind of threat inside Kyiv.",
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/11/world/europe/car-bomb-kyiv-ukraine-war.html"
+    },
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/videos/cqp86rd69d7ko?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "time": "2026-12-11T18:52:53+00:00"
+  },
+  {
+   "id": "tech-5",
+   "topic": "tech",
+   "headline": "Border system flaws exposed passports of Prince Harry, Macron and others",
+   "summary": "A researcher says he breached immigration systems in six countries, accessing millions of passports and visas, including those of Macron, Modi and Bill Gates.",
+   "why": "Exposes weaknesses in sensitive government identity data.",
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "time": "2026-12-11T20:56:01+00:00"
+  },
+  {
+   "id": "tech-10",
+   "topic": "tech",
+   "headline": "Huang testimony angers lawmakers despite promise to overhaul Nvidia chip sales",
+   "summary": "Nvidia's CEO testified days after admitting the company's AI chips were smuggled into China. Lawmakers remain angry and he was unsure whether he had security clearance.",
+   "why": "Raises national security questions about AI chip exports.",
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "time": "2026-12-11T11:15:53+00:00"
+  },
+  {
+   "id": "tech-1",
+   "topic": "tech",
+   "headline": "Ryanair and Jet2 data breach hits 575,000 passengers",
+   "summary": "Ryanair said about 500,000 passengers were affected and Jet2 said 75,000 customers had limited personal data exposed.",
+   "why": "",
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "time": "2026-12-12T11:14:55+00:00"
+  },
+  {
+   "id": "science-11",
+   "topic": "science",
+   "headline": "CDC raises measles death toll to 17 after new national definition",
+   "summary": "The agency updated its total after disease experts set a national definition of a measles death, ending a feud with states.",
+   "why": "Clearer counts for tracking the measles outbreak.",
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/11/health/measles-deaths-cdc.html"
+    }
+   ],
+   "time": "2026-12-11T18:05:32+00:00"
+  },
+  {
+   "id": "science-12",
+   "topic": "science",
+   "headline": "U.S. to close 10 organ donation groups for poor performance",
+   "summary": "The government will shut groups that obtained fewer organs and arranged fewer transplants than expected, after years of warnings.",
+   "why": "May improve organ availability for patients awaiting transplants.",
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/10/health/organ-donation-nonprofits-closing.html"
+    }
+   ],
+   "time": "2026-12-11T01:40:10+00:00"
+  },
+  {
+   "id": "science-3",
+   "topic": "science",
+   "headline": "NIH slowed grants containing words like 'gender,' research finds",
+   "summary": "New research shows federal payments were much more likely to be held up if a grant contained disfavored terms.",
+   "why": "",
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/11/science/nih-funding-grants-delays.html"
+    }
+   ],
+   "time": "2026-12-12T02:12:08+00:00"
+  },
+  {
+   "id": "business-1",
+   "topic": "business",
+   "headline": "Maryland declares emergency as cyberattacks hit government websites",
+   "summary": "Gov. Wes Moore issued the first emergency declaration after attacks forced several states to shut down government sites, including Maryland's unemployment insurance portal.",
+   "why": "Jobless benefits and state services are disrupted.",
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/11/business/economy/maryland-unemployment-insurance-cyberattack.html"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/us-news/2026/dec/11/maryland-ai-emergency-wes-moore"
+    }
+   ],
+   "time": "2026-12-12T03:13:27+00:00"
+  },
+  {
+   "id": "business-2",
+   "topic": "business",
+   "headline": "Millions locked out of retirement accounts for nine days",
+   "summary": "Customers of Principal have been unable to access retirement accounts for nine days, and the company is being criticized for a lack of transparency.",
+   "why": "Affects people's access to their savings.",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2026/12/11/nx-s1-6076340/principal-retirement-accounts-outage"
+    }
+   ],
+   "time": "2026-12-11T22:58:14+00:00"
+  },
+  {
+   "id": "business-6",
+   "topic": "business",
+   "headline": "Data center demand strains largest U.S. power grid, raising prices",
+   "summary": "PJM Interconnection, the country's largest power network, is stressed by data center demand and failing to add new power sources, leading to surging prices.",
+   "why": "Could push up household electricity bills.",
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/12/business/the-electrical-grid-that-couldnt-stay-current.html"
+    }
+   ],
+   "time": "2026-12-12T10:01:52+00:00"
+  },
+  {
+   "id": "sports-1",
+   "topic": "sports",
+   "headline": "Joshua outpoints Fury in anticlimactic Cardiff fight",
+   "summary": "Anthony Joshua beat a subdued Tyson Fury to become a three-time heavyweight world champion. The long-awaited fight ended to jeers from fans.",
+   "why": "",
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/sport/boxing/articles/cry86e9jv18wo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/sport/2026/dec/12/cardiff-the-big-winner-of-joshua-fury-fight-despite-anticlimactic-showdown"
+    }
+   ],
+   "time": "2026-12-12T09:18:27+00:00"
+  },
+  {
+   "id": "sports-2",
+   "topic": "sports",
+   "headline": "Man Utd boss Mauricio Pochettino pays heartfelt tribute to retiring Christian Eriksen and reveals special bond",
+   "summary": "Manchester United manager Mauricio Pochettino has delivered an emotional tribute to Christian Eriksen following the Danish midfielder's decision to retire from professional football.",
+   "why": "",
+   "sources": [
+    {
+     "name": "GOAL.com",
+     "url": "https://sports.yahoo.com/soccer/articles/man-utd-boss-mauricio-pochettino-112838744.html"
+    },
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/sport/football/articles/cmly797zdpy9o?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "time": "2026-12-12T11:28:38+00:00"
+  },
+  {
+   "id": "sports-3",
+   "topic": "sports",
+   "headline": "Alabama hires Charlie Weis Jr. as offensive coordinator, poaches top assistant from LSU, Lane Kiffin",
+   "summary": "Alabama fired Ryan Grubb, Kalen DeBoer's longtime offensive coordinator, earlier this week",
+   "why": "",
+   "sources": [
+    {
+     "name": "CBS Sports",
+     "url": "https://www.cbssports.com/college-football/news/alabama-charlie-weis-jr-offensive-coordinator-lsu-lane-kiffin/"
+    },
+    {
+     "name": "ProFootball Talk on NBC Sports",
+     "url": "https://sports.yahoo.com/college-football/articles/charlie-weis-jr-leaves-lsu-111918727.html"
+    }
+   ],
+   "time": "2026-12-12T11:19:18+00:00"
+  },
+  {
+   "id": "culture-1",
+   "topic": "culture",
+   "headline": "Don McLean, singer of 'American Pie,' dies at 81",
+   "summary": "McLean's five-decade career included 20 solo albums, but he is best remembered for his 1971 song 'American Pie.'",
+   "why": "",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2026/12/11/nx-s1-6073012/don-mclean-dies-at-81"
+    },
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cmregl3w379wo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/10/arts/music/don-mclean-dead.html"
+    }
+   ],
+   "time": "2026-12-11T18:27:02+00:00"
+  },
+  {
+   "id": "culture-2",
+   "topic": "culture",
+   "headline": "New Guggenheim Abu Dhabi Museum Opens in the United Arab Emirates",
+   "summary": "Guggenheim Abu Dhabi museum opens to the public 20 years after its inception, revealing an architectural marvel with regional pieces alongside the giants of modern art.",
+   "why": "",
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/11/arts/design/guggenheim-abu-dhabi-art-museum-united-arab-emirates-delayed.html"
+    },
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2026/12/11/g-s1-158936/abu-dhabi-guggenheim-uae-art"
+    }
+   ],
+   "time": "2026-12-11T22:06:44+00:00"
+  },
+  {
+   "id": "culture-3",
+   "topic": "culture",
+   "headline": "Best Art of 2026",
+   "summary": "Fresh Air film critic Justin Chang shares his 10 favorite movies of the year. His top two? The Japanese-French co-production All of a Sudden and the South Korean drama Possible Love .",
+   "why": "",
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/11/arts/design/best-art-of-2026.html"
+    },
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2026/12/11/nx-s1-6070531/justin-chang-best-movies-2026"
+    }
+   ],
+   "time": "2026-12-11T10:00:30+00:00"
+  }
+ ],
+ "weather": {
+  "location": "San Antonio, TX",
+  "today": {
+   "date": "2026-12-12",
+   "emoji": "☁️",
+   "desc": "Cloudy",
+   "summary": "Cloudy today, with a high of 76° and a low of 50°. No rain expected. Big swing from morning to afternoon, so dress in layers.",
+   "high": 76,
+   "low": 50,
+   "rain": 0,
+   "feels_high": 77,
+   "feels_low": 48,
+   "precip_in": 0,
+   "wind": 8,
+   "gust": 18,
+   "uv": 4,
+   "sunrise": "7:18 AM",
+   "sunset": "5:36 PM",
+   "slots": [
+    {
+     "label": "Morning",
+     "temp": 51,
+     "emoji": "☀️",
+     "desc": "Clear",
+     "rain": 0
+    },
+    {
+     "label": "Midday",
+     "temp": 70,
+     "emoji": "☀️",
+     "desc": "Clear",
+     "rain": 0
+    },
+    {
+     "label": "Afternoon",
+     "temp": 76,
+     "emoji": "☀️",
+     "desc": "Clear",
+     "rain": 0
+    },
+    {
+     "label": "Evening",
+     "temp": 64,
+     "emoji": "🌙",
+     "desc": "Clear",
+     "rain": 0
+    }
+   ]
+  },
+  "days": [
+   {
+    "date": "2026-12-13",
+    "emoji": "☁️",
+    "desc": "Cloudy",
+    "high": 67,
+    "low": 50,
+    "rain": 37
+   },
+   {
+    "date": "2026-12-14",
+    "emoji": "☁️",
+    "desc": "Cloudy",
+    "high": 56,
+    "low": 44,
+    "rain": 1
+   },
+   {
+    "date": "2026-12-15",
+    "emoji": "☀️",
+    "desc": "Clear",
+    "high": 60,
+    "low": 41,
+    "rain": 0
+   },
+   {
+    "date": "2026-12-16",
+    "emoji": "☁️",
+    "desc": "Cloudy",
+    "high": 68,
+    "low": 42,
+    "rain": 0
+   },
+   {
+    "date": "2026-12-17",
+    "emoji": "🌦️",
+    "desc": "Light drizzle",
+    "high": 65,
+    "low": 56,
+    "rain": 7
+   },
+   {
+    "date": "2026-12-18",
+    "emoji": "🌦️",
+    "desc": "Showers",
+    "high": 60,
+    "low": 58,
+    "rain": 19
+   },
+   {
+    "date": "2026-12-19",
+    "emoji": "🌦️",
+    "desc": "Light drizzle",
+    "high": 65,
+    "low": 57,
+    "rain": 24
+   }
+  ]
+ }
+}
