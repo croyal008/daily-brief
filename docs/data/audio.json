@@ -1,8 +1,8 @@
 {
- "date": "2026-12-12",
- "generated_at": "2026-12-12T11:44:36+00:00",
- "url": "https://cdn.jsdelivr.net/gh/croyal008/daily-brief@66e793e63f8f4d78a6f8da5f5ef0d71246c04665/brief-20261212-1146.mp3",
- "duration": 357.0,
+ "date": "2026-12-13",
+ "generated_at": "2026-12-13T11:44:48+00:00",
+ "url": "https://cdn.jsdelivr.net/gh/croyal008/daily-brief@c4765c04ddf007e5de0f9c7e64311ede561f5e31/brief-20261213-1147.mp3",
+ "duration": 342.1,
  "voice": "Azure en-US-Phoebe:DragonHDOmniLatestNeural",
  "style": "host",
  "chapters": [
@@ -11,78 +11,85 @@
    "label": "Intro",
    "sid": null,
    "topic": null,
-   "text": "Good morning. It's Saturday, December twelfth, and I've got a Spurs heartbreaker, a heavyweight fight nobody asked for in this form, and one very awkward day on Capitol Hill for a chip CEO. Let's get into it."
+   "text": "Good morning, it's Sunday, December thirteenth. Coffee's optional, the Spurs are on tonight, and there's a meteor shower. Let's get into it."
   },
   {
-   "t": 11.3,
+   "t": 8.2,
    "label": "🌤️ Weather",
    "sid": null,
    "topic": "weather",
-   "text": "San Antonio, you'll want layers. It starts around 51 and climbs to a high of 76 this afternoon, so you'll go from jacket to short sleeves by lunch. Cloudy, no rain, and a bit gusty up to 18 miles an hour. By evening you're back to 64. Sunday cools to 67 with a 37 percent shot at rain, and Monday only reaches 56."
+   "text": "San Antonio is foggy this morning, then climbs to a high of 69 before dropping to 44 tonight. Rain odds are only 14 percent, but the wind is the story, with gusts up to 41. It feels like 36 early and 67 by afternoon, so wear layers. Monday cools to 55, then we warm up through Wednesday. Drizzle shows up Thursday and Friday."
   },
   {
-   "t": 32.9,
-   "label": "🏆 My Teams",
-   "sid": "team-san-antonio-spurs",
-   "topic": "myteams",
-   "text": "Rough one in Indianapolis. The Spurs lost the NBA Cup final to the Celtics, 94 to 84, in the cozy old Hinkle Fieldhouse, the gym from the movie Hoosiers, which deserved a better ending for us. Victor Wembanyama was the only Spur who really showed up, with 30 points and 14 rebounds. Everybody else looked like they'd been told the trophy was in the other building. Boston's Paul George and Jayson Tatum led the way. The game doesn't count toward the regular season standings, so no harm to the record, but a trophy is a trophy, and we don't have it. Shake it off, Spurs."
+   "t": 28.9,
+   "label": "🏈 Sports",
+   "sid": "sports-6",
+   "topic": "sports",
+   "text": "Spurs tonight against the Clippers at six on DAZN SAS, or ClipperVision if you're feeling adventurous. San Antonio is 20 and 5 and the Clippers are 5 and 18, so this one should go the Spurs' way. They're coming off a 94 to 84 loss to the Celtics in the NBA Cup final at Hinkle Fieldhouse on Friday. Jayson Tatum took tournament MVP. Victor Wembanyama and Stephon Castle both made the all-tournament team, which is nice, but it's not the trophy. Revenge is on the menu tonight anyway."
   },
   {
-   "t": 63.1,
+   "t": 56.2,
+   "label": "🇺🇸 U.S.",
+   "sid": "us-3",
+   "topic": "us",
+   "text": "In Milwaukee, a gunman attacked the Islamic Da'wa Center on Friday just after one in the afternoon. David Alston, known as Dawud, was killed and another person was injured. Police call it a targeted attack. The shooter was a 19-year-old white man from south-central Wisconsin. Police say a bystander shot and killed him, and the police chief credited that person with saving many lives. He apparently livestreamed the attack and posted writings laying out neo-Nazi beliefs, and his armor had a swastika on it. NPR's extremism correspondent says it landed in a week when threats against Islamic institutions were already surging, after a year of rising incidents against Muslims across the country."
+  },
+  {
+   "t": 93.05,
+   "label": "🇺🇸 U.S.",
+   "sid": "us-7",
+   "topic": "us",
+   "text": "Saturday was National Jacky Liang Day, with gatherings in more than 100 cities, including a vigil here in San Antonio. Liang, a 42-year-old chef, was beaten unconscious on a New York subway platform by three teenagers the night before Thanksgiving, and he died December fourth. He worked long hours, leaving home before sunrise and getting back after dark. His mother and 11-year-old son live in China. A week ago thousands marched across the Brooklyn Bridge. Mayor Zohran Mamdani asked for visas so the family could travel to New York, and President Trump granted them. Organizers say they want justice, and public safety for everyone."
+  },
+  {
+   "t": 128.8,
+   "label": "🏛️ Politics",
+   "sid": "politics-2",
+   "topic": "politics",
+   "text": "A federal judge just handed the president a loss on his own favorite turf, a golf course. Judge Ana Reyes ordered East Potomac Golf Links in Washington to stay open to the public. It's a historic course on Hains Point, and Trump wanted to close it November fifteenth and rebuild it as a world-class championship course. The people who stopped him were a local preservation group and two golfers. Her 68-page opinion tells the Interior Department and the Park Service to keep running the place the way they always have. The Justice Department will probably appeal. For now, the public gets its tee times."
+  },
+  {
+   "t": 159.5,
+   "label": "🏈 Sports",
+   "sid": "sports-3",
+   "topic": "sports",
+   "text": "Jeremiah Smith is your Heisman winner. The Ohio State receiver took it with 2,341 points and 618 first-place votes, well ahead of Utah quarterback Devon Dampier. He's the first full-time receiver to win since DeVonta Smith in 2020. He led the nation with 1,572 receiving yards and 20 touchdown catches, and he now owns the Big Ten career records for yards and touchdowns, after just three seasons. The Buckeyes went 8 and 4 and missed the playoff, which is a strange résumé for a Heisman team. They did beat Michigan 45 to nothing, the Wolverines' worst loss since 1891."
+  },
+  {
+   "t": 195.7,
    "label": "🏈 Sports",
    "sid": "sports-1",
    "topic": "sports",
-   "text": "Ten years. That's how long British boxing waited for Anthony Joshua against Tyson Fury, and what we got in Cardiff was a long, awkward hug. Joshua won a majority decision, 116 to 112 on two cards, with a third judge somehow calling it a draw at 114 each, to become a three-time heavyweight champion at 37. Fury spent most of the night tying him up in clinches, so the referee kept begging them to fight. Over 74,000 people at the Principality Stadium jeered. Fury admitted afterward, 'He held me and I couldn't get him off,' which is a funny thing for a man to say about the one he was clinching. The belt is the vacant WBA super title, and Joshua's record is now 31 wins and four losses. A decade of foreplay, and it ended with cuddling."
+   "text": "Fifty-eight seconds. That's all Diego Lopes needed at UFC 335 in Las Vegas. He moved up from featherweight and caught Charles Oliveira with a left hook to take the BMF title, the belt that stands for baddest motherfucker. He landed seven of ten significant strikes. Lopes said everyone knows his name now, which is fair. Earlier on the card, Alex Pereira knocked out Sergei Pavlovich in round two for his first heavyweight win. Brandon Moreno also beat Charles Johnson by unanimous decision. Oliveira is 2 and 2 in his last four."
   },
   {
-   "t": 104.55,
-   "label": "💻 Tech",
-   "sid": "tech-10",
-   "topic": "tech",
-   "text": "Nvidia CEO Jensen Huang went back to Capitol Hill this week, and somehow made Republicans and Democrats agree on something. Huang is back in the chief executive job after resigning in November over his affairs, including one with a woman suspected of being a Chinese spy. Before the House Intelligence Committee he apologized and promised to overhaul how Nvidia sells AI chips overseas, keeping ownership of the systems and tracking where the chips end up. Congressman Pat Fallon, a Republican, said he got sick to his stomach and wondered whether this was criminal activity or just incredible negligence. Democrat Ami Bera said the testimony raised more questions than answers, and more Nvidia witnesses are coming. So the man who couldn't keep track of who he was sleeping with now vows to keep track of every chip. Nvidia's stock dipped below its November low on Friday."
-  },
-  {
-   "t": 149.85,
-   "label": "🏛️ Politics",
-   "sid": "politics-1",
-   "topic": "politics",
-   "text": "Senator Mark Kelly just won a round against the Pentagon. Kelly is a retired Navy captain and a Democrat from Arizona. Last year he and five other Democratic lawmakers posted a video urging service members to refuse illegal orders. Defense Secretary Pete Hegseth's Pentagon then moved to downgrade Kelly's retired rank and pay. A federal appeals court in Washington ruled two to one that this likely violated his First Amendment rights. Judge Florence Pan wrote that the government's position is 'legally and factually unsupportable,' noting that its logic would force any retiree who criticizes the government to give up his pension first. Judge Karen Henderson dissented. The ruling backs up a lower court order from Judge Richard Leon in February. Kelly sued back in January, and the Pentagon may keep fighting. Turns out you can still say what you want after you retire."
-  },
-  {
-   "t": 196.05,
-   "label": "🌍 World",
-   "sid": "world-2",
-   "topic": "world",
-   "text": "Trump says he and Vladimir Putin talked Friday and agreed to two holiday cease-fires in Ukraine: December 31 through January 2, and again January 6 through 8, to cover New Year's and Orthodox Christmas. A pause on December 24 through 26 is, in his words, being considered by both sides. So the war now runs on a custody schedule. They also finalized a prisoner swap, from talks in Abu Dhabi, that would send home 3,404 people, half from each side. Putin said Trump committed to freeing a Russian journalist, Mikhail Akinchenko, arrested by Homeland Security earlier this month. Zelensky says he backs the pause. The same day, though, a car bomb in central Kyiv killed four people, including three senior Ukrainian military officers, which is a first for the capital."
-  },
-  {
-   "t": 237.7,
-   "label": "🇺🇸 U.S.",
-   "sid": "us-1",
-   "topic": "us",
-   "text": "In Milwaukee, a 19-year-old gunman opened fire outside the Islamic Da'wa Center during a prayer session, killing one person and wounding another. Police call it a targeted attack on the Muslim community. An armed security guard shot the attacker, who later died, and people there are calling the guard a hero. Officers recovered AR-style rifles and body armor marked with a swastika. The FBI is now investigating, and the suspect hasn't been publicly identified. Mayor Cavalier Johnson said the violence was not just aimed at the Muslim community but at the whole city, and that it isn't who Milwaukee is. The mosque is a close-knit community, and today it is grieving."
-  },
-  {
-   "t": 273.4,
+   "t": 226.4,
    "label": "🎬 Culture & Entertainment",
-   "sid": "culture-1",
+   "sid": "culture-2",
    "topic": "culture",
-   "text": "Don McLean, who wrote and sang 'American Pie,' died Thursday at 81 from cardiac arrest brought on by heart disease. He made more than 20 albums and also gave us 'Vincent,' but he'll always be the guy who turned the 1959 plane crash that killed Buddy Holly, Ritchie Valens and the Big Bopper into an eight-and-a-half-minute epic about a decade of lost American innocence. For fifty years people argued over who the Jester and the King were, and he never told them. The song stayed the longest number one in Hot 100 history until Taylor Swift's 'All Too Well' topped it in 2021. Somewhere out there, a thousand college seminars are about to lose their favorite open question."
+   "text": "Netflix's new Pride and Prejudice has Jane Austen fans fighting like it's the last dance at Netherfield. The main complaints are that the leads lack chemistry and that characters were rewritten. The biggest fight is over a new scene where Olivia Colman's Mrs. Bennet gives her husband a speech about freedom and her daughters' shaky finances. Austen biographer Paula Byrne called it wrong, wrong, wrong, and said they've made her some kind of weird feminist hero. Funny, since Mrs. Bennet's whole plot is that her five daughters could end up with nothing if they don't marry well. She may have had a point."
   },
   {
-   "t": 308.5,
+   "t": 255.95,
+   "label": "🔬 Science & Health",
+   "sid": "science-1",
+   "topic": "science",
+   "text": "The Geminid meteor shower, the year's biggest, peaks tonight into Monday. NASA says you can see 50 to 150 an hour under ideal conditions, and a thin 17 percent moon should keep the sky dark. They come from an asteroid called 3200 Phaethon, nearly three miles across. They look like they're streaking out of the constellation Gemini. Best viewing is around 3 a.m., with one to two also good, and you can catch some earlier in the evening. Here the fog is a gamble, but the evening doesn't look wet, so bring a jacket and look up."
+  },
+  {
+   "t": 286.15,
    "label": "⚡ Quick hits",
    "sid": null,
    "topic": null,
-   "text": "A few quick ones. A huge blast at the Prva Iskra explosives factory near Belgrade, around 3 a.m., injured at least 700 people in the town of Baric. The death toll isn't known, and residents were told to evacuate. Maryland Governor Wes Moore declared an emergency over suspected AI-assisted cyberattacks hitting state websites, and the state's unemployment portal is down. Justice Elena Kagan temporarily paused a court order that could have restored deportation protections for Venezuelan migrants, with a response due December 18. The Guggenheim Abu Dhabi, designed by the late Frank Gehry, opened Friday, and it can reportedly hold 4,000 elephants, in case you were wondering. And Alabama poached Charlie Weis Jr. from LSU as offensive coordinator, a nice little middle finger to Lane Kiffin."
+   "text": "Quick hits. President Trump signed the short-term funding bill, so no shutdown. The government is funded through March nineteenth, and the Senate passed it 82 to 14 after Senator Rick Scott held it up for hours, wanting a vote on permanent daylight saving time. In Belgium, Prime Minister Bart De Wever resigned after one of his five coalition parties refused to endorse the budget. He stays on as caretaker. Serbia is mourning after explosions at an explosives factory near Belgrade killed 13 people and injured nearly 1,800. Officials say the cause is unclear and sabotage hasn't been ruled out. Canada and India wrapped up a trade deal cutting or eliminating tariffs on more than 95 percent of trade, just two years after expelling each other's diplomats. And Ethel Caterham, the world's oldest person, has died at 117. She was the last living person who had lived under King Edward the Seventh."
   },
   {
-   "t": 350.15,
+   "t": 335.3,
    "label": "Wrapping up",
    "sid": null,
    "topic": null,
-   "text": "That's the news for Saturday. Wear layers, keep an eye on your retirement account, and if you see Wemby, tell him we're proud. Talk tomorrow."
+   "text": "That's the rundown. Go find a jacket, catch the Spurs at six, and if the fog lifts tonight, look up. I'll catch you tomorrow."
   }
  ],
- "backup_url": "https://github.com/croyal008/daily-brief/releases/download/podcast/brief-20261212-1146.mp3"
+ "backup_url": "https://github.com/croyal008/daily-brief/releases/download/podcast/brief-20261213-1147.mp3"
 }

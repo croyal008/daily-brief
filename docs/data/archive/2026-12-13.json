@@ -1,0 +1,708 @@
+{
+ "date": "2026-12-13",
+ "generated_at": "2026-12-13T11:44:48+00:00",
+ "ai_summaries": true,
+ "topics": [
+  {
+   "id": "weather",
+   "name": "Weather",
+   "emoji": "🌤️",
+   "default_on": true
+  },
+  {
+   "id": "myteams",
+   "name": "My Teams",
+   "emoji": "🏆",
+   "default_on": true
+  },
+  {
+   "id": "local",
+   "name": "Local · San Antonio",
+   "emoji": "📍",
+   "default_on": true
+  },
+  {
+   "id": "us",
+   "name": "U.S.",
+   "emoji": "🇺🇸",
+   "default_on": true
+  },
+  {
+   "id": "politics",
+   "name": "Politics",
+   "emoji": "🏛️",
+   "default_on": true
+  },
+  {
+   "id": "world",
+   "name": "World",
+   "emoji": "🌍",
+   "default_on": true
+  },
+  {
+   "id": "tech",
+   "name": "Tech",
+   "emoji": "💻",
+   "default_on": true
+  },
+  {
+   "id": "science",
+   "name": "Science & Health",
+   "emoji": "🔬",
+   "default_on": true
+  },
+  {
+   "id": "business",
+   "name": "Business (light)",
+   "emoji": "💼",
+   "default_on": true
+  },
+  {
+   "id": "sports",
+   "name": "Sports",
+   "emoji": "🏈",
+   "default_on": false
+  },
+  {
+   "id": "culture",
+   "name": "Culture & Entertainment",
+   "emoji": "🎬",
+   "default_on": false
+  }
+ ],
+ "overview": [
+  {
+   "topic": "politics",
+   "text": "Trump signed a short-term funding bill after the Senate passed it, averting a shutdown; the next deadline is in March."
+  },
+  {
+   "topic": "world",
+   "text": "Explosions at a Serbian explosives factory near Belgrade killed 13 and injured nearly 1,800; sabotage has not been ruled out."
+  },
+  {
+   "topic": "us",
+   "text": "A Milwaukee mosque shooting was a targeted attack on the Muslim community; one person was killed, and mosques are weighing security."
+  },
+  {
+   "topic": "world",
+   "text": "Belgium's prime minister resigned after failed budget talks, and Canada and India agreed to cut or eliminate most bilateral tariffs."
+  },
+  {
+   "topic": "us",
+   "text": "A federal judge halted a Trump rule that would have cut housing aid to mixed-status families."
+  },
+  {
+   "topic": "sports",
+   "text": "Diego Lopes knocked out Charles Oliveira in 58 seconds at UFC 335, and Ohio State's Jeremiah Smith won the Heisman."
+  }
+ ],
+ "upcoming": [
+  {
+   "team": "Spurs",
+   "opponent": "Clippers",
+   "home": true,
+   "matchup": "Spurs vs. Clippers",
+   "time": "6:00 PM",
+   "start": "2026-12-13T18:00:00-06:00",
+   "today": true,
+   "tv": "DAZN SAS, ClipperVision",
+   "record": "20-5",
+   "opp_record": "5-18",
+   "live": false
+  },
+  {
+   "team": "Cowboys",
+   "opponent": "Rams",
+   "home": false,
+   "matchup": "Cowboys at Rams",
+   "time": "3:25 PM",
+   "start": "2026-12-20T15:25:00-06:00",
+   "today": false,
+   "tv": "CBS",
+   "record": "5-8",
+   "opp_record": "7-5",
+   "live": false
+  },
+  {
+   "team": "UTSA",
+   "opponent": "Air Force",
+   "home": false,
+   "matchup": "UTSA at Air Force",
+   "time": "4:30 PM",
+   "start": "2026-12-23T16:30:00-06:00",
+   "today": false,
+   "tv": "ESPN",
+   "record": "11-2",
+   "opp_record": "9-3",
+   "live": false
+  }
+ ],
+ "stories": [
+  {
+   "id": "local-2",
+   "topic": "local",
+   "headline": "SAPD seeks driver who hit woman in Southwest Side crosswalk",
+   "summary": "Police are searching for a hit-and-run driver who struck a woman walking in a Southwest Side crosswalk.",
+   "why": "Pedestrian safety on local streets.",
+   "sources": [
+    {
+     "name": "KSAT",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPYlhqQWxBeUY3bGtFczNncW1zbVdQTXlULXhzendDNlVyblJpOHhMZzFheW9sbzRhVkNwMERRQmtHd0FfeHlsckpZRkxDbTVMU1JXTDdYYnAyY3dqc2NmVFEzMHhrUDFPVUppN0o2ZXZ2ckhwUVFJNUNTc2JmVUdtS1l4a0pnTmthdGlGYk5nazNoZmtPUFkxOU9JVi1iR29mMWV0V2hxYzkyOTJBam84aWJBanpRSmR5bGFz?oc=5"
+    },
+    {
+     "name": "KABB",
+     "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNdmNDeUdacU1kRURGYjZxaGFPb2FpeVVWSGxKWXY3c1VwTVhtZ3dLMDJ2M3ZDcW5fUEpqbU9DUGVrc3ZCSmh2cXNFRmM4V2ZSb2dQS0lKbGp2OV9ESnZDVnpQLWN6UTRVWHJYVUR0TDFfRzZ5SUJRclNZMzEzRk9nQkFxcnZ6cUtaMDdTc0lmQjlzQTRYSjZLbGJTMHJCeU5ObG5QWVE2MkFLbE81dzlqQ0VRQ3JVczhEanprZHBtNVFYNXVTQzhFbWM5djNxT3NZT1ZhSk5LcTdmNXFYTFdxWVdpbTlwS05JZDJ2WGNMSGY5TVpmcDlpR2FTTmVHcDA?oc=5"
+    },
+    {
+     "name": "WOAI",
+     "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQeVJEZXVlUXRfSXotVDl1blVPOE4zUXVoM0RnVHBIOFBscUJ6a0x2TS1JTEcyNVdlaC14TDcyWTBVVVh0Qmk4blRDQVJ5NkJfVmVSMjhhN01SS1dJbHNvOWNRcU04NWVxMEdVTE4tUm1VZlpfa1NEUm44WHNzTXhBazlzRXRMTzVJMGdZREN6ZTZEZU8zanNCNGVNVk5BeldQbnZmQ0xyNTF1RWhWTXgxQXM2cXU1cEt4RFVtbnJ0bV9GdzZVY2w0bDlZVzdwRWpicXVqd1gydDNWcktleEtndFZNWGNaNlZyQ2xjTUQ0RXhmT19yeDVyczJR?oc=5"
+    }
+   ],
+   "time": "2026-12-13T03:21:30+00:00"
+  },
+  {
+   "id": "local-3",
+   "topic": "local",
+   "headline": "CLEAR Alert issued for missing 54-year-old West Side man",
+   "summary": "The endangered missing man was last seen near Marbach Road and Military Drive West.",
+   "why": "Residents in the area may help locate him.",
+   "sources": [
+    {
+     "name": "KSAT",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxORVF6Z2lhLUtJTzVVQ0EydlhrV3I1RUNnRkE3VmthOVZfTmZGbmNpc0tTQ3EyQjdmUGtKTTVpMm04NFZtOG9Jd3VrM01NUFJKMXc4RXIwRGRlSTVadkR1UnoyUUpDR0c1czZleHZyM3h5bUNHUlpab1F1alM4bGd1NXNENTlWanQ1WVNHc1Jfd1hKSWdKVm9pc3lKTm1zbVNETjZN?oc=5"
+    },
+    {
+     "name": "kens5.com",
+     "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxOQ0Nadm5WRF9JQVVnUFc2LWQ2ZGV6WEkwNWpYaUh6OVZoM0hEc3lKcDNxYVFEdmM5Z05vTVgtVUlXSEdFWlRTMWE0QjRUNnBNTXdjRnBFb2w2d2YzdkU1bkZDcnh2cjZWempHQjlseF9lUG82SkVDeDR3UklYNk9pWExpT1BBZGRtd2tFWnNsSUFHTm1jWUFkdVI1WVZfSVQ3VVJwUTFPUHJPTWhkY3dWSDFuR213NWR0aWZxUzBKV1l0c0R4LWFyU3JkaVpjbXlzazJVNkVWYWw1TUpHbk9zREFNME11NGUyOHllTXpFbEt5WGNlSUxnUV9uYnkzWVpHNTl1M0sycVBobHppbDJxWEpsQ2NKa1hWUDNrVHAxRQ?oc=5"
+    },
+    {
+     "name": "WOAI",
+     "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOWUhVUmJpdjkyYmM3OEI4Z2tLb0FYTzhtbVVkdEdyd01CUDExQnFyZklodGlzTVQ2eWRKNEdXZ0RVc0JsOUJ0d1pMNjdod1lDVnMzUk9oTGltMllWel9HakpkWDhiRUJsSTZxSjgzZUVjaUZKNVk0aWxpRFZuZWRBN082WHFUbFlnVGJQbmFPU0ZRNjB4U2toNTVPOUNLcXIyTXUyeVpFaS05bmgyVjM3d1dBWmJTMl9rYzVqb3hBYmUyUTFqREUyeG13SEw0YWpqbEFBek51NG5KTkpaVkZpNXdUT0RKeHE3Qmpj?oc=5"
+    }
+   ],
+   "time": "2026-12-13T03:24:30+00:00"
+  },
+  {
+   "id": "local-6",
+   "topic": "local",
+   "headline": "San Antonio looks to lead on cybersecurity",
+   "summary": "The San Antonio Report examines the city's push to become a leader in cybersecurity.",
+   "why": "",
+   "sources": [
+    {
+     "name": "San Antonio Report",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNTDM0dTVLNnFIa2NHN1NfN0paVUV4YU91UXZXN2xRcGRtYl9OX2NiQkNsMF8tS2R4Q2RkUjk1elphVE5UenpLcEtfWHNFNWNtdC1INU81bk5yRUJ1U1o3dTgtRGliMG0wMk1UMWFoV1YzX2t2Q19wT2FadExoOFV2UWd2cU9BSTZYbnlFQ3R1UQ?oc=5"
+    },
+    {
+     "name": "San Antonio Mom Blogs",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOODNSYVN6TFNKYTJ2czRGUkd2aTZVY2NoMXlYR3lJSzFmRHNXZVhvbThaU3NCaDUzWGZTUllLTVBhbDhYbDZoZDdId2NvNE13R2FOLV91LWV1V0hEdEtxd2lyUTZaeDJTazNRSG9VbkVITExTc2x3czVLMmMtdGYwN19TTUtRcVRVN213eENaR0I?oc=5"
+    }
+   ],
+   "time": "2026-12-13T11:00:18+00:00"
+  },
+  {
+   "id": "us-3",
+   "topic": "us",
+   "headline": "Milwaukee mosque shooting targeted Muslim community, police say",
+   "summary": "One person was killed in the attack, and the gunman was killed at the scene. It follows a string of recent attacks and threats against Islamic institutions.",
+   "why": "Highlights rising threats against houses of worship nationwide.",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2026/12/12/nx-s1-6074594/milwaukees-muslim-community-reeling-after-mosque-shooting"
+    },
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/12/us/milwaukee-shooting-islamic-center-mosque.html"
+    }
+   ],
+   "time": "2026-12-13T05:44:47+00:00"
+  },
+  {
+   "id": "us-5",
+   "topic": "us",
+   "headline": "Judge halts HUD rule cutting aid to mixed-status families",
+   "summary": "A federal judge blocked a Trump administration rule that would have denied federal housing assistance when any household member lacks eligible citizenship or immigration status.",
+   "why": "Affects housing stability for many families.",
+   "sources": [
+    {
+     "name": "ABC News",
+     "url": "https://abcnews.com/US/wireStory/federal-judge-halts-hud-rule-stripped-assistance-mixed-138865072"
+    },
+    {
+     "name": "MySA",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPN1IwUDlPeTlERFBhRmRTTnhkZ0hmenc3VkFaQ2dfMzBsX2ljNkswWUxZNFpVdG0wWV9zcjczYU9BR09uQjUxck41dGcyTnRaamNILS1Yd1dfbm5mUllyTjdDQmVMWlkyMDdPVXdPN25CRVh4R3l1X3ptQWN0bHowN1dsMmdqUVBZZ2xHaEVYTXA2cXc?oc=5"
+    }
+   ],
+   "time": "2026-12-13T02:22:37+00:00"
+  },
+  {
+   "id": "us-7",
+   "topic": "us",
+   "headline": "Nationwide rallies honor chef killed in New York subway",
+   "summary": "Groups across the country held moments of silence for Liang Jie Cai, known as Jacky, after a nationwide outcry over his death. San Antonio held a vigil.",
+   "why": "",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2026/12/12/nx-s1-6076840/jacky-liang-death-rally"
+    },
+    {
+     "name": "ABC News",
+     "url": "https://abcnews.com/US/wireStory/nationwide-rallies-honor-chinese-immigrant-killed-youths-brutal-138873663"
+    },
+    {
+     "name": "KSAT",
+     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQU2Z1RDgzUDVaelBPamxqZ3kzeWNTRGJtUWdEdnlqVHRvQ1hLcno5OWJIMUx4TVRaYjBncGFjN1lfWEMtcFQwYVp4TExsWUg1U25oX2p3dDR4MVhXMnMydHA0NXJBVGdRMkZOb2JTRTNHVjV5ZC1oVzJYeXJORmdSdXBMenhieXF3VDlQa3NkdXdCOUQ5bjFFeHg3TXJZSXNseFM3WEowMjJVTGh5SThySEtxalcwaTExdURrdXpMYkI2eVhyR0YtN3YwMGE5WVpiT3ZsbmFndw?oc=5"
+    }
+   ],
+   "time": "2026-12-13T10:58:21+00:00"
+  },
+  {
+   "id": "politics-3",
+   "topic": "politics",
+   "headline": "Trump signs short-term funding bill, averting government shutdown",
+   "summary": "President Trump signed a bill keeping the government funded for another three months after the Senate passed the House-approved measure. The next deadline is in March.",
+   "why": "Federal services and paychecks continue without interruption for now.",
+   "sources": [
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/government-shutdown-senate-house/"
+    },
+    {
+     "name": "MySA",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQaFdCVjFTQ2RuUHJoa296NmoySVFZTzcwMDNKWFdNMllxUGM3cVVIX2g2b1VFRkVNQVFYQUpLSTRXU3ViWVdwcHNSYVpIb1Nyd1BnNEl4cGpBT0EyVVJuaGttcWpXd1dZUl9oU3NZR0JESTgtU3FmQ1Y2OGUzbFFRSjN3NFlMZkw3NThxcTJZQVFIb0VqVEFIRU9abDBaQXJ6ZUVtUTNXRWptUQ?oc=5"
+    }
+   ],
+   "time": "2026-12-12T22:26:04+00:00"
+  },
+  {
+   "id": "politics-2",
+   "topic": "politics",
+   "headline": "Judge orders D.C. golf course and park to stay open",
+   "summary": "A federal judge ordered a historic Washington golf course and public park to remain open indefinitely, further blocking Trump's plan to turn it into a championship-style course.",
+   "why": "",
+   "sources": [
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/judge-orders-d-c-golf-course-and-park-to-remain-open-indefinitely/"
+    },
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/13/us/politics/judge-reyes-trump-east-potomac-golf.html"
+    }
+   ],
+   "time": "2026-12-13T06:02:02+00:00"
+  },
+  {
+   "id": "politics-4",
+   "topic": "politics",
+   "headline": "Trump expected to press Xi on detained U.S. scholars",
+   "summary": "The two leaders meet Monday at the G20 summit in Miami. Both countries are arresting each other's scholars, sometimes on seemingly fabricated charges.",
+   "why": "Scientist detentions add strain to an already tense U.S.-China relationship.",
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/13/science/trump-xi-detained-academics.html"
+    }
+   ],
+   "time": "2026-12-13T10:01:00+00:00"
+  },
+  {
+   "id": "world-8",
+   "topic": "world",
+   "headline": "Serbia explosives factory blasts kill 13, injure nearly 1,800",
+   "summary": "Three days of mourning were declared after explosions at a factory near Belgrade. Officials say the cause is unclear and sabotage cannot be ruled out; residents remain barred from their homes.",
+   "why": "",
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/13/world/europe/serbia-explosion-what-to-know.html"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/world/live/2026/dec/13/serbia-aftermath-deadly-blast-explosive-factory-prva-iskra-baric-belgrade-latest-updates"
+    }
+   ],
+   "time": "2026-12-13T11:13:54+00:00"
+  },
+  {
+   "id": "world-5",
+   "topic": "world",
+   "headline": "Belgium's prime minister resigns after budget talks fail",
+   "summary": "King accepted Bart De Wever's resignation Saturday after failed budget negotiations, plunging the country into political turmoil.",
+   "why": "Political instability in a key EU and NATO member.",
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/12/world/europe/belgium-prime-minister-bart-de-dewever-resigns.html"
+    }
+   ],
+   "time": "2026-12-12T19:03:04+00:00"
+  },
+  {
+   "id": "world-1",
+   "topic": "world",
+   "headline": "Canada and India reach sweeping trade deal",
+   "summary": "The two countries will cut or eliminate nearly all bilateral tariffs, just two years after expelling each other's diplomats over killing and intimidation allegations.",
+   "why": "",
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/12/world/canada/canada-india-trade-deal.html"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/canada-india-free-trade-deal-tariffs/"
+    },
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cqp9deerlrgdo?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "time": "2026-12-13T04:08:39+00:00"
+  },
+  {
+   "id": "tech-11",
+   "topic": "tech",
+   "headline": "New permitting law to speed power lines and pipelines",
+   "summary": "A law signed by President Trump streamlines federal approvals for infrastructure projects energy companies had long sought.",
+   "why": "Could shape energy supply and construction nationwide.",
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/11/business/energy-environment/energy-demand-permits-data-centers.html"
+    }
+   ],
+   "time": "2026-12-12T01:42:15+00:00"
+  },
+  {
+   "id": "tech-2",
+   "topic": "tech",
+   "headline": "Iran war may reshape energy markets toward electrification",
+   "summary": "The war has spurred investment in electric vehicles, solar panels and other technologies that shield people from high fuel prices. It is unclear whether that continues if prices fall.",
+   "why": "",
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/12/business/energy-environment/iran-war-oil-gas-renewable-energy-electric-vehicles.html"
+    }
+   ],
+   "time": "2026-12-12T10:01:04+00:00"
+  },
+  {
+   "id": "tech-1",
+   "topic": "tech",
+   "headline": "Police Turn to A.I., Seeking More Tools to Help Solve Gun Crime",
+   "summary": "Some local agencies are using an artificial intelligence program to rapidly trace bullets from crime scenes, raising questions about the potential and limits of A.I. in gathering leads.",
+   "why": "",
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/12/us/politics/ai-gun-crime-revelen-police.html"
+    }
+   ],
+   "time": "2026-12-12T10:00:09+00:00"
+  },
+  {
+   "id": "science-1",
+   "topic": "science",
+   "headline": "Geminid meteor shower, year's biggest, peaks tonight",
+   "summary": "NASA says stargazers can see 50 to 150 meteors per hour under the best conditions. A 17 percent moon should leave skies dark.",
+   "why": "",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2026/12/12/nx-s1-6076837/geminids-meteor-shower-peaks"
+    }
+   ],
+   "time": "2026-12-12T20:20:28+00:00"
+  },
+  {
+   "id": "science-2",
+   "topic": "science",
+   "headline": "Women drivers love these autorickshaws. So does Prince William's Earthshot Prize",
+   "summary": "The makers of this electric rickshaw were one of the 2026 Earthshot Prize winners. It doesn't pollute like the gas-powered version. Drivers love saving money on fuel. In a male-dominated profession, women are among the early adopters.",
+   "why": "",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2026/12/12/g-s1-158133/earthshot-prize-prince-william-india-rickshaws"
+    }
+   ],
+   "time": "2026-12-12T10:00:00+00:00"
+  },
+  {
+   "id": "science-3",
+   "topic": "science",
+   "headline": "Ethel Caterham, World’s Oldest Person, Dies at 117",
+   "summary": "Ms. Caterham was the first British person to reach 117 years old. She was the last person to have lived under King Edward VII, the eldest son of Queen Victoria.",
+   "why": "",
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/12/world/europe/oldest-person-dies-england.html"
+    }
+   ],
+   "time": "2026-12-12T22:37:02+00:00"
+  },
+  {
+   "id": "business-9",
+   "topic": "business",
+   "headline": "Scammers use AI to boost holiday shopping fraud",
+   "summary": "Visa blocked 15 percent more fraud attempts on Black Friday as criminals use AI tools to strengthen their tactics.",
+   "why": "Holiday shoppers face more sophisticated scams.",
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/13/business/holiday-shopping-fraud-ai.html"
+    }
+   ],
+   "time": "2026-12-13T10:00:29+00:00"
+  },
+  {
+   "id": "business-1",
+   "topic": "business",
+   "headline": "Data centers are eyesores. Better design could help more than just their looks",
+   "summary": "From bright blue walls in Virginia to barn-inspired siding in Ohio, developers are trying to make massive data centers more attractive. But experts and neighbors say good design must go beyond cosmetics.",
+   "why": "",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2026/12/12/nx-s1-6068166/ai-data-center-design-architecture"
+    }
+   ],
+   "time": "2026-12-12T12:00:00+00:00"
+  },
+  {
+   "id": "business-2",
+   "topic": "business",
+   "headline": "How poetry can help you when you have a beauty emergency",
+   "summary": "NPR's Felix Contreras speaks with Maggie Smith, co-host of You Could Make This Beautiful from WBUR, a podcast about making life more beautiful through poetry.",
+   "why": "",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2026/12/12/nx-s1-6070981/how-poetry-can-help-you-when-you-have-a-beauty-emergency"
+    }
+   ],
+   "time": "2026-12-12T22:35:43+00:00"
+  },
+  {
+   "id": "sports-1",
+   "topic": "sports",
+   "headline": "Diego Lopes knocks out Charles Oliveira in 58 seconds at UFC 335",
+   "summary": "Lopes produced a career-best performance in Las Vegas to win the BMF title.",
+   "why": "",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/sports/2026/12/13/ufc-335-diego-lopes-wins-bmf-title-with-58-second-ko-of-charles-oliveira?traffic_source=rss"
+    },
+    {
+     "name": "CBS Sports",
+     "url": "https://www.cbssports.com/ufc/news/ufc-335-fight-card-charles-oliveira-diego-lopes-results-winners/"
+    },
+    {
+     "name": "ESPN",
+     "url": "https://www.espn.com/mma/story/_/id/50767424/diego-lopes-wins-bmf-title-ko-charles-oliveira-ufc-335"
+    }
+   ],
+   "time": "2026-12-13T10:39:11+00:00"
+  },
+  {
+   "id": "sports-3",
+   "topic": "sports",
+   "headline": "Ohio State's Jeremiah Smith wins Heisman Trophy",
+   "summary": "The record-setting Buckeyes receiver won college football's top individual award after a historic season.",
+   "why": "",
+   "sources": [
+    {
+     "name": "ESPN",
+     "url": "https://www.espn.com/college-football/story/_/id/50765428/ohio-state-wr-jeremiah-smith-adds-heisman-trophy-resume"
+    },
+    {
+     "name": "CBS Sports",
+     "url": "https://www.cbssports.com/college-football/news/jeremiah-smith-heisman-trophy-2026-winner/"
+    }
+   ],
+   "time": "2026-12-13T06:40:48+00:00"
+  },
+  {
+   "id": "sports-6",
+   "topic": "sports",
+   "headline": "Wembanyama and Castle named to NBA Cup All-Tournament Team",
+   "summary": "Spurs stars Victor Wembanyama and Stephon Castle made the all-tournament team after the 2026 NBA Cup.",
+   "why": "",
+   "sources": [
+    {
+     "name": "ESPN",
+     "url": "https://www.espn.com/nba/story/_/id/50755606/cup-final-wembanyama-tatum-winners-losers"
+    },
+    {
+     "name": "WOAI",
+     "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPcE9haVgzWVhPYlBtVFhOQV9MRjJVTlZMWnMzMWNKN1RnYndRSmhKMW8wRFFfRkZtbVZOazZXSnd6QjlZdEdFd0dCQkFXa0pSZDJLM01TR2FXOWc3cTVvRDhSZ0MxdktsV1hWMDZmTUlsWXNNbzRCVUd5cnpUVHZJTFZzMjJaTl9lY21hQ1I2a1E4bnpEWWhmQlI3c1Mzb3BUbUpxOVVkellpN3BBTEF6WDZZTU5tLVpwUFUyTmoxQzBtaEt2Z0JfeHFfbW8zZ3BxTzVhazUwdzFoOVdheHVGN1ltdWgxZ0ljeGI1WWVsWENld1lm?oc=5"
+    }
+   ],
+   "time": "2026-12-13T00:03:35+00:00"
+  },
+  {
+   "id": "culture-1",
+   "topic": "culture",
+   "headline": "'Wait Wait' for December 12, 2026: Live in Providence with Governor-elect Helena Foulkes!",
+   "summary": "This week, Wait Wait is live in Providence with host Peter Sagal, special guest Governor-elect Helena Foulkes and panelists Negin Farsad, Mo Rocca, and Faith Salie",
+   "why": "",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2026/12/12/g-s1-158966/wait-wait-for-december-12-2026-live-in-providence-with-governor-elect-helena-foulkes"
+    }
+   ],
+   "time": "2026-12-12T17:30:00+00:00"
+  },
+  {
+   "id": "culture-2",
+   "topic": "culture",
+   "headline": "Pride and Prejudice fans fired-up over 'feminist' scene - how far is too far when reinventing a classic?",
+   "summary": "\"Wrong, wrong, wrong,\" says one Austen biographer, as the new series faces backlash for rewriting some of the characters.",
+   "why": "",
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cmr4gpre6pxxo?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "time": "2026-12-13T02:21:28+00:00"
+  },
+  {
+   "id": "culture-3",
+   "topic": "culture",
+   "headline": "After a $1 Billion Gamble in the Gulf, the Guggenheim Is Struggling at Home",
+   "summary": "The Guggenheim Abu Dhabi, financed by the Emirati government, is opening to great fanfare. But back in New York, the flagship museum’s fortunes are falling.",
+   "why": "",
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/13/arts/design/guggenheim-finances-endowment-abu-dhabi.html"
+    }
+   ],
+   "time": "2026-12-13T10:00:26+00:00"
+  }
+ ],
+ "weather": {
+  "location": "San Antonio, TX",
+  "today": {
+   "date": "2026-12-13",
+   "emoji": "🌫️",
+   "desc": "Foggy",
+   "summary": "Foggy today, with a high of 69° and a low of 44°. Only a 14% chance of rain. Windy, with gusts up to 41 mph. Big swing from morning to afternoon, so dress in layers.",
+   "high": 69,
+   "low": 44,
+   "rain": 14,
+   "feels_high": 67,
+   "feels_low": 36,
+   "precip_in": 0,
+   "wind": 15,
+   "gust": 41,
+   "uv": 4,
+   "sunrise": "7:19 AM",
+   "sunset": "5:36 PM",
+   "slots": [
+    {
+     "label": "Morning",
+     "temp": 61,
+     "emoji": "☁️",
+     "desc": "Cloudy",
+     "rain": 0
+    },
+    {
+     "label": "Midday",
+     "temp": 67,
+     "emoji": "☁️",
+     "desc": "Cloudy",
+     "rain": 13
+    },
+    {
+     "label": "Afternoon",
+     "temp": 67,
+     "emoji": "☁️",
+     "desc": "Cloudy",
+     "rain": 14
+    },
+    {
+     "label": "Evening",
+     "temp": 54,
+     "emoji": "🌙",
+     "desc": "Mostly clear",
+     "rain": 0
+    }
+   ]
+  },
+  "days": [
+   {
+    "date": "2026-12-14",
+    "emoji": "🌤️",
+    "desc": "Mostly clear",
+    "high": 55,
+    "low": 39,
+    "rain": 1
+   },
+   {
+    "date": "2026-12-15",
+    "emoji": "☀️",
+    "desc": "Clear",
+    "high": 60,
+    "low": 41,
+    "rain": 0
+   },
+   {
+    "date": "2026-12-16",
+    "emoji": "☀️",
+    "desc": "Clear",
+    "high": 66,
+    "low": 41,
+    "rain": 0
+   },
+   {
+    "date": "2026-12-17",
+    "emoji": "🌦️",
+    "desc": "Light drizzle",
+    "high": 62,
+    "low": 52,
+    "rain": 1
+   },
+   {
+    "date": "2026-12-18",
+    "emoji": "🌦️",
+    "desc": "Drizzle",
+    "high": 62,
+    "low": 53,
+    "rain": 18
+   },
+   {
+    "date": "2026-12-19",
+    "emoji": "☁️",
+    "desc": "Cloudy",
+    "high": 64,
+    "low": 46,
+    "rain": 17
+   },
+   {
+    "date": "2026-12-20",
+    "emoji": "☀️",
+    "desc": "Clear",
+    "high": 60,
+    "low": 41,
+    "rain": 13
+   }
+  ]
+ }
+}
