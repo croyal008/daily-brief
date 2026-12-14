@@ -1,0 +1,754 @@
+{
+ "date": "2026-12-14",
+ "generated_at": "2026-12-14T13:17:23+00:00",
+ "ai_summaries": true,
+ "topics": [
+  {
+   "id": "weather",
+   "name": "Weather",
+   "emoji": "🌤️",
+   "default_on": true
+  },
+  {
+   "id": "myteams",
+   "name": "My Teams",
+   "emoji": "🏆",
+   "default_on": true
+  },
+  {
+   "id": "local",
+   "name": "Local · San Antonio",
+   "emoji": "📍",
+   "default_on": true
+  },
+  {
+   "id": "us",
+   "name": "U.S.",
+   "emoji": "🇺🇸",
+   "default_on": true
+  },
+  {
+   "id": "politics",
+   "name": "Politics",
+   "emoji": "🏛️",
+   "default_on": true
+  },
+  {
+   "id": "world",
+   "name": "World",
+   "emoji": "🌍",
+   "default_on": true
+  },
+  {
+   "id": "tech",
+   "name": "Tech",
+   "emoji": "💻",
+   "default_on": true
+  },
+  {
+   "id": "science",
+   "name": "Science & Health",
+   "emoji": "🔬",
+   "default_on": true
+  },
+  {
+   "id": "business",
+   "name": "Business (light)",
+   "emoji": "💼",
+   "default_on": true
+  },
+  {
+   "id": "sports",
+   "name": "Sports",
+   "emoji": "🏈",
+   "default_on": false
+  },
+  {
+   "id": "culture",
+   "name": "Culture & Entertainment",
+   "emoji": "🎬",
+   "default_on": false
+  }
+ ],
+ "overview": [
+  {
+   "topic": "world",
+   "text": "A 5.4-magnitude earthquake in Gansu, northwest China, killed at least 62 people and trapped dozens in freezing weather."
+  },
+  {
+   "topic": "us",
+   "text": "Trump hosts the G20 summit in Florida, with Putin attending only by video and Saudi Arabia's crown prince absent."
+  },
+  {
+   "topic": "world",
+   "text": "Britain accuses Russia of a major cyberattack on its energy sector, the first known state-sponsored strike of its kind."
+  },
+  {
+   "topic": "world",
+   "text": "Israel's new cabinet approves a state inquiry into the failures that enabled the October 7, 2023 attack."
+  },
+  {
+   "topic": "politics",
+   "text": "Trump is set to dine with Xi on Tuesday as the White House holds a hearing for Fed governor Lisa Cook."
+  },
+  {
+   "topic": "local",
+   "text": "Spurs rallied from 24 down to beat the Clippers in overtime, but De'Aaron Fox will miss multiple weeks with a hamstring injury."
+  }
+ ],
+ "upcoming": [
+  {
+   "team": "Spurs",
+   "opponent": "Cavaliers",
+   "home": false,
+   "matchup": "Spurs at Cavaliers",
+   "time": "7:00 PM",
+   "start": "2026-12-15T19:00:00-06:00",
+   "today": false,
+   "tv": "NBC",
+   "record": "21-5",
+   "opp_record": "10-15",
+   "live": false
+  },
+  {
+   "team": "Cowboys",
+   "opponent": "Rams",
+   "home": false,
+   "matchup": "Cowboys at Rams",
+   "time": "3:25 PM",
+   "start": "2026-12-20T15:25:00-06:00",
+   "today": false,
+   "tv": "CBS",
+   "record": "5-8",
+   "opp_record": "7-6",
+   "live": false
+  },
+  {
+   "team": "UTSA",
+   "opponent": "Air Force",
+   "home": false,
+   "matchup": "UTSA at Air Force",
+   "time": "4:30 PM",
+   "start": "2026-12-23T16:30:00-06:00",
+   "today": false,
+   "tv": "ESPN",
+   "record": "11-2",
+   "opp_record": "9-3",
+   "live": false
+  }
+ ],
+ "stories": [
+  {
+   "headline": "✅ Spurs 111, Clippers 106",
+   "summary": "Final/OT · vs. Clippers · Record 21-5",
+   "stat": "Victor Wembanyama: 46 PTS, 15 REB, 8 AST, 3 STL, 3 BLK",
+   "sources": [
+    {
+     "name": "ESPN recap",
+     "url": "https://www.espn.com/nba/recap?gameId=401910102"
+    }
+   ],
+   "id": "team-san-antonio-spurs",
+   "topic": "myteams",
+   "why": ""
+  },
+  {
+   "id": "local-10",
+   "topic": "local",
+   "headline": "Spurs rally from 24 down to beat Clippers in overtime",
+   "summary": "Victor Wembanyama led San Antonio to a 111-106 overtime win over the Los Angeles Clippers after a 24-point comeback, in Tobias Harris's debut.",
+   "why": "",
+   "sources": [
+    {
+     "name": "ABC News - Breaking News, Latest News and Videos",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQbVQ2SUFrTFF5bjg4aW11V2JXZGxGekNUb2E0bFkwbGZGM0ozaUIwV0tuVmdqbXdlcUFyMFBLOEo5aXpSVnlmLXN1WkFpT1IzZk1pSmdCQVV3dFJjRWQwYThESDMxb2RhaHphd0Q1T0l0TFpybjB0VzVra2lpYVUyOFNKZHlfNWpVTWlPdC1KcEpPa2RuREpEUElNTHZIdjJkZFHSAacBQVVfeXFMUFNIVGNXRHZPUGZILV9hZlBWTlBEa0k4QzU4cjNxSUZFdllaS0ljYjljQXlmdUlEVVR6bnpEb1ZKMWJkc2tGV19Yb3pmMGVudzlHdnhaUERDajgzdzZWd2ZacWhoa09WSEdDVm81Q1Y4QmRSd21pbjV3RmxHTFJyc2ZoaXNqY1Y2ZDFTekRoN2txbml1a1FVNU1FZlVsZFJYQjNmQzU0QUU?oc=5"
+    },
+    {
+     "name": "Sky Sports",
+     "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOQXBWbGdmamQ4anlHVy1lMnU0UTA4bURiV0lBS0ZRZHRPZkp0TUszbU8ya2dLSXgzay1kby04X3NuNE9odmZUdUpYX3RjdkY3c0dmMlBfMHVZU19OdjhFM2dxbkZ6cE1CSjFaSEYtX0NlTnV1M21zQzB3ZzVaWlJWdk8wQUdqRm9PNkdrQV83LUtzZDh6UkY0ZHA1TV9rS1ZTMHcxTjhieDJCbEhXY211blE3NFBCRFgyVzl3Ym5LZEhUZzJQbDNRT3NuM05XMWZtMlZKMmloTko5d20xZ2hNWnp5clA?oc=5"
+    },
+    {
+     "name": "Fanatics View",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQR1g2clgxdVVjaUthRFBmcEpJWi1wZk9OMnBGdVoxcXZ1eEVxcmgtTDNaS2FFY0lPeHVUTmhJWE5LOU9Ddm9KcF9aNTc2ZzJ1OGdOdjVUQTFsQ0dXRXdPYkRkVFF1VXZUM3hLeU9rTEhISTZqTFRfVUZHVmZHU0hoZ1lIcENveTAzQlVJTVZ1Z1cyYzRLbUJhWmdPUUhxc2FyOG95TmJwa0hKV3F0QnEtUTNsZ2gyVUs5YmprY0dKS19CVFdLQnRv?oc=5"
+    }
+   ],
+   "time": "2026-12-14T11:34:50+00:00"
+  },
+  {
+   "id": "local-8",
+   "topic": "local",
+   "headline": "Spurs' De'Aaron Fox to miss multiple weeks with hamstring injury",
+   "summary": "Reports say Spurs guard De'Aaron Fox will be out multiple weeks with a hamstring injury, presenting the team with a new challenge.",
+   "why": "It affects the Spurs' lineup in the coming weeks.",
+   "sources": [
+    {
+     "name": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZ1BzaV9IUExIMmtVR051dm5rVDVkRXZ4enlPak5mS3JxUDQzMVI2MGM1Q1pKSUkxc2JTMFpqR0o4NWFaZFk1OF9iQm9iRzZ6b2lwN2hxSE16amN1cVo3VWhKN0ItZkFjNUVjeXYxa1NpR1F2UXJYa3pxVmR4UDI2TEJVT1ctM2hwZmhoWF9VazBJaEc4T21XdlNFUHoxTERrNjBYYg?oc=5"
+    },
+    {
+     "name": "DAZN",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQamZVQnlpU0JHTjRoc1JnZmx0T3F2Q2ZuYkJWWTU4aTVUWDUxY1ljVl9JOWV0bi1obko4V2xsU25JNHFOTHFxN2UyT2FCZGpKUzFKdm9qRndKZWJmRzdBSDZ3aWd5N3N5U1YtZ0UwVkZhN19LeE9jRUU0Ylo0MEYwcTdpeU9HdDBsblduZjVYdExZU3dXdmFnRkN0ZHFBZUU0M0NnLWNiYmx6T0JTR3pxVjVjTm1BcmliN2F5b3Yta0pTY2FlZ2o3UFRR?oc=5"
+    }
+   ],
+   "time": "2026-12-14T04:52:09+00:00"
+  },
+  {
+   "id": "local-4",
+   "topic": "local",
+   "headline": "Final hearing on San Antonio's 2027 bond set for Monday",
+   "summary": "The last public hearing on parks and buildings projects in San Antonio's 2027 bond is Monday night.",
+   "why": "Residents can still weigh in on how city bond money is spent.",
+   "sources": [
+    {
+     "name": "kens5.com",
+     "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQQllDREF2ZnZjdy1FM09jVVA5U1piSXI5SGgtWTRqUXFkUDd2MW9fTVVCVFBnb3ZMS3djTGxXNXU4a0NpV2h4ZjY0c1pTSUpnUnhkN0tKYlRzakpCeGM3MlVKaDBGdmE0QnQ4ZkNRRnc5dU90d3N6aWFBSkxrUzJMZU1WelJzYzBqZjlUZDZaaDZmS0FJN2pLYVdnby1tSloyaUdsdnlFWC1MQVQ5cHpXRkhKVFVROGZYWWFCdE4tdENrU1RGZ3Qzb04weG9HVm1GcHlkT3hBdEM0LXdUVGJLbmljd05MNVplT3ZwLS1qcFpoZHhoZVlj?oc=5"
+    },
+    {
+     "name": "San Antonio Express-News",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOYklKazlKcURxRFJrd2NnMTA4bTZmdXl4d2x4bmRJbEJNclNsY0NXTmJnSFB2T3VxYjhLdXQ4T3p0ekFLWV9wY1FrcWhtaHU5dEFkTzdyN1lIYjQ0OXVHSHU1bmk4dDV5Y3BvaFBrSEo0d2VkaW0tc2tiSVVPbV9mU3N4ekcwNDhIVU4zXzB4UkNJbGZIYkVaX2w3aW1nVXlQU0s0ejh6N3JtZG1CNjRoTHdISDM?oc=5"
+    }
+   ],
+   "time": "2026-12-14T12:26:14+00:00"
+  },
+  {
+   "id": "us-2",
+   "topic": "us",
+   "headline": "Trump hosts G20 summit in Florida with notable absences",
+   "summary": "The summit opens Monday with a Mar-a-Lago dinner. Saudi Arabia's crown prince is missing, Putin will join only virtually, and Trump barred South Africa's president.",
+   "why": "Tariffs, AI and Ukraine are expected to dominate talks among world leaders.",
+   "sources": [
+    {
+     "name": "ABC News",
+     "url": "https://abcnews.com/US/wireStory/trumps-florida-g20-summit-mar-lago-dinner-party-138897403"
+    },
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2026/12/14/nx-s1-6073806/trump-g20-global-summit"
+    },
+    {
+     "name": "Spectrum News",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQS2pmQk5ENGdQVnNwaWtlSEhsYmtoeF8xRkFfbHNnTWRqeU90cGxSRlpibnMxbTZPWE1TbnV4TlluaWtmNnNOQ1lQWk1TWHozbGlPSV9NTThsdVlIOElHOXZWR2U1VFlpdkppcGZYTDhLX1JhU1YtQmNTMEg0MmVSNU1UMlJIdmlxYTR1MFIzazlLaVhyOTg4bTFn?oc=5"
+    }
+   ],
+   "time": "2026-12-14T13:11:00+00:00"
+  },
+  {
+   "id": "us-1",
+   "topic": "us",
+   "headline": "UK Leader Burnham Says He Would Call Out Putin Over Ukraine at G20",
+   "summary": "Kremlin confirms appearance of Russian president but says speech will focus on the economy Burnham hopes to confront Putin over Ukraine at G20 summit Avvenire, the daily newspaper owned by the Italian Episcopal Conference, has been denied…",
+   "why": "",
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/14/us/politics/burnham-putin-g20-uk-ukraine-russia.html"
+    },
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/world/live/2026/dec/14/g20-donald-trump-putin-zelenskyy-ukraine-burnham-economy-ai-latest-news-updates"
+    }
+   ],
+   "time": "2026-12-14T12:55:47+00:00"
+  },
+  {
+   "id": "us-3",
+   "topic": "us",
+   "headline": "Man killed, suspect flees after shooting at Indiana shopping mall prompts university lockdown",
+   "summary": "Police are searching for a suspect after a 19-year-old man was shot and killed inside a Foot Locker store at a mall in Bloomington, Indiana, prompting evacuations at the mall and a lockdown at nearby Indiana University",
+   "why": "",
+   "sources": [
+    {
+     "name": "ABC News",
+     "url": "https://abcnews.com/US/wireStory/man-killed-suspect-flees-after-shooting-indiana-shopping-138892631"
+    },
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/13/us/indiana-college-mall-shooting-bloomington.html"
+    }
+   ],
+   "time": "2026-12-14T06:42:57+00:00"
+  },
+  {
+   "id": "politics-5",
+   "topic": "politics",
+   "headline": "Trump to host Xi for private dinner during G20",
+   "summary": "Trump will host Chinese President Xi Jinping for a private dinner Tuesday that a senior U.S. official called a \"fairly unscripted meeting.\"",
+   "why": "U.S.-China relations affect trade, tariffs and chip supply.",
+   "sources": [
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/trump-g20-summit-doral-xi-jinping-vladimir-putin/"
+    }
+   ],
+   "time": "2026-12-14T12:38:15+00:00"
+  },
+  {
+   "id": "politics-1",
+   "topic": "politics",
+   "headline": "White House holds hearing for Fed governor Lisa Cook",
+   "summary": "The White House is holding a hearing for Lisa Cook after Trump tried to fire her over mortgage fraud allegations. Trump's deputies are investigating her.",
+   "why": "The case tests presidential power over the Federal Reserve.",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2026/12/14/g-s1-159140/up-first-newsletter-g20-summit-congress-lisa-cook-white-house-hearing"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/video/trump-preparing-host-g20-summit-florida-golf-resort/"
+    },
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cqn7046m1k77o?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "time": "2026-12-14T12:02:02+00:00"
+  },
+  {
+   "id": "politics-2",
+   "topic": "politics",
+   "headline": "Philadelphia to Host 2028 Democratic National Convention",
+   "summary": "The presidential nominating convention will be held Aug. 7-10, 2028, in the key battleground state of Pennsylvania.",
+   "why": "",
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/13/us/politics/democratic-national-convention-philadelphia.html"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/dnc-2028-philadelphia/"
+    }
+   ],
+   "time": "2026-12-14T02:28:08+00:00"
+  },
+  {
+   "id": "world-1",
+   "topic": "world",
+   "headline": "Earthquake in northwest China kills at least 62",
+   "summary": "A 5.4-magnitude quake struck rural Gansu province early Monday, toppling houses and trapping dozens under rubble. Rescuers are searching in snow and freezing temperatures.",
+   "why": "Cold weather threatens survivors still trapped under the rubble.",
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2026/12/14/nx-s1-6077987/earthquake-northwest-china"
+    },
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/14/world/asia/china-earthquake-gansu.html"
+    }
+   ],
+   "time": "2026-12-14T12:28:30+00:00"
+  },
+  {
+   "id": "world-2",
+   "topic": "world",
+   "headline": "UK accuses Russia of major cyberattack on energy sector",
+   "summary": "Prime Minister Andy Burnham said a hacking group linked to Russian intelligence attacked British energy systems this summer. He promised a robust response to what is the first known attack of its kind.",
+   "why": "It escalates tensions between Britain and Russia over critical infrastructure.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/14/uk-accuses-russia-of-cyberattack-on-energy-sector?traffic_source=rss"
+    },
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/13/world/europe/russia-ukraine-uk-warning.html"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/technology/2026/dec/14/uk-accuses-russia-of-launching-major-cyber-attack-on-energy-sector"
+    }
+   ],
+   "time": "2026-12-14T13:05:57+00:00"
+  },
+  {
+   "id": "world-3",
+   "topic": "world",
+   "headline": "Israel's new cabinet approves inquiry into October 7 failures",
+   "summary": "Prime Minister Gadi Eisenkot's government approved a state inquiry into the authorities' failures that enabled the Hamas-led 2023 attack. It is the first such investigation Israel has launched.",
+   "why": "It marks a break with Netanyahu's government and a long-delayed accounting.",
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/14/israeli-cabinet-approves-state-inquiry-into-october-7-attack-failures?traffic_source=rss"
+    }
+   ],
+   "time": "2026-12-14T11:05:12+00:00"
+  },
+  {
+   "id": "tech-1",
+   "topic": "tech",
+   "headline": "Meta resolves outage after Instagram, Facebook and WhatsApp go down",
+   "summary": "More than 40,000 people reported issues accessing platforms, according to outage tracker Downdetector Business live – latest updates Meta has said an issue that left tens of thousands of users across the globe struggling to access Facebook, Instagram and WhatsApp has been fixed.",
+   "why": "",
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/technology/2026/dec/14/meta-down-instagram-facebook-whatsapp-outage-reported-us-australia"
+    }
+   ],
+   "time": "2026-12-14T12:53:07+00:00"
+  },
+  {
+   "id": "tech-2",
+   "topic": "tech",
+   "headline": "Anthropic boss says 'we don't know how' AI models work",
+   "summary": "\"It's a little bit more like growing a plant than it is like designing a bridge,\" Amodei told the BBC's US news partner CBS.",
+   "why": "",
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "time": "2026-12-14T04:45:19+00:00"
+  },
+  {
+   "id": "tech-3",
+   "topic": "tech",
+   "headline": "Should India's bank customers be worried about their money?",
+   "summary": "Global attacks are fuelling customer fears, even as lenders strengthen safeguards.",
+   "why": "",
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/c6lym1534vj5o?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "time": "2026-12-13T23:34:11+00:00"
+  },
+  {
+   "id": "science-1",
+   "topic": "science",
+   "headline": "Escaped tiger recaptured alive in India after a week on loose",
+   "summary": "The animal, which also escaped from its zoo enclosure earlier this year, evaded a sprawling search operation that involved drones, elephants and dogs.",
+   "why": "",
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/c6eq4ee2e997o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/13/world/asia/india-escaped-tiger-captured-tamil-nadu.html"
+    }
+   ],
+   "time": "2026-12-13T14:56:07+00:00"
+  },
+  {
+   "id": "science-2",
+   "topic": "science",
+   "headline": "Why Did We Evolve to Dream? Scientists Want to Know.",
+   "summary": "You might wonder what your nocturnal reveries mean. Scientists also want to know why we evolved to have them.",
+   "why": "",
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/14/science/brain-evolution-dreams.html"
+    }
+   ],
+   "time": "2026-12-14T10:03:33+00:00"
+  },
+  {
+   "id": "science-3",
+   "topic": "science",
+   "headline": "What a £100m rocket part gathering dust in Stevenage reveals about Europe's space dilemma",
+   "summary": "Some Europeans dream of not relying on the US to reach the stars - but that comes with a price tag.",
+   "why": "",
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cwyvd0j1ml0lo?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "time": "2026-12-14T01:09:17+00:00"
+  },
+  {
+   "id": "business-1",
+   "topic": "business",
+   "headline": "BP agrees $3.6bn deal to exit North Sea after 60 years",
+   "summary": "Oil company says it expects to close transaction with UK-based Serica Energy by end of next year Business live – latest updates The oil group BP has announced the sale of its remaining North Sea business to the British company Serica…",
+   "why": "",
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/14/business/bp-north-sea-serica-energy.html"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/business/2026/dec/14/bp-deal--exit-north-sea-oil-serica-energy"
+    }
+   ],
+   "time": "2026-12-14T12:31:22+00:00"
+  },
+  {
+   "id": "business-2",
+   "topic": "business",
+   "headline": "AJ Bell latest firm hit by suspected cyber attack",
+   "summary": "Hacking of firm, which says assets or investments remain secure, follows incident at Hargreaves Lansdown Business live – latest updates AJ Bell has said its customers’ data has been accessed after it was targeted by a cyber-attack over the…",
+   "why": "",
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/c63rgez27zp9o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/business/2026/dec/14/aj-bell-investment-platform-cyber-attack-hack-hargreaves-lansdown"
+    }
+   ],
+   "time": "2026-12-14T13:05:23+00:00"
+  },
+  {
+   "id": "business-3",
+   "topic": "business",
+   "headline": "Microsoft Outage Affects Cloud Services, a Month After Major Disruption",
+   "summary": "Problems with Azure, Microsoft’s cloud computing service, were mostly resolved by Monday morning and did not appear to be caused by a security breach, the company said. Meta services were also briefly down.",
+   "why": "",
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/14/technology/microsoft-azure-outage-meta-instagram-down.html"
+    }
+   ],
+   "time": "2026-12-14T11:40:20+00:00"
+  },
+  {
+   "id": "sports-1",
+   "topic": "sports",
+   "headline": "Vasseur resigns as team boss - what next for Ferrari?",
+   "summary": "Ferrari ‌finished second in the constructors' standings in 2026, nearly 200 points behind Mercedes.",
+   "why": "",
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/sport/formula1/articles/c6lywezvrrn8o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/sports/2026/12/14/fred-vasseur-resigns-as-ferrari-formula-one-team-principal?traffic_source=rss"
+    }
+   ],
+   "time": "2026-12-14T10:53:08+00:00"
+  },
+  {
+   "id": "sports-2",
+   "topic": "sports",
+   "headline": "Los Angeles union reps and activists come to IOC's Swiss HQ for talks ahead of 2028 Olympics",
+   "summary": "LAUSANNE, Switzerland (AP) — Trade unionists and activists from Los Angeles came to Olympic headquarters Monday seeking talks about protecting workers and immigrants at the 2028 Summer Games.About 30 members of the Fair Games Coalition…",
+   "why": "",
+   "sources": [
+    {
+     "name": "Associated Press",
+     "url": "https://sports.yahoo.com/olympics/articles/los-angeles-union-reps-activists-130735394.html"
+    },
+    {
+     "name": "NBA.com",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1MSmZ0M1dmNkhpR3kxYkRHWW9Ebm1pVFI4WEx6aF8tbGl5RW4xUWdNdXBqd2Vya3pyaVpJalp2bVdJYjc2a0VrbWJIaW5oZ0FFS1NEeXl2Q0NScDZZeU1LTFdSRHdJS0FqQ1RZOXNKQUNCYktNcWhabA?oc=5"
+    }
+   ],
+   "time": "2026-12-14T13:07:35+00:00"
+  },
+  {
+   "id": "sports-3",
+   "topic": "sports",
+   "headline": "Ja'Marr Chase reveals favorite Kings Island ride that got him 'hype'",
+   "summary": "Bengals star Ja'Marr Chase reveals his favorite Kings Island roller coaster but fans will have to wait to ride it.",
+   "why": "",
+   "sources": [
+    {
+     "name": "The Enquirer",
+     "url": "https://sports.yahoo.com/general/articles/jamarr-chase-reveals-favorite-kings-130320837.html"
+    },
+    {
+     "name": "Cincinnati.com | The Enquirer",
+     "url": "https://sports.yahoo.com/general/articles/jamarr-chase-reveals-favorite-kings-130320265.html"
+    }
+   ],
+   "time": "2026-12-14T13:03:20+00:00"
+  },
+  {
+   "id": "culture-1",
+   "topic": "culture",
+   "headline": "Lee Majors, who starred in 'The Fall Guy' and 'The Six Million Dollar Man,' has died",
+   "summary": "In The Six Million Dollar Man , Majors played Steve Austin, an astronaut who receives bionic implants that give him superhuman strength. At first, he wasn't sure he wanted the role.",
+   "why": "",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2026/12/13/nx-s1-105577/lee-majors-six-million-dollar-man-actor-died"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/lee-majors-actor-six-million-dollar-man-fall-guy-dies-87/"
+    },
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/13/arts/television/lee-majors-six-million-dollar-man-bigfoot.html"
+    }
+   ],
+   "time": "2026-12-14T02:20:57+00:00"
+  },
+  {
+   "id": "culture-2",
+   "topic": "culture",
+   "headline": "'Morning Edition' hosts on favorite interviews with authors and artists in 2026",
+   "summary": "Every year I sit down and put together a list of my personal favorite albums. It's a thing I've done pretty regularly since high school (I can't help that I love a list).",
+   "why": "",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2026/12/14/nx-s1-6055661/morning-edition-hosts-on-favorite-interviews-with-authors-and-artists-in-2026"
+    },
+    {
+     "name": "The Verge",
+     "url": "https://www.theverge.com/entertainment/1055235/best-albums-of-2026"
+    }
+   ],
+   "time": "2026-12-14T09:06:35+00:00"
+  },
+  {
+   "id": "culture-3",
+   "topic": "culture",
+   "headline": "Eamonn Holmes 'never lost his connection to Belfast', priest tells mourners",
+   "summary": "The 67-year-old Belfast-born broadcaster died last week, months after having suffered a stroke.",
+   "why": "",
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/c5zjrzgm3evgo?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "time": "2026-12-14T13:02:35+00:00"
+  }
+ ],
+ "weather": {
+  "location": "San Antonio, TX",
+  "today": {
+   "date": "2026-12-14",
+   "emoji": "☀️",
+   "desc": "Clear",
+   "summary": "Clear today, with a high of 56° and a low of 40°. No rain expected. Windy, with gusts up to 33 mph.",
+   "high": 56,
+   "low": 40,
+   "rain": 0,
+   "feels_high": 47,
+   "feels_low": 32,
+   "precip_in": 0,
+   "wind": 14,
+   "gust": 33,
+   "uv": 4,
+   "sunrise": "7:20 AM",
+   "sunset": "5:37 PM",
+   "slots": [
+    {
+     "label": "Morning",
+     "temp": 41,
+     "emoji": "☀️",
+     "desc": "Clear",
+     "rain": 0
+    },
+    {
+     "label": "Midday",
+     "temp": 53,
+     "emoji": "☀️",
+     "desc": "Clear",
+     "rain": 0
+    },
+    {
+     "label": "Afternoon",
+     "temp": 56,
+     "emoji": "☀️",
+     "desc": "Clear",
+     "rain": 0
+    },
+    {
+     "label": "Evening",
+     "temp": 46,
+     "emoji": "🌙",
+     "desc": "Clear",
+     "rain": 0
+    }
+   ]
+  },
+  "days": [
+   {
+    "date": "2026-12-15",
+    "emoji": "☀️",
+    "desc": "Clear",
+    "high": 60,
+    "low": 34,
+    "rain": 0
+   },
+   {
+    "date": "2026-12-16",
+    "emoji": "☀️",
+    "desc": "Clear",
+    "high": 66,
+    "low": 40,
+    "rain": 0
+   },
+   {
+    "date": "2026-12-17",
+    "emoji": "☁️",
+    "desc": "Cloudy",
+    "high": 64,
+    "low": 48,
+    "rain": 1
+   },
+   {
+    "date": "2026-12-18",
+    "emoji": "🌦️",
+    "desc": "Light drizzle",
+    "high": 65,
+    "low": 54,
+    "rain": 14
+   },
+   {
+    "date": "2026-12-19",
+    "emoji": "☁️",
+    "desc": "Cloudy",
+    "high": 65,
+    "low": 47,
+    "rain": 16
+   },
+   {
+    "date": "2026-12-20",
+    "emoji": "☀️",
+    "desc": "Clear",
+    "high": 64,
+    "low": 44,
+    "rain": 14
+   },
+   {
+    "date": "2026-12-21",
+    "emoji": "☁️",
+    "desc": "Cloudy",
+    "high": 66,
+    "low": 46,
+    "rain": 2
+   }
+  ]
+ }
+}

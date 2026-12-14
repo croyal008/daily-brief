@@ -1,8 +1,8 @@
 {
- "date": "2026-12-13",
- "generated_at": "2026-12-13T11:44:48+00:00",
- "url": "https://cdn.jsdelivr.net/gh/croyal008/daily-brief@c4765c04ddf007e5de0f9c7e64311ede561f5e31/brief-20261213-1147.mp3",
- "duration": 342.1,
+ "date": "2026-12-14",
+ "generated_at": "2026-12-14T13:17:23+00:00",
+ "url": "https://cdn.jsdelivr.net/gh/croyal008/daily-brief@0902fdca0f0fb9f91f206ea375446375858acee7/brief-20261214-1319.mp3",
+ "duration": 386.1,
  "voice": "Azure en-US-Phoebe:DragonHDOmniLatestNeural",
  "style": "host",
  "chapters": [
@@ -11,85 +11,85 @@
    "label": "Intro",
    "sid": null,
    "topic": null,
-   "text": "Good morning, it's Sunday, December thirteenth. Coffee's optional, the Spurs are on tonight, and there's a meteor shower. Let's get into it."
+   "text": "Happy Monday, December 14th. A tiger got loose, Ferrari lost its boss, and the G20 is taking place at a golf resort. Let's get into it."
   },
   {
-   "t": 8.2,
+   "t": 9.3,
    "label": "🌤️ Weather",
    "sid": null,
    "topic": "weather",
-   "text": "San Antonio is foggy this morning, then climbs to a high of 69 before dropping to 44 tonight. Rain odds are only 14 percent, but the wind is the story, with gusts up to 41. It feels like 36 early and 67 by afternoon, so wear layers. Monday cools to 55, then we warm up through Wednesday. Drizzle shows up Thursday and Friday."
+   "text": "Clear and breezy today, high of 56, low of 40, zero chance of rain. The wind is the story: gusts up to 33, so it feels more like 32 to 47 all day. Grab a jacket this morning and keep it for the evening. Tuesday dips to 34 overnight, Wednesday jumps to 66, and Friday brings a little drizzle."
   },
   {
-   "t": 28.9,
-   "label": "🏈 Sports",
-   "sid": "sports-6",
-   "topic": "sports",
-   "text": "Spurs tonight against the Clippers at six on DAZN SAS, or ClipperVision if you're feeling adventurous. San Antonio is 20 and 5 and the Clippers are 5 and 18, so this one should go the Spurs' way. They're coming off a 94 to 84 loss to the Celtics in the NBA Cup final at Hinkle Fieldhouse on Friday. Jayson Tatum took tournament MVP. Victor Wembanyama and Stephon Castle both made the all-tournament team, which is nice, but it's not the trophy. Revenge is on the menu tonight anyway."
+   "t": 30.05,
+   "label": "🏆 My Teams",
+   "sid": "team-san-antonio-spurs",
+   "topic": "myteams",
+   "text": "The Spurs beat the Clippers 111 to 106 in overtime, after being down by 24. Twenty-four! Victor Wembanyama dragged them back with 46 points, 15 rebounds, 8 assists, 3 steals and 3 blocks, which is just a normal Tuesday for him, except it was Sunday. It was also Tobias Harris's debut, and what a welcome. San Antonio is now 21 and 5. The grumble: De'Aaron Fox is reportedly out multiple weeks with a hamstring injury, so the guys get a real test right after that comeback."
   },
   {
-   "t": 56.2,
+   "t": 58.9,
    "label": "🇺🇸 U.S.",
-   "sid": "us-3",
+   "sid": "us-2",
    "topic": "us",
-   "text": "In Milwaukee, a gunman attacked the Islamic Da'wa Center on Friday just after one in the afternoon. David Alston, known as Dawud, was killed and another person was injured. Police call it a targeted attack. The shooter was a 19-year-old white man from south-central Wisconsin. Police say a bystander shot and killed him, and the police chief credited that person with saving many lives. He apparently livestreamed the attack and posted writings laying out neo-Nazi beliefs, and his armor had a swastika on it. NPR's extremism correspondent says it landed in a week when threats against Islamic institutions were already surging, after a year of rising incidents against Muslims across the country."
+   "text": "The G20 summit kicks off today at Trump's Doral golf resort near Miami, and the guest list has some holes in it. Saudi Crown Prince Mohammed bin Salman is skipping because of the Houthi conflict in Yemen. Putin is joining only by video. And Trump barred South Africa's president, Cyril Ramaphosa, partly over a baseless claim that South Africa is allowing a genocide of white farmers. On the agenda: artificial intelligence, trade and Ukraine. Tonight, leaders get driven to Trump's other property, Mar-a-Lago, for dinner, which requires closing a 70-mile stretch of highway. The host really did the seating chart himself. Tomorrow, Trump has a private dinner with Xi Jinping, their fourth in-person meeting this year. The goal is extending a trade truce that expires in early January, and officials are expecting no big announcements."
   },
   {
-   "t": 93.05,
+   "t": 102.7,
    "label": "🇺🇸 U.S.",
-   "sid": "us-7",
+   "sid": "us-1",
    "topic": "us",
-   "text": "Saturday was National Jacky Liang Day, with gatherings in more than 100 cities, including a vigil here in San Antonio. Liang, a 42-year-old chef, was beaten unconscious on a New York subway platform by three teenagers the night before Thanksgiving, and he died December fourth. He worked long hours, leaving home before sunrise and getting back after dark. His mother and 11-year-old son live in China. A week ago thousands marched across the Brooklyn Bridge. Mayor Zohran Mamdani asked for visas so the family could travel to New York, and President Trump granted them. Organizers say they want justice, and public safety for everyone."
+   "text": "Britain's prime minister, Andy Burnham, says he's not walking out when Putin dials in. He'll stay in the room and call out Russia's invasion of Ukraine to its face, or at least its webcam. Putin is attending remotely, which is convenient for a man with an International Criminal Court arrest warrant. Burnham called a boycott a mere gesture, and his security minister called staying put the grown-up position. Trump's take: he's sure everyone will be respectful. The timing matters, because today the UK also said Russia's FSB, its Federal Security Service, almost certainly carried out a cyberattack on a British energy target in June. London says the impact was limited and the energy supply was never threatened. The UK has sanctioned an FSB unit called Centre 16 in response. The UK takes over the G20 presidency next year, and Burnham says Putin won't be invited."
   },
   {
-   "t": 128.8,
-   "label": "🏛️ Politics",
-   "sid": "politics-2",
-   "topic": "politics",
-   "text": "A federal judge just handed the president a loss on his own favorite turf, a golf course. Judge Ana Reyes ordered East Potomac Golf Links in Washington to stay open to the public. It's a historic course on Hains Point, and Trump wanted to close it November fifteenth and rebuild it as a world-class championship course. The people who stopped him were a local preservation group and two golfers. Her 68-page opinion tells the Interior Department and the Park Service to keep running the place the way they always have. The Justice Department will probably appeal. For now, the public gets its tee times."
+   "t": 149.05,
+   "label": "🌍 World",
+   "sid": "world-1",
+   "topic": "world",
+   "text": "A powerful earthquake hit Gansu province in northwest China before dawn today, and at least 61 people are dead, with more than 100 injured. It struck Huining county, a mountainous rural area, and more than 6,300 houses were damaged or destroyed. Chinese state media says as many as 44 people may still be trapped under rubble. Rescuers are racing the clock in sub-zero temperatures, with snow and icy roads slowing them down. For anyone left without shelter tonight, the cold is a danger of its own, and it's expected to last all week."
   },
   {
-   "t": 159.5,
-   "label": "🏈 Sports",
-   "sid": "sports-3",
-   "topic": "sports",
-   "text": "Jeremiah Smith is your Heisman winner. The Ohio State receiver took it with 2,341 points and 618 first-place votes, well ahead of Utah quarterback Devon Dampier. He's the first full-time receiver to win since DeVonta Smith in 2020. He led the nation with 1,572 receiving yards and 20 touchdown catches, and he now owns the Big Ten career records for yards and touchdowns, after just three seasons. The Buckeyes went 8 and 4 and missed the playoff, which is a strange résumé for a Heisman team. They did beat Michigan 45 to nothing, the Wolverines' worst loss since 1891."
-  },
-  {
-   "t": 195.7,
+   "t": 178.25,
    "label": "🏈 Sports",
    "sid": "sports-1",
    "topic": "sports",
-   "text": "Fifty-eight seconds. That's all Diego Lopes needed at UFC 335 in Las Vegas. He moved up from featherweight and caught Charles Oliveira with a left hook to take the BMF title, the belt that stands for baddest motherfucker. He landed seven of ten significant strikes. Lopes said everyone knows his name now, which is fair. Earlier on the card, Alex Pereira knocked out Sergei Pavlovich in round two for his first heavyweight win. Brandon Moreno also beat Charles Johnson by unanimous decision. Oliveira is 2 and 2 in his last four."
+   "text": "Ferrari's team boss just quit, and in Formula One, that's practically a seasonal event in Maranello. Frederic Vasseur resigned today, effective immediately, after four years, citing personal reasons. He made the call after the season finale in Abu Dhabi and told chairman John Elkann this morning. Ferrari finished second in the constructors' standings, but nearly 200 points behind Mercedes, which is a lot of runway to be second by. CEO Benedetto Vigna is running the team in the meantime, and a replacement, internal or external, is promised before 2027. Elkann's message to the team was basically, we are here to win, and everyone must give their all. Which is a bold thing to remind a team nearly 200 points off the pace. The tifosi, Ferrari's famously devoted fans, will have plenty to say."
   },
   {
-   "t": 226.4,
+   "t": 220.6,
    "label": "🎬 Culture & Entertainment",
-   "sid": "culture-2",
+   "sid": "culture-1",
    "topic": "culture",
-   "text": "Netflix's new Pride and Prejudice has Jane Austen fans fighting like it's the last dance at Netherfield. The main complaints are that the leads lack chemistry and that characters were rewritten. The biggest fight is over a new scene where Olivia Colman's Mrs. Bennet gives her husband a speech about freedom and her daughters' shaky finances. Austen biographer Paula Byrne called it wrong, wrong, wrong, and said they've made her some kind of weird feminist hero. Funny, since Mrs. Bennet's whole plot is that her five daughters could end up with nothing if they don't marry well. She may have had a point."
+   "text": "Lee Majors has died at 87. His wife, Faith, posted the news on Instagram. He was the lead in two TV hits, The Six Million Dollar Man and The Fall Guy, and as Steve Austin, the astronaut rebuilt with bionic parts, he was a 1970s icon. He started life as Harvey Lee Yeary, lost his father before he was born, and lost his mother as a toddler, then was raised by an aunt and uncle in Kentucky. He was a football player until an injury sidelined him, which pushed him toward acting. Then he moved to Los Angeles, worked for the parks department, and changed his name. His first big break was landing a role in the Western The Big Valley, beating out Burt Reynolds for it. By his own account, he wasn't even sure he wanted the bionic man part at first."
   },
   {
-   "t": 255.95,
+   "t": 261.15,
    "label": "🔬 Science & Health",
    "sid": "science-1",
    "topic": "science",
-   "text": "The Geminid meteor shower, the year's biggest, peaks tonight into Monday. NASA says you can see 50 to 150 an hour under ideal conditions, and a thin 17 percent moon should keep the sky dark. They come from an asteroid called 3200 Phaethon, nearly three miles across. They look like they're streaking out of the constellation Gemini. Best viewing is around 3 a.m., with one to two also good, and you can catch some earlier in the evening. Here the fog is a gamble, but the evening doesn't look wet, so bring a jacket and look up."
+   "text": "A Bengal tiger that escaped from a rescue centre near Chennai in India has been caught alive after a week on the loose. He's a 12-year-old male, known as GFD22, and he took off on December 5th. The search involved hundreds of forest officials, armed commandos, trained elephants, sniffer dogs, thermal drones, 55 forest cameras and live goats, who I assume had no say in their role. A tranquilizer attempt failed Friday, but a camera spotted him Saturday and he's now in a steel cage, healthy. Officials say he's suspected of killing two plantation workers earlier this year, and this is not his first manhunt. Schools were shut and villagers told to stay indoors. The minister now promises to fully upgrade security at the centre, which is the kind of thing you do before the tiger leaves."
   },
   {
-   "t": 286.15,
+   "t": 302.85,
+   "label": "💻 Tech",
+   "sid": "tech-2",
+   "topic": "tech",
+   "text": "Anthropic's CEO, Dario Amodei, told 60 Minutes that his company doesn't really know how its own AI models work. His analogy: it's more like growing a plant than designing a bridge. You throw in a lot of data, and the models learn in a self-organizing way. Comforting from the man selling the plant. Asked about the chance AI wipes out humanity, he said it's much lower than 10 percent, the figure a top Anthropic researcher, Evan Hubinger, floated in September. Amodei also said he doesn't think probabilities are the right way to think about it. Asked whether any of Anthropic's models were too dangerous to release, he said no. He was also at the G20 over the weekend, meeting Australia's prime minister alongside Sam Altman and Google parent Alphabet's Sundar Pichai."
+  },
+  {
+   "t": 344.6,
    "label": "⚡ Quick hits",
    "sid": null,
    "topic": null,
-   "text": "Quick hits. President Trump signed the short-term funding bill, so no shutdown. The government is funded through March nineteenth, and the Senate passed it 82 to 14 after Senator Rick Scott held it up for hours, wanting a vote on permanent daylight saving time. In Belgium, Prime Minister Bart De Wever resigned after one of his five coalition parties refused to endorse the budget. He stays on as caretaker. Serbia is mourning after explosions at an explosives factory near Belgrade killed 13 people and injured nearly 1,800. Officials say the cause is unclear and sabotage hasn't been ruled out. Canada and India wrapped up a trade deal cutting or eliminating tariffs on more than 95 percent of trade, just two years after expelling each other's diplomats. And Ethel Caterham, the world's oldest person, has died at 117. She was the last living person who had lived under King Edward the Seventh."
+   "text": "A few quick ones. San Antonio's last public hearing on the 2027 bond, covering parks and buildings projects, is tonight. Philadelphia will host the 2028 Democratic National Convention, August 7th to 10th, beating out Atlanta, Boston, Chicago and Denver. In Israel, Prime Minister Gadi Eisenkot's new cabinet unanimously approved a state commission of inquiry into the failures behind the October 7th attack, something his predecessor Netanyahu fought for years. And Facebook, Instagram and WhatsApp all went down for a few hours this morning, and Meta says it's fixed but hasn't said what broke."
   },
   {
-   "t": 335.3,
+   "t": 379.85,
    "label": "Wrapping up",
    "sid": null,
    "topic": null,
-   "text": "That's the rundown. Go find a jacket, catch the Spurs at six, and if the fog lifts tonight, look up. I'll catch you tomorrow."
+   "text": "That's your Monday. Wear a jacket in the wind, and if you hear a tiger, it's probably in India. See you tomorrow."
   }
  ],
- "backup_url": "https://github.com/croyal008/daily-brief/releases/download/podcast/brief-20261213-1147.mp3"
+ "backup_url": "https://github.com/croyal008/daily-brief/releases/download/podcast/brief-20261214-1319.mp3"
 }
