@@ -1,8 +1,8 @@
 {
- "date": "2026-12-14",
- "generated_at": "2026-12-14T13:17:23+00:00",
- "url": "https://cdn.jsdelivr.net/gh/croyal008/daily-brief@0902fdca0f0fb9f91f206ea375446375858acee7/brief-20261214-1319.mp3",
- "duration": 386.1,
+ "date": "2026-12-15",
+ "generated_at": "2026-12-15T06:37:07+00:00",
+ "url": "https://cdn.jsdelivr.net/gh/croyal008/daily-brief@e175696d8bb94008adfddc965f483abdfb4b4d17/brief-20261215-0639.mp3",
+ "duration": 367.2,
  "voice": "Azure en-US-Phoebe:DragonHDOmniLatestNeural",
  "style": "host",
  "chapters": [
@@ -11,85 +11,78 @@
    "label": "Intro",
    "sid": null,
    "topic": null,
-   "text": "Happy Monday, December 14th. A tiger got loose, Ferrari lost its boss, and the G20 is taking place at a golf resort. Let's get into it."
+   "text": "Happy Tuesday. Here's your quick catch-up for December fifteenth: a fight that ended up in some poor fan's lap, a heart emoji doing the work of a warrant, and a judge telling the Justice Department to read its own paperwork."
   },
   {
-   "t": 9.3,
+   "t": 12.1,
    "label": "🌤️ Weather",
    "sid": null,
    "topic": "weather",
-   "text": "Clear and breezy today, high of 56, low of 40, zero chance of rain. The wind is the story: gusts up to 33, so it feels more like 32 to 47 all day. Grab a jacket this morning and keep it for the evening. Tuesday dips to 34 overnight, Wednesday jumps to 66, and Friday brings a little drizzle."
+   "text": "San Antonio, you'll want a jacket and then you won't. It starts around 36 and feels like the high twenties, hits 57 by midday, and tops out at 60 under clear skies. No rain at all. Evening drops back to 46, so keep the layers handy. Wednesday is cloudy and a little warmer, and the weekend looks clear and mild."
   },
   {
-   "t": 30.05,
+   "t": 31.6,
    "label": "🏆 My Teams",
-   "sid": "team-san-antonio-spurs",
+   "sid": null,
    "topic": "myteams",
-   "text": "The Spurs beat the Clippers 111 to 106 in overtime, after being down by 24. Twenty-four! Victor Wembanyama dragged them back with 46 points, 15 rebounds, 8 assists, 3 steals and 3 blocks, which is just a normal Tuesday for him, except it was Sunday. It was also Tobias Harris's debut, and what a welcome. San Antonio is now 21 and 5. The grumble: De'Aaron Fox is reportedly out multiple weeks with a hamstring injury, so the guys get a real test right after that comeback."
+   "text": "The Spurs are at Cleveland tonight, tip is 7 PM on NBC. San Antonio comes in 21 and 5, and the Cavaliers are 10 and 15. That's the kind of record gap where you're allowed to expect a win and still be annoyed if it gets weird. Settle in with the layers you wore this morning."
   },
   {
-   "t": 58.9,
-   "label": "🇺🇸 U.S.",
-   "sid": "us-2",
-   "topic": "us",
-   "text": "The G20 summit kicks off today at Trump's Doral golf resort near Miami, and the guest list has some holes in it. Saudi Crown Prince Mohammed bin Salman is skipping because of the Houthi conflict in Yemen. Putin is joining only by video. And Trump barred South Africa's president, Cyril Ramaphosa, partly over a baseless claim that South Africa is allowing a genocide of white farmers. On the agenda: artificial intelligence, trade and Ukraine. Tonight, leaders get driven to Trump's other property, Mar-a-Lago, for dinner, which requires closing a 70-mile stretch of highway. The host really did the seating chart himself. Tomorrow, Trump has a private dinner with Xi Jinping, their fourth in-person meeting this year. The goal is extending a trade truce that expires in early January, and officials are expecting no big announcements."
-  },
-  {
-   "t": 102.7,
+   "t": 46.35,
    "label": "🇺🇸 U.S.",
    "sid": "us-1",
    "topic": "us",
-   "text": "Britain's prime minister, Andy Burnham, says he's not walking out when Putin dials in. He'll stay in the room and call out Russia's invasion of Ukraine to its face, or at least its webcam. Putin is attending remotely, which is convenient for a man with an International Criminal Court arrest warrant. Burnham called a boycott a mere gesture, and his security minister called staying put the grown-up position. Trump's take: he's sure everyone will be respectful. The timing matters, because today the UK also said Russia's FSB, its Federal Security Service, almost certainly carried out a cyberattack on a British energy target in June. London says the impact was limited and the energy supply was never threatened. The UK has sanctioned an FSB unit called Centre 16 in response. The UK takes over the G20 presidency next year, and Burnham says Putin won't be invited."
+   "text": "The Supreme Court just let Texas and Louisiana keep their laws requiring the Ten Commandments in public school classrooms. It declined to review the lower-court rulings, gave no explanation, and no justice noted a dissent. Ten commandments, zero sentences of reasoning. Challengers had pointed to a 1980 Supreme Court decision that struck down this kind of posting. The Texas law is specific: the King James Bible version, framed posters at least sixteen by twenty inches, hung somewhere conspicuous in every classroom. Districts don't have to pay, but donated money is allowed, and groups across the state have been raising it. The American Civil Liberties Union says the court has effectively let the Texas legislature pick an official Scripture. Expect more schools to comply now, and expect this fight back at the court, because similar laws are pending in other states.'"
   },
   {
-   "t": 149.05,
-   "label": "🌍 World",
-   "sid": "world-1",
-   "topic": "world",
-   "text": "A powerful earthquake hit Gansu province in northwest China before dawn today, and at least 61 people are dead, with more than 100 injured. It struck Huining county, a mountainous rural area, and more than 6,300 houses were damaged or destroyed. Chinese state media says as many as 44 people may still be trapped under rubble. Rescuers are racing the clock in sub-zero temperatures, with snow and icy roads slowing them down. For anyone left without shelter tonight, the cold is a danger of its own, and it's expected to last all week."
+   "t": 92.9,
+   "label": "🇺🇸 U.S.",
+   "sid": "us-7",
+   "topic": "us",
+   "text": "Federal court in San Francisco, and the star witness is a heart emoji. Immigration and Customs Enforcement officers testified that in the Bay Area they'd pick cars at random, have a team back at the office run the plates, pull the cars over, and photograph everyone's IDs. Then supervisors reacted in Microsoft Teams. A heart meant detain that person. Normally agents work from an administrative warrant signed by a supervisor, but the testimony suggests those orders were sometimes backdated to make it look like the targets were chosen all along. Judge Vince Chhabria had ordered the officers to testify, saying he feared warrants were being created after the fact to mislead courts. Probable cause, apparently, now works like liking your aunt's vacation photo. The case involves five people detained in November, and the acting field office director is expected on the stand later this week."
   },
   {
-   "t": 178.25,
-   "label": "🏈 Sports",
-   "sid": "sports-1",
-   "topic": "sports",
-   "text": "Ferrari's team boss just quit, and in Formula One, that's practically a seasonal event in Maranello. Frederic Vasseur resigned today, effective immediately, after four years, citing personal reasons. He made the call after the season finale in Abu Dhabi and told chairman John Elkann this morning. Ferrari finished second in the constructors' standings, but nearly 200 points behind Mercedes, which is a lot of runway to be second by. CEO Benedetto Vigna is running the team in the meantime, and a replacement, internal or external, is promised before 2027. Elkann's message to the team was basically, we are here to win, and everyone must give their all. Which is a bold thing to remind a team nearly 200 points off the pace. The tifosi, Ferrari's famously devoted fans, will have plenty to say."
+   "t": 140.05,
+   "label": "🏛️ Politics",
+   "sid": "politics-9",
+   "topic": "politics",
+   "text": "Comey's lawyers have been saying the clock ran out, and a judge agrees. Trevor McFadden, a Trump appointee, dismissed the Justice Department's latest attempt to charge the former FBI director over an alleged 2016 leak. Here's the problem. Most federal crimes have a five-year limit, which would have expired in 2021. Prosecutors said this one had ten years, but they'd tried to stop the clock with a charging document called an information, the kind normally used when a defendant agrees to plead guilty. James Comey is not pleading guilty. The judge said that if prosecutors wanted an Espionage Act case, they needed a grand jury indictment before the deadline. He noted he isn't barring a timely grand jury effort, and Trump says the case will be refiled. So the yearlong push to prosecute a longtime Trump foe has hit another wall, this time over paperwork."
   },
   {
-   "t": 220.6,
-   "label": "🎬 Culture & Entertainment",
-   "sid": "culture-1",
-   "topic": "culture",
-   "text": "Lee Majors has died at 87. His wife, Faith, posted the news on Instagram. He was the lead in two TV hits, The Six Million Dollar Man and The Fall Guy, and as Steve Austin, the astronaut rebuilt with bionic parts, he was a 1970s icon. He started life as Harvey Lee Yeary, lost his father before he was born, and lost his mother as a toddler, then was raised by an aunt and uncle in Kentucky. He was a football player until an injury sidelined him, which pushed him toward acting. Then he moved to Los Angeles, worked for the parks department, and changed his name. His first big break was landing a role in the Western The Big Valley, beating out Burt Reynolds for it. By his own account, he wasn't even sure he wanted the bionic man part at first."
-  },
-  {
-   "t": 261.15,
-   "label": "🔬 Science & Health",
-   "sid": "science-1",
-   "topic": "science",
-   "text": "A Bengal tiger that escaped from a rescue centre near Chennai in India has been caught alive after a week on the loose. He's a 12-year-old male, known as GFD22, and he took off on December 5th. The search involved hundreds of forest officials, armed commandos, trained elephants, sniffer dogs, thermal drones, 55 forest cameras and live goats, who I assume had no say in their role. A tranquilizer attempt failed Friday, but a camera spotted him Saturday and he's now in a steel cage, healthy. Officials say he's suspected of killing two plantation workers earlier this year, and this is not his first manhunt. Schools were shut and villagers told to stay indoors. The minister now promises to fully upgrade security at the centre, which is the kind of thing you do before the tiger leaves."
-  },
-  {
-   "t": 302.85,
+   "t": 186.35,
    "label": "💻 Tech",
    "sid": "tech-2",
    "topic": "tech",
-   "text": "Anthropic's CEO, Dario Amodei, told 60 Minutes that his company doesn't really know how its own AI models work. His analogy: it's more like growing a plant than designing a bridge. You throw in a lot of data, and the models learn in a self-organizing way. Comforting from the man selling the plant. Asked about the chance AI wipes out humanity, he said it's much lower than 10 percent, the figure a top Anthropic researcher, Evan Hubinger, floated in September. Amodei also said he doesn't think probabilities are the right way to think about it. Asked whether any of Anthropic's models were too dangerous to release, he said no. He was also at the G20 over the weekend, meeting Australia's prime minister alongside Sam Altman and Google parent Alphabet's Sundar Pichai."
+   "text": "Nvidia owns more than seventy-six percent of the market for AI chips, according to one analyst. And its chief executive, Jensen Huang, admitted in early November to extramarital affairs, one of them with a suspected Chinese spy. The most sensitive thing leaving that building might not have been the chips. Huang and other executives have sat through lengthy hearings in Washington, and multiple federal authorities are looking at the company's business dealings. The Times also reports two White House aides, including Jay Clayton, the director of national intelligence, spoke with a lawyer advising Nvidia's board to help Trump feel reassured about Huang. Rivals would love a bite. The analyst says every hour spent on this is an hour not spent on competitors going after inference, which is running AI rather than training it. Gartner says inference spending hits twenty-three point three billion dollars this year."
   },
   {
-   "t": 344.6,
+   "t": 233.25,
+   "label": "🏈 Sports",
+   "sid": "sports-2",
+   "topic": "sports",
+   "text": "Dallas beat Milwaukee one nineteen to one oh four, but the real highlight was in the fourth quarter. With three minutes and five seconds left, P.J. Washington and Ryan Rollins tangled under the basket, Washington hit the floor, got up angry, and grabbed Rollins. They ended up in the laps of some very surprised courtside fans. Both got double technicals and were tossed. Rollins said Washington was overaggressive and he wasn't having it. Washington went straight to the locker room, apparently hurting his hand, but coach Dusty May says the X-rays were negative. Rollins still finished with twenty-four points on eleven of fourteen shooting, and Washington had fourteen points and seven rebounds. The arena DJ even played Tom Petty's Won't Back Down, then Heat of the Moment by Asia, which is just cruel timing."
+  },
+  {
+   "t": 275.2,
+   "label": "🎬 Culture & Entertainment",
+   "sid": "culture-1",
+   "topic": "culture",
+   "text": "Glastonbury is back from a fallow year next June, and Billie Eilish, Sam Fender and Harry Styles top the bill. But the big get is Cher. She's eighty-one, hasn't toured since 2020, and called her 2024 album her final one, which is a generous definition of final. Organizer Emily Eavis says she'd tried to book Cher for years, and the deal came through someone they didn't even know. About sixty-five acts are on the poster, and Eavis says there are still huge surprises coming. Glastonbury is famous for secret sets, past ones featuring Pulp, Foo Fighters, Radiohead and Lady Gaga, and she admits they can't hide them on tiny stages anymore. She won't say who, so start guessing."
+  },
+  {
+   "t": 311.6,
    "label": "⚡ Quick hits",
    "sid": null,
    "topic": null,
-   "text": "A few quick ones. San Antonio's last public hearing on the 2027 bond, covering parks and buildings projects, is tonight. Philadelphia will host the 2028 Democratic National Convention, August 7th to 10th, beating out Atlanta, Boston, Chicago and Denver. In Israel, Prime Minister Gadi Eisenkot's new cabinet unanimously approved a state commission of inquiry into the failures behind the October 7th attack, something his predecessor Netanyahu fought for years. And Facebook, Instagram and WhatsApp all went down for a few hours this morning, and Meta says it's fixed but hasn't said what broke."
+   "text": "Quick hits. Nithya Raman was sworn in Sunday as Los Angeles's forty-fourth mayor, the city's first democratic socialist, after beating Karen Bass. Her twin children administered the oath, and the 2028 Olympics are coming. In Serbia, the death toll from the explosives factory blast in Barič is now fourteen, with more than seventeen hundred hurt and over six thousand people still displaced. The cause is unclear. The White House held a closed-door hearing in the Roosevelt Room on firing Fed Governor Lisa Cook over mortgage allegations, and she didn't take part; critics are calling it a kangaroo court. Warren Buffett's will left his personal assistant three million dollars, his personal trainer a hundred thousand, and each of his kids twenty million, which is a rounding error against a fortune of about one hundred fifty-seven billion. And Chief Raoni Metuktire, the Kayapó leader who became a global voice for the Amazon, has died at about ninety-four."
   },
   {
-   "t": 379.85,
+   "t": 360.45,
    "label": "Wrapping up",
    "sid": null,
    "topic": null,
-   "text": "That's your Monday. Wear a jacket in the wind, and if you hear a tiger, it's probably in India. See you tomorrow."
+   "text": "That's your Tuesday. Bundle up for the morning, shed a layer by lunch, and go Spurs tonight at seven on NBC. Talk tomorrow."
   }
  ],
- "backup_url": "https://github.com/croyal008/daily-brief/releases/download/podcast/brief-20261214-1319.mp3"
+ "backup_url": "https://github.com/croyal008/daily-brief/releases/download/podcast/brief-20261215-0639.mp3"
 }

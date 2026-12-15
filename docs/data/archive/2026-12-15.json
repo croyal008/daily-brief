@@ -1,0 +1,704 @@
+{
+ "date": "2026-12-15",
+ "generated_at": "2026-12-15T06:37:07+00:00",
+ "ai_summaries": true,
+ "topics": [
+  {
+   "id": "weather",
+   "name": "Weather",
+   "emoji": "🌤️",
+   "default_on": true
+  },
+  {
+   "id": "myteams",
+   "name": "My Teams",
+   "emoji": "🏆",
+   "default_on": true
+  },
+  {
+   "id": "local",
+   "name": "Local · San Antonio",
+   "emoji": "📍",
+   "default_on": true
+  },
+  {
+   "id": "us",
+   "name": "U.S.",
+   "emoji": "🇺🇸",
+   "default_on": true
+  },
+  {
+   "id": "politics",
+   "name": "Politics",
+   "emoji": "🏛️",
+   "default_on": true
+  },
+  {
+   "id": "world",
+   "name": "World",
+   "emoji": "🌍",
+   "default_on": true
+  },
+  {
+   "id": "tech",
+   "name": "Tech",
+   "emoji": "💻",
+   "default_on": true
+  },
+  {
+   "id": "science",
+   "name": "Science & Health",
+   "emoji": "🔬",
+   "default_on": true
+  },
+  {
+   "id": "business",
+   "name": "Business (light)",
+   "emoji": "💼",
+   "default_on": true
+  },
+  {
+   "id": "sports",
+   "name": "Sports",
+   "emoji": "🏈",
+   "default_on": false
+  },
+  {
+   "id": "culture",
+   "name": "Culture & Entertainment",
+   "emoji": "🎬",
+   "default_on": false
+  }
+ ],
+ "overview": [
+  {
+   "topic": "us",
+   "text": "The Supreme Court left in place laws in Texas and Louisiana requiring public schools to display the Ten Commandments in classrooms."
+  },
+  {
+   "topic": "politics",
+   "text": "A judge dismissed the Justice Department's latest attempt to charge former FBI Director James Comey; the president says the case will be refiled."
+  },
+  {
+   "topic": "politics",
+   "text": "The White House held an unusual hearing on mortgage fraud allegations against Fed Governor Lisa Cook, who did not take part."
+  },
+  {
+   "topic": "business",
+   "text": "The U.S. announced preliminary trade deals with India and Vietnam at the G20 summit hosted by Trump in Florida."
+  },
+  {
+   "topic": "world",
+   "text": "Israel's new government under Prime Minister Gadi Eisenkot launched an independent inquiry into October 7 intelligence failures, breaking with Netanyahu."
+  },
+  {
+   "topic": "local",
+   "text": "San Antonio is under a freeze warning as dangerous cold moves in."
+  }
+ ],
+ "upcoming": [
+  {
+   "team": "Spurs",
+   "opponent": "Cavaliers",
+   "home": false,
+   "matchup": "Spurs at Cavaliers",
+   "time": "7:00 PM",
+   "start": "2026-12-15T19:00:00-06:00",
+   "today": true,
+   "tv": "NBC",
+   "record": "21-5",
+   "opp_record": "10-15",
+   "live": false
+  },
+  {
+   "team": "Cowboys",
+   "opponent": "Rams",
+   "home": false,
+   "matchup": "Cowboys at Rams",
+   "time": "3:25 PM",
+   "start": "2026-12-20T15:25:00-06:00",
+   "today": false,
+   "tv": "CBS",
+   "record": "5-8",
+   "opp_record": "7-6",
+   "live": false
+  },
+  {
+   "team": "UTSA",
+   "opponent": "Air Force",
+   "home": false,
+   "matchup": "UTSA at Air Force",
+   "time": "4:30 PM",
+   "start": "2026-12-23T16:30:00-06:00",
+   "today": false,
+   "tv": "ESPN",
+   "record": "11-2",
+   "opp_record": "9-3",
+   "live": false
+  }
+ ],
+ "stories": [
+  {
+   "id": "local-2",
+   "topic": "local",
+   "headline": "Freeze warning issued for San Antonio as cold moves in",
+   "summary": "A freeze warning is in effect as dangerous cold arrives in San Antonio. Local outlets are advising residents on protecting plants.",
+   "why": "Residents need to prepare plants, pipes and pets.",
+   "sources": [
+    {
+     "name": "KSAT",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQQk5XdmtUM0owYXlBYXNXSDBJNGhBM3pZWmJRYkFIenl3b3VTbUcycWNzcjFGRVJUZnQxQWNMOUxTQTRpSUQ0S3BNTy04WGZyYWlXMHdkdjF5dHpjYTk4VGs0LWc0MW9qTWNVbkhMbWNPZU1YRzREXzNncWp0WXhBU3VtbVlwYlNHYWpmMlhIS2VLaW1sUVV3UDhYaC1lSFJvN3hyZURaWXR5anczQXc?oc=5"
+    },
+    {
+     "name": "MySA",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOMVJ4QUlEaVVCT3haMlloQjBHZUlCbXlXSXZWRTVoazZEVG1adTlfcDJBNVhZQUZ4RkpUQk94cUxYQ1gwY1M1cUVqVEhVREU0MGQzbHNlMGgyZTF0Sy1LdlJXMUJWYjJqbHZZTmJQSmxjMFFHRjBOZGFzWEo1cDVBcTlNaXVLUHh1SGtveFdyYw?oc=5"
+    },
+    {
+     "name": "San Antonio Express-News",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNOGhHOUcxbE5qeXh0bEFMNWZ3b3JsaEZFY2xZck90bmg0VU9IUlg4N2JuMmhzUC1hT3JjSFAxbHVocXc5OTQ2ZWxEeURieWNETXJRdVl4dVVvYVhFclM3LVhsSW82clVxUkNWOVhKY3JDT0t3OWRCaVZvdkV5RXoya0piMVZYWGN6T0x1ZmRXWXJrN2V4eENTdnRtMTNTV3ViRkxMZEZPNkQyMzFfQWVZSm5yTQ?oc=5"
+    }
+   ],
+   "time": "2026-12-15T02:05:02+00:00"
+  },
+  {
+   "id": "local-4",
+   "topic": "local",
+   "headline": "San Antonio ICE shooting gets major update",
+   "summary": "Nearly a week after the shooting in San Antonio, new details have emerged in the case.",
+   "why": "",
+   "sources": [
+    {
+     "name": "MySA",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPVXdZRzhhUjJnTkZtVmZxcmUxT1ZlUS10RTUtWXJiLU1uQ2pEb0dTNHNfMENPbUhKS01pb3FERmhCRmNQRzlDcFZYbFozY0dJenNHc1hfc2E1cWZTNXVsZzNURVJncFZhTHd3WVN5NkdnZ2V5a1ZrU3M0SmZLSm0xZl9fcVlvZnN3dVZjWjJta3pTSUdRR1h0bg?oc=5"
+    },
+    {
+     "name": "San Antonio Current",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNTGxUUGZtd3djWTh1RTRWX21sMU1HYTNmNXFRUXR3NGF1X1RPNkgtUHYwTmpVa09rNExtRG4wc0VNdkNrX0E2ZWw1ZjVZTDEySXpyZENUQW5DdHlyZnl4TjhiSE04ck85UkNCNy1ydXpiNzdQVzRCODNSU3lTeEtPMGJaeEpVM25MLVdwWmxpUUU4Smp3YjRnSFBBOVhUa1N0bTZhV3pZeWdXQTdWVVc0ZzdURVlMVzhqZ2c?oc=5"
+    }
+   ],
+   "time": "2026-12-14T23:10:22+00:00"
+  },
+  {
+   "id": "local-7",
+   "topic": "local",
+   "headline": "CPS Energy board reviews projected $50 million budget deficit",
+   "summary": "The CPS Energy board reviewed a projected $50 million deficit in next year's budget.",
+   "why": "The utility's finances can affect San Antonio customers' bills.",
+   "sources": [
+    {
+     "name": "WOAI",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOd3BLVjBiY2ZFMDk3dTJsd2pyMkhaa1J4ajNhek9ZZXljbUZpX1dXOTM1dzRjVWpnbmtZQTQya1JEeVdPV1VjVUpSR1hNXzEtcTFNNXBhZkhybzJCY3RNak4xa3ZCTllsVC1oOTV4VXBab1M4MzZ6X0FqcmZCSkJyVVZ3eHFWZmV5anVOVm5ZdDI1RFAzQ3Y2QXFmM3Y2eEdKU1hlTF8wQWJ3NG9DbXJudEFTTmJfOHNPZnVFOG1wREVuTmdBc2ZHYg?oc=5"
+    },
+    {
+     "name": "KABB",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxONHVNczh0OHpsY3YweDdneG5wZ1lsVEFRdU1wNTlONHMwS2NoaGdCV1Bnakd3WWVQbHBjQ3J4YzR4NjVhTzVuc0c1TDdjMmFqU1lINkVpWFNLOXRGdjFtX2dfdEthV2M0cmJvai1aa1NFeUthbnJyVFhBMHlwcFJ3aGVydFQ4amNPYWZTX1lhcFo1cFhrcFVJVkhQU1lwNVRJMWZQckZ2bmk4NWhfMlptWA?oc=5"
+    }
+   ],
+   "time": "2026-12-15T05:21:28+00:00"
+  },
+  {
+   "id": "us-1",
+   "topic": "us",
+   "headline": "Supreme Court leaves Ten Commandments school laws in place",
+   "summary": "The Supreme Court declined to review lower-court rulings upholding Texas and Louisiana laws that require public schools to display the Ten Commandments in classrooms.",
+   "why": "Texas schools, including those in San Antonio, remain subject to the display requirement.",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2026/12/14/nx-s1-6078503/supreme-court-texas-ten-commandments"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/supreme-court-texas-louisiana-ten-commandments-public-schools/"
+    },
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/14/us/politics/supreme-court-ten-commandments-schools.html"
+    }
+   ],
+   "time": "2026-12-15T00:08:08+00:00"
+  },
+  {
+   "id": "us-7",
+   "topic": "us",
+   "headline": "ICE officers say Bay Area arrests relied on supervisors' heart emojis",
+   "summary": "Agents testified they detained immigrants after vehicle stops based on supervisors' heart reactions to ID photos in Microsoft Teams, with arrest orders sometimes issued later.",
+   "why": "Testimony raises questions about how immigration arrests are authorized.",
+   "sources": [
+    {
+     "name": "ABC News",
+     "url": "https://abcnews.com/US/wireStory/ice-officers-testify-bay-area-detentions-greenlighted-heart-138926504"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/us-news/2026/dec/14/ice-bay-area-arrests-heart-emoji-warrants"
+    }
+   ],
+   "time": "2026-12-15T02:59:13+00:00"
+  },
+  {
+   "id": "us-8",
+   "topic": "us",
+   "headline": "Nithya Raman sworn in as Los Angeles mayor",
+   "summary": "Raman, a democratic socialist, became LA's 44th mayor after defeating incumbent Karen Bass in November.",
+   "why": "",
+   "sources": [
+    {
+     "name": "ABC News",
+     "url": "https://abcnews.com/US/wireStory/democratic-socialist-nithya-raman-sworn-los-angeles-mayor-138889519"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/nithya-raman-sworn-in-los-angeles-mayor/"
+    }
+   ],
+   "time": "2026-12-14T13:54:41+00:00"
+  },
+  {
+   "id": "politics-9",
+   "topic": "politics",
+   "headline": "Judge dismisses latest Justice Department case against James Comey",
+   "summary": "A federal judge dismissed the latest attempt to charge the former FBI director after his lawyers argued the statute of limitations had passed. Trump says it will be refiled.",
+   "why": "It is the third case against a prominent Trump critic.",
+   "sources": [
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/judge-dismisses-doj-attempt-charge-james-comey/"
+    }
+   ],
+   "time": "2026-12-15T01:51:16+00:00"
+  },
+  {
+   "id": "politics-1",
+   "topic": "politics",
+   "headline": "White House holds unusual hearing on Fed Governor Lisa Cook",
+   "summary": "The White House weighed mortgage fraud allegations against Cook at a hearing she did not take part in. Critics called it a kangaroo court.",
+   "why": "It tests the president's influence over the Federal Reserve.",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2026/12/14/nx-s1-6078137/white-house-holds-unusual-hearing-on-charges-against-federal-reserve-governor-lisa-cook"
+    },
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/videos/c9143dddyrlno?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/video/trump-preparing-host-g20-summit-florida-golf-resort/"
+    }
+   ],
+   "time": "2026-12-14T23:47:09+00:00"
+  },
+  {
+   "id": "politics-2",
+   "topic": "politics",
+   "headline": "Europeans challenge Putin on Ukraine at G20 summit",
+   "summary": "Putin addressed Trump's G20 summit near Miami virtually, and European leaders pushed back over the war. Trump is set to meet Xi Jinping and sign a trade agreement with Vietnam.",
+   "why": "",
+   "sources": [
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/trump-g20-european-leaders-russia-putin-ukraine-invasion-g20/"
+    },
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/live/2026/12/14/us/trump-g20-summit"
+    }
+   ],
+   "time": "2026-12-15T05:29:03+00:00"
+  },
+  {
+   "id": "world-11",
+   "topic": "world",
+   "headline": "Israel's new government launches October 7 inquiry",
+   "summary": "Prime Minister Gadi Eisenkot launched a long-delayed independent investigation into the country's intelligence failures, breaking with Netanyahu's stance.",
+   "why": "",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2026/12/14/nx-s1-6078064/israels-new-govt-oct-7-inquiry"
+    }
+   ],
+   "time": "2026-12-14T12:42:40+00:00"
+  },
+  {
+   "id": "world-5",
+   "topic": "world",
+   "headline": "South Texas mosque fires come amid anti-Muslim rhetoric",
+   "summary": "In the Rio Grande Valley, worshipers plan to pray in homes and on a college campus while congregations prepare to rebuild after fires.",
+   "why": "The fires are a regional hate-crime concern, and the FBI is seeking help.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/is-us-political-rhetoric-fuelling-anti-muslim-violence?traffic_source=rss"
+    },
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/14/us/south-texas-mosque-fires-anti-muslim-rhetoric.html"
+    }
+   ],
+   "time": "2026-12-15T00:50:52+00:00"
+  },
+  {
+   "id": "world-6",
+   "topic": "world",
+   "headline": "Serbia explosion death toll rises to 14",
+   "summary": "The blast in Barič injured more than 1,700 people and thousands remain displaced. The cause is still unclear and officials warn against speculation.",
+   "why": "",
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/13/world/europe/serbia-explosion-what-to-know.html"
+    }
+   ],
+   "time": "2026-12-14T08:35:51+00:00"
+  },
+  {
+   "id": "tech-1",
+   "topic": "tech",
+   "headline": "2 White House Aides Played Role in Helping Trump Reassure Nvidia About Huang",
+   "summary": "Jay Clayton, the director of national intelligence, and Cliff Sims, JD Vance’s national security adviser, spoke with a lawyer who was advising Nvidia’s board, people with knowledge of the conversations said.",
+   "why": "",
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/14/technology/jensen-huang-nvidia-trump-jay-clayton.html"
+    }
+   ],
+   "time": "2026-12-15T02:29:27+00:00"
+  },
+  {
+   "id": "tech-2",
+   "topic": "tech",
+   "headline": "Will the Nvidia scandal help rival chip makers?",
+   "summary": "With Nvidia's CEO caught in a scandal, can rival chip makers take a bite from its market share?",
+   "why": "",
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cr8682j969d2o?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "time": "2026-12-15T00:03:13+00:00"
+  },
+  {
+   "id": "tech-3",
+   "topic": "tech",
+   "headline": "G.M. and Ford Race to Try to Catch Up to China on Batteries",
+   "summary": "The automakers aim to survive a global shift to electric vehicles by making lower-cost batteries. But they still depend on Chinese suppliers.",
+   "why": "",
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/14/business/gm-ford-electric-vehicles-batteries.html"
+    }
+   ],
+   "time": "2026-12-14T15:49:50+00:00"
+  },
+  {
+   "id": "science-1",
+   "topic": "science",
+   "headline": "Brazil's Chief Raoni, who took the fight for the Amazon global, dies at 94",
+   "summary": "Chief Raoni Metuktire became a global symbol of the fight to protect the Amazon and Indigenous rights over decades of advocacy.",
+   "why": "",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2026/12/14/nx-s1-5884852/brazil-chief-raoni-dies"
+    },
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/videos/c6gqxw2g0gydo?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "time": "2026-12-15T04:14:31+00:00"
+  },
+  {
+   "id": "science-2",
+   "topic": "science",
+   "headline": "New environment minister appointed to tackle climate change challenge",
+   "summary": "Sera Evans, MS for Afan Ogwr Rhondda, will lead the work in adapting to climate change.",
+   "why": "",
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/c6grev7d0qn0o?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "time": "2026-12-14T19:30:30+00:00"
+  },
+  {
+   "id": "science-3",
+   "topic": "science",
+   "headline": "Cosmic ray neutron sensors sound like sci-fi. They're real and a boon to humans",
+   "summary": "This emerging technology can measure soil moisture — a tremendous benefit when it comes to recovery from wildfires and raising crops in a drought.",
+   "why": "",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2026/12/14/nx-s1-6019128/water-drought-climate-change-cosmic-ray-neutron-sensors"
+    }
+   ],
+   "time": "2026-12-14T14:33:06+00:00"
+  },
+  {
+   "id": "business-2",
+   "topic": "business",
+   "headline": "U.S. announces preliminary trade deals with India and Vietnam",
+   "summary": "The agreements, which still need to be finalized, include reductions of tariffs on U.S. exports and deepen America's presence in Asia.",
+   "why": "Tariff changes can affect prices and export markets.",
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cm62pex2d7q0o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/14/us/politics/trade-deal-india-vietnam-united-states.html"
+    }
+   ],
+   "time": "2026-12-15T04:05:57+00:00"
+  },
+  {
+   "id": "business-1",
+   "topic": "business",
+   "headline": "Warren Buffett's will leaves money to longtime employees",
+   "summary": "His wife gets $100 million and each of his three children $20 million. Berkshire Hathaway headquarters workers of six months or more get $100,000; most wealth goes to charity.",
+   "why": "",
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/us-news/2026/dec/14/warren-buffett-will-employees-details"
+    },
+    {
+     "name": "MySA",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQdHBlOVZQWFluWE9aMGo3a0ZNNVQ2SEttSWZtTXA0Y2gyUlFEbFR4MUsya2dPb1FGSERZVUNnZTE1a3hKVDBfUTcweEZUbmlhTHFERlhMbzktbHZKNlBsM2ctTnNYbnlDcHk5MFh6Nld6N2RkeDIwMGRjcTJrTUdJby1vbkJLUUpocFIwbmpNYVg3YWZON1c1MFVNODEyeXpjem5WZzlB?oc=5"
+    }
+   ],
+   "time": "2026-12-15T00:34:43+00:00"
+  },
+  {
+   "id": "business-8",
+   "topic": "business",
+   "headline": "Rare-earth shortages raise stakes for Trump-Xi meeting",
+   "summary": "Prices for some metals have soared to more than 100 times their price in China, and supply disruptions could threaten production of Nvidia's advanced chips.",
+   "why": "Supply of key materials affects tech and manufacturing.",
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/14/business/dealbook/g20-trump-xi.html"
+    }
+   ],
+   "time": "2026-12-14T15:25:22+00:00"
+  },
+  {
+   "id": "sports-1",
+   "topic": "sports",
+   "headline": "High school basketball: Monday's scores",
+   "summary": "CIF City Section and Southern Section high school boys' and girls' basketball scores for Monday's games.",
+   "why": "",
+   "sources": [
+    {
+     "name": "LA Times",
+     "url": "https://sports.yahoo.com/high-school-sports/articles/high-school-basketball-mondays-scores-061137163.html"
+    },
+    {
+     "name": "Record-Courier",
+     "url": "https://sports.yahoo.com/high-school-sports/articles/portage-county-high-school-sports-060348290.html"
+    }
+   ],
+   "time": "2026-12-15T06:11:37+00:00"
+  },
+  {
+   "id": "sports-2",
+   "topic": "sports",
+   "headline": "Two players ejected as wild fight spills into front row during Mavericks-Bucks game",
+   "summary": "Players from both teams rushed to try to aid their teammates, and the pair was quickly separated, with Washington being pulled away from the scene by a member of the Mavericks staff.",
+   "why": "",
+   "sources": [
+    {
+     "name": "NY Post Sports",
+     "url": "https://sports.yahoo.com/nba/articles/two-players-ejected-wild-fight-061552856.html"
+    },
+    {
+     "name": "MySA",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQVXgxWTlvdFRweWdvclNMTnlGWl9KZEVZR05temowSXJpTGkySm5tN2FzcEl3OFdaeEN1RWJaUnpGUEJMMFZ0OGFZWWRsbEtJcTY0cUdqVzZPRUxpRGt5YnBObi0xbkFBakwwWGNCbEoxVjc5UUM2TGREVmNvTGhYcnBEeURhOUdHd19aRndnNTF2bFQ1dE51Nmo5T3hFTlVwYklmYUR3?oc=5"
+    }
+   ],
+   "time": "2026-12-15T06:15:52+00:00"
+  },
+  {
+   "id": "sports-3",
+   "topic": "sports",
+   "headline": "A 'weird' and 'chaotic' Premier League - low quality or harder than ever?",
+   "summary": "Taking away Premier League leaders Arsenal, England's top-flight has rarely been more unpredictable. But why?",
+   "why": "",
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/sport/football/articles/cmkg5wwpe4z8o?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "time": "2026-12-14T23:10:23+00:00"
+  },
+  {
+   "id": "culture-1",
+   "topic": "culture",
+   "headline": "'Getting Cher is better than Elvis,' organisers say, as Glastonbury grows and stages move",
+   "summary": "Organiser Emily Eavis teases line-up additions and improvements to the site after a fallow year.",
+   "why": "",
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/c64gnyv3kd87o?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "time": "2026-12-15T00:44:10+00:00"
+  },
+  {
+   "id": "culture-2",
+   "topic": "culture",
+   "headline": "'Misty Green' actor Rosalind Eleazar never expected to land a leading role",
+   "summary": "Eleazar plays Louisa in the spy series Slow Horses , and the title character in Misty Green. \"I did have a notion that when I left drama school, that I can rule out getting the lead parts,\" she says.",
+   "why": "",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2026/12/14/nx-s1-6078173/misty-green-actor-rosalind-eleazar-never-expected-to-land-a-leading-role"
+    }
+   ],
+   "time": "2026-12-14T17:32:16+00:00"
+  },
+  {
+   "id": "culture-3",
+   "topic": "culture",
+   "headline": "'I felt cursed': How vocal struggles shaped SOAK's most personal record",
+   "summary": "Following their third album in 2022, serious vocal problems left SOAK feeling \"cursed\" and delayed their next release by two years.",
+   "why": "",
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cm9q8rv8g051o?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "time": "2026-12-15T01:04:21+00:00"
+  }
+ ],
+ "weather": {
+  "location": "San Antonio, TX",
+  "today": {
+   "date": "2026-12-15",
+   "emoji": "☀️",
+   "desc": "Clear",
+   "summary": "Clear today, with a high of 60° and a low of 35°. No rain expected. Big swing from morning to afternoon, so dress in layers.",
+   "high": 60,
+   "low": 35,
+   "rain": 0,
+   "feels_high": 51,
+   "feels_low": 28,
+   "precip_in": 0,
+   "wind": 8,
+   "gust": 15,
+   "uv": 4,
+   "sunrise": "7:20 AM",
+   "sunset": "5:37 PM",
+   "slots": [
+    {
+     "label": "Morning",
+     "temp": 36,
+     "emoji": "☀️",
+     "desc": "Clear",
+     "rain": 0
+    },
+    {
+     "label": "Midday",
+     "temp": 57,
+     "emoji": "☀️",
+     "desc": "Clear",
+     "rain": 0
+    },
+    {
+     "label": "Afternoon",
+     "temp": 59,
+     "emoji": "☀️",
+     "desc": "Clear",
+     "rain": 0
+    },
+    {
+     "label": "Evening",
+     "temp": 46,
+     "emoji": "🌙",
+     "desc": "Clear",
+     "rain": 0
+    }
+   ]
+  },
+  "days": [
+   {
+    "date": "2026-12-16",
+    "emoji": "☁️",
+    "desc": "Cloudy",
+    "high": 66,
+    "low": 32,
+    "rain": 0
+   },
+   {
+    "date": "2026-12-17",
+    "emoji": "☁️",
+    "desc": "Cloudy",
+    "high": 64,
+    "low": 45,
+    "rain": 0
+   },
+   {
+    "date": "2026-12-18",
+    "emoji": "☁️",
+    "desc": "Cloudy",
+    "high": 62,
+    "low": 50,
+    "rain": 11
+   },
+   {
+    "date": "2026-12-19",
+    "emoji": "☀️",
+    "desc": "Clear",
+    "high": 66,
+    "low": 45,
+    "rain": 11
+   },
+   {
+    "date": "2026-12-20",
+    "emoji": "☀️",
+    "desc": "Clear",
+    "high": 68,
+    "low": 46,
+    "rain": 3
+   },
+   {
+    "date": "2026-12-21",
+    "emoji": "☀️",
+    "desc": "Clear",
+    "high": 71,
+    "low": 48,
+    "rain": 1
+   },
+   {
+    "date": "2026-12-22",
+    "emoji": "🌫️",
+    "desc": "Foggy",
+    "high": 77,
+    "low": 55,
+    "rain": 3
+   }
+  ]
+ }
+}

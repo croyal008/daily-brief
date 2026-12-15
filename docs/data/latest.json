@@ -1,6 +1,6 @@
 {
- "date": "2026-12-14",
- "generated_at": "2026-12-14T13:17:23+00:00",
+ "date": "2026-12-15",
+ "generated_at": "2026-12-15T06:37:07+00:00",
  "ai_summaries": true,
  "topics": [
   {
@@ -72,28 +72,28 @@
  ],
  "overview": [
   {
-   "topic": "world",
-   "text": "A 5.4-magnitude earthquake in Gansu, northwest China, killed at least 62 people and trapped dozens in freezing weather."
-  },
-  {
    "topic": "us",
-   "text": "Trump hosts the G20 summit in Florida, with Putin attending only by video and Saudi Arabia's crown prince absent."
-  },
-  {
-   "topic": "world",
-   "text": "Britain accuses Russia of a major cyberattack on its energy sector, the first known state-sponsored strike of its kind."
-  },
-  {
-   "topic": "world",
-   "text": "Israel's new cabinet approves a state inquiry into the failures that enabled the October 7, 2023 attack."
+   "text": "The Supreme Court left in place laws in Texas and Louisiana requiring public schools to display the Ten Commandments in classrooms."
   },
   {
    "topic": "politics",
-   "text": "Trump is set to dine with Xi on Tuesday as the White House holds a hearing for Fed governor Lisa Cook."
+   "text": "A judge dismissed the Justice Department's latest attempt to charge former FBI Director James Comey; the president says the case will be refiled."
+  },
+  {
+   "topic": "politics",
+   "text": "The White House held an unusual hearing on mortgage fraud allegations against Fed Governor Lisa Cook, who did not take part."
+  },
+  {
+   "topic": "business",
+   "text": "The U.S. announced preliminary trade deals with India and Vietnam at the G20 summit hosted by Trump in Florida."
+  },
+  {
+   "topic": "world",
+   "text": "Israel's new government under Prime Minister Gadi Eisenkot launched an independent inquiry into October 7 intelligence failures, breaking with Netanyahu."
   },
   {
    "topic": "local",
-   "text": "Spurs rallied from 24 down to beat the Clippers in overtime, but De'Aaron Fox will miss multiple weeks with a hamstring injury."
+   "text": "San Antonio is under a freeze warning as dangerous cold moves in."
   }
  ],
  "upcoming": [
@@ -104,7 +104,7 @@
    "matchup": "Spurs at Cavaliers",
    "time": "7:00 PM",
    "start": "2026-12-15T19:00:00-06:00",
-   "today": false,
+   "today": true,
    "tv": "NBC",
    "record": "21-5",
    "opp_record": "10-15",
@@ -139,546 +139,496 @@
  ],
  "stories": [
   {
-   "headline": "✅ Spurs 111, Clippers 106",
-   "summary": "Final/OT · vs. Clippers · Record 21-5",
-   "stat": "Victor Wembanyama: 46 PTS, 15 REB, 8 AST, 3 STL, 3 BLK",
-   "sources": [
-    {
-     "name": "ESPN recap",
-     "url": "https://www.espn.com/nba/recap?gameId=401910102"
-    }
-   ],
-   "id": "team-san-antonio-spurs",
-   "topic": "myteams",
-   "why": ""
-  },
-  {
-   "id": "local-10",
+   "id": "local-2",
    "topic": "local",
-   "headline": "Spurs rally from 24 down to beat Clippers in overtime",
-   "summary": "Victor Wembanyama led San Antonio to a 111-106 overtime win over the Los Angeles Clippers after a 24-point comeback, in Tobias Harris's debut.",
-   "why": "",
+   "headline": "Freeze warning issued for San Antonio as cold moves in",
+   "summary": "A freeze warning is in effect as dangerous cold arrives in San Antonio. Local outlets are advising residents on protecting plants.",
+   "why": "Residents need to prepare plants, pipes and pets.",
    "sources": [
     {
-     "name": "ABC News - Breaking News, Latest News and Videos",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQbVQ2SUFrTFF5bjg4aW11V2JXZGxGekNUb2E0bFkwbGZGM0ozaUIwV0tuVmdqbXdlcUFyMFBLOEo5aXpSVnlmLXN1WkFpT1IzZk1pSmdCQVV3dFJjRWQwYThESDMxb2RhaHphd0Q1T0l0TFpybjB0VzVra2lpYVUyOFNKZHlfNWpVTWlPdC1KcEpPa2RuREpEUElNTHZIdjJkZFHSAacBQVVfeXFMUFNIVGNXRHZPUGZILV9hZlBWTlBEa0k4QzU4cjNxSUZFdllaS0ljYjljQXlmdUlEVVR6bnpEb1ZKMWJkc2tGV19Yb3pmMGVudzlHdnhaUERDajgzdzZWd2ZacWhoa09WSEdDVm81Q1Y4QmRSd21pbjV3RmxHTFJyc2ZoaXNqY1Y2ZDFTekRoN2txbml1a1FVNU1FZlVsZFJYQjNmQzU0QUU?oc=5"
+     "name": "KSAT",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQQk5XdmtUM0owYXlBYXNXSDBJNGhBM3pZWmJRYkFIenl3b3VTbUcycWNzcjFGRVJUZnQxQWNMOUxTQTRpSUQ0S3BNTy04WGZyYWlXMHdkdjF5dHpjYTk4VGs0LWc0MW9qTWNVbkhMbWNPZU1YRzREXzNncWp0WXhBU3VtbVlwYlNHYWpmMlhIS2VLaW1sUVV3UDhYaC1lSFJvN3hyZURaWXR5anczQXc?oc=5"
     },
     {
-     "name": "Sky Sports",
-     "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOQXBWbGdmamQ4anlHVy1lMnU0UTA4bURiV0lBS0ZRZHRPZkp0TUszbU8ya2dLSXgzay1kby04X3NuNE9odmZUdUpYX3RjdkY3c0dmMlBfMHVZU19OdjhFM2dxbkZ6cE1CSjFaSEYtX0NlTnV1M21zQzB3ZzVaWlJWdk8wQUdqRm9PNkdrQV83LUtzZDh6UkY0ZHA1TV9rS1ZTMHcxTjhieDJCbEhXY211blE3NFBCRFgyVzl3Ym5LZEhUZzJQbDNRT3NuM05XMWZtMlZKMmloTko5d20xZ2hNWnp5clA?oc=5"
+     "name": "MySA",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOMVJ4QUlEaVVCT3haMlloQjBHZUlCbXlXSXZWRTVoazZEVG1adTlfcDJBNVhZQUZ4RkpUQk94cUxYQ1gwY1M1cUVqVEhVREU0MGQzbHNlMGgyZTF0Sy1LdlJXMUJWYjJqbHZZTmJQSmxjMFFHRjBOZGFzWEo1cDVBcTlNaXVLUHh1SGtveFdyYw?oc=5"
     },
     {
-     "name": "Fanatics View",
-     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQR1g2clgxdVVjaUthRFBmcEpJWi1wZk9OMnBGdVoxcXZ1eEVxcmgtTDNaS2FFY0lPeHVUTmhJWE5LOU9Ddm9KcF9aNTc2ZzJ1OGdOdjVUQTFsQ0dXRXdPYkRkVFF1VXZUM3hLeU9rTEhISTZqTFRfVUZHVmZHU0hoZ1lIcENveTAzQlVJTVZ1Z1cyYzRLbUJhWmdPUUhxc2FyOG95TmJwa0hKV3F0QnEtUTNsZ2gyVUs5YmprY0dKS19CVFdLQnRv?oc=5"
+     "name": "San Antonio Express-News",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNOGhHOUcxbE5qeXh0bEFMNWZ3b3JsaEZFY2xZck90bmg0VU9IUlg4N2JuMmhzUC1hT3JjSFAxbHVocXc5OTQ2ZWxEeURieWNETXJRdVl4dVVvYVhFclM3LVhsSW82clVxUkNWOVhKY3JDT0t3OWRCaVZvdkV5RXoya0piMVZYWGN6T0x1ZmRXWXJrN2V4eENTdnRtMTNTV3ViRkxMZEZPNkQyMzFfQWVZSm5yTQ?oc=5"
     }
    ],
-   "time": "2026-12-14T11:34:50+00:00"
-  },
-  {
-   "id": "local-8",
-   "topic": "local",
-   "headline": "Spurs' De'Aaron Fox to miss multiple weeks with hamstring injury",
-   "summary": "Reports say Spurs guard De'Aaron Fox will be out multiple weeks with a hamstring injury, presenting the team with a new challenge.",
-   "why": "It affects the Spurs' lineup in the coming weeks.",
-   "sources": [
-    {
-     "name": "Reuters",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZ1BzaV9IUExIMmtVR051dm5rVDVkRXZ4enlPak5mS3JxUDQzMVI2MGM1Q1pKSUkxc2JTMFpqR0o4NWFaZFk1OF9iQm9iRzZ6b2lwN2hxSE16amN1cVo3VWhKN0ItZkFjNUVjeXYxa1NpR1F2UXJYa3pxVmR4UDI2TEJVT1ctM2hwZmhoWF9VazBJaEc4T21XdlNFUHoxTERrNjBYYg?oc=5"
-    },
-    {
-     "name": "DAZN",
-     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQamZVQnlpU0JHTjRoc1JnZmx0T3F2Q2ZuYkJWWTU4aTVUWDUxY1ljVl9JOWV0bi1obko4V2xsU25JNHFOTHFxN2UyT2FCZGpKUzFKdm9qRndKZWJmRzdBSDZ3aWd5N3N5U1YtZ0UwVkZhN19LeE9jRUU0Ylo0MEYwcTdpeU9HdDBsblduZjVYdExZU3dXdmFnRkN0ZHFBZUU0M0NnLWNiYmx6T0JTR3pxVjVjTm1BcmliN2F5b3Yta0pTY2FlZ2o3UFRR?oc=5"
-    }
-   ],
-   "time": "2026-12-14T04:52:09+00:00"
+   "time": "2026-12-15T02:05:02+00:00"
   },
   {
    "id": "local-4",
    "topic": "local",
-   "headline": "Final hearing on San Antonio's 2027 bond set for Monday",
-   "summary": "The last public hearing on parks and buildings projects in San Antonio's 2027 bond is Monday night.",
-   "why": "Residents can still weigh in on how city bond money is spent.",
+   "headline": "San Antonio ICE shooting gets major update",
+   "summary": "Nearly a week after the shooting in San Antonio, new details have emerged in the case.",
+   "why": "",
    "sources": [
     {
-     "name": "kens5.com",
-     "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQQllDREF2ZnZjdy1FM09jVVA5U1piSXI5SGgtWTRqUXFkUDd2MW9fTVVCVFBnb3ZMS3djTGxXNXU4a0NpV2h4ZjY0c1pTSUpnUnhkN0tKYlRzakpCeGM3MlVKaDBGdmE0QnQ4ZkNRRnc5dU90d3N6aWFBSkxrUzJMZU1WelJzYzBqZjlUZDZaaDZmS0FJN2pLYVdnby1tSloyaUdsdnlFWC1MQVQ5cHpXRkhKVFVROGZYWWFCdE4tdENrU1RGZ3Qzb04weG9HVm1GcHlkT3hBdEM0LXdUVGJLbmljd05MNVplT3ZwLS1qcFpoZHhoZVlj?oc=5"
+     "name": "MySA",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPVXdZRzhhUjJnTkZtVmZxcmUxT1ZlUS10RTUtWXJiLU1uQ2pEb0dTNHNfMENPbUhKS01pb3FERmhCRmNQRzlDcFZYbFozY0dJenNHc1hfc2E1cWZTNXVsZzNURVJncFZhTHd3WVN5NkdnZ2V5a1ZrU3M0SmZLSm0xZl9fcVlvZnN3dVZjWjJta3pTSUdRR1h0bg?oc=5"
     },
     {
-     "name": "San Antonio Express-News",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOYklKazlKcURxRFJrd2NnMTA4bTZmdXl4d2x4bmRJbEJNclNsY0NXTmJnSFB2T3VxYjhLdXQ4T3p0ekFLWV9wY1FrcWhtaHU5dEFkTzdyN1lIYjQ0OXVHSHU1bmk4dDV5Y3BvaFBrSEo0d2VkaW0tc2tiSVVPbV9mU3N4ekcwNDhIVU4zXzB4UkNJbGZIYkVaX2w3aW1nVXlQU0s0ejh6N3JtZG1CNjRoTHdISDM?oc=5"
+     "name": "San Antonio Current",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNTGxUUGZtd3djWTh1RTRWX21sMU1HYTNmNXFRUXR3NGF1X1RPNkgtUHYwTmpVa09rNExtRG4wc0VNdkNrX0E2ZWw1ZjVZTDEySXpyZENUQW5DdHlyZnl4TjhiSE04ck85UkNCNy1ydXpiNzdQVzRCODNSU3lTeEtPMGJaeEpVM25MLVdwWmxpUUU4Smp3YjRnSFBBOVhUa1N0bTZhV3pZeWdXQTdWVVc0ZzdURVlMVzhqZ2c?oc=5"
     }
    ],
-   "time": "2026-12-14T12:26:14+00:00"
+   "time": "2026-12-14T23:10:22+00:00"
   },
   {
-   "id": "us-2",
-   "topic": "us",
-   "headline": "Trump hosts G20 summit in Florida with notable absences",
-   "summary": "The summit opens Monday with a Mar-a-Lago dinner. Saudi Arabia's crown prince is missing, Putin will join only virtually, and Trump barred South Africa's president.",
-   "why": "Tariffs, AI and Ukraine are expected to dominate talks among world leaders.",
+   "id": "local-7",
+   "topic": "local",
+   "headline": "CPS Energy board reviews projected $50 million budget deficit",
+   "summary": "The CPS Energy board reviewed a projected $50 million deficit in next year's budget.",
+   "why": "The utility's finances can affect San Antonio customers' bills.",
    "sources": [
     {
-     "name": "ABC News",
-     "url": "https://abcnews.com/US/wireStory/trumps-florida-g20-summit-mar-lago-dinner-party-138897403"
+     "name": "WOAI",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOd3BLVjBiY2ZFMDk3dTJsd2pyMkhaa1J4ajNhek9ZZXljbUZpX1dXOTM1dzRjVWpnbmtZQTQya1JEeVdPV1VjVUpSR1hNXzEtcTFNNXBhZkhybzJCY3RNak4xa3ZCTllsVC1oOTV4VXBab1M4MzZ6X0FqcmZCSkJyVVZ3eHFWZmV5anVOVm5ZdDI1RFAzQ3Y2QXFmM3Y2eEdKU1hlTF8wQWJ3NG9DbXJudEFTTmJfOHNPZnVFOG1wREVuTmdBc2ZHYg?oc=5"
     },
     {
-     "name": "NPR",
-     "url": "https://www.npr.org/2026/12/14/nx-s1-6073806/trump-g20-global-summit"
-    },
-    {
-     "name": "Spectrum News",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQS2pmQk5ENGdQVnNwaWtlSEhsYmtoeF8xRkFfbHNnTWRqeU90cGxSRlpibnMxbTZPWE1TbnV4TlluaWtmNnNOQ1lQWk1TWHozbGlPSV9NTThsdVlIOElHOXZWR2U1VFlpdkppcGZYTDhLX1JhU1YtQmNTMEg0MmVSNU1UMlJIdmlxYTR1MFIzazlLaVhyOTg4bTFn?oc=5"
+     "name": "KABB",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxONHVNczh0OHpsY3YweDdneG5wZ1lsVEFRdU1wNTlONHMwS2NoaGdCV1Bnakd3WWVQbHBjQ3J4YzR4NjVhTzVuc0c1TDdjMmFqU1lINkVpWFNLOXRGdjFtX2dfdEthV2M0cmJvai1aa1NFeUthbnJyVFhBMHlwcFJ3aGVydFQ4amNPYWZTX1lhcFo1cFhrcFVJVkhQU1lwNVRJMWZQckZ2bmk4NWhfMlptWA?oc=5"
     }
    ],
-   "time": "2026-12-14T13:11:00+00:00"
+   "time": "2026-12-15T05:21:28+00:00"
   },
   {
    "id": "us-1",
    "topic": "us",
-   "headline": "UK Leader Burnham Says He Would Call Out Putin Over Ukraine at G20",
-   "summary": "Kremlin confirms appearance of Russian president but says speech will focus on the economy Burnham hopes to confront Putin over Ukraine at G20 summit Avvenire, the daily newspaper owned by the Italian Episcopal Conference, has been denied…",
-   "why": "",
+   "headline": "Supreme Court leaves Ten Commandments school laws in place",
+   "summary": "The Supreme Court declined to review lower-court rulings upholding Texas and Louisiana laws that require public schools to display the Ten Commandments in classrooms.",
+   "why": "Texas schools, including those in San Antonio, remain subject to the display requirement.",
    "sources": [
     {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/14/us/politics/burnham-putin-g20-uk-ukraine-russia.html"
+     "name": "NPR",
+     "url": "https://www.npr.org/2026/12/14/nx-s1-6078503/supreme-court-texas-ten-commandments"
     },
     {
-     "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss"
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/supreme-court-texas-louisiana-ten-commandments-public-schools/"
+    },
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/14/us/politics/supreme-court-ten-commandments-schools.html"
+    }
+   ],
+   "time": "2026-12-15T00:08:08+00:00"
+  },
+  {
+   "id": "us-7",
+   "topic": "us",
+   "headline": "ICE officers say Bay Area arrests relied on supervisors' heart emojis",
+   "summary": "Agents testified they detained immigrants after vehicle stops based on supervisors' heart reactions to ID photos in Microsoft Teams, with arrest orders sometimes issued later.",
+   "why": "Testimony raises questions about how immigration arrests are authorized.",
+   "sources": [
+    {
+     "name": "ABC News",
+     "url": "https://abcnews.com/US/wireStory/ice-officers-testify-bay-area-detentions-greenlighted-heart-138926504"
     },
     {
      "name": "The Guardian",
-     "url": "https://www.theguardian.com/world/live/2026/dec/14/g20-donald-trump-putin-zelenskyy-ukraine-burnham-economy-ai-latest-news-updates"
+     "url": "https://www.theguardian.com/us-news/2026/dec/14/ice-bay-area-arrests-heart-emoji-warrants"
     }
    ],
-   "time": "2026-12-14T12:55:47+00:00"
+   "time": "2026-12-15T02:59:13+00:00"
   },
   {
-   "id": "us-3",
+   "id": "us-8",
    "topic": "us",
-   "headline": "Man killed, suspect flees after shooting at Indiana shopping mall prompts university lockdown",
-   "summary": "Police are searching for a suspect after a 19-year-old man was shot and killed inside a Foot Locker store at a mall in Bloomington, Indiana, prompting evacuations at the mall and a lockdown at nearby Indiana University",
+   "headline": "Nithya Raman sworn in as Los Angeles mayor",
+   "summary": "Raman, a democratic socialist, became LA's 44th mayor after defeating incumbent Karen Bass in November.",
    "why": "",
    "sources": [
     {
      "name": "ABC News",
-     "url": "https://abcnews.com/US/wireStory/man-killed-suspect-flees-after-shooting-indiana-shopping-138892631"
+     "url": "https://abcnews.com/US/wireStory/democratic-socialist-nithya-raman-sworn-los-angeles-mayor-138889519"
     },
     {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/13/us/indiana-college-mall-shooting-bloomington.html"
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/nithya-raman-sworn-in-los-angeles-mayor/"
     }
    ],
-   "time": "2026-12-14T06:42:57+00:00"
+   "time": "2026-12-14T13:54:41+00:00"
   },
   {
-   "id": "politics-5",
+   "id": "politics-9",
    "topic": "politics",
-   "headline": "Trump to host Xi for private dinner during G20",
-   "summary": "Trump will host Chinese President Xi Jinping for a private dinner Tuesday that a senior U.S. official called a \"fairly unscripted meeting.\"",
-   "why": "U.S.-China relations affect trade, tariffs and chip supply.",
+   "headline": "Judge dismisses latest Justice Department case against James Comey",
+   "summary": "A federal judge dismissed the latest attempt to charge the former FBI director after his lawyers argued the statute of limitations had passed. Trump says it will be refiled.",
+   "why": "It is the third case against a prominent Trump critic.",
    "sources": [
     {
      "name": "CBS News",
-     "url": "https://www.cbsnews.com/news/trump-g20-summit-doral-xi-jinping-vladimir-putin/"
+     "url": "https://www.cbsnews.com/news/judge-dismisses-doj-attempt-charge-james-comey/"
     }
    ],
-   "time": "2026-12-14T12:38:15+00:00"
+   "time": "2026-12-15T01:51:16+00:00"
   },
   {
    "id": "politics-1",
    "topic": "politics",
-   "headline": "White House holds hearing for Fed governor Lisa Cook",
-   "summary": "The White House is holding a hearing for Lisa Cook after Trump tried to fire her over mortgage fraud allegations. Trump's deputies are investigating her.",
-   "why": "The case tests presidential power over the Federal Reserve.",
+   "headline": "White House holds unusual hearing on Fed Governor Lisa Cook",
+   "summary": "The White House weighed mortgage fraud allegations against Cook at a hearing she did not take part in. Critics called it a kangaroo court.",
+   "why": "It tests the president's influence over the Federal Reserve.",
    "sources": [
     {
      "name": "NPR",
-     "url": "https://www.npr.org/2026/12/14/g-s1-159140/up-first-newsletter-g20-summit-congress-lisa-cook-white-house-hearing"
+     "url": "https://www.npr.org/2026/12/14/nx-s1-6078137/white-house-holds-unusual-hearing-on-charges-against-federal-reserve-governor-lisa-cook"
+    },
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/videos/c9143dddyrlno?at_medium=RSS&at_campaign=rss"
     },
     {
      "name": "CBS News",
      "url": "https://www.cbsnews.com/video/trump-preparing-host-g20-summit-florida-golf-resort/"
-    },
-    {
-     "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/cqn7046m1k77o?at_medium=RSS&at_campaign=rss"
     }
    ],
-   "time": "2026-12-14T12:02:02+00:00"
+   "time": "2026-12-14T23:47:09+00:00"
   },
   {
    "id": "politics-2",
    "topic": "politics",
-   "headline": "Philadelphia to Host 2028 Democratic National Convention",
-   "summary": "The presidential nominating convention will be held Aug. 7-10, 2028, in the key battleground state of Pennsylvania.",
+   "headline": "Europeans challenge Putin on Ukraine at G20 summit",
+   "summary": "Putin addressed Trump's G20 summit near Miami virtually, and European leaders pushed back over the war. Trump is set to meet Xi Jinping and sign a trade agreement with Vietnam.",
    "why": "",
    "sources": [
     {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/13/us/politics/democratic-national-convention-philadelphia.html"
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/trump-g20-european-leaders-russia-putin-ukraine-invasion-g20/"
     },
     {
-     "name": "CBS News",
-     "url": "https://www.cbsnews.com/news/dnc-2028-philadelphia/"
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/live/2026/12/14/us/trump-g20-summit"
     }
    ],
-   "time": "2026-12-14T02:28:08+00:00"
+   "time": "2026-12-15T05:29:03+00:00"
   },
   {
-   "id": "world-1",
+   "id": "world-11",
    "topic": "world",
-   "headline": "Earthquake in northwest China kills at least 62",
-   "summary": "A 5.4-magnitude quake struck rural Gansu province early Monday, toppling houses and trapping dozens under rubble. Rescuers are searching in snow and freezing temperatures.",
-   "why": "Cold weather threatens survivors still trapped under the rubble.",
+   "headline": "Israel's new government launches October 7 inquiry",
+   "summary": "Prime Minister Gadi Eisenkot launched a long-delayed independent investigation into the country's intelligence failures, breaking with Netanyahu's stance.",
+   "why": "",
    "sources": [
-    {
-     "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss"
-    },
     {
      "name": "NPR",
-     "url": "https://www.npr.org/2026/12/14/nx-s1-6077987/earthquake-northwest-china"
-    },
-    {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/14/world/asia/china-earthquake-gansu.html"
+     "url": "https://www.npr.org/2026/12/14/nx-s1-6078064/israels-new-govt-oct-7-inquiry"
     }
    ],
-   "time": "2026-12-14T12:28:30+00:00"
+   "time": "2026-12-14T12:42:40+00:00"
   },
   {
-   "id": "world-2",
+   "id": "world-5",
    "topic": "world",
-   "headline": "UK accuses Russia of major cyberattack on energy sector",
-   "summary": "Prime Minister Andy Burnham said a hacking group linked to Russian intelligence attacked British energy systems this summer. He promised a robust response to what is the first known attack of its kind.",
-   "why": "It escalates tensions between Britain and Russia over critical infrastructure.",
+   "headline": "South Texas mosque fires come amid anti-Muslim rhetoric",
+   "summary": "In the Rio Grande Valley, worshipers plan to pray in homes and on a college campus while congregations prepare to rebuild after fires.",
+   "why": "The fires are a regional hate-crime concern, and the FBI is seeking help.",
    "sources": [
     {
      "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/14/uk-accuses-russia-of-cyberattack-on-energy-sector?traffic_source=rss"
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/is-us-political-rhetoric-fuelling-anti-muslim-violence?traffic_source=rss"
     },
     {
      "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/13/world/europe/russia-ukraine-uk-warning.html"
-    },
-    {
-     "name": "The Guardian",
-     "url": "https://www.theguardian.com/technology/2026/dec/14/uk-accuses-russia-of-launching-major-cyber-attack-on-energy-sector"
+     "url": "https://www.nytimes.com/2026/12/14/us/south-texas-mosque-fires-anti-muslim-rhetoric.html"
     }
    ],
-   "time": "2026-12-14T13:05:57+00:00"
+   "time": "2026-12-15T00:50:52+00:00"
   },
   {
-   "id": "world-3",
+   "id": "world-6",
    "topic": "world",
-   "headline": "Israel's new cabinet approves inquiry into October 7 failures",
-   "summary": "Prime Minister Gadi Eisenkot's government approved a state inquiry into the authorities' failures that enabled the Hamas-led 2023 attack. It is the first such investigation Israel has launched.",
-   "why": "It marks a break with Netanyahu's government and a long-delayed accounting.",
+   "headline": "Serbia explosion death toll rises to 14",
+   "summary": "The blast in Barič injured more than 1,700 people and thousands remain displaced. The cause is still unclear and officials warn against speculation.",
+   "why": "",
    "sources": [
     {
      "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss"
+     "url": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss"
     },
     {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/14/israeli-cabinet-approves-state-inquiry-into-october-7-attack-failures?traffic_source=rss"
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/13/world/europe/serbia-explosion-what-to-know.html"
     }
    ],
-   "time": "2026-12-14T11:05:12+00:00"
+   "time": "2026-12-14T08:35:51+00:00"
   },
   {
    "id": "tech-1",
    "topic": "tech",
-   "headline": "Meta resolves outage after Instagram, Facebook and WhatsApp go down",
-   "summary": "More than 40,000 people reported issues accessing platforms, according to outage tracker Downdetector Business live – latest updates Meta has said an issue that left tens of thousands of users across the globe struggling to access Facebook, Instagram and WhatsApp has been fixed.",
+   "headline": "2 White House Aides Played Role in Helping Trump Reassure Nvidia About Huang",
+   "summary": "Jay Clayton, the director of national intelligence, and Cliff Sims, JD Vance’s national security adviser, spoke with a lawyer who was advising Nvidia’s board, people with knowledge of the conversations said.",
    "why": "",
    "sources": [
     {
-     "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "name": "The Guardian",
-     "url": "https://www.theguardian.com/technology/2026/dec/14/meta-down-instagram-facebook-whatsapp-outage-reported-us-australia"
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/14/technology/jensen-huang-nvidia-trump-jay-clayton.html"
     }
    ],
-   "time": "2026-12-14T12:53:07+00:00"
+   "time": "2026-12-15T02:29:27+00:00"
   },
   {
    "id": "tech-2",
    "topic": "tech",
-   "headline": "Anthropic boss says 'we don't know how' AI models work",
-   "summary": "\"It's a little bit more like growing a plant than it is like designing a bridge,\" Amodei told the BBC's US news partner CBS.",
+   "headline": "Will the Nvidia scandal help rival chip makers?",
+   "summary": "With Nvidia's CEO caught in a scandal, can rival chip makers take a bite from its market share?",
    "why": "",
    "sources": [
     {
      "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo?at_medium=RSS&at_campaign=rss"
+     "url": "https://www.bbc.co.uk/news/articles/cr8682j969d2o?at_medium=RSS&at_campaign=rss"
     }
    ],
-   "time": "2026-12-14T04:45:19+00:00"
+   "time": "2026-12-15T00:03:13+00:00"
   },
   {
    "id": "tech-3",
    "topic": "tech",
-   "headline": "Should India's bank customers be worried about their money?",
-   "summary": "Global attacks are fuelling customer fears, even as lenders strengthen safeguards.",
+   "headline": "G.M. and Ford Race to Try to Catch Up to China on Batteries",
+   "summary": "The automakers aim to survive a global shift to electric vehicles by making lower-cost batteries. But they still depend on Chinese suppliers.",
    "why": "",
    "sources": [
     {
-     "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/c6lym1534vj5o?at_medium=RSS&at_campaign=rss"
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/14/business/gm-ford-electric-vehicles-batteries.html"
     }
    ],
-   "time": "2026-12-13T23:34:11+00:00"
+   "time": "2026-12-14T15:49:50+00:00"
   },
   {
    "id": "science-1",
    "topic": "science",
-   "headline": "Escaped tiger recaptured alive in India after a week on loose",
-   "summary": "The animal, which also escaped from its zoo enclosure earlier this year, evaded a sprawling search operation that involved drones, elephants and dogs.",
+   "headline": "Brazil's Chief Raoni, who took the fight for the Amazon global, dies at 94",
+   "summary": "Chief Raoni Metuktire became a global symbol of the fight to protect the Amazon and Indigenous rights over decades of advocacy.",
    "why": "",
    "sources": [
     {
-     "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/c6eq4ee2e997o?at_medium=RSS&at_campaign=rss"
+     "name": "NPR",
+     "url": "https://www.npr.org/2026/12/14/nx-s1-5884852/brazil-chief-raoni-dies"
     },
     {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/13/world/asia/india-escaped-tiger-captured-tamil-nadu.html"
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/videos/c6gqxw2g0gydo?at_medium=RSS&at_campaign=rss"
     }
    ],
-   "time": "2026-12-13T14:56:07+00:00"
+   "time": "2026-12-15T04:14:31+00:00"
   },
   {
    "id": "science-2",
    "topic": "science",
-   "headline": "Why Did We Evolve to Dream? Scientists Want to Know.",
-   "summary": "You might wonder what your nocturnal reveries mean. Scientists also want to know why we evolved to have them.",
+   "headline": "New environment minister appointed to tackle climate change challenge",
+   "summary": "Sera Evans, MS for Afan Ogwr Rhondda, will lead the work in adapting to climate change.",
    "why": "",
    "sources": [
     {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/14/science/brain-evolution-dreams.html"
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/c6grev7d0qn0o?at_medium=RSS&at_campaign=rss"
     }
    ],
-   "time": "2026-12-14T10:03:33+00:00"
+   "time": "2026-12-14T19:30:30+00:00"
   },
   {
    "id": "science-3",
    "topic": "science",
-   "headline": "What a £100m rocket part gathering dust in Stevenage reveals about Europe's space dilemma",
-   "summary": "Some Europeans dream of not relying on the US to reach the stars - but that comes with a price tag.",
+   "headline": "Cosmic ray neutron sensors sound like sci-fi. They're real and a boon to humans",
+   "summary": "This emerging technology can measure soil moisture — a tremendous benefit when it comes to recovery from wildfires and raising crops in a drought.",
    "why": "",
    "sources": [
     {
-     "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/cwyvd0j1ml0lo?at_medium=RSS&at_campaign=rss"
+     "name": "NPR",
+     "url": "https://www.npr.org/2026/12/14/nx-s1-6019128/water-drought-climate-change-cosmic-ray-neutron-sensors"
     }
    ],
-   "time": "2026-12-14T01:09:17+00:00"
-  },
-  {
-   "id": "business-1",
-   "topic": "business",
-   "headline": "BP agrees $3.6bn deal to exit North Sea after 60 years",
-   "summary": "Oil company says it expects to close transaction with UK-based Serica Energy by end of next year Business live – latest updates The oil group BP has announced the sale of its remaining North Sea business to the British company Serica…",
-   "why": "",
-   "sources": [
-    {
-     "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/14/business/bp-north-sea-serica-energy.html"
-    },
-    {
-     "name": "The Guardian",
-     "url": "https://www.theguardian.com/business/2026/dec/14/bp-deal--exit-north-sea-oil-serica-energy"
-    }
-   ],
-   "time": "2026-12-14T12:31:22+00:00"
+   "time": "2026-12-14T14:33:06+00:00"
   },
   {
    "id": "business-2",
    "topic": "business",
-   "headline": "AJ Bell latest firm hit by suspected cyber attack",
-   "summary": "Hacking of firm, which says assets or investments remain secure, follows incident at Hargreaves Lansdown Business live – latest updates AJ Bell has said its customers’ data has been accessed after it was targeted by a cyber-attack over the…",
+   "headline": "U.S. announces preliminary trade deals with India and Vietnam",
+   "summary": "The agreements, which still need to be finalized, include reductions of tariffs on U.S. exports and deepen America's presence in Asia.",
+   "why": "Tariff changes can affect prices and export markets.",
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cm62pex2d7q0o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/14/us/politics/trade-deal-india-vietnam-united-states.html"
+    }
+   ],
+   "time": "2026-12-15T04:05:57+00:00"
+  },
+  {
+   "id": "business-1",
+   "topic": "business",
+   "headline": "Warren Buffett's will leaves money to longtime employees",
+   "summary": "His wife gets $100 million and each of his three children $20 million. Berkshire Hathaway headquarters workers of six months or more get $100,000; most wealth goes to charity.",
    "why": "",
    "sources": [
     {
      "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/c63rgez27zp9o?at_medium=RSS&at_campaign=rss"
+     "url": "https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo?at_medium=RSS&at_campaign=rss"
     },
     {
      "name": "The Guardian",
-     "url": "https://www.theguardian.com/business/2026/dec/14/aj-bell-investment-platform-cyber-attack-hack-hargreaves-lansdown"
+     "url": "https://www.theguardian.com/us-news/2026/dec/14/warren-buffett-will-employees-details"
+    },
+    {
+     "name": "MySA",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQdHBlOVZQWFluWE9aMGo3a0ZNNVQ2SEttSWZtTXA0Y2gyUlFEbFR4MUsya2dPb1FGSERZVUNnZTE1a3hKVDBfUTcweEZUbmlhTHFERlhMbzktbHZKNlBsM2ctTnNYbnlDcHk5MFh6Nld6N2RkeDIwMGRjcTJrTUdJby1vbkJLUUpocFIwbmpNYVg3YWZON1c1MFVNODEyeXpjem5WZzlB?oc=5"
     }
    ],
-   "time": "2026-12-14T13:05:23+00:00"
+   "time": "2026-12-15T00:34:43+00:00"
   },
   {
-   "id": "business-3",
+   "id": "business-8",
    "topic": "business",
-   "headline": "Microsoft Outage Affects Cloud Services, a Month After Major Disruption",
-   "summary": "Problems with Azure, Microsoft’s cloud computing service, were mostly resolved by Monday morning and did not appear to be caused by a security breach, the company said. Meta services were also briefly down.",
-   "why": "",
+   "headline": "Rare-earth shortages raise stakes for Trump-Xi meeting",
+   "summary": "Prices for some metals have soared to more than 100 times their price in China, and supply disruptions could threaten production of Nvidia's advanced chips.",
+   "why": "Supply of key materials affects tech and manufacturing.",
    "sources": [
     {
      "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/14/technology/microsoft-azure-outage-meta-instagram-down.html"
+     "url": "https://www.nytimes.com/2026/12/14/business/dealbook/g20-trump-xi.html"
     }
    ],
-   "time": "2026-12-14T11:40:20+00:00"
+   "time": "2026-12-14T15:25:22+00:00"
   },
   {
    "id": "sports-1",
    "topic": "sports",
-   "headline": "Vasseur resigns as team boss - what next for Ferrari?",
-   "summary": "Ferrari ‌finished second in the constructors' standings in 2026, nearly 200 points behind Mercedes.",
+   "headline": "High school basketball: Monday's scores",
+   "summary": "CIF City Section and Southern Section high school boys' and girls' basketball scores for Monday's games.",
    "why": "",
    "sources": [
     {
-     "name": "BBC",
-     "url": "https://www.bbc.co.uk/sport/formula1/articles/c6lywezvrrn8o?at_medium=RSS&at_campaign=rss"
+     "name": "LA Times",
+     "url": "https://sports.yahoo.com/high-school-sports/articles/high-school-basketball-mondays-scores-061137163.html"
     },
     {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/sports/2026/12/14/fred-vasseur-resigns-as-ferrari-formula-one-team-principal?traffic_source=rss"
+     "name": "Record-Courier",
+     "url": "https://sports.yahoo.com/high-school-sports/articles/portage-county-high-school-sports-060348290.html"
     }
    ],
-   "time": "2026-12-14T10:53:08+00:00"
+   "time": "2026-12-15T06:11:37+00:00"
   },
   {
    "id": "sports-2",
    "topic": "sports",
-   "headline": "Los Angeles union reps and activists come to IOC's Swiss HQ for talks ahead of 2028 Olympics",
-   "summary": "LAUSANNE, Switzerland (AP) — Trade unionists and activists from Los Angeles came to Olympic headquarters Monday seeking talks about protecting workers and immigrants at the 2028 Summer Games.About 30 members of the Fair Games Coalition…",
+   "headline": "Two players ejected as wild fight spills into front row during Mavericks-Bucks game",
+   "summary": "Players from both teams rushed to try to aid their teammates, and the pair was quickly separated, with Washington being pulled away from the scene by a member of the Mavericks staff.",
    "why": "",
    "sources": [
     {
-     "name": "Associated Press",
-     "url": "https://sports.yahoo.com/olympics/articles/los-angeles-union-reps-activists-130735394.html"
+     "name": "NY Post Sports",
+     "url": "https://sports.yahoo.com/nba/articles/two-players-ejected-wild-fight-061552856.html"
     },
     {
-     "name": "NBA.com",
-     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1MSmZ0M1dmNkhpR3kxYkRHWW9Ebm1pVFI4WEx6aF8tbGl5RW4xUWdNdXBqd2Vya3pyaVpJalp2bVdJYjc2a0VrbWJIaW5oZ0FFS1NEeXl2Q0NScDZZeU1LTFdSRHdJS0FqQ1RZOXNKQUNCYktNcWhabA?oc=5"
+     "name": "MySA",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQVXgxWTlvdFRweWdvclNMTnlGWl9KZEVZR05temowSXJpTGkySm5tN2FzcEl3OFdaeEN1RWJaUnpGUEJMMFZ0OGFZWWRsbEtJcTY0cUdqVzZPRUxpRGt5YnBObi0xbkFBakwwWGNCbEoxVjc5UUM2TGREVmNvTGhYcnBEeURhOUdHd19aRndnNTF2bFQ1dE51Nmo5T3hFTlVwYklmYUR3?oc=5"
     }
    ],
-   "time": "2026-12-14T13:07:35+00:00"
+   "time": "2026-12-15T06:15:52+00:00"
   },
   {
    "id": "sports-3",
    "topic": "sports",
-   "headline": "Ja'Marr Chase reveals favorite Kings Island ride that got him 'hype'",
-   "summary": "Bengals star Ja'Marr Chase reveals his favorite Kings Island roller coaster but fans will have to wait to ride it.",
-   "why": "",
-   "sources": [
-    {
-     "name": "The Enquirer",
-     "url": "https://sports.yahoo.com/general/articles/jamarr-chase-reveals-favorite-kings-130320837.html"
-    },
-    {
-     "name": "Cincinnati.com | The Enquirer",
-     "url": "https://sports.yahoo.com/general/articles/jamarr-chase-reveals-favorite-kings-130320265.html"
-    }
-   ],
-   "time": "2026-12-14T13:03:20+00:00"
-  },
-  {
-   "id": "culture-1",
-   "topic": "culture",
-   "headline": "Lee Majors, who starred in 'The Fall Guy' and 'The Six Million Dollar Man,' has died",
-   "summary": "In The Six Million Dollar Man , Majors played Steve Austin, an astronaut who receives bionic implants that give him superhuman strength. At first, he wasn't sure he wanted the role.",
-   "why": "",
-   "sources": [
-    {
-     "name": "NPR",
-     "url": "https://www.npr.org/2026/12/13/nx-s1-105577/lee-majors-six-million-dollar-man-actor-died"
-    },
-    {
-     "name": "CBS News",
-     "url": "https://www.cbsnews.com/news/lee-majors-actor-six-million-dollar-man-fall-guy-dies-87/"
-    },
-    {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/13/arts/television/lee-majors-six-million-dollar-man-bigfoot.html"
-    }
-   ],
-   "time": "2026-12-14T02:20:57+00:00"
-  },
-  {
-   "id": "culture-2",
-   "topic": "culture",
-   "headline": "'Morning Edition' hosts on favorite interviews with authors and artists in 2026",
-   "summary": "Every year I sit down and put together a list of my personal favorite albums. It's a thing I've done pretty regularly since high school (I can't help that I love a list).",
-   "why": "",
-   "sources": [
-    {
-     "name": "NPR",
-     "url": "https://www.npr.org/2026/12/14/nx-s1-6055661/morning-edition-hosts-on-favorite-interviews-with-authors-and-artists-in-2026"
-    },
-    {
-     "name": "The Verge",
-     "url": "https://www.theverge.com/entertainment/1055235/best-albums-of-2026"
-    }
-   ],
-   "time": "2026-12-14T09:06:35+00:00"
-  },
-  {
-   "id": "culture-3",
-   "topic": "culture",
-   "headline": "Eamonn Holmes 'never lost his connection to Belfast', priest tells mourners",
-   "summary": "The 67-year-old Belfast-born broadcaster died last week, months after having suffered a stroke.",
+   "headline": "A 'weird' and 'chaotic' Premier League - low quality or harder than ever?",
+   "summary": "Taking away Premier League leaders Arsenal, England's top-flight has rarely been more unpredictable. But why?",
    "why": "",
    "sources": [
     {
      "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/c5zjrzgm3evgo?at_medium=RSS&at_campaign=rss"
+     "url": "https://www.bbc.co.uk/sport/football/articles/cmkg5wwpe4z8o?at_medium=RSS&at_campaign=rss"
     }
    ],
-   "time": "2026-12-14T13:02:35+00:00"
+   "time": "2026-12-14T23:10:23+00:00"
+  },
+  {
+   "id": "culture-1",
+   "topic": "culture",
+   "headline": "'Getting Cher is better than Elvis,' organisers say, as Glastonbury grows and stages move",
+   "summary": "Organiser Emily Eavis teases line-up additions and improvements to the site after a fallow year.",
+   "why": "",
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/c64gnyv3kd87o?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "time": "2026-12-15T00:44:10+00:00"
+  },
+  {
+   "id": "culture-2",
+   "topic": "culture",
+   "headline": "'Misty Green' actor Rosalind Eleazar never expected to land a leading role",
+   "summary": "Eleazar plays Louisa in the spy series Slow Horses , and the title character in Misty Green. \"I did have a notion that when I left drama school, that I can rule out getting the lead parts,\" she says.",
+   "why": "",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2026/12/14/nx-s1-6078173/misty-green-actor-rosalind-eleazar-never-expected-to-land-a-leading-role"
+    }
+   ],
+   "time": "2026-12-14T17:32:16+00:00"
+  },
+  {
+   "id": "culture-3",
+   "topic": "culture",
+   "headline": "'I felt cursed': How vocal struggles shaped SOAK's most personal record",
+   "summary": "Following their third album in 2022, serious vocal problems left SOAK feeling \"cursed\" and delayed their next release by two years.",
+   "why": "",
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cm9q8rv8g051o?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "time": "2026-12-15T01:04:21+00:00"
   }
  ],
  "weather": {
   "location": "San Antonio, TX",
   "today": {
-   "date": "2026-12-14",
+   "date": "2026-12-15",
    "emoji": "☀️",
    "desc": "Clear",
-   "summary": "Clear today, with a high of 56° and a low of 40°. No rain expected. Windy, with gusts up to 33 mph.",
-   "high": 56,
-   "low": 40,
+   "summary": "Clear today, with a high of 60° and a low of 35°. No rain expected. Big swing from morning to afternoon, so dress in layers.",
+   "high": 60,
+   "low": 35,
    "rain": 0,
-   "feels_high": 47,
-   "feels_low": 32,
+   "feels_high": 51,
+   "feels_low": 28,
    "precip_in": 0,
-   "wind": 14,
-   "gust": 33,
+   "wind": 8,
+   "gust": 15,
    "uv": 4,
    "sunrise": "7:20 AM",
    "sunset": "5:37 PM",
    "slots": [
     {
      "label": "Morning",
-     "temp": 41,
+     "temp": 36,
      "emoji": "☀️",
      "desc": "Clear",
      "rain": 0
     },
     {
      "label": "Midday",
-     "temp": 53,
+     "temp": 57,
      "emoji": "☀️",
      "desc": "Clear",
      "rain": 0
     },
     {
      "label": "Afternoon",
-     "temp": 56,
+     "temp": 59,
      "emoji": "☀️",
      "desc": "Clear",
      "rain": 0
@@ -694,19 +644,11 @@
   },
   "days": [
    {
-    "date": "2026-12-15",
-    "emoji": "☀️",
-    "desc": "Clear",
-    "high": 60,
-    "low": 34,
-    "rain": 0
-   },
-   {
     "date": "2026-12-16",
-    "emoji": "☀️",
-    "desc": "Clear",
+    "emoji": "☁️",
+    "desc": "Cloudy",
     "high": 66,
-    "low": 40,
+    "low": 32,
     "rain": 0
    },
    {
@@ -714,40 +656,48 @@
     "emoji": "☁️",
     "desc": "Cloudy",
     "high": 64,
-    "low": 48,
-    "rain": 1
+    "low": 45,
+    "rain": 0
    },
    {
     "date": "2026-12-18",
-    "emoji": "🌦️",
-    "desc": "Light drizzle",
-    "high": 65,
-    "low": 54,
-    "rain": 14
+    "emoji": "☁️",
+    "desc": "Cloudy",
+    "high": 62,
+    "low": 50,
+    "rain": 11
    },
    {
     "date": "2026-12-19",
-    "emoji": "☁️",
-    "desc": "Cloudy",
-    "high": 65,
-    "low": 47,
-    "rain": 16
+    "emoji": "☀️",
+    "desc": "Clear",
+    "high": 66,
+    "low": 45,
+    "rain": 11
    },
    {
     "date": "2026-12-20",
     "emoji": "☀️",
     "desc": "Clear",
-    "high": 64,
-    "low": 44,
-    "rain": 14
+    "high": 68,
+    "low": 46,
+    "rain": 3
    },
    {
     "date": "2026-12-21",
-    "emoji": "☁️",
-    "desc": "Cloudy",
-    "high": 66,
-    "low": 46,
-    "rain": 2
+    "emoji": "☀️",
+    "desc": "Clear",
+    "high": 71,
+    "low": 48,
+    "rain": 1
+   },
+   {
+    "date": "2026-12-22",
+    "emoji": "🌫️",
+    "desc": "Foggy",
+    "high": 77,
+    "low": 55,
+    "rain": 3
    }
   ]
  }
