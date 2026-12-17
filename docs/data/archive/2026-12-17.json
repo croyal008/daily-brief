@@ -1,0 +1,746 @@
+{
+ "date": "2026-12-17",
+ "generated_at": "2026-12-17T11:44:49+00:00",
+ "ai_summaries": true,
+ "topics": [
+  {
+   "id": "weather",
+   "name": "Weather",
+   "emoji": "🌤️",
+   "default_on": true
+  },
+  {
+   "id": "myteams",
+   "name": "My Teams",
+   "emoji": "🏆",
+   "default_on": true
+  },
+  {
+   "id": "local",
+   "name": "Local · San Antonio",
+   "emoji": "📍",
+   "default_on": true
+  },
+  {
+   "id": "us",
+   "name": "U.S.",
+   "emoji": "🇺🇸",
+   "default_on": true
+  },
+  {
+   "id": "politics",
+   "name": "Politics",
+   "emoji": "🏛️",
+   "default_on": true
+  },
+  {
+   "id": "world",
+   "name": "World",
+   "emoji": "🌍",
+   "default_on": true
+  },
+  {
+   "id": "tech",
+   "name": "Tech",
+   "emoji": "💻",
+   "default_on": true
+  },
+  {
+   "id": "science",
+   "name": "Science & Health",
+   "emoji": "🔬",
+   "default_on": true
+  },
+  {
+   "id": "business",
+   "name": "Business (light)",
+   "emoji": "💼",
+   "default_on": true
+  },
+  {
+   "id": "sports",
+   "name": "Sports",
+   "emoji": "🏈",
+   "default_on": false
+  },
+  {
+   "id": "culture",
+   "name": "Culture & Entertainment",
+   "emoji": "🎬",
+   "default_on": false
+  }
+ ],
+ "overview": [
+  {
+   "topic": "us",
+   "text": "President Trump vetoed the Epstein files bill, drawing bipartisan criticism; the House planned a Thursday vote on overriding the veto."
+  },
+  {
+   "topic": "world",
+   "text": "Israeli artillery killed four Nepalese UN peacekeepers in southern Syria; Israel's new prime minister ordered an investigation."
+  },
+  {
+   "topic": "politics",
+   "text": "The Supreme Court will hear the Justice Department's appeal of the $83.3 million E. Jean Carroll defamation verdict against Trump."
+  },
+  {
+   "topic": "us",
+   "text": "The Supreme Court will decide whether states can ban gun magazines holding more than 10 rounds."
+  },
+  {
+   "topic": "tech",
+   "text": "Google agreed to pay $1 billion in an FTC settlement over kids' privacy and offer AI-free search for students."
+  },
+  {
+   "topic": "local",
+   "text": "The Spurs beat Toronto for their sixth straight win, while San Antonio's council weighs a crackdown on eight-liner machines."
+  }
+ ],
+ "upcoming": [
+  {
+   "team": "Spurs",
+   "opponent": "Bulls",
+   "home": true,
+   "matchup": "Spurs vs. Bulls",
+   "time": "7:00 PM",
+   "start": "2026-12-18T19:00:00-06:00",
+   "today": false,
+   "tv": "DAZN SAS",
+   "record": "23-5",
+   "opp_record": "11-15",
+   "live": false
+  },
+  {
+   "team": "Cowboys",
+   "opponent": "Rams",
+   "home": false,
+   "matchup": "Cowboys at Rams",
+   "time": "3:25 PM",
+   "start": "2026-12-20T15:25:00-06:00",
+   "today": false,
+   "tv": "CBS",
+   "record": "5-8",
+   "opp_record": "7-6",
+   "live": false
+  },
+  {
+   "team": "UTSA",
+   "opponent": "Air Force",
+   "home": false,
+   "matchup": "UTSA at Air Force",
+   "time": "4:30 PM",
+   "start": "2026-12-23T16:30:00-06:00",
+   "today": false,
+   "tv": "ESPN",
+   "record": "11-2",
+   "opp_record": "9-3",
+   "live": false
+  }
+ ],
+ "stories": [
+  {
+   "headline": "✅ Spurs 106, Raptors 93",
+   "summary": "Final · at Raptors · Record 23-5",
+   "stat": "Victor Wembanyama: 26 PTS, 16 REB, 8 BLK",
+   "sources": [
+    {
+     "name": "ESPN recap",
+     "url": "https://www.espn.com/nba/recap?gameId=401910123"
+    }
+   ],
+   "id": "team-san-antonio-spurs",
+   "topic": "myteams",
+   "why": ""
+  },
+  {
+   "id": "local-2",
+   "topic": "local",
+   "headline": "Spurs beat Raptors for sixth straight win",
+   "summary": "Victor Wembanyama and the Spurs topped the Toronto Raptors 106-93 on the road, extending San Antonio's winning streak to six games.",
+   "why": "",
+   "sources": [
+    {
+     "name": "WUSA9",
+     "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxQQUZOY1doUFNSY2dYUDFkcjBvMHBFZE5JZHFnRXlWLXBfTWtPTlo5WHkzaFV2dmh6RUFNY0tncmk2eEtPN0pHZE1iR21IYW15cGtaZGdiV3Z0RkxXdXBFVzFDMFA5Umtvekk1Z2lhNjl3NExSUTU3ZjhicVNaZEFteVNGVzJKU3hqY2xBRkdBTFI1VWdScHVOaTkwQW1tMVEtQ1ZWMzB0WFpTOElrYTVuNXdURm5UR19QZFVZaVJUZzkwcnRYZ0FHWUM4M240dVFQRmF6SlNwaGUtb3pCZ1g3akFqUzZkRk1Na1d2UXFwckkwNVJ1MS1ycVZFQnljNnJLa25lM0hDZnZxb2hqWXlnckdzTGZwWlZGM1M1NVl5cHdxWXlTc01NZlRB?oc=5"
+    },
+    {
+     "name": "kiiitv.com",
+     "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxOWlFlVFBIbk81OFVsTXRCczlGOGY1R0RmSTJxSVh5ZWlNX1M0TTdnMmV5dzhENHZBSlc0NmQxNmZrWmNEbWhQWFFFR2tkejdGOUZEaE1uOHc2R1dYOUtKb0Y5YmNmTkZ0bFJBQlpLYktvNU9KQXFBN1dyMEJtcFlHeGx1Y1UtQk9fRzYzNW5sRlpZcnVEdllPbUNKWjVMdVFqMzM2bWthVHVsMXczaFR1ZDJrc3JuUzNGbUtMRnhkeFp0bVdQU0dSdS1ndHFLb2NDQXl4OVBpcllWWXc4OGJ6d3hmelpyb2NxbGdMNXYtRW9QdXNhMmJyZXJZOUxQaXpsdkJOR0V6Qnh4UDYxalRFMVVkOGVsVUdXVkswZ0V6Uk9qNm5HUzNpVnRaUQ?oc=5"
+    },
+    {
+     "name": "WCNC",
+     "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxOZ1hMZWQwek1ycV9lQ3BoRE1Fd2RmQjFaOF9GZjFXRGY2X3RqdDEweHdLNDVDVjdHeHp0VzFLeDdmS19ycUstSVoxa3F3SHVLdk9XbjJ5em5SWnJjelpMRHZnUElrVS1aU1FkUkdPeFc2UTlpbWtmOGpJRENKNlVxb1ljWmhHX2NFS1ducFp0bXc2VE1MYnhOa0tDMXI2QlZNeTRCZE5sNjZHNHRVY3RiREpsMlZWLWNCRHFNSGdUY3EyQXdjd3FsZFlLb29Sbk1pcl9iWDUwODhQUkpDVWZVNDFtWGlmX2psNnluYUw2MWFFZ1ZqcEJjaEUzMHJWeUViVTdHY2d6SDE4emgycXVTZ2hxTWlDZDZ3Z2VieGp5andJVXh3OVBzbg?oc=5"
+    }
+   ],
+   "time": "2026-12-17T04:55:42+00:00"
+  },
+  {
+   "id": "local-3",
+   "topic": "local",
+   "headline": "San Antonio slows proposed eight-liner ban, will map locations",
+   "summary": "A council member is seeking a crackdown on eight-liner gaming machines. The city will first map where the machines are located as the council slows a proposed citywide ban.",
+   "why": "Shows how the city may regulate gaming machines in neighborhoods.",
+   "sources": [
+    {
+     "name": "Texas Public Radio | TPR",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOU2tod1VFVUJIZEpoeWRGeVRCNWNKWUVFaFdLMGVwaFA2ZTY4ejJGeWRUdnJwWXhOMkx5Y0V4WjBxdEJrOVBJU1l0WkZ1clM0clJOaVNyZnN3Y3VmazNZUV96NVFZRUFFUmFJcTY4R3E3N0FzM24xMGV4TVNscm9abVpfaTl3V2ZSN0I4bU5BUTJsckd3aUV5bGJmU0pqMGJncEpHZ2Y0bmI3NGl5ak5wejhWUXh4dVVDeTJTMGEtS1Y?oc=5"
+    },
+    {
+     "name": "WOAI",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNODVfTnZyanMxVmU1bjRtRDFXOUVLQm01LVFCR2RhY0ZEUGxjM1VjaUhiLW9RQk5YMnpBQjRfOGUyTE5vVnkxQ3RiLVFXdjh3NzRIZ1k2NnFXakRNVkpkbkU2cTJWRUxHTm15TUFhdXdSakxmUVBpbGVhR2ZQZXBCeEF4TzdHc1Voc3BSVkphRmNjcHh0QnFxTHFRbC1XaHN6b2NJNG12ZkRZSGJLQnpTdVd3ZnNadUNtVnc?oc=5"
+    },
+    {
+     "name": "KABB",
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQN1pSS2xGVmhwUWRYZU82bndBZUs4U3RfMjZrM1g1emJKby10YWtaaXYtSFRiaW45anpYekJOdjFvRXQwNG5FeE0zTWstMXpVUmZ6dS04NENWMG9NS1B1R2hkSGdFWjVpVVpYX28xUElBbTRKdFd2aTdkdHdpT0E2bmN2dWZzdy1OZ3JmeXVRUkplOHVtdGdPLVNocEMwdWRlR2toaU5seTVvUThHalV6dWJqLW00Q1ZXLXQ3NUs1a2xTd3BldVlnRHNjemFoUWw2VWc?oc=5"
+    }
+   ],
+   "time": "2026-12-17T06:03:12+00:00"
+  },
+  {
+   "id": "local-11",
+   "topic": "local",
+   "headline": "Armed man killed, officer hurt in San Antonio police shooting",
+   "summary": "A man was killed and a police officer injured after an exchange of gunfire in the Westwood Village area of west San Antonio, investigators say.",
+   "why": "",
+   "sources": [
+    {
+     "name": "kens5.com",
+     "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOTmJiYkRmdzd4NEt1X1R4dEFxRkFXeDBBUXVrd09kOGtLdFJTeVpYWG5pdTBNbzY4WVE5aHpHeFo3OE5Fb3ctZExqZHFHcUdHTFNRTnJIR3RQeUVnMjU4S2ZDblNwU09pOEtqclhTd2lETjRTdGxPREZ0bENLZklIQ3dwN3E0V0EtY3pVeDF3RW9zYU9uQ1dKUnBZTnk4NHRoQlNLRUVtS3BZVU15TW9neEp2YmR2OWExTFRDWWZGdGxtWV9qdjlNZE5FckNaWlFYeEdkVUM3OVNkNVZnYlVIRFV2TnBkdFlPZURibE9mRGQ4LTJNU3JLMWlMeUpoc2t3VWdieW9ITWJsNWlXNTBuR2VUcw?oc=5"
+    },
+    {
+     "name": "KSAT",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQRVpuWElyTnZRNUJ3OEJJbC1XMTk1TXRnOTRmZmtzcEk4MzlZeEpNS2NUcUpXZmVuX1dDTVRFN090aTVFbl80UU9Sbi1rR0dDYnBPQ091ckNVaUEtX1IyQVgxMDlxaTlfdUI0b2JZcmNwRVFzTnZXV1VYT1FINW5fY0ttbWp2RUNlOEVYYnFuemxnSUV6TldMLVdMenktME9hbHVYMGVnZVV0SS1BOTBTY0x5dzBJaWpPekxHU2hvSEEwREV5?oc=5"
+    }
+   ],
+   "time": "2026-12-17T03:48:15+00:00"
+  },
+  {
+   "id": "us-1",
+   "topic": "us",
+   "headline": "Trump vetoes Epstein files bill; House to vote on override",
+   "summary": "Trump blocked legislation that would compel release of more Epstein files, prompting bipartisan backlash. The House planned a Thursday morning vote on overriding the veto.",
+   "why": "An override would force release of the remaining Justice Department files.",
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/17/us/politics/epstein-files-trump-veto-bill-congress.html"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/17/trump-vetoes-epstein-files-bill-what-happens-next?traffic_source=rss"
+    },
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/videos/cv0l33067j22o?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "time": "2026-12-17T11:17:26+00:00"
+  },
+  {
+   "id": "us-2",
+   "topic": "us",
+   "headline": "Supreme Court to weigh state bans on large gun magazines",
+   "summary": "The justices will decide whether the Second Amendment bars states from restricting magazines that hold more than 10 rounds.",
+   "why": "The ruling could reshape gun laws across many states.",
+   "sources": [
+    {
+     "name": "ABC News",
+     "url": "https://abcnews.com/US/wireStory/supreme-court-weigh-state-bans-large-capacity-magazines-138975805"
+    },
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/16/us/politics/supreme-court-high-capacity-gun-magazines.html"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/supreme-court-new-jersey-large-capacity-magazines-10-rounds/"
+    }
+   ],
+   "time": "2026-12-16T17:13:29+00:00"
+  },
+  {
+   "id": "us-5",
+   "topic": "us",
+   "headline": "House rejects defense policy bill, 216 to 205",
+   "summary": "The House voted down the $1.15 trillion defense bill amid Democratic and conservative Republican opposition, including over Iran war spending. It has passed every year since 1961.",
+   "why": "Failure would be unprecedented and complicates military funding.",
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/16/us/politics/house-defense-bill-senate-iran.html"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/us-news/2026/dec/17/us-house-rejects-defense-policy-bill-raising-prospect-of-its-first-ever-failure"
+    }
+   ],
+   "time": "2026-12-17T07:34:00+00:00"
+  },
+  {
+   "id": "politics-1",
+   "topic": "politics",
+   "headline": "Supreme Court to hear Trump's appeal of Carroll verdict",
+   "summary": "The court will review the Justice Department's appeal of an $83.3 million defamation judgment won by writer E. Jean Carroll against President Trump.",
+   "why": "",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2026/12/16/nx-s1-6081351/e-jean-carroll-trump-defamation-supreme-court"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/supreme-court-trump-e-jean-carroll/"
+    },
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "time": "2026-12-16T23:27:39+00:00"
+  },
+  {
+   "id": "politics-2",
+   "topic": "politics",
+   "headline": "National Park Service to allow guns in public facilities",
+   "summary": "New rules effective Wednesday cover spaces such as visitor centers and exhibit halls. Application will depend on federal, state and local laws.",
+   "why": "Affects anyone visiting national parks.",
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/16/us/national-parks-facilities-firearms.html"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/national-park-service-will-allow-visitors-carry-guns-public-facilities/"
+    }
+   ],
+   "time": "2026-12-17T03:35:06+00:00"
+  },
+  {
+   "id": "politics-4",
+   "topic": "politics",
+   "headline": "Ethics panel recommends censure of Rep. Henry Cuellar",
+   "summary": "The House ethics committee concluded the Texas Democrat took hundreds of thousands of dollars in impermissible payments from foreign entities. It recommended a censure vote and a fine of more than $600,000.",
+   "why": "",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2026/12/16/nx-s1-6081614/henry-cuellar-house-ethics-committee"
+    },
+    {
+     "name": "Texas Public Radio | TPR",
+     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPdjk4N3VqLWw5T0hDT3hMQmpKYmcxTDhZUUlyZm1rNVFGcUphZTZBS3FKbm5oZHRReHJzSE5uRGY2bzhJazlYLS1iaGV2WEFOak80NmctNkVPR2FaWjhOYk1jczdJRU4xbGhMdlV6WDFiQUE4RkFQN2d3Yy1HT1pMMlh2Tnd4UmhmR2s4bWRSWGFHOVFJUWkwLVJTT0VlOEVKUkxETVdGdDlIdUZ1MmpfRGJEdFFEZFp0Nkp2NUNqalJJYzVBWkZNUzRLSDdNckJ0c0dr?oc=5"
+    }
+   ],
+   "time": "2026-12-17T03:58:43+00:00"
+  },
+  {
+   "id": "world-1",
+   "topic": "world",
+   "headline": "Israeli fire kills four UN peacekeepers in Syria",
+   "summary": "The Israeli military said it inadvertently struck a UN post with artillery in southern Syria, killing four Nepalese peacekeepers and wounding 10 UN staff. The new Israeli PM ordered an investigation.",
+   "why": "",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/17/strike-on-un-peacekeepers-why-are-israeli-troops-in-syria?traffic_source=rss"
+    },
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/16/world/middleeast/israel-un-peacekeepers-syria.html"
+    }
+   ],
+   "time": "2026-12-17T10:07:29+00:00"
+  },
+  {
+   "id": "world-3",
+   "topic": "world",
+   "headline": "Philippine VP Sara Duterte convicted, banned from office",
+   "summary": "Senators found Vice President Sara Duterte guilty of amassing unexplained wealth, removing her from office and permanently banning her from politics.",
+   "why": "She was a front-runner for the next presidency.",
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/17/world/asia/philippines-sara-duterte-vice-president-impeachment-vote.html"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/filipino-senator-casts-decisive-vote-in-sara-duterte-impeachment?traffic_source=rss"
+    }
+   ],
+   "time": "2026-12-17T11:20:14+00:00"
+  },
+  {
+   "id": "world-5",
+   "topic": "world",
+   "headline": "Cuba to free over 700 prisoners amid U.S. pressure",
+   "summary": "Havana says it will release more than 700 prisoners before Christmas as U.S. pressure grows and speculation rises about possible military action.",
+   "why": "",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2026/12/17/nx-s1-6081561/amid-u-s-pressure-cuba-agrees-to-release-over-700-prisoners"
+    },
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cqvg200n0877o?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "time": "2026-12-17T09:21:11+00:00"
+  },
+  {
+   "id": "tech-3",
+   "topic": "tech",
+   "headline": "Google to pay $1 billion in FTC kids' privacy settlement",
+   "summary": "Google will also let students use its search tools without AI features under the settlement with the Federal Trade Commission.",
+   "why": "Affects children's data protections and school search tools.",
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/16/technology/google-search-ai-schools.html"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/google-ftc-settlement-1-billion-kids-privacy-schools-ai-search/"
+    }
+   ],
+   "time": "2026-12-16T20:56:02+00:00"
+  },
+  {
+   "id": "tech-4",
+   "topic": "tech",
+   "headline": "TikTok fined €1.9bn in EU over addictive features",
+   "summary": "European regulators told TikTok to stop 'addictive features.' The company strongly disagrees and plans to appeal.",
+   "why": "A record fine that could change how apps are designed for young users.",
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "time": "2026-12-17T11:38:23+00:00"
+  },
+  {
+   "id": "tech-1",
+   "topic": "tech",
+   "headline": "States sue OpenAI, Anthropic, Google over AI risks",
+   "summary": "A group of states led by New Mexico asked a federal court to force AI firms to develop the technology more safely, comparing it to nuclear weapons.",
+   "why": "",
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/16/technology/ai-lawsuit-states-new-mexico.html"
+    },
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "time": "2026-12-17T01:19:32+00:00"
+  },
+  {
+   "id": "science-7",
+   "topic": "science",
+   "headline": "New maternity billing system starts Jan. 1",
+   "summary": "A switch to à la carte maternity billing may mean more copayments and higher out-of-pocket costs for expectant patients.",
+   "why": "Could raise costs for families expecting a baby.",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2026/12/16/nx-s1-6072178/health-insurance-pregnancy-birth-costs-affordability"
+    }
+   ],
+   "time": "2026-12-16T16:32:04+00:00"
+  },
+  {
+   "id": "science-1",
+   "topic": "science",
+   "headline": "Why Are Nvidia’s Chips So Important to the A.I. Race?",
+   "summary": "The cable, which says there is evidence that at least $1.2 billion of chips and hardware had been diverted to China, comes as Commerce Secretary Howard Lutnick prepares to testify before the Senate Thursday.",
+   "why": "",
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/16/science/nvidia-chips-ai-race.html"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/state-department-warning-nvidia-chips-industrial-scale-diversion/"
+    }
+   ],
+   "time": "2026-12-17T00:32:09+00:00"
+  },
+  {
+   "id": "science-2",
+   "topic": "science",
+   "headline": "Why it matters that 2026 will become UK's warmest year on record",
+   "summary": "The Met Office have said we should expect hotter summers, more frequent heatwaves and more record-breaking temperatures in the coming years.",
+   "why": "",
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/weather/articles/cmrlgy65j52zo?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "time": "2026-12-17T11:41:37+00:00"
+  },
+  {
+   "id": "business-1",
+   "topic": "business",
+   "headline": "Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress",
+   "summary": "It is likely to intensify scrutiny of Huang just weeks after he was reinstated as the AI giant's chief executive.",
+   "why": "",
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "time": "2026-12-17T00:18:13+00:00"
+  },
+  {
+   "id": "business-2",
+   "topic": "business",
+   "headline": "A blue 5-gallon bucket went viral over the weekend. Yep, a bucket",
+   "summary": "When 26-year-old Carter Nelson's dad saw a problem with the classic 5-gallon bucket, Nelson, an entrepreneur in Minneapolis, got to work. He designed a new one — and now, social media can't get enough.",
+   "why": "",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2026/12/16/nx-s1-6079958/bucket-viral-bluesky-multipail"
+    }
+   ],
+   "time": "2026-12-16T18:37:36+00:00"
+  },
+  {
+   "id": "business-3",
+   "topic": "business",
+   "headline": "Poundland rescued in last-minute deal that will save more than 10,000 jobs",
+   "summary": "The deal comes after weeks of uncertainty for the discount retailer, which has about 600 stores in the UK and Ireland.",
+   "why": "",
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "time": "2026-12-17T11:28:58+00:00"
+  },
+  {
+   "id": "sports-1",
+   "topic": "sports",
+   "headline": "CFP to forfeit Texas Tech, send Miami to quarterfinals if ineligible QB Thomas Castellanos plays",
+   "summary": "Texas Tech will forfeit its playoff game against Miami if QB Thomas Castellanos plays while ineligible, AP source says",
+   "why": "",
+   "sources": [
+    {
+     "name": "CBS Sports",
+     "url": "https://www.cbssports.com/college-football/news/cfp-forfeit-texas-tech-miami-ineligible-thomas-castellanos/"
+    },
+    {
+     "name": "ABC News",
+     "url": "https://abcnews.com/US/wireStory/texas-tech-forfeit-playoff-game-miami-qb-thomas-138989245"
+    }
+   ],
+   "time": "2026-12-17T07:44:36+00:00"
+  },
+  {
+   "id": "sports-2",
+   "topic": "sports",
+   "headline": "Endrick, Pitarch to start | Predicted Real Madrid line-up against Real Avila",
+   "summary": "Real Madrid will face off against Real Avila in the Round of 32 of the 2026/27 Copa del Rey, aiming to secure their place in the next stage of the competition.This will be the Spanish capital giants��",
+   "why": "",
+   "sources": [
+    {
+     "name": "Madrid Voice Articles",
+     "url": "https://sports.yahoo.com/soccer/articles/endrick-pitarch-start-predicted-real-112800529.html"
+    },
+    {
+     "name": "Madrid Universal",
+     "url": "https://sports.yahoo.com/soccer/articles/endrick-trent-start-4-4-112000790.html"
+    }
+   ],
+   "time": "2026-12-17T11:28:00+00:00"
+  },
+  {
+   "id": "sports-3",
+   "topic": "sports",
+   "headline": "Earps saves five penalties in London City shootout win",
+   "summary": "Former England goalkeeper Mary Earps saves five penalties in a shootout to help London City Lionesses beat Bristol City in the Women's Players Cup.",
+   "why": "",
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/sport/football/articles/c623jjm2lgy8o?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "time": "2026-12-17T11:37:37+00:00"
+  },
+  {
+   "id": "culture-1",
+   "topic": "culture",
+   "headline": "He created a homeschooling empire. Then came the abuse allegations",
+   "summary": "Bill Gothard, who died on December 15, resigned 12 years ago in the wake of abuse allegations, though he never faced criminal charges.",
+   "why": "",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2026/12/17/nx-s1-6081096/he-created-a-homeschooling-empire-then-came-the-abuse-allegations"
+    },
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/c84gnvkrqzkqo?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "time": "2026-12-17T10:00:00+00:00"
+  },
+  {
+   "id": "culture-2",
+   "topic": "culture",
+   "headline": "US prosecutors re-file child sex abuse charges against actor Timothy Busfield",
+   "summary": "A judge in New Mexico had dismissed the charges against the actor and director after finding flaws in how the case had been presented to a grand jury.",
+   "why": "",
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cr1ewx1n0ejvo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/15/arts/television/timothy-busfield-child-sexual-abuse-charges.html"
+    }
+   ],
+   "time": "2026-12-16T21:31:56+00:00"
+  },
+  {
+   "id": "culture-3",
+   "topic": "culture",
+   "headline": "BBC board discussing £150 licence fee plan as director general welcomes 'clarity'",
+   "summary": "BBC director general Matt Brittin welcomed the plan saying the BBC now needed to \"reinvent\" how it delivered for the public.",
+   "why": "",
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cqpv99ky8l7vo?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "time": "2026-12-17T10:52:03+00:00"
+  }
+ ],
+ "weather": {
+  "location": "San Antonio, TX",
+  "today": {
+   "date": "2026-12-17",
+   "emoji": "☁️",
+   "desc": "Cloudy",
+   "summary": "Cloudy today, with a high of 63° and a low of 43°. No rain expected.",
+   "high": 63,
+   "low": 43,
+   "rain": 0,
+   "feels_high": 58,
+   "feels_low": 37,
+   "precip_in": 0,
+   "wind": 12,
+   "gust": 28,
+   "uv": 4,
+   "sunrise": "7:22 AM",
+   "sunset": "5:38 PM",
+   "slots": [
+    {
+     "label": "Morning",
+     "temp": 44,
+     "emoji": "☁️",
+     "desc": "Cloudy",
+     "rain": 0
+    },
+    {
+     "label": "Midday",
+     "temp": 59,
+     "emoji": "☁️",
+     "desc": "Cloudy",
+     "rain": 0
+    },
+    {
+     "label": "Afternoon",
+     "temp": 63,
+     "emoji": "☁️",
+     "desc": "Cloudy",
+     "rain": 0
+    },
+    {
+     "label": "Evening",
+     "temp": 50,
+     "emoji": "☁️",
+     "desc": "Cloudy",
+     "rain": 0
+    }
+   ]
+  },
+  "days": [
+   {
+    "date": "2026-12-18",
+    "emoji": "☁️",
+    "desc": "Cloudy",
+    "high": 66,
+    "low": 38,
+    "rain": 0
+   },
+   {
+    "date": "2026-12-19",
+    "emoji": "☁️",
+    "desc": "Cloudy",
+    "high": 62,
+    "low": 45,
+    "rain": 1
+   },
+   {
+    "date": "2026-12-20",
+    "emoji": "🌦️",
+    "desc": "Light drizzle",
+    "high": 58,
+    "low": 48,
+    "rain": 22
+   },
+   {
+    "date": "2026-12-21",
+    "emoji": "🌦️",
+    "desc": "Showers",
+    "high": 67,
+    "low": 57,
+    "rain": 19
+   },
+   {
+    "date": "2026-12-22",
+    "emoji": "🌦️",
+    "desc": "Drizzle",
+    "high": 78,
+    "low": 55,
+    "rain": 3
+   },
+   {
+    "date": "2026-12-23",
+    "emoji": "🌦️",
+    "desc": "Light drizzle",
+    "high": 65,
+    "low": 44,
+    "rain": 13
+   },
+   {
+    "date": "2026-12-24",
+    "emoji": "☁️",
+    "desc": "Cloudy",
+    "high": 54,
+    "low": 38,
+    "rain": 4
+   }
+  ]
+ }
+}

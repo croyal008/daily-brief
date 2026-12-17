@@ -1,8 +1,8 @@
 {
- "date": "2026-12-16",
- "generated_at": "2026-12-16T11:44:21+00:00",
- "url": "https://cdn.jsdelivr.net/gh/croyal008/daily-brief@f0e095ae101139f6ddb9e093b254b8ed724c0a03/brief-20261216-1147.mp3",
- "duration": 406.4,
+ "date": "2026-12-17",
+ "generated_at": "2026-12-17T11:44:49+00:00",
+ "url": "https://cdn.jsdelivr.net/gh/croyal008/daily-brief@99225e926312d1c905f92667b72a00a3aa7b9dee/brief-20261217-1147.mp3",
+ "duration": 345.6,
  "voice": "Azure en-US-Phoebe:DragonHDOmniLatestNeural",
  "style": "host",
  "chapters": [
@@ -11,85 +11,78 @@
    "label": "Intro",
    "sid": null,
    "topic": null,
-   "text": "Good morning, it's Wednesday, December sixteenth. The Spurs are on a roll, Congress has finally noticed college sports has money in it, and a Commerce secretary is about to explain why it took a sex scandal to get export controls moving. Let's get into it."
+   "text": "Happy Thursday, December 17th. The Spurs are rolling, Congress is fighting over Epstein files again, and the internet has fallen in love with a bucket. Let's get into it."
   },
   {
-   "t": 13.35,
+   "t": 9.9,
    "label": "🌤️ Weather",
    "sid": null,
    "topic": "weather",
-   "text": "Dress in layers today. It's a cold start, 34 degrees and feeling like 27 with that wind, then it climbs to a clear, sunny 66 this afternoon. No rain at all. Gusts could hit 25 miles an hour, and it's back to 51 by evening. Thursday and Friday stay cloudy and dry, highs 62 and 65. Drizzle shows up Tuesday, with a high of 70."
+   "text": "San Antonio is cloudy and dry today. It starts at 44, hits 59 by midday and tops out at 63, then drops to 50 by evening. Wind gusts up to 28, so it feels more like 37 to 58. Bring a jacket. Friday is 66, then drizzle shows up Sunday, showers Monday, and Tuesday jumps to 78."
   },
   {
-   "t": 34.45,
+   "t": 30.1,
    "label": "🏆 My Teams",
    "sid": "team-san-antonio-spurs",
    "topic": "myteams",
-   "text": "The Spurs have won five straight. They came back to beat Cleveland, 117 to 113, to move to 22 and 5. Victor Wembanyama had 39 points and 12 rebounds, and a lot of those points came late, when the game was on the line. He's very tall and very good at this. Tonight they're in Toronto to face a Raptors team that's 10 and 15. Tip is 6:30 on DAZN, which is a streaming service, so get your login sorted before the game starts, not at the opening tip."
+   "text": "The Spurs went up to Toronto and beat the Raptors, 106 to 93. That's six straight wins, and they're 23 and 5. Victor Wembanyama had 26 points, 16 rebounds and eight blocks. Eight blocks. The Raptors probably spent the flight home reconsidering every layup they've ever attempted."
   },
   {
-   "t": 60.15,
-   "label": "🏛️ Politics",
-   "sid": "politics-1",
-   "topic": "politics",
-   "text": "Congress is trying again to put guardrails on college sports, and this time it worked. The House passed the revised Protect College Sports Act, 218 to 205, a week after a dozen Republicans and nearly every Democrat sank the first try. The bill would lock in last year's landmark settlement that lets schools pay athletes directly. It sets rules for name, image and likeness deals, and limits athletes to one free transfer. It would also ban football coaches from jumping ship mid-season, which players will be glad to see applied to someone else for once. And it bars professional athletes from playing on college teams. That one needs to be in a federal bill, which tells you where college sports is these days. It gives the NCAA a limited exemption from antitrust law so it can enforce all this. Trump supports it. The Senate passed a slightly different version in September, so it goes back there next."
-  },
-  {
-   "t": 107.8,
-   "label": "🏈 Sports",
-   "sid": "sports-3",
-   "topic": "sports",
-   "text": "Manchester United are 19th in the Premier League, and Wayne Rooney, the club's all-time leading scorer, has opinions. After a 2-1 loss at Crystal Palace, he told a podcast that captain Bruno Fernandes, Marcus Rashford, Luke Shaw and Harry Maguire shouldn't still be there. He called Fernandes a liability for his body language and arm-throwing, and said the whole squad is an absolute embarrassment and like big babies. He even wondered whether the newer signings, Bryan Mbeumo, Matheus Cunha and Benjamin Sesko, are good enough. New manager Mauricio Pochettino has one win in seven games. Sunday they visit Arsenal, who sit top of the table. Good luck, babies."
-  },
-  {
-   "t": 143.55,
+   "t": 47.9,
    "label": "🇺🇸 U.S.",
    "sid": "us-1",
    "topic": "us",
-   "text": "A Minnesota prosecutor has charged a Border Patrol agent with murder over the January shooting of Alex Pretti, a former ICU nurse killed in Minneapolis during protests against the federal immigration crackdown. The agent is Jesus Ochoa, of McAllen, Texas. He faces counts of second-degree intentional and unintentional murder, and prosecutors want a million dollars bond. Bystanders filmed the shooting, and the video spread nationwide. The background matters here. The Justice Department initially didn't open an investigation, and Homeland Security investigated its own agents while state investigators were blocked from the scene. Hennepin County sued over it. The Justice Department says Minnesota's sanctuary policies created the chaos, and that the case belongs in federal court. So expect a long fight over who gets to try a federal agent."
+   "text": "President Trump vetoed the second Epstein files bill, minutes before a midnight deadline. If he'd done nothing, it would have become law today. The bill passed the House with big bipartisan support. It would let state attorneys general challenge the Justice Department over withheld or redacted records, and give survivors more power to sue. Trump signed the first version in November. More than three million files have come out since, but millions more are still being held back. Trump appears in the released material, like old flight logs and news clippings, though he hasn't been accused of wrongdoing. Even some Republicans are unhappy about the veto. The House is voting this morning on whether to override it. So the man who signed the first one now wants to skip the sequel. Hollywood tells us those usually do worse anyway."
   },
   {
-   "t": 188.65,
-   "label": "🌍 World",
-   "sid": "world-2",
-   "topic": "world",
-   "text": "Russia and Ukraine have begun the biggest prisoner swap of the nearly five-year war. The U.S.-brokered exchange started with 500 prisoners freed from each side, and more than 3,000 are expected to come home in total. Trump envoy Steve Witkoff and Jared Kushner flew to Belarus to oversee it, and Kushner called it a great breakthrough. The timing was grim. Overnight Russian strikes killed at least seven people in Kyiv and several more in other regions, and injured about 20, including four children. Part of Kyiv's heating network was damaged, in December. Zelenskyy said Russia is trying to make sure peace doesn't get any closer. Russia says it hit a power substation and an oil refinery. Prisoners go home while missiles fly, and the talks go on."
+   "t": 88.1,
+   "label": "💼 Business (light)",
+   "sid": "business-1",
+   "topic": "business",
+   "text": "Nvidia CEO Jensen Huang is back in the news, and not for graphics cards. He resigned in November over an affair with an alleged Chinese spy, then got reinstated a few weeks ago. Now it turns out that in a classified House Intelligence hearing last week, he admitted to sexual relations with more foreign nationals than he'd previously acknowledged. Reportedly the question came from Representative Elise Stefanik, who asked how many countries the women were from. People in the room reacted strongly, and Huang stayed vague. Some think he didn't know what the committee already knew. His spokesperson says his earlier testimony, that there were no other affairs with foreign nationals after January 2023, was accurate. Export controls have been a big theme at that company. Just not the kind anyone meant."
   },
   {
-   "t": 229.5,
+   "t": 128.75,
+   "label": "🏈 Sports",
+   "sid": "sports-1",
+   "topic": "sports",
+   "text": "College football's playoff just got a legal soap opera. Texas Tech quarterback Thomas Castellanos was one of 38 players cleared for a fifth season by a Kentucky court injunction. That injunction was dissolved Tuesday, so he's ineligible. Texas Tech, the number ten seed, plays number seven Miami Saturday at 7:30 Eastern in Miami Gardens. The playoff committee says that if Castellanos takes a single snap, Tech forfeits, and Miami moves on to face number two Utah. Texas Tech's board chairman, Cody Campbell, said this just means they'll add another lawsuit to the pile. His lawyers are preparing to seek a restraining order in Lubbock. So the quarterback's availability for the playoffs might be decided by a judge, not a coach. Welcome to modern college football, where the roster has a docket number."
+  },
+  {
+   "t": 171.9,
+   "label": "💼 Business (light)",
+   "sid": "business-2",
+   "topic": "business",
+   "text": "The internet has a new obsession, and it's a five-gallon bucket. The MultiPail, from twenty-six-year-old Minneapolis entrepreneur Carter Nelson, went viral on Bluesky over the weekend. The idea came from his dad. It has six upgrades: a dustpan, a paint tray, a pour spout, a better grip on the bottom, measurements inside and out, and airflow so stacked buckets don't get stuck together. It costs eleven ninety-nine, and Nelson says it's sold well over ten thousand in a few days. He claims it's the first real improvement to the standard bucket in at least 45 years, though NPR couldn't verify that. Jon Cryer chimed in that Nelson should be richer than Elon Musk. Nelson says he's not a millionaire yet. Bluesky, a place that agrees on nothing, united behind a bucket."
+  },
+  {
+   "t": 214.45,
    "label": "💻 Tech",
-   "sid": "tech-2",
+   "sid": "tech-4",
    "topic": "tech",
-   "text": "Commerce Secretary Howard Lutnick heads to the Senate Banking Committee on Thursday, and it's not going to be friendly. The Nvidia scandal has hit Washington. CEO Jensen Huang already testified earlier this month about his affair with an executive at Megaspeed, a Singapore firm. She is suspected of being a Chinese intelligence asset. Senators also asked what he knew about Nvidia chips reaching China illegally. Now it's Commerce's turn, since it enforces export controls. It had been investigating Megaspeed since 2024 over billions of dollars in Nvidia chip purchases, but only blacklisted the company recently, after the affair reports surfaced. So years of paperwork didn't get the department moving, but pillow talk did. Senators will want to know why."
+   "text": "The European Union just fined TikTok 1.91 billion euros and told it to get rid of addictive features like infinite scroll. The European Commission says TikTok broke the Digital Services Act, which makes big platforms assess and reduce risks to users' mental and physical health. One of the commissioners, Henna Virkkunen, said the app functions like a slot machine that even minors can use around the clock. The Commission also said TikTok's screen-time tools don't really help people manage their time. TikTok, which has 189 million users in the EU, strongly disagrees, calls it a political decision, and plans to appeal. It's a fair argument. It would be more convincing if you weren't watching it on your phone forty minutes past your bedtime."
   },
   {
-   "t": 272.5,
-   "label": "🎬 Culture & Entertainment",
-   "sid": "culture-1",
-   "topic": "culture",
-   "text": "Britain's TV licence is about to get a rebrand. Prime Minister Andy Burnham wants to replace it with a universal fee of 150 pounds a year on every household, to fund the BBC. He's calling it the first cut in the BBC's history, down from 180 pounds, which was due to rise to 186 next year. The pitch is that 94 percent of people use the BBC, but only about 80 percent of households pay. The catch is that it's no longer tied to watching live TV, so everyone pays whether they watch or not. Conservative leader Kemi Badenoch has already called it a TV poll tax on every family. It would start in 2028 if Parliament approves, and enforcement is still vague. Culture Secretary Lisa Nandy lays out the details this afternoon."
+   "t": 254.1,
+   "label": "🌍 World",
+   "sid": "world-3",
+   "topic": "world",
+   "text": "In the Philippines, Vice President Sara Duterte has been convicted by the Senate of amassing unexplained wealth. She's removed from office and permanently barred from politics. Fifteen senators voted guilty, just enough for the two-thirds needed. Four voted not guilty, and one entered a mistrial vote counted as an abstention. She was the clear frontrunner for the 2028 presidential race, and there's no appeal under Philippine law. She's the first vice president ousted after an impeachment conviction. The president now nominates a replacement from Congress, and both chambers have to confirm. She's the daughter of former president Rodrigo Duterte, who is the main accused in a crimes against humanity case at the International Criminal Court. Four Duterte allies in the Senate weren't allowed to vote, including a former police chief wanted by that same court."
   },
   {
-   "t": 312.0,
-   "label": "🎬 Culture & Entertainment",
-   "sid": "culture-3",
-   "topic": "culture",
-   "text": "Every summer in New Hampshire, a group of grown adults go to camp to learn how to be Santa and Mrs. Claus. This was the eleventh season. It's run by the New England Santa Society, and instructor Dave Callender's first rule is to be ready for hard questions, because kids sometimes wish for things like their parents to stop fighting. First-timer Paige Youschak-Thompson got a taste of that her first night as Mrs. Claus and white-knuckled it through. Then the kids came over and hugged her, and she said it was the spirit of Christmas. The other rule is to embrace the corniness. The parking lot has vanity plates reading Miss Claus and North Pole. Camper Charlie Sherman thought it was a bit much, then admitted he enjoyed it."
-  },
-  {
-   "t": 348.25,
+   "t": 297.6,
    "label": "⚡ Quick hits",
    "sid": null,
    "topic": null,
-   "text": "Quick hits. A grand jury declined to indict James Comey again over alleged leaks. The prosecutor only told the court Tuesday, and a magistrate judge raised his voice about it. In Texas, 103 state lawmakers asked Trump to speed up the fight against the flesh-eating screwworm, with 42 cases confirmed this month. A 750 million dollar sterile fly facility in Edinburg isn't due until next April. H-E-B is spending six point six million dollars renovating seven San Antonio-area stores, and the Alamo Bowl gave a record one point three million dollars in scholarships to local students. The FDA approved the Galleri multi-cancer blood test, though one big trial found it didn't catch cancers early and a smaller one missed 65 percent of them. And Trump will sit for a seven-hour deposition in the BBC lawsuit on January nineteenth and twentieth, after a judge warned his case could be dismissed if he didn't pick a date."
+   "text": "Quick hits. The House voted down the 1.15 trillion dollar defense policy bill, 216 to 205, a bill that has passed every year since 1961. Democrats objected to Iran war spending and some Republicans to the price tag, but the Senate may try its version soon. The Supreme Court will hear a challenge to New Jersey's ban on magazines holding more than ten rounds. Israel says an artillery shell veered off target and killed four Nepalese UN peacekeepers in southern Syria, and the new prime minister ordered an investigation. Google agreed to a record one billion dollar settlement with the FTC over kids' privacy and will let schools turn off its AI search features. And in San Antonio, the city council is slowing down a proposed eight-liner gambling machine ban and will map where the machines are first."
   },
   {
-   "t": 398.8,
+   "t": 342.0,
    "label": "Wrapping up",
    "sid": null,
    "topic": null,
-   "text": "That's the show. Layer up this morning, check the login before the Spurs tip off in Toronto, and keep Wemby healthy. See you tomorrow."
+   "text": "That's your Thursday. Go get your jacket, and I'll be back tomorrow."
   }
  ],
- "backup_url": "https://github.com/croyal008/daily-brief/releases/download/podcast/brief-20261216-1147.mp3"
+ "backup_url": "https://github.com/croyal008/daily-brief/releases/download/podcast/brief-20261217-1147.mp3"
 }
