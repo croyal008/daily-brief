@@ -1,6 +1,6 @@
 {
- "date": "2026-12-17",
- "generated_at": "2026-12-17T11:44:49+00:00",
+ "date": "2026-12-18",
+ "generated_at": "2026-12-18T11:44:55+00:00",
  "ai_summaries": true,
  "topics": [
   {
@@ -72,28 +72,28 @@
  ],
  "overview": [
   {
-   "topic": "us",
-   "text": "President Trump vetoed the Epstein files bill, drawing bipartisan criticism; the House planned a Thursday vote on overriding the veto."
-  },
-  {
-   "topic": "world",
-   "text": "Israeli artillery killed four Nepalese UN peacekeepers in southern Syria; Israel's new prime minister ordered an investigation."
+   "topic": "politics",
+   "text": "Congress overrode Trump's veto of the second Epstein files bill, making it law; Blanche says the Justice Department will challenge it in court."
   },
   {
    "topic": "politics",
-   "text": "The Supreme Court will hear the Justice Department's appeal of the $83.3 million E. Jean Carroll defamation verdict against Trump."
+   "text": "Commerce Secretary Lutnick faced a combative Senate hearing over the Nvidia chip scandal and said he expects Alice Huang to be indicted soon."
   },
   {
-   "topic": "us",
-   "text": "The Supreme Court will decide whether states can ban gun magazines holding more than 10 rounds."
+   "topic": "world",
+   "text": "Trump's Board of Peace signed a deal with Egypt to train a new civilian police force for Gaza."
   },
   {
-   "topic": "tech",
-   "text": "Google agreed to pay $1 billion in an FTC settlement over kids' privacy and offer AI-free search for students."
+   "topic": "world",
+   "text": "Ukraine struck the Russian bridge linking Russia to Crimea, temporarily suspending train services."
   },
   {
    "topic": "local",
-   "text": "The Spurs beat Toronto for their sixth straight win, while San Antonio's council weighs a crackdown on eight-liner machines."
+   "text": "San Antonio City Council passed resolutions opposing ICE and demanding more transparency about police involvement in federal operations."
+  },
+  {
+   "topic": "us",
+   "text": "The Census Bureau says U.S. population grew at its slowest rate ever recorded amid the immigration crackdown."
   }
  ],
  "upcoming": [
@@ -104,7 +104,7 @@
    "matchup": "Spurs vs. Bulls",
    "time": "7:00 PM",
    "start": "2026-12-18T19:00:00-06:00",
-   "today": false,
+   "today": true,
    "tv": "DAZN SAS",
    "record": "23-5",
    "opp_record": "11-15",
@@ -139,545 +139,551 @@
  ],
  "stories": [
   {
-   "headline": "✅ Spurs 106, Raptors 93",
-   "summary": "Final · at Raptors · Record 23-5",
-   "stat": "Victor Wembanyama: 26 PTS, 16 REB, 8 BLK",
-   "sources": [
-    {
-     "name": "ESPN recap",
-     "url": "https://www.espn.com/nba/recap?gameId=401910123"
-    }
-   ],
-   "id": "team-san-antonio-spurs",
-   "topic": "myteams",
-   "why": ""
-  },
-  {
    "id": "local-2",
    "topic": "local",
-   "headline": "Spurs beat Raptors for sixth straight win",
-   "summary": "Victor Wembanyama and the Spurs topped the Toronto Raptors 106-93 on the road, extending San Antonio's winning streak to six games.",
-   "why": "",
-   "sources": [
-    {
-     "name": "WUSA9",
-     "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxQQUZOY1doUFNSY2dYUDFkcjBvMHBFZE5JZHFnRXlWLXBfTWtPTlo5WHkzaFV2dmh6RUFNY0tncmk2eEtPN0pHZE1iR21IYW15cGtaZGdiV3Z0RkxXdXBFVzFDMFA5Umtvekk1Z2lhNjl3NExSUTU3ZjhicVNaZEFteVNGVzJKU3hqY2xBRkdBTFI1VWdScHVOaTkwQW1tMVEtQ1ZWMzB0WFpTOElrYTVuNXdURm5UR19QZFVZaVJUZzkwcnRYZ0FHWUM4M240dVFQRmF6SlNwaGUtb3pCZ1g3akFqUzZkRk1Na1d2UXFwckkwNVJ1MS1ycVZFQnljNnJLa25lM0hDZnZxb2hqWXlnckdzTGZwWlZGM1M1NVl5cHdxWXlTc01NZlRB?oc=5"
-    },
-    {
-     "name": "kiiitv.com",
-     "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxOWlFlVFBIbk81OFVsTXRCczlGOGY1R0RmSTJxSVh5ZWlNX1M0TTdnMmV5dzhENHZBSlc0NmQxNmZrWmNEbWhQWFFFR2tkejdGOUZEaE1uOHc2R1dYOUtKb0Y5YmNmTkZ0bFJBQlpLYktvNU9KQXFBN1dyMEJtcFlHeGx1Y1UtQk9fRzYzNW5sRlpZcnVEdllPbUNKWjVMdVFqMzM2bWthVHVsMXczaFR1ZDJrc3JuUzNGbUtMRnhkeFp0bVdQU0dSdS1ndHFLb2NDQXl4OVBpcllWWXc4OGJ6d3hmelpyb2NxbGdMNXYtRW9QdXNhMmJyZXJZOUxQaXpsdkJOR0V6Qnh4UDYxalRFMVVkOGVsVUdXVkswZ0V6Uk9qNm5HUzNpVnRaUQ?oc=5"
-    },
-    {
-     "name": "WCNC",
-     "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxOZ1hMZWQwek1ycV9lQ3BoRE1Fd2RmQjFaOF9GZjFXRGY2X3RqdDEweHdLNDVDVjdHeHp0VzFLeDdmS19ycUstSVoxa3F3SHVLdk9XbjJ5em5SWnJjelpMRHZnUElrVS1aU1FkUkdPeFc2UTlpbWtmOGpJRENKNlVxb1ljWmhHX2NFS1ducFp0bXc2VE1MYnhOa0tDMXI2QlZNeTRCZE5sNjZHNHRVY3RiREpsMlZWLWNCRHFNSGdUY3EyQXdjd3FsZFlLb29Sbk1pcl9iWDUwODhQUkpDVWZVNDFtWGlmX2psNnluYUw2MWFFZ1ZqcEJjaEUzMHJWeUViVTdHY2d6SDE4emgycXVTZ2hxTWlDZDZ3Z2VieGp5andJVXh3OVBzbg?oc=5"
-    }
-   ],
-   "time": "2026-12-17T04:55:42+00:00"
-  },
-  {
-   "id": "local-3",
-   "topic": "local",
-   "headline": "San Antonio slows proposed eight-liner ban, will map locations",
-   "summary": "A council member is seeking a crackdown on eight-liner gaming machines. The city will first map where the machines are located as the council slows a proposed citywide ban.",
-   "why": "Shows how the city may regulate gaming machines in neighborhoods.",
+   "headline": "San Antonio council passes resolutions opposing ICE",
+   "summary": "After freezing debate, the City Council approved three ICE opposition resolutions, including one calling on Congress to abolish the agency. It also sought more information on police interactions with ICE.",
+   "why": "It shapes how the city and its police engage with federal immigration enforcement.",
    "sources": [
     {
      "name": "Texas Public Radio | TPR",
-     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOU2tod1VFVUJIZEpoeWRGeVRCNWNKWUVFaFdLMGVwaFA2ZTY4ejJGeWRUdnJwWXhOMkx5Y0V4WjBxdEJrOVBJU1l0WkZ1clM0clJOaVNyZnN3Y3VmazNZUV96NVFZRUFFUmFJcTY4R3E3N0FzM24xMGV4TVNscm9abVpfaTl3V2ZSN0I4bU5BUTJsckd3aUV5bGJmU0pqMGJncEpHZ2Y0bmI3NGl5ak5wejhWUXh4dVVDeTJTMGEtS1Y?oc=5"
-    },
-    {
-     "name": "WOAI",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNODVfTnZyanMxVmU1bjRtRDFXOUVLQm01LVFCR2RhY0ZEUGxjM1VjaUhiLW9RQk5YMnpBQjRfOGUyTE5vVnkxQ3RiLVFXdjh3NzRIZ1k2NnFXakRNVkpkbkU2cTJWRUxHTm15TUFhdXdSakxmUVBpbGVhR2ZQZXBCeEF4TzdHc1Voc3BSVkphRmNjcHh0QnFxTHFRbC1XaHN6b2NJNG12ZkRZSGJLQnpTdVd3ZnNadUNtVnc?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOc2EteG44MVhWd2VjeHNlT0d3SVBUUXVLeXkxZWc5UU5nMXZ1SjZMWlBPN0pyU1VKcGhrSl93Tnl2Sl9CWExJcERtLXFtR0dmOGFCX0JVMjdlT1FvbVNRQkxfQy03NnJaWXA2WkE1S1NaWVMzWm5QU1BxN3ZSbDdQTGE0QXJoTjZzQUlTNzhMSUJSQVNnUmNnWDhBUmpOMVlhak5iSmhDX0lpNzlxdVZFZlRNWlRseHBQZFhUcEtRaXIzSWsyYUNVVjVZZ0RVYUUwRkhVdnBB?oc=5"
     },
     {
      "name": "KABB",
-     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQN1pSS2xGVmhwUWRYZU82bndBZUs4U3RfMjZrM1g1emJKby10YWtaaXYtSFRiaW45anpYekJOdjFvRXQwNG5FeE0zTWstMXpVUmZ6dS04NENWMG9NS1B1R2hkSGdFWjVpVVpYX28xUElBbTRKdFd2aTdkdHdpT0E2bmN2dWZzdy1OZ3JmeXVRUkplOHVtdGdPLVNocEMwdWRlR2toaU5seTVvUThHalV6dWJqLW00Q1ZXLXQ3NUs1a2xTd3BldVlnRHNjemFoUWw2VWc?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPSUR4cndNdWk5aHk4QVU0MjNKT3N4SFl6VXBKQkpuZjJRY0QzdWVSeG92Wmx0WnBDUVE4RVFrTXlZTnhTVjhGV0hYa2NJTnFoaTBfYVlMZ2VRR0pZS2N2c1A4eUFfRS1FN1hvQUYyeEthbEdnNkVfRGpLODQ4WEdMODdBWnZtcTFKS25YZW03YkpqZU9yX0V5NGJoczZzcHF5dnNuS0FPUFprVnhmd3d0N2lacUNrRDVnbDdkemt2WQ?oc=5"
+    },
+    {
+     "name": "San Antonio Current",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOQS1mSU0zY3A4YmZFZGlrLXJTNjJONVhyaFd2RGNtckdHZXZhTlRnS29ySjY0TUtwemEtZTl3RGxnSGgyNThxc19lbzM5b29KczhiQUZJRVlkVE96aUlMOW5OQzlKSU1VaTdOMFVYdHRfVTluNUo2cnVac0pVZ1d0UjhlZDhrRWcwUV9TcWVfN0d4WmZtbERoQVFMVWxHd1I2ZFpyVTUxNExfay15Rm9OR0g2MGRVVVd6S0R1eDc4aGhNMGIx?oc=5"
     }
    ],
-   "time": "2026-12-17T06:03:12+00:00"
+   "time": "2026-12-18T05:36:07+00:00"
   },
   {
-   "id": "local-11",
+   "id": "local-5",
    "topic": "local",
-   "headline": "Armed man killed, officer hurt in San Antonio police shooting",
-   "summary": "A man was killed and a police officer injured after an exchange of gunfire in the Westwood Village area of west San Antonio, investigators say.",
+   "headline": "San Antonio CEO gets 20 years for $69.5 million fraud",
+   "summary": "A San Antonio real estate syndicator was sentenced to 20 years in federal prison for a $69.5 million fraud scheme.",
    "why": "",
    "sources": [
     {
-     "name": "kens5.com",
-     "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOTmJiYkRmdzd4NEt1X1R4dEFxRkFXeDBBUXVrd09kOGtLdFJTeVpYWG5pdTBNbzY4WVE5aHpHeFo3OE5Fb3ctZExqZHFHcUdHTFNRTnJIR3RQeUVnMjU4S2ZDblNwU09pOEtqclhTd2lETjRTdGxPREZ0bENLZklIQ3dwN3E0V0EtY3pVeDF3RW9zYU9uQ1dKUnBZTnk4NHRoQlNLRUVtS3BZVU15TW9neEp2YmR2OWExTFRDWWZGdGxtWV9qdjlNZE5FckNaWlFYeEdkVUM3OVNkNVZnYlVIRFV2TnBkdFlPZURibE9mRGQ4LTJNU3JLMWlMeUpoc2t3VWdieW9ITWJsNWlXNTBuR2VUcw?oc=5"
+     "name": "KSAT",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNZTNqMnpFRWUtWHllN2QtQTlhY3VkdmJ0SmxLZDJKcmJJaEJBS1NlMGVBUGlOMFFydE5NaDZKTlQxWXNiSUxGOHRtYkVmT01fU1preFNuQWFlSmRhUjZCNWVzd2tQX2d3STZkQVFfd3Jxcnl2MzZJRUgzM1dDbHhnRTVpU3dERWNrUW84M2NvY2IxdGQ4Q2Y0bGdPUERoTVZCRWhvUml5ZlZkMFg4YU1CNHFPTkJIQmltczJ3Yw?oc=5"
     },
     {
-     "name": "KSAT",
-     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQRVpuWElyTnZRNUJ3OEJJbC1XMTk1TXRnOTRmZmtzcEk4MzlZeEpNS2NUcUpXZmVuX1dDTVRFN090aTVFbl80UU9Sbi1rR0dDYnBPQ091ckNVaUEtX1IyQVgxMDlxaTlfdUI0b2JZcmNwRVFzTnZXV1VYT1FINW5fY0ttbWp2RUNlOEVYYnFuemxnSUV6TldMLVdMenktME9hbHVYMGVnZVV0SS1BOTBTY0x5dzBJaWpPekxHU2hvSEEwREV5?oc=5"
+     "name": "San Antonio Current",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQWl9jUlBBc2xIRy1fQmZCSUlBMTI1dWdua3pobG1SUGhrRlhaVWJhVG1vZ1hpWV96YVROZmk1YnA0Y3BIUllFOENYNU9GLV9mYnRIVGZZT29NWVhORTRkSDBuQlRvNzY2ZzJqYzlYVkFXd3VzQ0hTSmtaQk9HWGdUQlhTXzhCWEhDdWx1a215cnFON01tWFRSNy1pVWVuR0ZlcXNIaEhxWjZIN293TWs5S3k1ejNrMXU2TmRnZnRHUmI?oc=5"
     }
    ],
-   "time": "2026-12-17T03:48:15+00:00"
+   "time": "2026-12-18T00:22:19+00:00"
+  },
+  {
+   "id": "local-1",
+   "topic": "local",
+   "headline": "AMBER Alert issued for two missing San Antonio teens",
+   "summary": "An AMBER Alert was issued for two girls last seen on San Antonio's Far West Side.",
+   "why": "Residents may be able to help locate them.",
+   "sources": [
+    {
+     "name": "KSAT",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPcXFiaEl2RURGTnpkUnA5RlN1MDdxS2dadkpNSUtGc0ExdExmMDI2UERFc1h5b2NIVkF1UGR5dlpsVldYYXhOZXZpU2NpZXVmUll6OGZfa3JDUExManpGOUdpR0JvYnhMOUtreUN5LUtwWmZaR1dHdnBjWjVUN0pWemVmenVzVFN0ZXowX1RHWURqTWQ3U3hudHVxTnZFRGdMZUw4RXlKazZoRWVhTndINUZOVQ?oc=5"
+    },
+    {
+     "name": "FOX 26 Houston",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPLV9hZ3JZcnQzT3IzYXJSWndfUEU5amd6UWQ5SkRMNTFQU3huZEhuckczSC1SeUg1bjRMRVpSbFVBaS1qNHNWVzMtbEdoOXlTODFiXzJsQVc0QXJ5Y0JrNjJVOUZMZDRjQ1hwSUJkUHgwYXRudkhaTy1CSjEyT2NNam5KRlNYSllVUDBaSElkNW5Mc28x0gGaAUFVX3lxTE5pN2tUWS1oLV9qazZRemhscnlnOG5xWFpJNHlDRl9kazM3MnY1NGtwTTU1SnhCdEpBREpkenlrWXBsYlo1THlPYUo4bTJnaFJHSF9oSzU2R3ZRQnFxMnRFSXJJdWQ5bjB1cWxBNlNyUDVQOGxxYkkzelA0Z2dRYnE3dUdUTElaZmxKOEtmMGpieVhrUjhFbTJhRWc?oc=5"
+    },
+    {
+     "name": "Channel 3000",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxORE9fM0NyVHRjNThmX2ZMQ1ZBenVLMThtYW1QNU9DS0VZeExBYll6TGpQR2h1Qjg3elNfU0Y4SUlYaElkazRKZWdnZUVSWnlpSVFaNVFBRm1TZmpCajQ1Q3ZBVGNMc0o3LXg3VjRzcnd4b2xCQnlVNTI5aXYtRGFncHk4WkhDTmhFa2hMY2E5TEtQNWhpQUtmTzlBbUEyaTRZU3hvZUhLUml4QWpDRmVyMQ?oc=5"
+    }
+   ],
+   "time": "2026-12-18T07:27:26+00:00"
+  },
+  {
+   "id": "us-10",
+   "topic": "us",
+   "headline": "U.S. population grows at slowest rate on record",
+   "summary": "The Census Bureau says the population grew at the slowest yearly rate ever recorded, amid President Trump's immigration crackdown.",
+   "why": "Slower growth affects the workforce, the economy and communities.",
+   "sources": [
+    {
+     "name": "ABC News",
+     "url": "https://abcnews.com/US/wireStory/us-population-grew-slowest-rate-recorded-amid-trumps-139015944"
+    }
+   ],
+   "time": "2026-12-18T07:28:40+00:00"
   },
   {
    "id": "us-1",
    "topic": "us",
-   "headline": "Trump vetoes Epstein files bill; House to vote on override",
-   "summary": "Trump blocked legislation that would compel release of more Epstein files, prompting bipartisan backlash. The House planned a Thursday morning vote on overriding the veto.",
-   "why": "An override would force release of the remaining Justice Department files.",
+   "headline": "Arkansas Supreme Court suspends chief justice amid bar exam scandal",
+   "summary": "The state's high court suspended its chief justice amid fallout from a tampered bar exam scandal. She wants a grand jury to investigate, raising the question of who should investigate.",
+   "why": "It tests how courts police themselves when top judges are involved.",
    "sources": [
     {
+     "name": "ABC News",
+     "url": "https://abcnews.com/US/wireStory/arkansas-supreme-court-suspends-chief-justice-amid-fallout-139020980"
+    },
+    {
      "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/17/us/politics/epstein-files-trump-veto-bill-congress.html"
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/17/trump-vetoes-epstein-files-bill-what-happens-next?traffic_source=rss"
-    },
-    {
-     "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/videos/cv0l33067j22o?at_medium=RSS&at_campaign=rss"
+     "url": "https://www.nytimes.com/2026/12/17/us/arkansas-supreme-court-suspend-chief-justice-karen-baker.html"
     }
    ],
-   "time": "2026-12-17T11:17:26+00:00"
+   "time": "2026-12-18T07:26:33+00:00"
   },
   {
    "id": "us-2",
    "topic": "us",
-   "headline": "Supreme Court to weigh state bans on large gun magazines",
-   "summary": "The justices will decide whether the Second Amendment bars states from restricting magazines that hold more than 10 rounds.",
-   "why": "The ruling could reshape gun laws across many states.",
+   "headline": "Richard Glossip gets time served and probation",
+   "summary": "An Oklahoma judge credited Glossip for years already served in the 1997 motel owner killing and suspended the rest of a 35-year sentence, so he will not return to prison.",
+   "why": "",
    "sources": [
     {
-     "name": "ABC News",
-     "url": "https://abcnews.com/US/wireStory/supreme-court-weigh-state-bans-large-capacity-magazines-138975805"
-    },
-    {
      "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/16/us/politics/supreme-court-high-capacity-gun-magazines.html"
+     "url": "https://www.nytimes.com/2026/12/17/us/richard-glossip-death-row-inmate-sentence.html"
     },
     {
      "name": "CBS News",
-     "url": "https://www.cbsnews.com/news/supreme-court-new-jersey-large-capacity-magazines-10-rounds/"
+     "url": "https://www.cbsnews.com/news/oklahoma-richard-glossip-brink-execution-3-times-hearing/"
     }
    ],
-   "time": "2026-12-16T17:13:29+00:00"
-  },
-  {
-   "id": "us-5",
-   "topic": "us",
-   "headline": "House rejects defense policy bill, 216 to 205",
-   "summary": "The House voted down the $1.15 trillion defense bill amid Democratic and conservative Republican opposition, including over Iran war spending. It has passed every year since 1961.",
-   "why": "Failure would be unprecedented and complicates military funding.",
-   "sources": [
-    {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/16/us/politics/house-defense-bill-senate-iran.html"
-    },
-    {
-     "name": "The Guardian",
-     "url": "https://www.theguardian.com/us-news/2026/dec/17/us-house-rejects-defense-policy-bill-raising-prospect-of-its-first-ever-failure"
-    }
-   ],
-   "time": "2026-12-17T07:34:00+00:00"
+   "time": "2026-12-18T03:46:34+00:00"
   },
   {
    "id": "politics-1",
    "topic": "politics",
-   "headline": "Supreme Court to hear Trump's appeal of Carroll verdict",
-   "summary": "The court will review the Justice Department's appeal of an $83.3 million defamation judgment won by writer E. Jean Carroll against President Trump.",
-   "why": "",
+   "headline": "Congress overrides Trump veto on Epstein files bill",
+   "summary": "Congress overwhelmingly overrode Trump's veto, turning the second Epstein files bill into law. Trump says he has nothing to hide, and the release of files could take a while.",
+   "why": "It forces the release of remaining Justice Department Epstein records.",
    "sources": [
     {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss"
+    },
+    {
      "name": "NPR",
-     "url": "https://www.npr.org/2026/12/16/nx-s1-6081351/e-jean-carroll-trump-defamation-supreme-court"
+     "url": "https://www.npr.org/2026/12/17/nx-s1-6083878/donald-trump-jeffrey-epstein-transparency"
+    },
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/17/us/epstein-files-release.html"
+    }
+   ],
+   "time": "2026-12-18T10:44:25+00:00"
+  },
+  {
+   "id": "politics-5",
+   "topic": "politics",
+   "headline": "Blanche says DOJ will challenge new Epstein law in court",
+   "summary": "Attorney General Todd Blanche said the Justice Department will fight the new Epstein files law in court. Epstein victims separately sued to slow the release of more files.",
+   "why": "Litigation could delay disclosure.",
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/17/us/politics/epstein-bill-trump-veto-blanche-court.html"
     },
     {
      "name": "CBS News",
-     "url": "https://www.cbsnews.com/news/supreme-court-trump-e-jean-carroll/"
+     "url": "https://www.cbsnews.com/news/blanche-says-justice-department-will-challenge-new-epstein-files-bill-in-court/"
     },
     {
-     "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss"
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/us-news/live/2026/dec/17/donald-trump-vote-epstein-files-congress-reaction-howard-lutnick-ai-latest-news-updates"
     }
    ],
-   "time": "2026-12-16T23:27:39+00:00"
+   "time": "2026-12-18T02:51:37+00:00"
   },
   {
    "id": "politics-2",
    "topic": "politics",
-   "headline": "National Park Service to allow guns in public facilities",
-   "summary": "New rules effective Wednesday cover spaces such as visitor centers and exhibit halls. Application will depend on federal, state and local laws.",
-   "why": "Affects anyone visiting national parks.",
-   "sources": [
-    {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/16/us/national-parks-facilities-firearms.html"
-    },
-    {
-     "name": "CBS News",
-     "url": "https://www.cbsnews.com/news/national-park-service-will-allow-visitors-carry-guns-public-facilities/"
-    }
-   ],
-   "time": "2026-12-17T03:35:06+00:00"
-  },
-  {
-   "id": "politics-4",
-   "topic": "politics",
-   "headline": "Ethics panel recommends censure of Rep. Henry Cuellar",
-   "summary": "The House ethics committee concluded the Texas Democrat took hundreds of thousands of dollars in impermissible payments from foreign entities. It recommended a censure vote and a fine of more than $600,000.",
-   "why": "",
+   "headline": "Lutnick deflects blame in combative Senate hearing on Nvidia",
+   "summary": "The commerce secretary defended his handling of Nvidia chip sales and said he expects former Megaspeed executive Alice Huang to be indicted soon. Senators from both parties pressed him, and Blanche said he knew of no imminent charges.",
+   "why": "It bears on U.S. chip export controls and the Cabinet's accountability.",
    "sources": [
     {
      "name": "NPR",
-     "url": "https://www.npr.org/2026/12/16/nx-s1-6081614/henry-cuellar-house-ethics-committee"
+     "url": "https://www.npr.org/2026/12/17/nx-s1-6078568/takeaways-lutnick-commerce-senate-nvidia"
     },
     {
-     "name": "Texas Public Radio | TPR",
-     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPdjk4N3VqLWw5T0hDT3hMQmpKYmcxTDhZUUlyZm1rNVFGcUphZTZBS3FKbm5oZHRReHJzSE5uRGY2bzhJazlYLS1iaGV2WEFOak80NmctNkVPR2FaWjhOYk1jczdJRU4xbGhMdlV6WDFiQUE4RkFQN2d3Yy1HT1pMMlh2Tnd4UmhmR2s4bWRSWGFHOVFJUWkwLVJTT0VlOEVKUkxETVdGdDlIdUZ1MmpfRGJEdFFEZFp0Nkp2NUNqalJJYzVBWkZNUzRLSDdNckJ0c0dr?oc=5"
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/live-updates/howard-lutnick-senate-hearing-nvidia-chips-jensen-huang/"
+    },
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/17/technology/howard-lutnick-megaspeed-nvidia-testimony-takeaways.html"
     }
    ],
-   "time": "2026-12-17T03:58:43+00:00"
+   "time": "2026-12-18T02:34:47+00:00"
   },
   {
    "id": "world-1",
    "topic": "world",
-   "headline": "Israeli fire kills four UN peacekeepers in Syria",
-   "summary": "The Israeli military said it inadvertently struck a UN post with artillery in southern Syria, killing four Nepalese peacekeepers and wounding 10 UN staff. The new Israeli PM ordered an investigation.",
-   "why": "",
+   "headline": "Egypt to train new Gaza police force under Board of Peace deal",
+   "summary": "Trump's Board of Peace and a U.S.-backed Palestinian administration signed a deal with Egypt to train a civilian police force for Gaza.",
+   "why": "It is a step toward replacing Hamas rule with new security arrangements.",
    "sources": [
     {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/17/strike-on-un-peacekeepers-why-are-israeli-troops-in-syria?traffic_source=rss"
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/17/gaza-police-egypt-trump"
     },
     {
      "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss"
+     "url": "https://www.bbc.co.uk/news/articles/ckg5rrpvl33go?at_medium=RSS&at_campaign=rss"
     },
     {
      "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/16/world/middleeast/israel-un-peacekeepers-syria.html"
+     "url": "https://www.nytimes.com/2026/12/17/world/middleeast/gaza-police-board-of-peace-israel.html"
     }
    ],
-   "time": "2026-12-17T10:07:29+00:00"
+   "time": "2026-12-18T02:02:10+00:00"
+  },
+  {
+   "id": "world-2",
+   "topic": "world",
+   "headline": "Ukraine strikes Russian bridge to Crimea",
+   "summary": "A Moscow-installed official said Ukraine hit the key bridge linking Russia to Crimea. Train services were temporarily suspended, and the extent of damage is unclear.",
+   "why": "",
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/18/ukraine-strikes-key-bridge-that-connects-russia-with-crimea?traffic_source=rss"
+    }
+   ],
+   "time": "2026-12-18T10:55:10+00:00"
   },
   {
    "id": "world-3",
    "topic": "world",
-   "headline": "Philippine VP Sara Duterte convicted, banned from office",
-   "summary": "Senators found Vice President Sara Duterte guilty of amassing unexplained wealth, removing her from office and permanently banning her from politics.",
-   "why": "She was a front-runner for the next presidency.",
-   "sources": [
-    {
-     "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/17/world/asia/philippines-sara-duterte-vice-president-impeachment-vote.html"
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/filipino-senator-casts-decisive-vote-in-sara-duterte-impeachment?traffic_source=rss"
-    }
-   ],
-   "time": "2026-12-17T11:20:14+00:00"
-  },
-  {
-   "id": "world-5",
-   "topic": "world",
-   "headline": "Cuba to free over 700 prisoners amid U.S. pressure",
-   "summary": "Havana says it will release more than 700 prisoners before Christmas as U.S. pressure grows and speculation rises about possible military action.",
+   "headline": "ICC unseals arrest warrants for two Venezuelan officials",
+   "summary": "The International Criminal Court unsealed warrants for two senior Venezuelan security officials over alleged crimes against humanity under Maduro. The warrants were issued before the U.S. operation that deposed him.",
    "why": "",
    "sources": [
     {
-     "name": "NPR",
-     "url": "https://www.npr.org/2026/12/17/nx-s1-6081561/amid-u-s-pressure-cuba-agrees-to-release-over-700-prisoners"
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/17/icc-warrants-venezuela"
     },
-    {
-     "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/cqvg200n0877o?at_medium=RSS&at_campaign=rss"
-    }
-   ],
-   "time": "2026-12-17T09:21:11+00:00"
-  },
-  {
-   "id": "tech-3",
-   "topic": "tech",
-   "headline": "Google to pay $1 billion in FTC kids' privacy settlement",
-   "summary": "Google will also let students use its search tools without AI features under the settlement with the Federal Trade Commission.",
-   "why": "Affects children's data protections and school search tools.",
-   "sources": [
     {
      "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/16/technology/google-search-ai-schools.html"
-    },
-    {
-     "name": "CBS News",
-     "url": "https://www.cbsnews.com/news/google-ftc-settlement-1-billion-kids-privacy-schools-ai-search/"
+     "url": "https://www.nytimes.com/2026/12/17/world/americas/icc-arrest-warrants-venezuela.html"
     }
    ],
-   "time": "2026-12-16T20:56:02+00:00"
-  },
-  {
-   "id": "tech-4",
-   "topic": "tech",
-   "headline": "TikTok fined €1.9bn in EU over addictive features",
-   "summary": "European regulators told TikTok to stop 'addictive features.' The company strongly disagrees and plans to appeal.",
-   "why": "A record fine that could change how apps are designed for young users.",
-   "sources": [
-    {
-     "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss"
-    }
-   ],
-   "time": "2026-12-17T11:38:23+00:00"
+   "time": "2026-12-17T19:21:42+00:00"
   },
   {
    "id": "tech-1",
    "topic": "tech",
-   "headline": "States sue OpenAI, Anthropic, Google over AI risks",
-   "summary": "A group of states led by New Mexico asked a federal court to force AI firms to develop the technology more safely, comparing it to nuclear weapons.",
+   "headline": "Lutnick Obfuscates Over Ways Megaspeed Was Blocked From Chips",
+   "summary": "President Trump’s Commerce Secretary Howard Lutnick was in the Senate hot seat on Thursday, deflecting blame for how Nvidia got hold of high-tech Nvidia AI chips. Weijia Jiang has more.",
    "why": "",
    "sources": [
     {
      "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/16/technology/ai-lawsuit-states-new-mexico.html"
+     "url": "https://www.nytimes.com/2026/12/17/technology/lutnick-testimony-nvidia-chip-sales-china.html"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/video/lutnick-struggles-to-answer-why-commerce-department-did-not-ban-megaspeed-from-buying-chips-earlier/"
+    }
+   ],
+   "time": "2026-12-18T00:35:40+00:00"
+  },
+  {
+   "id": "tech-2",
+   "topic": "tech",
+   "headline": "Netflix will stream the World Cup in 2030 and 2034",
+   "summary": "Netflix is the official home of the next two World Cups. The company announced today that it has landed the exclusive English and Spanish broadcast rights in the US for the 2030 and 2034 men's World Cup events.",
+   "why": "",
+   "sources": [
+    {
+     "name": "The Verge",
+     "url": "https://www.theverge.com/streaming/1058778/netflix-world-cup-broadcast-rights-2030-2034"
     },
     {
      "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss"
+     "url": "https://www.bbc.co.uk/sport/football/articles/cmy9771elvwjo?at_medium=RSS&at_campaign=rss"
     }
    ],
-   "time": "2026-12-17T01:19:32+00:00"
+   "time": "2026-12-17T23:09:32+00:00"
   },
   {
-   "id": "science-7",
-   "topic": "science",
-   "headline": "New maternity billing system starts Jan. 1",
-   "summary": "A switch to à la carte maternity billing may mean more copayments and higher out-of-pocket costs for expectant patients.",
-   "why": "Could raise costs for families expecting a baby.",
+   "id": "tech-3",
+   "topic": "tech",
+   "headline": "California cops arrest cargo thieves accused of stealing Nvidia chips worth $200M",
+   "summary": "Cade Metz, a technology reporter for The New York Times, explains how Nvidia chips originally built to render graphics in video games have become critical to the artificial intelligence revolution.",
+   "why": "",
    "sources": [
     {
-     "name": "NPR",
-     "url": "https://www.npr.org/2026/12/16/nx-s1-6072178/health-insurance-pregnancy-birth-costs-affordability"
+     "name": "Ars Technica",
+     "url": "https://arstechnica.com/tech-policy/2026/12/california-cops-arrest-cargo-thieves-accused-of-stealing-nvidia-chips-worth-200m/"
+    },
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/video/business/100000011327119/nvidia-chips-ai.html"
     }
    ],
-   "time": "2026-12-16T16:32:04+00:00"
+   "time": "2026-12-17T17:13:49+00:00"
   },
   {
    "id": "science-1",
    "topic": "science",
-   "headline": "Why Are Nvidia’s Chips So Important to the A.I. Race?",
-   "summary": "The cable, which says there is evidence that at least $1.2 billion of chips and hardware had been diverted to China, comes as Commerce Secretary Howard Lutnick prepares to testify before the Senate Thursday.",
+   "headline": "An mRNA Vaccine Shows Promise for Bladder Cancer",
+   "summary": "Merck and Moderna said they were so encouraged by an early analysis of a clinical trial that they would expand their research into more cancer types.",
    "why": "",
    "sources": [
     {
      "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/16/science/nvidia-chips-ai-race.html"
-    },
-    {
-     "name": "CBS News",
-     "url": "https://www.cbsnews.com/news/state-department-warning-nvidia-chips-industrial-scale-diversion/"
+     "url": "https://www.nytimes.com/2026/12/17/business/mrna-cancer-vaccine-bladder-merck-moderna.html"
     }
    ],
-   "time": "2026-12-17T00:32:09+00:00"
+   "time": "2026-12-17T16:41:05+00:00"
   },
   {
    "id": "science-2",
    "topic": "science",
-   "headline": "Why it matters that 2026 will become UK's warmest year on record",
-   "summary": "The Met Office have said we should expect hotter summers, more frequent heatwaves and more record-breaking temperatures in the coming years.",
+   "headline": "Chimp Once Rescued From a Lab Is First to Receive a Pacemaker",
+   "summary": "Once rescued from a lab, the 35-year-old chimp developed a serious heart rhythm disorder earlier this year. “He hasn’t skipped a beat,” a veterinarian said.",
    "why": "",
    "sources": [
     {
-     "name": "BBC",
-     "url": "https://www.bbc.co.uk/weather/articles/cmrlgy65j52zo?at_medium=RSS&at_campaign=rss"
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/17/science/chimpanzees-heart-pacemaker.html"
     }
    ],
-   "time": "2026-12-17T11:41:37+00:00"
+   "time": "2026-12-17T10:02:32+00:00"
+  },
+  {
+   "id": "science-3",
+   "topic": "science",
+   "headline": "'Walking soccer' keeps athletes on the field into old age",
+   "summary": "The sport, which has now caught on worldwide, is designed to reap all the benefits of soccer (the exercise, social connections, and fun) while minimizing the risk of injury.",
+   "why": "",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2026/12/17/nx-s1-6078883/walking-soccer-senior-athletes-old-age-movement-aging"
+    }
+   ],
+   "time": "2026-12-17T10:06:00+00:00"
   },
   {
    "id": "business-1",
    "topic": "business",
-   "headline": "Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress",
-   "summary": "It is likely to intensify scrutiny of Huang just weeks after he was reinstated as the AI giant's chief executive.",
+   "headline": "Elizabeth Holmes seeks to overturn fraud conviction saying evidence was concealed",
+   "summary": "Theranos founder was sentenced to more than 11 years in prison for defrauding investors of her blood-testing firm Elizabeth Holmes, the disgraced Theranos founder, is seeking to vacate her fraud conviction, alleging that prosecutors…",
    "why": "",
    "sources": [
     {
      "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss"
+     "url": "https://www.bbc.co.uk/news/articles/cqx2ee6evd8eo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/17/business/elizabeth-holmes-theranos-fraud-conviction-motion.html"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/us-news/2026/dec/17/elizabeth-holmes-seeks-to-vacate-conviction"
     }
    ],
-   "time": "2026-12-17T00:18:13+00:00"
+   "time": "2026-12-18T07:48:21+00:00"
   },
   {
    "id": "business-2",
    "topic": "business",
-   "headline": "A blue 5-gallon bucket went viral over the weekend. Yep, a bucket",
-   "summary": "When 26-year-old Carter Nelson's dad saw a problem with the classic 5-gallon bucket, Nelson, an entrepreneur in Minneapolis, got to work. He designed a new one — and now, social media can't get enough.",
+   "headline": "The EU fines TikTok $2 billion over its 'addictive' design",
+   "summary": "European Union digital regulators hit TikTok with a record fine of 1.9 billion euros ($2 billion) and demanded changes such as removing infinite scroll and autoplay.",
    "why": "",
    "sources": [
     {
      "name": "NPR",
-     "url": "https://www.npr.org/2026/12/16/nx-s1-6079958/bucket-viral-bluesky-multipail"
+     "url": "https://www.npr.org/2026/12/17/g-s1-160040/eu-fines-tiktok"
+    },
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/17/business/tiktok-europe-fine-addictive-design.html"
     }
    ],
-   "time": "2026-12-16T18:37:36+00:00"
+   "time": "2026-12-17T22:09:22+00:00"
   },
   {
    "id": "business-3",
    "topic": "business",
-   "headline": "Poundland rescued in last-minute deal that will save more than 10,000 jobs",
-   "summary": "The deal comes after weeks of uncertainty for the discount retailer, which has about 600 stores in the UK and Ireland.",
+   "headline": "Japan lifts interest rate again, ending the year with most hikes since 1989",
+   "summary": "The move is the third time the BoJ has lifted borrowing costs this year as it grapples with controlling inflation.",
    "why": "",
    "sources": [
     {
      "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo?at_medium=RSS&at_campaign=rss"
+     "url": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/economy/2026/12/18/japan-hikes-interest-rates-to-highest-level-since-1995?traffic_source=rss"
     }
    ],
-   "time": "2026-12-17T11:28:58+00:00"
+   "time": "2026-12-18T08:44:43+00:00"
   },
   {
    "id": "sports-1",
    "topic": "sports",
-   "headline": "CFP to forfeit Texas Tech, send Miami to quarterfinals if ineligible QB Thomas Castellanos plays",
-   "summary": "Texas Tech will forfeit its playoff game against Miami if QB Thomas Castellanos plays while ineligible, AP source says",
+   "headline": "Endrick reveals he wants to leave Real Madrid",
+   "summary": "MADRID (AP) — Real Madrid forward Endrick says he wants to leave the club in search of more playing time.The 20-year-old Endrick made his intention to seek a move to another club in the January transfer market public after he played his first full game of the season on Thursday.",
    "why": "",
    "sources": [
     {
-     "name": "CBS Sports",
-     "url": "https://www.cbssports.com/college-football/news/cfp-forfeit-texas-tech-miami-ineligible-thomas-castellanos/"
+     "name": "The Independent",
+     "url": "https://sports.yahoo.com/soccer/articles/endrick-reveals-wants-leave-real-113503609.html"
     },
     {
-     "name": "ABC News",
-     "url": "https://abcnews.com/US/wireStory/texas-tech-forfeit-playoff-game-miami-qb-thomas-138989245"
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/sport/football/articles/c64gnn74r9y3o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "CBS Sports",
+     "url": "https://www.cbssports.com/soccer/news/endrick-says-he-wants-to-leave-real-madrid-but-will-jose-mourinho-let-him-whats-next-in-the-transfer-saga/"
     }
    ],
-   "time": "2026-12-17T07:44:36+00:00"
+   "time": "2026-12-18T11:35:03+00:00"
   },
   {
    "id": "sports-2",
    "topic": "sports",
-   "headline": "Endrick, Pitarch to start | Predicted Real Madrid line-up against Real Avila",
-   "summary": "Real Madrid will face off against Real Avila in the Round of 32 of the 2026/27 Copa del Rey, aiming to secure their place in the next stage of the competition.This will be the Spanish capital giants��",
+   "headline": "Texas Tech QB Thomas Castellanos cleared to play through College Football Playoff after judge grants TRO",
+   "summary": "23-year-old Texas Tech quarterback Thomas Castellanos is suing the NCAA to get back on the field before the college football playoffs begin this weekend. Jason Allen has more.",
    "why": "",
    "sources": [
     {
-     "name": "Madrid Voice Articles",
-     "url": "https://sports.yahoo.com/soccer/articles/endrick-pitarch-start-predicted-real-112800529.html"
+     "name": "CBS Sports",
+     "url": "https://www.cbssports.com/college-football/news/thomas-castellanos-eligible-cfp-texas-tech-miami-tro/"
     },
     {
-     "name": "Madrid Universal",
-     "url": "https://sports.yahoo.com/soccer/articles/endrick-trent-start-4-4-112000790.html"
+     "name": "ABC News",
+     "url": "https://abcnews.com/US/wireStory/texas-judge-clears-texas-tech-qb-thomas-castellanos-139017761"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/video/why-texas-tech-quarterback-is-suing-ncaa-play-college-football-playoffs/"
     }
    ],
-   "time": "2026-12-17T11:28:00+00:00"
+   "time": "2026-12-18T07:28:22+00:00"
   },
   {
    "id": "sports-3",
    "topic": "sports",
-   "headline": "Earps saves five penalties in London City shootout win",
-   "summary": "Former England goalkeeper Mary Earps saves five penalties in a shootout to help London City Lionesses beat Bristol City in the Women's Players Cup.",
+   "headline": "'We need to respect the rules!' - Mauricio Pochettino issues disciplinary warning to Marcus Rashford after nightclub visit as Man Utd relegation fears grow",
+   "summary": "Manchester United manager Mauricio Pochettino has addressed Marcus Rashford’s decision to visit a London nightclub in the early hours of Monday morning.",
    "why": "",
    "sources": [
     {
      "name": "BBC",
-     "url": "https://www.bbc.co.uk/sport/football/articles/c623jjm2lgy8o?at_medium=RSS&at_campaign=rss"
+     "url": "https://www.bbc.co.uk/sport/football/articles/cm4gnnn93nzgo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "GOAL.com",
+     "url": "https://sports.yahoo.com/soccer/articles/respect-rules-mauricio-pochettino-issues-113719100.html"
     }
    ],
-   "time": "2026-12-17T11:37:37+00:00"
+   "time": "2026-12-18T11:37:55+00:00"
   },
   {
    "id": "culture-1",
    "topic": "culture",
-   "headline": "He created a homeschooling empire. Then came the abuse allegations",
-   "summary": "Bill Gothard, who died on December 15, resigned 12 years ago in the wake of abuse allegations, though he never faced criminal charges.",
+   "headline": "The best movies and TV of the year, picked for you by NPR critics",
+   "summary": "Whether you plan to head to a cinema or binge from your couch — feasting on ancient myths, unconventional docs, or streamable passions — we've got you covered.",
    "why": "",
    "sources": [
     {
      "name": "NPR",
-     "url": "https://www.npr.org/2026/12/17/nx-s1-6081096/he-created-a-homeschooling-empire-then-came-the-abuse-allegations"
+     "url": "https://www.npr.org/2026/12/17/nx-s1-5929439/best-movies-tv-2026"
     },
     {
-     "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/c84gnvkrqzkqo?at_medium=RSS&at_campaign=rss"
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/18/movies/new-movies-this-week-critics.html"
     }
    ],
-   "time": "2026-12-17T10:00:00+00:00"
+   "time": "2026-12-18T10:02:44+00:00"
   },
   {
    "id": "culture-2",
    "topic": "culture",
-   "headline": "US prosecutors re-file child sex abuse charges against actor Timothy Busfield",
-   "summary": "A judge in New Mexico had dismissed the charges against the actor and director after finding flaws in how the case had been presented to a grand jury.",
+   "headline": "Suspect Asked ChatGPT for Help Before Rihanna Shooting, Court Records Say",
+   "summary": "Ivanna Ortiz, deemed mentally competent to stand trial, allegedly held a view that Rihanna was being led by Satan The woman accused of shooting at Rihanna’s Los Angeles home this March sought advice from ChatGPT beforehand on how to…",
    "why": "",
    "sources": [
     {
-     "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/cr1ewx1n0ejvo?at_medium=RSS&at_campaign=rss"
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/17/arts/music/rihanna-shooting-chatgpt-suspect.html"
     },
     {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/15/arts/television/timothy-busfield-child-sexual-abuse-charges.html"
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/music/2026/dec/17/rihanna-asap-rocky-home-shooting-chatgpt"
     }
    ],
-   "time": "2026-12-16T21:31:56+00:00"
+   "time": "2026-12-18T04:07:05+00:00"
   },
   {
    "id": "culture-3",
    "topic": "culture",
-   "headline": "BBC board discussing £150 licence fee plan as director general welcomes 'clarity'",
-   "summary": "BBC director general Matt Brittin welcomed the plan saying the BBC now needed to \"reinvent\" how it delivered for the public.",
+   "headline": "A Dunesday primer: Your guide to the new 'Dune' and 'Avengers' movies",
+   "summary": "What are they even about? Which is better? Let critic Glen Weldon guide you through this weekend's blockbuster face-off.",
    "why": "",
    "sources": [
     {
-     "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/cqpv99ky8l7vo?at_medium=RSS&at_campaign=rss"
+     "name": "NPR",
+     "url": "https://www.npr.org/2026/12/18/nx-s1-6071888/dune-part-three-avengers-doomsday-dunesday-guide"
     }
    ],
-   "time": "2026-12-17T10:52:03+00:00"
+   "time": "2026-12-18T10:00:00+00:00"
   }
  ],
  "weather": {
   "location": "San Antonio, TX",
   "today": {
-   "date": "2026-12-17",
+   "date": "2026-12-18",
    "emoji": "☁️",
    "desc": "Cloudy",
-   "summary": "Cloudy today, with a high of 63° and a low of 43°. No rain expected.",
-   "high": 63,
-   "low": 43,
+   "summary": "Cloudy today, with a high of 68° and a low of 39°. No rain expected. Big swing from morning to afternoon, so dress in layers.",
+   "high": 68,
+   "low": 39,
    "rain": 0,
-   "feels_high": 58,
-   "feels_low": 37,
+   "feels_high": 62,
+   "feels_low": 34,
    "precip_in": 0,
-   "wind": 12,
-   "gust": 28,
+   "wind": 11,
+   "gust": 20,
    "uv": 4,
    "sunrise": "7:22 AM",
    "sunset": "5:38 PM",
    "slots": [
     {
      "label": "Morning",
-     "temp": 44,
+     "temp": 40,
      "emoji": "☁️",
      "desc": "Cloudy",
      "rain": 0
     },
     {
      "label": "Midday",
-     "temp": 59,
+     "temp": 62,
      "emoji": "☁️",
      "desc": "Cloudy",
      "rain": 0
     },
     {
      "label": "Afternoon",
-     "temp": 63,
+     "temp": 67,
      "emoji": "☁️",
      "desc": "Cloudy",
      "rain": 0
     },
     {
      "label": "Evening",
-     "temp": 50,
+     "temp": 55,
      "emoji": "☁️",
      "desc": "Cloudy",
      "rain": 0
@@ -686,60 +692,60 @@
   },
   "days": [
    {
-    "date": "2026-12-18",
-    "emoji": "☁️",
-    "desc": "Cloudy",
-    "high": 66,
-    "low": 38,
-    "rain": 0
-   },
-   {
     "date": "2026-12-19",
     "emoji": "☁️",
     "desc": "Cloudy",
-    "high": 62,
-    "low": 45,
-    "rain": 1
+    "high": 64,
+    "low": 36,
+    "rain": 4
    },
    {
     "date": "2026-12-20",
     "emoji": "🌦️",
     "desc": "Light drizzle",
-    "high": 58,
-    "low": 48,
-    "rain": 22
+    "high": 62,
+    "low": 51,
+    "rain": 23
    },
    {
     "date": "2026-12-21",
-    "emoji": "🌦️",
-    "desc": "Showers",
-    "high": 67,
-    "low": 57,
-    "rain": 19
+    "emoji": "🌫️",
+    "desc": "Foggy",
+    "high": 74,
+    "low": 56,
+    "rain": 24
    },
    {
     "date": "2026-12-22",
     "emoji": "🌦️",
     "desc": "Drizzle",
-    "high": 78,
-    "low": 55,
-    "rain": 3
+    "high": 80,
+    "low": 56,
+    "rain": 8
    },
    {
     "date": "2026-12-23",
     "emoji": "🌦️",
-    "desc": "Light drizzle",
-    "high": 65,
-    "low": 44,
-    "rain": 13
+    "desc": "Showers",
+    "high": 66,
+    "low": 46,
+    "rain": 17
    },
    {
     "date": "2026-12-24",
     "emoji": "☁️",
     "desc": "Cloudy",
-    "high": 54,
-    "low": 38,
-    "rain": 4
+    "high": 57,
+    "low": 43,
+    "rain": 0
+   },
+   {
+    "date": "2026-12-25",
+    "emoji": "☀️",
+    "desc": "Clear",
+    "high": 61,
+    "low": 41,
+    "rain": 0
    }
   ]
  }

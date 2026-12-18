@@ -1,8 +1,8 @@
 {
- "date": "2026-12-17",
- "generated_at": "2026-12-17T11:44:49+00:00",
- "url": "https://cdn.jsdelivr.net/gh/croyal008/daily-brief@99225e926312d1c905f92667b72a00a3aa7b9dee/brief-20261217-1147.mp3",
- "duration": 345.6,
+ "date": "2026-12-18",
+ "generated_at": "2026-12-18T11:44:55+00:00",
+ "url": "https://cdn.jsdelivr.net/gh/croyal008/daily-brief@fd6878541d0388f2207b7bc3b875cd1e8fe5879a/brief-20261218-1147.mp3",
+ "duration": 348.2,
  "voice": "Azure en-US-Phoebe:DragonHDOmniLatestNeural",
  "style": "host",
  "chapters": [
@@ -11,78 +11,85 @@
    "label": "Intro",
    "sid": null,
    "topic": null,
-   "text": "Happy Thursday, December 17th. The Spurs are rolling, Congress is fighting over Epstein files again, and the internet has fallen in love with a bucket. Let's get into it."
+   "text": "Happy Friday, it's December 18th. Congress embarrassed the president, a Senate hearing turned into a chip-smuggling soap opera, and the Spurs are back on the floor tonight. Let's get into it."
   },
   {
-   "t": 9.9,
+   "t": 11.85,
    "label": "🌤️ Weather",
    "sid": null,
    "topic": "weather",
-   "text": "San Antonio is cloudy and dry today. It starts at 44, hits 59 by midday and tops out at 63, then drops to 50 by evening. Wind gusts up to 28, so it feels more like 37 to 58. Bring a jacket. Friday is 66, then drizzle shows up Sunday, showers Monday, and Tuesday jumps to 78."
+   "text": "San Antonio starts the day around 40 and climbs to a high of 68, so dress in layers. It's cloudy, no rain, and it feels more like 34 in the morning. Midday is a pleasant 62, then it cools to 55 by evening. Saturday dips to 64. Sunday brings light drizzle, then it warms up fast: 74 Monday, 80 Tuesday."
   },
   {
-   "t": 30.1,
+   "t": 33.15,
    "label": "🏆 My Teams",
-   "sid": "team-san-antonio-spurs",
+   "sid": null,
    "topic": "myteams",
-   "text": "The Spurs went up to Toronto and beat the Raptors, 106 to 93. That's six straight wins, and they're 23 and 5. Victor Wembanyama had 26 points, 16 rebounds and eight blocks. Eight blocks. The Raptors probably spent the flight home reconsidering every layup they've ever attempted."
+   "text": "The Spurs are 23 and 5 and host the Bulls tonight at 7 on DAZN SAS. Chicago is 11 and 15, so this is the kind of game a good team is supposed to just win. Let's see them do it."
   },
   {
-   "t": 47.9,
+   "t": 44.0,
+   "label": "🏛️ Politics",
+   "sid": "politics-1",
+   "topic": "politics",
+   "text": "Donald Trump vetoed a bill that forces the release of more Jeffrey Epstein files, and Congress overrode him within about a day. The House voted 415 to 5, and every one of the no votes was a Republican. The Senate went 98 to 1, with Alabama's Tommy Tuberville the lone holdout. Trump says he has nothing to hide, which is a bold thing to say right after vetoing a transparency act. He argues the bill puts victims' privacy at risk. Attorney General Todd Blanche says the Justice Department will fight parts of the law in court. The law lets members of Congress, state attorneys general and survivors sue if they think the department isn't complying. Within hours, survivors filed suits pressing the department to release more files and protect victims' identities. Don't expect the files tomorrow."
+  },
+  {
+   "t": 84.5,
+   "label": "🏛️ Politics",
+   "sid": "politics-2",
+   "topic": "politics",
+   "text": "Commerce Secretary Howard Lutnick got three-plus hours in the Senate hot seat over how advanced Nvidia chips ended up in China. Senators from both parties wanted to know why Megaspeed, a Singapore data center company accused of diverting chips to China, wasn't blacklisted until last month. Megaspeed denies wrongdoing. Lutnick came in combative and blamed other officials. He also said he expects a former Megaspeed executive, Alice Huang, to be indicted soon. Blanche said he knows of no imminent charges. Huang is the alleged Chinese spy Nvidia's CEO was accused of having an affair with, so export controls and pillow talk share a docket. Meanwhile, police in Fontana, California, recovered about 200 million dollars of stolen Nvidia chips from hijacked trucks. So some cops can track the chips."
+  },
+  {
+   "t": 128.15,
    "label": "🇺🇸 U.S.",
    "sid": "us-1",
    "topic": "us",
-   "text": "President Trump vetoed the second Epstein files bill, minutes before a midnight deadline. If he'd done nothing, it would have become law today. The bill passed the House with big bipartisan support. It would let state attorneys general challenge the Justice Department over withheld or redacted records, and give survivors more power to sue. Trump signed the first version in November. More than three million files have come out since, but millions more are still being held back. Trump appears in the released material, like old flight logs and news clippings, though he hasn't been accused of wrongdoing. Even some Republicans are unhappy about the veto. The House is voting this morning on whether to override it. So the man who signed the first one now wants to skip the sequel. Hollywood tells us those usually do worse anyway."
+   "text": "The Arkansas Supreme Court has suspended its own chief justice, Karen Baker. The backstory is a bar exam scandal. A former court official, Nancie Givens, is charged with tampering with dozens of exams over five years to lift failing scores. The court says one beneficiary was Baker's son, and Baker was supervising Givens at the time. Baker says she has nothing to hide and wants every justice investigated, herself included. The governor and attorney general want her to resign. Justice Rhonda Wood already said she'll step down in February. The court says it will appoint a special master and a special prosecutor. The people who decide what the law means are now fighting over who gets to investigate whom."
   },
   {
-   "t": 88.1,
-   "label": "💼 Business (light)",
-   "sid": "business-1",
-   "topic": "business",
-   "text": "Nvidia CEO Jensen Huang is back in the news, and not for graphics cards. He resigned in November over an affair with an alleged Chinese spy, then got reinstated a few weeks ago. Now it turns out that in a classified House Intelligence hearing last week, he admitted to sexual relations with more foreign nationals than he'd previously acknowledged. Reportedly the question came from Representative Elise Stefanik, who asked how many countries the women were from. People in the room reacted strongly, and Huang stayed vague. Some think he didn't know what the committee already knew. His spokesperson says his earlier testimony, that there were no other affairs with foreign nationals after January 2023, was accurate. Export controls have been a big theme at that company. Just not the kind anyone meant."
+   "t": 166.2,
+   "label": "🇺🇸 U.S.",
+   "sid": "us-2",
+   "topic": "us",
+   "text": "Richard Glossip is done with prison. An Oklahoma judge sentenced him to time served and probation for the 1997 killing of motel owner Barry Van Treese. Glossip is 63 and has spent nearly half his life locked up. He was given nine execution dates and served three last meals. At one point a mix-up with an execution drug is the only reason he lived. The U.S. Supreme Court threw out his murder conviction last year. He then pleaded guilty to a lesser accessory charge, and the judge suspended the rest of a 35-year sentence. The state's key witness, motel handyman Justin Sneed, admitted to the killing and got life. He said Glossip promised to pay him ten thousand dollars. Glossip has always said he had no part in the killing."
   },
   {
-   "t": 128.75,
+   "t": 207.6,
    "label": "🏈 Sports",
-   "sid": "sports-1",
+   "sid": "sports-2",
    "topic": "sports",
-   "text": "College football's playoff just got a legal soap opera. Texas Tech quarterback Thomas Castellanos was one of 38 players cleared for a fifth season by a Kentucky court injunction. That injunction was dissolved Tuesday, so he's ineligible. Texas Tech, the number ten seed, plays number seven Miami Saturday at 7:30 Eastern in Miami Gardens. The playoff committee says that if Castellanos takes a single snap, Tech forfeits, and Miami moves on to face number two Utah. Texas Tech's board chairman, Cody Campbell, said this just means they'll add another lawsuit to the pile. His lawyers are preparing to seek a restraining order in Lubbock. So the quarterback's availability for the playoffs might be decided by a judge, not a coach. Welcome to modern college football, where the roster has a docket number."
+   "text": "Texas Tech quarterback Thomas Castellanos is playing Saturday in the College Football Playoff against Miami, thanks to a judge in Lubbock. A Kentucky judge sided with the NCAA this week and made him ineligible. The playoff said Tech would forfeit if he played. Then a Texas judge granted him a temporary restraining order. It's his third one. His season has been a stop-and-start run through the court system. He took over as the starter after the loss to Cincinnati, and Tech's athletic director says he belongs on the field. The sport's real depth chart is now the court docket."
   },
   {
-   "t": 171.9,
-   "label": "💼 Business (light)",
-   "sid": "business-2",
-   "topic": "business",
-   "text": "The internet has a new obsession, and it's a five-gallon bucket. The MultiPail, from twenty-six-year-old Minneapolis entrepreneur Carter Nelson, went viral on Bluesky over the weekend. The idea came from his dad. It has six upgrades: a dustpan, a paint tray, a pour spout, a better grip on the bottom, measurements inside and out, and airflow so stacked buckets don't get stuck together. It costs eleven ninety-nine, and Nelson says it's sold well over ten thousand in a few days. He claims it's the first real improvement to the standard bucket in at least 45 years, though NPR couldn't verify that. Jon Cryer chimed in that Nelson should be richer than Elon Musk. Nelson says he's not a millionaire yet. Bluesky, a place that agrees on nothing, united behind a bucket."
-  },
-  {
-   "t": 214.45,
+   "t": 238.3,
    "label": "💻 Tech",
-   "sid": "tech-4",
+   "sid": "tech-2",
    "topic": "tech",
-   "text": "The European Union just fined TikTok 1.91 billion euros and told it to get rid of addictive features like infinite scroll. The European Commission says TikTok broke the Digital Services Act, which makes big platforms assess and reduce risks to users' mental and physical health. One of the commissioners, Henna Virkkunen, said the app functions like a slot machine that even minors can use around the clock. The Commission also said TikTok's screen-time tools don't really help people manage their time. TikTok, which has 189 million users in the EU, strongly disagrees, calls it a political decision, and plans to appeal. It's a fair argument. It would be more convincing if you weren't watching it on your phone forty minutes past your bedtime."
+   "text": "Netflix just bought the next two men's World Cups in the U.S. It has exclusive English and Spanish rights to 2030 and 2034, all matches on every subscription tier. Reports say it's paying up to four billion dollars. It'll also stream the Women's World Cups in 2027 and 2031, and it's promising free watch parties in bars and restaurants. Fox, which used to hold the rights, complained that hiding the game behind a paywall hurts access. The 2030 tournament kicks off June 8th. Nothing says sudden-death penalty shootout like a buffering wheel."
   },
   {
-   "t": 254.1,
-   "label": "🌍 World",
-   "sid": "world-3",
-   "topic": "world",
-   "text": "In the Philippines, Vice President Sara Duterte has been convicted by the Senate of amassing unexplained wealth. She's removed from office and permanently barred from politics. Fifteen senators voted guilty, just enough for the two-thirds needed. Four voted not guilty, and one entered a mistrial vote counted as an abstention. She was the clear frontrunner for the 2028 presidential race, and there's no appeal under Philippine law. She's the first vice president ousted after an impeachment conviction. The president now nominates a replacement from Congress, and both chambers have to confirm. She's the daughter of former president Rodrigo Duterte, who is the main accused in a crimes against humanity case at the International Criminal Court. Four Duterte allies in the Senate weren't allowed to vote, including a former police chief wanted by that same court."
+   "t": 269.1,
+   "label": "🎬 Culture & Entertainment",
+   "sid": "culture-3",
+   "topic": "culture",
+   "text": "This weekend is Dunesday. Avengers: Doomsday and Dune: Part Three open in the same weekend, the first face-off this big since Barbenheimer. NPR's Glen Weldon says go with Doomsday on title alone, because Part Three sounds like a placeholder. He suggests Dune: Lorem Ipsum would've been more honest. Robert Downey Jr. plays Victor von Doom, a villain in a metal mask who talks about himself in the third person. Zendaya is back as Chani in Dune. Weldon's real advice for seeing both movies is to watch your fluid intake. Good luck."
   },
   {
-   "t": 297.6,
+   "t": 300.85,
    "label": "⚡ Quick hits",
    "sid": null,
    "topic": null,
-   "text": "Quick hits. The House voted down the 1.15 trillion dollar defense policy bill, 216 to 205, a bill that has passed every year since 1961. Democrats objected to Iran war spending and some Republicans to the price tag, but the Senate may try its version soon. The Supreme Court will hear a challenge to New Jersey's ban on magazines holding more than ten rounds. Israel says an artillery shell veered off target and killed four Nepalese UN peacekeepers in southern Syria, and the new prime minister ordered an investigation. Google agreed to a record one billion dollar settlement with the FTC over kids' privacy and will let schools turn off its AI search features. And in San Antonio, the city council is slowing down a proposed eight-liner gambling machine ban and will map where the machines are first."
+   "text": "San Antonio's City Council passed three resolutions opposing ICE, including one calling on Congress to abolish the agency, and asked for more info on police dealings with ICE. The Census Bureau says U.S. population growth was the slowest on record at 0.15 percent, with more people leaving than arriving for the first time in 72 years. The EU hit TikTok with a record 1.9 billion euro fine over addictive design and wants infinite scroll and autoplay changed. TikTok plans to appeal. Ukraine reportedly hit the bridge to Crimea again, a month after wrecking its road section, and train service was briefly suspended. And Real Madrid's Endrick says he wants out in January for more playing time."
   },
   {
-   "t": 342.0,
+   "t": 340.9,
    "label": "Wrapping up",
    "sid": null,
    "topic": null,
-   "text": "That's your Thursday. Go get your jacket, and I'll be back tomorrow."
+   "text": "That's your Friday. Layer up, watch the Spurs at seven, and if you see Dune and Avengers back to back, pace yourself. Talk tomorrow."
   }
  ],
- "backup_url": "https://github.com/croyal008/daily-brief/releases/download/podcast/brief-20261217-1147.mp3"
+ "backup_url": "https://github.com/croyal008/daily-brief/releases/download/podcast/brief-20261218-1147.mp3"
 }
