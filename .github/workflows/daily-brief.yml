@@ -14,6 +14,10 @@ on:
         description: "Record a new podcast episode too"
         type: boolean
         default: true
+      force:
+        description: "Build even if today's brief is already out"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -34,11 +38,14 @@ jobs:
       - id: check
         env:
           EVENT: ${{ github.event_name }}
+          FORCE: ${{ inputs.force }}
           BRIEF_TIMEZONE: ${{ vars.BRIEF_TIMEZONE }}
         run: |
           today=$(TZ="${BRIEF_TIMEZONE:-America/Chicago}" date +%F)
           have=$(python3 -c "import json; print(json.load(open('docs/data/latest.json')).get('date', ''))" 2>/dev/null || true)
-          if [ "$EVENT" = "schedule" ] && [ "$have" = "$today" ]; then
+          # Scheduled runs and outside timers (cron-job.org) skip if today's brief is out;
+          # a hand-started run with "force" always builds.
+          if [ "$FORCE" != "true" ] && [ "$have" = "$today" ]; then
             echo "Today's brief ($today) is already out; nothing to do."
             echo "run=false" >> "$GITHUB_OUTPUT"
           else
