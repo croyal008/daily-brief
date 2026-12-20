@@ -1,8 +1,8 @@
 {
- "date": "2026-12-19",
- "generated_at": "2026-12-19T11:44:40+00:00",
- "url": "https://cdn.jsdelivr.net/gh/croyal008/daily-brief@49ff215d286ff951ee313e76f94b9b9d8e7f00b6/brief-20261219-1147.mp3",
- "duration": 385.3,
+ "date": "2026-12-20",
+ "generated_at": "2026-12-20T11:43:49+00:00",
+ "url": "https://cdn.jsdelivr.net/gh/croyal008/daily-brief@4bea25af40b3aadde129aecdd6574d0fd6dd0843/brief-20261220-1145.mp3",
+ "duration": 325.0,
  "voice": "Azure en-US-Phoebe:DragonHDOmniLatestNeural",
  "style": "host",
  "chapters": [
@@ -11,85 +11,78 @@
    "label": "Intro",
    "sid": null,
    "topic": null,
-   "text": "Good morning, it's Saturday, December 19th. Big movie weekend, a soccer title in Canada, and a congressman with a closet full of cash. Let's get into it."
+   "text": "Happy Sunday, December 20th. Two of your teams play today, Congress did something after midnight, and a heckler found out what happens when the vice president calls your bluff. Let's get into it."
   },
   {
-   "t": 9.6,
-   "label": "🌤️ Weather",
-   "sid": null,
-   "topic": "weather",
-   "text": "San Antonio is cloudy and dry today, with a high of 66 and a low of 42. Zero percent chance of rain. It starts chilly at 43, warms to 61 by midday, then drops to 53 by evening. Wind gusts up to 23, so it feels more like 35 to 60. Grab a jacket. Monday and Tuesday turn warm and drizzly, topping out at 73 and 78, then Thursday cools back to 58."
-  },
-  {
-   "t": 34.3,
+   "t": 10.85,
    "label": "🏆 My Teams",
-   "sid": "team-san-antonio-spurs",
+   "sid": null,
    "topic": "myteams",
-   "text": "The Spurs got tripped up at home by the Bulls last night, 111 to 107. The best team in the league looked a little drowsy, which is how a Chicago team that's won eight of its last eleven walks off with the game. Victor Wembanyama did his part with 28 points, 13 rebounds and 5 blocks, and he still couldn't carry a sleepy night all by himself. The Spurs are 23 and 6, so nobody's panicking. Loss number six, though. We'd like to see a little more coffee in the huddle."
+   "text": "First, the Spurs. They're 23 and 6 and heading to New Orleans to face the Pelicans, who are 8 and 21. Tip is at 6:00 PM, and you can catch it on NBA League Pass or DAZN SAS. On paper this is the kind of game where you'd like the starters sitting comfortably by the fourth quarter. We'll see if the Spurs agree."
   },
   {
-   "t": 61.5,
-   "label": "🎬 Culture & Entertainment",
-   "sid": "culture-1",
-   "topic": "culture",
-   "text": "It's Dunesday. Avengers: Doomsday and Dune: Part Three open the same weekend, and it's the closest thing to Barbenheimer since Barbenheimer. Screenings are selling out, and it's likely to out-earn that one. Robert Downey Jr. plays Victor von Doom, the armored sorcerer villain, and by one critic's account he talks about himself in the third person, which feels right for a Downey character. Zendaya's back as Chani in Dune. One critic argues Part Three is such a placeholder title that the movie might as well be called Dune: Lorem Ipsum. The real challenge is seeing both without a bladder emergency. Plan your fluids like it's a military operation."
-  },
-  {
-   "t": 97.4,
-   "label": "🏈 Sports",
-   "sid": "sports-1",
-   "topic": "sports",
-   "text": "Vancouver finally did it. The Whitecaps beat the New England Revolution one to nothing for their first MLS Cup. Mathias Laborda scored the winner in the 62nd minute in front of 54,620 people at BC Place. Thomas Muller, the 37-year-old former Germany star, lost this final last year to Messi's Inter Miami, so this one was personal. Captain Ryan Gauld was subbed off at halftime because he was sick, then watched his team finish the job. Vancouver is only the second Canadian club to win it, after Toronto in 2017. New England has now lost six finals and never won one. At some point that stops being bad luck."
-  },
-  {
-   "t": 132.05,
-   "label": "💻 Tech",
-   "sid": "tech-2",
-   "topic": "tech",
-   "text": "The Nvidia soap opera continues. CEO Jensen Huang resigned on November 12 after reports of an affair with a suspected Chinese intelligence asset. That's a rough thing to find out about a man whose company is at the center of a scandal over advanced chips getting diverted to China. Eleven days later he was back in the job. A letter from Nvidia's board to Senator Cory Booker says the directors spoke with Treasury Secretary Scott Bessent and Director of National Intelligence Jay Clayton in between. Nvidia insists nobody discussed bringing Jensen back, and says the officials asked for those talks. Meanwhile, Commerce Secretary Howard Lutnick got grilled at a Senate hearing, and reports say he stalled smuggling crackdowns before this blew up. Export controls and pillow talk, apparently, are not a great combination.}"
-  },
-  {
-   "t": 175.25,
-   "label": "🏛️ Politics",
-   "sid": "politics-1",
-   "topic": "politics",
-   "text": "Republican Congressman Cory Mills of Florida has been referred to the Justice Department by the House Ethics Committee for potential criminal activity involving more than $450,000 in cash from an unknown source. A woman who lived with him testified that he kept bank money bags in their shared closet and told her to pay for household expenses in cash. Bank records show frequent ATM deposits just under $10,000, the amount that triggers federal reporting, and at least nine days where the total went over it. The committee says that suggests an intent to evade money laundering safeguards. He also has to repay about $11,000 for improper gifts. Mills lost his primary in November and is on his way out, which is the reason the committee gave for the referral. Honestly, the most suspicious part is how long the closet stayed a secret."
-  },
-  {
-   "t": 219.65,
-   "label": "🌍 World",
-   "sid": "world-3",
-   "topic": "world",
-   "text": "Luigi Mangione was sentenced yesterday to more than 35 years in federal prison for stalking and killing UnitedHealthcare CEO Brian Thompson in 2024. Prosecutors and Thompson's family wanted life. His lawyers asked for 25. Judge Margaret Garnett landed in between, adding five years of supervised release and mental health treatment. Thompson's family gave tearful testimony, and Mangione offered a detailed apology, then showed little reaction as the judge read her decision. The family said they were deeply disappointed but hope the state case brings a life sentence. That trial, which includes a murder charge, starts in February, and this federal sentence will run concurrently with whatever he gets there. The killing turned into a lightning rod for anger over healthcare costs, and that argument isn't going anywhere."
-  },
-  {
-   "t": 261.9,
-   "label": "🇺🇸 U.S.",
-   "sid": "us-1",
-   "topic": "us",
-   "text": "Secretary of State Marco Rubio has decided that Somali refugees who haven't gotten green cards are a potential national security threat, which opens the door for Homeland Security to start removal proceedings. The State Department says about 4,400 people are affected, out of more than 150,000 Somali refugees admitted since 1991. Refugees can apply for a green card after one year here, so this is a group that's been in the country a while. The department cited terrorism in Somalia and said it's impossible to properly vet refugees from there. President Trump has spent a lot of time attacking Somalis, especially in Minnesota, so the timing isn't subtle. Expect legal fights."
-  },
-  {
-   "t": 299.9,
-   "label": "🌍 World",
-   "sid": "world-4",
-   "topic": "world",
-   "text": "President Trump told South Korea's president, Lee Jae Myung, at Mar-a-Lago that he might pull US troops out of Korea unless Seoul agrees to a deal on trade and military costs. He pointed to a $90 billion trade deficit and said Korea got essentially free military protection. There are about 28,500 US troops there, left over from the Korean War. Lee said Seoul is raising its defense spending toward 3.5 percent of GDP. Congress has put limits in the annual defense bill on cutting troop levels, so Trump can't just pack them up. Trump also says he expects to meet Kim Jong-un next year. It's the oldest protection racket in the world, only with better stationery."
-  },
-  {
-   "t": 335.2,
+   "t": 27.4,
    "label": "⚡ Quick hits",
    "sid": null,
    "topic": null,
-   "text": "San Antonio Food Bank just got an $8.5 million gift from MacKenzie Scott. That's a lot of canned beans. Congress passed the first five-year farm bill since 2018, 88 to 9 in the Senate. It delays changes to food assistance for two years and makes year-round E15 gasoline permanent. Trevor Bauer got ejected from a Dominican winter league game over a sticky substance on his glove. He says it was just grime and that the umpire wouldn't check his hand. Sure, Trevor. Elizabeth Holmes wants her Theranos fraud conviction vacated, claiming prosecutors suppressed evidence, and her lawyers say they found 28 million files. And the studio behind the Hitman games, IO Interactive, is making a sequel to its James Bond game 007 First Light after five million copies sold."
+   "text": "Then there's the Cowboys, who are at the Rams at 3:25 this afternoon on CBS. Dallas is 5 and 8, Los Angeles is 7 and 6. Five and eight is a lot of losing for a team that sells jerseys on reputation alone. Maybe this is the week the star on the helmet does some actual work."
   },
   {
-   "t": 378.6,
+   "t": 44.1,
+   "label": "🇺🇸 U.S.",
+   "sid": "us-1",
+   "topic": "us",
+   "text": "Congress just rewrote college sports, and it did it after midnight. The Senate voted 71 to 27 early this morning to pass the Protect College Sports Act, which sets national rules on how athletes get paid and how they transfer. It's headed to President Trump, who's backing it. Texas Republican Ted Cruz and Washington Democrat Maria Cantwell led the push. The backdrop is a 2025 legal settlement that let schools pay athletes directly, and this bill tries to build on that while reining in the outside money that's been inflating the price of building a roster. Senator Eric Schmitt says Trump is, quote, excited, and floated signing it at a playoff game. So the one thing Washington could agree on is football, and it did it right before leaving for the holidays."
+  },
+  {
+   "t": 83.35,
+   "label": "🏈 Sports",
+   "sid": "sports-2",
+   "topic": "sports",
+   "text": "Speaking of the playoff, Miami had a 3.3 percent chance to win with 45 seconds left against Texas Tech last night. They won anyway, 35 to 33 in double overtime. The Hurricanes trailed 20 to 17, facing first-and-10 from their own 12, after blowing a double-digit halftime lead and losing a fumble call they thought they'd won. Quarterback Darian Mensah, who admitted feeling pretty defeated a drive earlier, went tempo with coordinator Shannon Dawson, and one completion became four, and then it was overtime. Coach Mario Cristobal dropped to a knee afterward and said it's the proudest he's been in thirty years of coaching, which is a lot of Saturday nights. Miami now plays Utah in the Fiesta Bowl on December 30."
+  },
+  {
+   "t": 123.65,
+   "label": "🌍 World",
+   "sid": "world-1",
+   "topic": "world",
+   "text": "JD Vance went to the friendliest crowd available, Turning Point USA's AmericaFest in Arizona, and got booed anyway. The vice president, a top contender for the 2028 Republican nomination, was pitching a post-midterm vision after what he conceded were ugly losses last month. Hecklers chanted against the war in Iran, which Trump launched with Israel in February and which has split the right. Vance called them ankle-biters, invited one onstage, and when nobody came, challenged them to, quote, get your ass on up here. Security walked them out. Erika Kirk, who runs Turning Point after her husband Charlie was killed last year, endorsed Vance at last year's event. So it was a home game, and he still got heckled."
+  },
+  {
+   "t": 162.45,
+   "label": "💼 Business (light)",
+   "sid": "business-2",
+   "topic": "business",
+   "text": "Iran has banned Grand Theft Auto 6, citing violence, nudity, drug use and, my favorite, quote, unconventional relationships. Of everything you can do in a game where you steal cars for a living, the relationships are what tipped it. The ban came a month after the game launched with a record 3.8 billion dollars in first-day sales, and plenty of Iranians already bought it for about a hundred bucks. Iraq banned it on December 9 and is fining violations, and Jordan is reportedly weighing the same. So it's a ban on something many people already own, which is one of the oldest traditions in the business."
+  },
+  {
+   "t": 193.7,
+   "label": "🎬 Culture & Entertainment",
+   "sid": "culture-1",
+   "topic": "culture",
+   "text": "China just canceled the Beijing premiere of Dune: Part Three, and the reason is a costume. Designer Jacqueline West told W magazine that one of Timothée Chalamet's outfits was inspired by the Dalai Lama, the exiled Tibetan leader Beijing calls a separatist. Advance screenings in Beijing, Shanghai and Shenzhen got pulled, and director Denis Villeneuve was supposed to fly in for the premiere. The film is still scheduled to open there December 31. It's a saga about a powerful empire and the people it wants to rule, and the part that got flagged was the wardrobe. Meanwhile, Ars Technica's review calls it a trilogy for the ages, with some plot wobbles."
+  },
+  {
+   "t": 228.5,
+   "label": "🇺🇸 U.S.",
+   "sid": "us-6",
+   "topic": "us",
+   "text": "If you're traveling for Christmas, look at the sky. A big storm is expected to form over the Plains and strengthen as it heads toward the Midwest and Great Lakes. The worst of it runs from Tuesday through Christmas Eve, and December 23rd could be the nastiest travel day, with heavy snow and wind up north. Farther south, from Texas into the Lower Mississippi Valley, it's severe storms with damaging winds, hail and possible tornadoes. Christmas Eve brings heavy rain and gusts along I-95, from D.C. up through Boston. Timing is still fuzzy. AAA expects 121 million people on the road and TSA expects more than 43 million flying. The Transportation Department's advice is to pack your patience, which is cheap but doesn't de-ice a wing."
+  },
+  {
+   "t": 269.25,
+   "label": "⚡ Quick hits",
+   "sid": null,
+   "topic": null,
+   "text": "Quick hits. The Knicks are 15 and 13 after losing to the Wizards, six months after winning the title, and reportedly told the league that everyone is available except Jalen Brunson and one other player. In Israel, thousands protested against Prime Minister Gadi Eisenkot's government in Tel Aviv, with 45 arrests and 43 officers injured. Australia's Home Affairs department pulled some online services after a cyberattack, and Woolworths says its online service won't be back until the new year, leaving some shelves bare a week before Christmas. Secretary of State Marco Rubio signed an order paving the way to deport more than 4,400 Somali refugees without green cards, and critics call it a blanket move against an entire nationality. And over in Britain, Olympic skeleton gold medalist Tabby Stoecker won Strictly Come Dancing, after all three finalist couples tied at 118."
+  },
+  {
+   "t": 316.5,
    "label": "Wrapping up",
    "sid": null,
    "topic": null,
-   "text": "That's your Saturday. Bundle up this morning, catch a movie or two if your bladder allows, and we'll be back tomorrow with more."
+   "text": "That's your Sunday. Go Spurs, and go Cowboys, even if it's mostly hope at this point. If you're flying this week, keep an eye on the weather. See you tomorrow."
   }
  ],
- "backup_url": "https://github.com/croyal008/daily-brief/releases/download/podcast/brief-20261219-1147.mp3"
+ "backup_url": "https://github.com/croyal008/daily-brief/releases/download/podcast/brief-20261220-1145.mp3"
 }

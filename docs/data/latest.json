@@ -1,14 +1,8 @@
 {
- "date": "2026-12-19",
- "generated_at": "2026-12-19T11:44:40+00:00",
+ "date": "2026-12-20",
+ "generated_at": "2026-12-20T11:43:49+00:00",
  "ai_summaries": true,
  "topics": [
-  {
-   "id": "weather",
-   "name": "Weather",
-   "emoji": "🌤️",
-   "default_on": true
-  },
   {
    "id": "myteams",
    "name": "My Teams",
@@ -72,28 +66,28 @@
  ],
  "overview": [
   {
-   "topic": "world",
-   "text": "Luigi Mangione was sentenced to 35 years in prison for the killing of UnitedHealthcare CEO Brian Thompson."
+   "topic": "us",
+   "text": "Congress sent a sweeping college sports overhaul, the Protect College Sports Act, to President Trump after a 71-27 Senate vote."
+  },
+  {
+   "topic": "politics",
+   "text": "Secretary of State Rubio ordered moves to deport more than 4,400 Somali refugees, calling them a national security threat."
   },
   {
    "topic": "us",
-   "text": "Secretary of State Rubio determined thousands of Somali refugees without permanent residence can be deported, calling them a security threat."
+   "text": "The Senate extended surveillance authority, but the $1 trillion defense bill stalled, threatening a six-decade streak of annual passage."
   },
   {
-   "topic": "politics",
-   "text": "The House Ethics Committee referred Rep. Cory Mills to the Justice Department over $450,000 in unexplained cash deposits."
+   "topic": "world",
+   "text": "Thousands protested Prime Minister Eisenkot's government in Israel, with at least 45 arrests after clashes."
   },
   {
-   "topic": "politics",
-   "text": "Congress passed a five-year farm bill that delays SNAP cuts for two years and raises farmer price guarantees."
+   "topic": "world",
+   "text": "Australia's Home Affairs department was hit in a fresh wave of cyber-attacks, with Kmart and Aldi also affected."
   },
   {
-   "topic": "politics",
-   "text": "Commerce Secretary Lutnick's Nvidia testimony exposed infighting with Treasury's Bessent, and Trump stepped in to mediate."
-  },
-  {
-   "topic": "local",
-   "text": "The Spurs lost 111-107 to the Chicago Bulls for only their sixth loss of the season."
+   "topic": "us",
+   "text": "A massive storm system threatens holiday travel across the eastern half of the country ahead of Christmas."
   }
  ],
  "upcoming": [
@@ -104,7 +98,7 @@
    "matchup": "Spurs at Pelicans",
    "time": "6:00 PM",
    "start": "2026-12-20T18:00:00-06:00",
-   "today": false,
+   "today": true,
    "tv": "NBA League Pass, DAZN SAS",
    "record": "23-6",
    "opp_record": "8-21",
@@ -117,7 +111,7 @@
    "matchup": "Cowboys at Rams",
    "time": "3:25 PM",
    "start": "2026-12-20T15:25:00-06:00",
-   "today": false,
+   "today": true,
    "tv": "CBS",
    "record": "5-8",
    "opp_record": "7-6",
@@ -139,588 +133,442 @@
  ],
  "stories": [
   {
-   "headline": "❌ Spurs 107, Bulls 111",
-   "summary": "Final · vs. Bulls · Record 23-6",
-   "stat": "Victor Wembanyama: 28 PTS, 13 REB, 5 BLK",
-   "sources": [
-    {
-     "name": "ESPN recap",
-     "url": "https://www.espn.com/nba/recap?gameId=401910144"
-    }
-   ],
-   "id": "team-san-antonio-spurs",
-   "topic": "myteams",
-   "why": ""
-  },
-  {
-   "id": "local-1",
-   "topic": "local",
-   "headline": "Spurs fall to Bulls 111-107 for sixth loss of season",
-   "summary": "The NBA-best Spurs lost at home to Chicago, which won its eighth game in 11 tries. Coverage described the Spurs as drowsy.",
-   "why": "",
-   "sources": [
-    {
-     "name": "NBA.com",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOTWFnWTRLREtSTG9ycDkwU2l6azViMDc4dEIxbWZZbHdsajhvRHdBQ2g5Q0ZqMGlncjhPdERUeHh1ZUFCdTF4cUlWaDVYREJpNUhDendxeUk1SGJJRGo2QmRjNkNwRHF2ZFFzYzN0dHNSU1lIZ0FZQkVXRlg2WFBvM25iLUtwcXdQRWc?oc=5"
-    },
-    {
-     "name": "Yahoo Sports",
-     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9GWXQ5clc2TGxOZGQxQWNOMGQyTjJzRVQwZHg2MVpmYVd2NGc3Smk3aksyamxyN3JkU1A1eWtmRVVGYkVZYzdkdEQ3cWp1RTNkRGVPS1d1QzdndmgxZUJFUkl3SGpfdk9FVFJ2UFA1Vy1DTDItT0t3Z0xNMUY?oc=5"
-    },
-    {
-     "name": "KABB",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOdGJBWFlyUWpwUElkXzIwQkdVa0JWYU4xVGRQSjBLVUtuWjhFRllwbDBjSl9CSTJfWXlqSVJJTGxKZlJSVkVvZkRDZmxQX2gzUEVvdEJ6Qll5dkpaUGFvdWg4SmxjbFNBdjIySnFVemVsdWRaTlBFRmN5UXJVb0ttVm40U1V6VVVhTTlrb0FYN1VZRXE3RlBhZWl4eWNzY2pOX09NR0ZyeHllSlB2?oc=5"
-    }
-   ],
-   "time": "2026-12-19T11:10:32+00:00"
-  },
-  {
-   "id": "local-8",
-   "topic": "local",
-   "headline": "San Antonio Food Bank receives $8.5 million gift from MacKenzie Scott",
-   "summary": "The San Antonio Food Bank confirmed it received an $8.5 million donation from philanthropist MacKenzie Scott.",
-   "why": "A large boost for local food assistance during the holiday season.",
-   "sources": [
-    {
-     "name": "KSAT",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSENpUWo3dWh1eHhIcmxjOU1hMmVpUEZqdW5sa1U3ZkVXaVZkcjlybU5Kdk9FWTIzRnc2X2tOa3ZwOXVOb1FHeXBERXVRMFh1OTdiQ1U5bGhsLTBlUE53cmdQVm1BTE92cXRFR2RiVUJHeXFoRHlmWU41YUU5NlZuQVN6YzZSbXdkSVhYRVFYclQ3MURzMEdnc25LTW9NT2ZMVVJvS1Jadk93am45OVllNzlR?oc=5"
-    },
-    {
-     "name": "San Antonio Current",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNRkRrUE9IYksxRVNwVHBNVUZHRWY5aU1WZzUzS01EMFRQWnkyZmttTUduUkZ2STNqajA0eGVlMU5hcHh4WGhpUWVrVWFhN3BCZk5UQnNxclhUY252Uy03NDMwN2wyaUg1dlB5U0pZX3pyODg3bEJBOEw3ZE5lWnBPdlpxOWVXZHgtTHJBT1RHYU50cnV4c2djYVQzd01aZW1DWmphbHN4SVZyS1dUOVhGZVB1TTZvRjQ?oc=5"
-    }
-   ],
-   "time": "2026-12-19T03:24:51+00:00"
-  },
-  {
    "id": "local-9",
    "topic": "local",
-   "headline": "Rep. Casar demands release of pregnant woman from ICE custody",
-   "summary": "Rep. Greg Casar is calling for the release of a pregnant woman at risk of miscarriage held at an ICE facility near San Antonio.",
+   "headline": "Judge lets lawsuit over San Antonio woman's death move forward",
+   "summary": "A San Antonio judge ruled a lawsuit blaming Texas' abortion ban for a pregnant woman's death can continue.",
+   "why": "The case could test how the state's abortion law applies to medical care.",
+   "sources": [
+    {
+     "name": "WFAA",
+     "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQbm5MaUVlcU51cnpQa2tISXk5WEotOUJZbnZqX0hwZHRRSENiTW1xSk5LMmdMT19Ia0dLeUR2cFhoa3hsNG85aERvZ0E2UGpEeDBNQzZXUkt4VWMzZDVpYllkZ1BRNi1NeXNaVFhLWVREU1JuM3I3TmM0eGdWdzFOQURab1JyN2l0akdJQm9sRFNBRVpubEI0ZDJiWjMxaUkyU0J5b0pheTZCcXR2X3JjTV9wampHVlpDUDNvRW16UnhvSzRiZjZ2Yk14eEtDSGVtZWZlbGF0YWw4NUtKM2ZCNVo0V2ZOM0otZ3BQck5fSUpVNFk?oc=5"
+    },
+    {
+     "name": "The Texas Tribune",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRzJTWUpTWHNIWDBXb19UUzgtbjhqSDhod3h3SjhTZV9EdzE3SmE1bF9aYjhYRVdqTkplcXB0YWdCdTB2bndtSERheFhmbmJ3LUIyWGRqNDlmNUJ3WUxJOGtENE8zRW1NTll6ZXFWLU1MRExGQUNQVmlpNUZJZWtGQ1RlcTZXdmJlRnVwX25TZ0tWbmdMUWViczd5R1MzWGpWTjZZellUUzVYQQ?oc=5"
+    }
+   ],
+   "time": "2026-12-20T04:20:55+00:00"
+  },
+  {
+   "id": "local-3",
+   "topic": "local",
+   "headline": "Downtown San Antonio crash leaves one dead, two seriously hurt",
+   "summary": "A car hit a utility pole downtown, killing one person and seriously injuring two others.",
    "why": "",
    "sources": [
     {
      "name": "WOAI",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPUDhZOWdnNE81STFoUGJZS0I2dS1CeGhraEQzUHFfU29iZ3huUDR2UHRicDM5YnVDcjBFZWc3WDR0ODZlNnpKRjQ2cnktV05iVjcxcnRqWDdqM1FQNlRleE0zVmRJeU9QVVRXS0o4SXk3YV9BMDZ0SS1abG5FZks0Mk9qbGxqLTMzNEpyZFN5RHhGVjhZdHF4bjBIMDRrQXVQZG5yUXZrZE5DRnJzYmxTejhB?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPYzJvT3BhamNnSWdIcGlvYzNjNHFyX2t0Mk5SNUNyZUtpcXJWZWlXSWdqUFR0YlVSSGM2YzhHUzRHcWRjTXR6UTFXUkw2RTFNaVQ1ZkhDYTFIMVd2NUltazFUR1dlUWdkRWFYN2pXNjFabDFpcTg2dnpJTXVTbUx6bHRuZXVKd0RzRV8xdjRzLXZBQ1BWLVR4WjBtaE5tX3hIN2kwTTBCT0JwZ1VCdTZrMHVR?oc=5"
     },
     {
-     "name": "San Antonio Current",
-     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNcVlCV2lZU3Uxc2FXMFQ1QW9ZcHRoYkE2WFVCRlNjQVF3QS0xem1UQThKeGVhS20wMjBfVUgtb1JpVlNoTnRtZy1JeGRXY1V3TkNHZjR1eGR2Mjh2YTQ5X3FYZ2NPM0JzQjNtaVVyMW16Tk9jR2F5cGdLYnc5X1ZlS0t3UVhBQUVGU2dnVGY3QjFWczRONmtGRk1XUXBvdHFYR25BRWdZLUJzcTJ2b2d2Y3hfSk5JQzA5YXd5c1BiWDJsakhwXzFuMmo4ZmlIRWdlV1RjbWltN0twQ1QyYW92Zw?oc=5"
+     "name": "KABB",
+     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNRjd2RGdZaDBhMk1md3pnQllrTlptWmZ3dmI2Umo1dFhhZUZjWFBWeDJJMTJROXdvT3B0eE1XMGxvd3pRd3hfM1pZU0xKcHVOcDY0WG5XdWRjTktTOVNlWlQ4MGFfNlhvbXF6ek92QVFoVGcwNS1PX2lwZVF4SVUyUHBQSFpZN3lObFRFZUVVN2FfTlpGU3FyYVRUSWdxajd5dm1jbjNtV1hWbVBEMUU2OEFXX0ZNZjVtMTRwVHBsSGU0b0NWcHUwZnhyMklyWlJYZ2RFdQ?oc=5"
     }
    ],
-   "time": "2026-12-18T22:39:10+00:00"
+   "time": "2026-12-20T05:06:14+00:00"
+  },
+  {
+   "id": "local-12",
+   "topic": "local",
+   "headline": "Analysts pessimistic about San Antonio housing market in 2027",
+   "summary": "Local analysts expect a weak housing market in San Antonio next year.",
+   "why": "It bears on home buying, selling and rent decisions.",
+   "sources": [
+    {
+     "name": "San Antonio Report",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQZzhFaW9uTFdXZ3l4M0FnYmdONVdOX1g3SWdyNDhCY0U2U3ZFTWRkbnYxZHJVa2k1c18wb0M5UFNHU2NrOGpWbDctSkJDOXBaT1l2SUZzaGFVTnpRei1LQUtja3IwNmlPX0F6cDhIWjMtUGhxY050Q2l4ZUZaakNMQ2J2RHJ5N2JaSE5JNzNoV2hMVmhuM1VwWQ?oc=5"
+    }
+   ],
+   "time": "2026-12-20T11:00:00+00:00"
   },
   {
    "id": "us-1",
    "topic": "us",
-   "headline": "Rubio says Somali refugees without permanent residence can be deported",
-   "summary": "Secretary of State Marco Rubio determined thousands of Somalis admitted to the U.S. without permanent residency are a potential national security threat and may be deported.",
-   "why": "Affects thousands of refugees and signals a tougher immigration stance.",
+   "headline": "Congress passes sweeping college sports overhaul, sends it to Trump",
+   "summary": "The Senate voted 71-27 to approve the Protect College Sports Act, setting national rules on athlete compensation and transfers. The bill now goes to President Trump for his signature.",
+   "why": "It would reshape how college athletes are paid and move between schools.",
    "sources": [
     {
+     "name": "NPR",
+     "url": "https://www.npr.org/2026/12/20/nx-s1-6086732/congress-approves-overhaul-college-sports"
+    },
+    {
      "name": "CBS News",
-     "url": "https://www.cbsnews.com/news/marco-rubio-determines-somali-refugees-without-permanent-residence-national-security-risk-deported/"
+     "url": "https://www.cbsnews.com/news/college-sports-overhaul-trump-protect-act/"
     },
     {
-     "name": "ABC News",
-     "url": "https://abcnews.com/US/wireStory/rubio-determines-somali-refugees-permanent-residence-deported-139050659"
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/19/rubio-clears-way-to-deport-somali-refugees-without-permanent-residence?traffic_source=rss"
+     "name": "CBS Sports",
+     "url": "https://www.cbssports.com/college-football/news/congress-protect-college-sports-act-trump-ncaa/"
     }
    ],
-   "time": "2026-12-19T04:57:37+00:00"
+   "time": "2026-12-20T09:22:04+00:00"
   },
   {
-   "id": "us-4",
+   "id": "us-8",
    "topic": "us",
-   "headline": "Senate passes first five-year farm bill since 2018",
-   "summary": "The Senate overwhelmingly passed a farm bill that shores up the farm safety net and delays changes to nutrition assistance for two years. It now goes to Trump.",
-   "why": "Affects food assistance, farm income and possibly fuel costs.",
+   "headline": "Senate extends surveillance authority, but defense bill stalls",
+   "summary": "The Senate approved a surveillance extension but failed to advance the roughly $1 trillion defense policy bill. The impasse threatens a more than six-decade streak of annual bipartisan passage.",
+   "why": "Military pay and policy depend on the annual defense bill.",
    "sources": [
     {
-     "name": "ABC News",
-     "url": "https://abcnews.com/US/wireStory/senate-nearing-passage-5-year-farm-bill-bolster-139038505"
-    },
-    {
-     "name": "CBS News",
-     "url": "https://www.cbsnews.com/news/senate-farm-bill-vote-trump/"
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/20/us/politics/senate-defense-bill-fisa-iran.html"
     }
    ],
-   "time": "2026-12-18T16:34:20+00:00"
+   "time": "2026-12-20T10:05:08+00:00"
   },
   {
-   "id": "us-5",
+   "id": "us-6",
    "topic": "us",
-   "headline": "Latest U.S. strike on alleged drug boat in Caribbean kills three",
-   "summary": "The U.S. military said it killed three people Thursday in a strike on a small boat in the Caribbean, part of its ongoing campaign against alleged traffickers.",
-   "why": "",
+   "headline": "Massive storm threatens holiday travel across eastern U.S.",
+   "summary": "Forecasters say a large storm system could bring rain and snow across the country before Christmas. The Transportation Department told travelers to pack their patience.",
+   "why": "Millions are traveling, so delays and cancellations are likely.",
    "sources": [
     {
-     "name": "ABC News",
-     "url": "https://abcnews.com/US/wireStory/latest-us-military-strike-boat-accused-smuggling-drugs-139027286"
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/holiday-travel-maps-storm-latest-forecast/"
     },
     {
-     "name": "CBS News",
-     "url": "https://www.cbsnews.com/news/us-strike-alleged-drug-boat-caribbean/"
+     "name": "ABC News",
+     "url": "https://abcnews.com/US/wireStory/massive-storm-threatens-travel-ahead-christmas-eastern-half-139063380"
     }
    ],
-   "time": "2026-12-18T07:20:24+00:00"
+   "time": "2026-12-19T21:50:38+00:00"
   },
   {
    "id": "politics-1",
    "topic": "politics",
-   "headline": "House Ethics panel refers Rep. Cory Mills for criminal investigation",
-   "summary": "The committee sent the Florida Republican to the Justice Department over potential crimes tied to $450,000 in cash from an unknown source.",
-   "why": "",
+   "headline": "Rubio moves to deport more than 4,400 Somali refugees",
+   "summary": "Secretary of State Marco Rubio labeled Somali refugees without permanent residence a national security threat. The order lets DHS begin removal proceedings against thousands of people.",
+   "why": "It affects thousands of people living legally in the U.S.",
    "sources": [
     {
      "name": "NPR",
-     "url": "https://www.npr.org/2026/12/18/nx-s1-6085720/cory-mills-investigation-doj-ethics-cash"
-    },
-    {
-     "name": "ABC News",
-     "url": "https://abcnews.com/US/wireStory/house-ethics-committee-refers-cory-mills-criminal-probe-139037745"
-    },
-    {
-     "name": "CBS News",
-     "url": "https://www.cbsnews.com/news/cory-mills-house-ethics-committee-justice-department-criminal-investigation/"
-    }
-   ],
-   "time": "2026-12-18T23:47:40+00:00"
-  },
-  {
-   "id": "politics-6",
-   "topic": "politics",
-   "headline": "Lutnick shifts blame over Nvidia chip smuggling scandal",
-   "summary": "At a Senate hearing, Commerce Secretary Lutnick defended his handling of chip exports. Reports suggest he stalled smuggling crackdowns before the scandal.",
-   "why": "Raises questions about enforcement of AI chip export controls.",
-   "sources": [
-    {
-     "name": "CBS News",
-     "url": "https://www.cbsnews.com/video/new-questions-after-lutnick-shifts-blame-for-nvidia-chip-smuggling-scandal/"
+     "url": "https://www.npr.org/2026/12/19/nx-s1-6086253/rubio-somali-refugees-threat"
     },
     {
      "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/17/business/economy/lutnick-stalled-chip-crackdowns.html"
+     "url": "https://www.nytimes.com/2026/12/19/us/somali-refugees-fear-deportation.html"
     }
    ],
-   "time": "2026-12-18T14:57:15+00:00"
+   "time": "2026-12-20T01:56:58+00:00"
   },
   {
-   "id": "politics-9",
+   "id": "politics-2",
    "topic": "politics",
-   "headline": "Judge orders restoration of $7 billion in grants to blue states",
-   "summary": "A judge ordered the Trump administration to restore energy grants worth over $7 billion. The Energy Department said in filings the funding was cut because states did not vote for Trump.",
+   "headline": "As the U.S. Condemns Atrocities in Sudan, It Prepares to Deport Sudanese Refugees",
+   "summary": "The Trump administration has ended deportation protections for immigrants from Sudan even as other officials have described “the worst types of fighting and violence” there. It is part of a pattern.",
    "why": "",
    "sources": [
     {
      "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/19/us/politics/trump-court-energy-grants.html"
+     "url": "https://www.nytimes.com/2026/12/20/us/politics/trump-sudan-tps.html"
     }
    ],
-   "time": "2026-12-19T05:26:16+00:00"
+   "time": "2026-12-20T10:01:50+00:00"
+  },
+  {
+   "id": "politics-3",
+   "topic": "politics",
+   "headline": "The MAGA Bubble on the Beach, Where Trumpism Lives On",
+   "summary": "Republicans devoted to President Trump retained control of the City Council in Huntington Beach, Calif., long a conservative enclave in a liberal state.",
+   "why": "",
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/20/us/politics/huntington-beach-maga.html"
+    }
+   ],
+   "time": "2026-12-20T10:01:23+00:00"
   },
   {
    "id": "world-3",
    "topic": "world",
-   "headline": "Luigi Mangione sentenced to 35 years in prison",
-   "summary": "A federal judge sentenced Mangione for the targeted killing of healthcare CEO Brian Thompson. Thompson's family gave tearful testimony and Mangione offered an apology.",
-   "why": "",
+   "headline": "Israeli protests against Eisenkot government turn violent",
+   "summary": "Thousands rallied, blocking a major highway, in the biggest protest since Gadi Eisenkot became prime minister. At least 45 people were arrested and dozens of officers injured.",
+   "why": "It signals deep instability in a new Israeli government.",
    "sources": [
     {
      "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss"
+     "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss"
     },
     {
-     "name": "NPR",
-     "url": "https://www.npr.org/2026/12/18/nx-s1-6078622/mangione-sentencing-shooting-death-health-care-ceo"
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/19/world/middleeast/israel-protest-netanyahu-eisenkot.html"
     }
    ],
-   "time": "2026-12-18T23:54:54+00:00"
+   "time": "2026-12-20T11:14:22+00:00"
   },
   {
-   "id": "world-4",
+   "id": "world-2",
    "topic": "world",
-   "headline": "Trump threatens to pull U.S. troops from South Korea over trade deficit",
-   "summary": "Meeting President Lee Jae Myung at Mar-a-Lago, Trump said troops would leave unless Seoul cuts the trade deficit and bears more costs. He also expects to meet Kim Jong-un next year.",
-   "why": "Could reshape U.S. security commitments in Asia.",
+   "headline": "Cyber-attacks hit Australia's Home Affairs department, Kmart and Aldi",
+   "summary": "Australia's Home Affairs department took some online forms and portals offline as attacks continue to hit businesses and organisations. The country is bracing for more.",
+   "why": "Even the agency in charge of cybersecurity is being hit.",
    "sources": [
     {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss"
+    },
+    {
      "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/19/trump-threatens-to-pull-us-troops-from-south-korea-over-trade-deficit?traffic_source=rss"
+     "url": "https://www.aljazeera.com/news/2026/12/20/cyberattack-hits-australias-home-affairs-department?traffic_source=rss"
     },
     {
      "name": "The Guardian",
-     "url": "https://www.theguardian.com/world/2026/dec/19/trump-tells-south-korean-president-us-troops-will-be-pulled-unless-trade-deficit-reduced"
+     "url": "https://www.theguardian.com/australia-news/2026/dec/20/home-affairs-aldi-kmart-among-latest-affected-by-cyber-attacks-as-australia-braces-for-more"
     }
    ],
-   "time": "2026-12-19T08:55:02+00:00"
+   "time": "2026-12-20T09:04:55+00:00"
   },
   {
-   "id": "world-10",
+   "id": "world-1",
    "topic": "world",
-   "headline": "Israel launches large-scale military operation in West Bank",
-   "summary": "Israel began a major military operation across the occupied West Bank, citing alleged security threats.",
-   "why": "Risks further escalation in the region.",
+   "headline": "Vance booed and heckled at Turning Point USA conference",
+   "summary": "At AmericaFest in Arizona, the vice president faced a vocal group of critics as he conceded the midterms went poorly for Republicans.",
+   "why": "It shows divisions within the GOP after the midterms.",
    "sources": [
     {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss"
+    },
+    {
      "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/what-is-the-scale-of-israels-operation-in-the-occupied-west-bank?traffic_source=rss"
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jd-vance-booed-and-heckled-at-conservative-conference-in-arizona?traffic_source=rss"
+    },
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/19/us/politics/vance-turning-point-speech-tensions-interruptions.html"
     }
    ],
-   "time": "2026-12-19T11:08:04+00:00"
+   "time": "2026-12-20T10:34:46+00:00"
   },
   {
    "id": "tech-1",
    "topic": "tech",
-   "headline": "007 will return - James Bond game sequel revealed to be in the works",
-   "summary": "Hitman developer IO Interactive crafted a big hit with its take on James Bond, and now the game is getting a sequel.",
+   "headline": "I asked an AI bot to make my phone calls. Here's what happened",
+   "summary": "AI bots are making phone calls on behalf of humans in their millions - but there's a warning.",
    "why": "",
    "sources": [
     {
      "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/cxlyllyzmj93o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "name": "The Verge",
-     "url": "https://www.theverge.com/entertainment/1059072/007-first-light-sequel"
+     "url": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss"
     }
    ],
-   "time": "2026-12-18T18:08:57+00:00"
+   "time": "2026-12-20T00:40:33+00:00"
   },
   {
    "id": "tech-2",
    "topic": "tech",
-   "headline": "Nvidia’s Board Tells Congress It Had to Bring Jensen Huang Back",
-   "summary": "The Nvidia board of directors and its representative spoke with multiple Trump administration officials in the 11-day period between CEO Jensen Huang's resignation and reinstatement, the company confirmed in a letter.",
+   "headline": "Review: With Dune Part III, we have a sci-fi trilogy for the ages",
+   "summary": "The vibes are great. Just don't think too hard about the glaring inconsistencies in plot, Paul Atreides's arc",
    "why": "",
    "sources": [
     {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/18/technology/nvidia-board-congress-letter-jensen-huang.html"
-    },
-    {
-     "name": "CBS News",
-     "url": "https://www.cbsnews.com/news/nvidia-board-jensen-huang-rehired-talks-trump-administration/"
+     "name": "Ars Technica",
+     "url": "https://arstechnica.com/culture/2026/12/review-with-dune-part-iii-we-have-a-sci-fi-trilogy-for-the-ages/"
     }
    ],
-   "time": "2026-12-19T01:42:28+00:00"
+   "time": "2026-12-19T21:46:30+00:00"
   },
   {
    "id": "tech-3",
    "topic": "tech",
-   "headline": "Elizabeth Holmes Files Motion to Vacate Theranos Fraud Conviction",
-   "summary": "Lawyers for the disgraced former Theranos CEO have alleged evidence \"central to Holmes' defence\" was \"suppressed\" by prosecutors.",
+   "headline": "These are our favorite on-sale gifts you can still grab ahead of Christmas",
+   "summary": "With Christmas around the corner and Black Friday behind us, you might think you’ve missed your chance to snag a deal on a would-be holiday gift. Fortunately, that’s not the case.",
    "why": "",
    "sources": [
     {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/17/business/elizabeth-holmes-theranos-fraud-conviction-motion.html"
-    },
-    {
-     "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/cqx2ee6evd8eo?at_medium=RSS&at_campaign=rss"
+     "name": "The Verge",
+     "url": "https://www.theverge.com/gadgets/1056581/best-christmas-gifts-on-sale-last-minute-holiday-deals-2026"
     }
    ],
-   "time": "2026-12-18T07:48:21+00:00"
+   "time": "2026-12-19T18:00:18+00:00"
   },
   {
    "id": "science-1",
    "topic": "science",
-   "headline": "Inside Colossal Biosciences’ Push to Revive Extinct Species",
-   "summary": "Government documents and other records show how Colossal Biosciences, a start-up that says it can solve Earth’s extinction crisis, sidestepped regulatory oversight.",
+   "headline": "Lost Grants, Changed Rules: Cancer Research Has Been Disrupted Under Trump",
+   "summary": "At a moment of major breakthroughs, the National Cancer Institute is caught in the Trump administration’s push to overhaul science funding.",
    "why": "",
    "sources": [
     {
      "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/18/climate/colossal-biosciences-regulations-oversight.html"
+     "url": "https://www.nytimes.com/2026/12/20/us/politics/cancer-research-trump.html"
     }
    ],
-   "time": "2026-12-18T15:35:06+00:00"
+   "time": "2026-12-20T10:00:19+00:00"
   },
   {
    "id": "science-2",
    "topic": "science",
-   "headline": "How Arbitration Firms Are Setting Sky-High Prices for Medical Care",
-   "summary": "Arbitration firms earn billions settling medical billing disputes. They ignore federal rules and systematically favor doctors, The Times found.",
+   "headline": "Discovering birdsong's secret language during my painful year",
+   "summary": "BBC's Victoria Gill reflects on the science behind how birdsong can provide human comfort.",
    "why": "",
    "sources": [
     {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/18/us/medical-prices-arbitrators.html"
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/c933gxxexlkpo?at_medium=RSS&at_campaign=rss"
     }
    ],
-   "time": "2026-12-18T10:00:50+00:00"
+   "time": "2026-12-20T00:17:49+00:00"
   },
   {
    "id": "science-3",
    "topic": "science",
-   "headline": "Two Years After Brian Thompson’s Killing, UnitedHealthcare Remains a Target of Consumer Outrage",
-   "summary": "Rising health care costs and delays in coverage for medical care have kept a spotlight on the insurance conglomerate.",
+   "headline": "Wales' longest drought in 20 years comes to an end",
+   "summary": "Parts of the country were under drought status for a total of 148 days.",
    "why": "",
    "sources": [
     {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/18/nyregion/unitedhealthcare-cost-mangione-thompson.html"
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cqy7r7jmyjp3o?at_medium=RSS&at_campaign=rss"
     }
    ],
-   "time": "2026-12-18T18:13:57+00:00"
+   "time": "2026-12-19T19:17:14+00:00"
   },
   {
    "id": "business-1",
    "topic": "business",
-   "headline": "Is cheaper gasoline on the way? Congress votes to make E15 legal year-round",
-   "summary": "The provision that makes up part of the 2026 farm bill could slightly lower gasoline costs; it's also a boost for the agricultural sector.",
+   "headline": "After Food Stamp Cuts, Everyone Is Asking This Grocer for Help",
+   "summary": "As benefits shrank, Mario Berlanga covered for customers and employees who could no longer afford groceries. Now he’s falling behind too.",
    "why": "",
    "sources": [
     {
-     "name": "NPR",
-     "url": "https://www.npr.org/2026/12/18/nx-s1-5823849/e15-cheaper-gasoline-ethanol-farm-bill"
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/20/us/food-stamp-cuts-grocer-nevada.html"
     }
    ],
-   "time": "2026-12-18T15:52:14+00:00"
+   "time": "2026-12-20T10:01:38+00:00"
   },
   {
    "id": "business-2",
    "topic": "business",
-   "headline": "‘Dunesday’ Brings Marvel and Dune Fans to Sold-Out Screenings",
-   "summary": "Screenings were selling out for the simultaneous release of two blockbusters, “Avengers: Doomsday” and “Dune: Part Three.”",
+   "headline": "Iran bans sale of GTA 6 over violence and nudity",
+   "summary": "The country's gaming regulator says it also features \"unconventional relationships\" unsuitable for children.",
    "why": "",
    "sources": [
     {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/19/style/avengers-doomsday-dune-part-three-double-feature.html"
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/ckddd77d0769o?at_medium=RSS&at_campaign=rss"
     }
    ],
-   "time": "2026-12-19T10:02:02+00:00"
+   "time": "2026-12-20T09:37:08+00:00"
   },
   {
    "id": "business-3",
    "topic": "business",
-   "headline": "Cartel of building firms overcharged for schools and hospitals, regulator says",
-   "summary": "An illegal cartel in the construction industry rigged bids for public projects, the Competition and Markets Authority has found.",
+   "headline": "Venezuela Gave Trump the Control Over Oil He Has Long Coveted",
+   "summary": "President Trump’s highly unorthodox deal with a Venezuelan billionaire put him closer to his long-sought goal of exerting U.S. control over foreign oil.",
    "why": "",
    "sources": [
     {
-     "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/c9n70004py6ko?at_medium=RSS&at_campaign=rss"
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/20/business/energy-environment/trump-veneuela-oil-betancourt.html"
     }
    ],
-   "time": "2026-12-18T12:20:42+00:00"
+   "time": "2026-12-20T10:00:38+00:00"
   },
   {
    "id": "sports-1",
    "topic": "sports",
-   "headline": "Muller and Gauld help Vancouver win first MLS Cup",
-   "summary": "Former Germany forward Thomas Muller helps Vancouver Whitecaps claim their first MLS Cup with a 1-0 win against New England Revolution.",
+   "headline": "2026-27 college football bowl scores, schedule, games, dates, locations, kickoff times, TV channels",
+   "summary": "Previewing every quarterfinal matchup, including players to watch and how every team can win.",
    "why": "",
    "sources": [
     {
-     "name": "BBC",
-     "url": "https://www.bbc.co.uk/sport/football/articles/cmx272925q9do?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/sports/2026/12/19/mls-cup-final-vancouver-whitecaps-new-england-revolution-laborda-soccer?traffic_source=rss"
-    },
-    {
      "name": "CBS Sports",
-     "url": "https://www.cbssports.com/soccer/news/mls-cup-predictions-how-to-watch-new-england-revolution-vancouver-whitecaps/"
+     "url": "https://www.cbssports.com/college-football/news/college-football-bowl-schedule-scores-games-dates-location-kickoff-times-tv-channels-2026/"
+    },
+    {
+     "name": "ESPN",
+     "url": "https://www.espn.com/college-football/story/_/id/50822341/2026-playoff-quarterfinal-first-look-preview"
     }
    ],
-   "time": "2026-12-19T11:16:16+00:00"
+   "time": "2026-12-20T06:01:53+00:00"
   },
   {
    "id": "sports-2",
    "topic": "sports",
-   "headline": "“Wild… Refused To Even Check My Hand” – Trevor Bauer Goes On The Offensive After LIDOM Ejection For Alleged Sticky Substance In Glove",
-   "summary": "Estrellas Orientales starter Trevor Bauer criticized his ejection from a recent LIDOM game against Leones del Escogido after umpires suspected a foreign substance on his glove.",
+   "headline": "Mensah, Miami complete comeback to stun Texas Tech in 2OT CFP classic",
+   "summary": "With a 3.3% chance to win in the final minute of regulation, Miami rallied behind Darian Mensah to beat Texas Tech 35-33 and set up a CFP quarterfinal with Utah.",
    "why": "",
    "sources": [
     {
-     "name": "College Sports Network",
-     "url": "https://sports.yahoo.com/mlb/articles/wild-refused-even-check-hand-113143510.html"
+     "name": "ESPN",
+     "url": "https://www.espn.com/college-football/story/_/id/50835070/mensah-miami-complete-comeback-stun-texas-tech-2ot"
     },
     {
-     "name": "The Big Lead",
-     "url": "https://sports.yahoo.com/mlb/articles/watch-ex-cy-young-winner-110631659.html"
+     "name": "MySA",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOTzBFd3R3RUl5cFF4UXdRR0JPcTNVRG5KQ1ZlNGFUNGZHNGVsMTROMThlUnVSYVA0WHNyTFR1NzBWUzB6N1ZOWTdVZy1VdmdPdGFmZFp3amZJY3UxXzhFbGFmckV1MExUemc1VEctQ0ZNcV9mMmZCNFRkOXhwNnlQVjE1SXBPLWI2RVlEOWliS21ybE1IbmJWcHpGdjU2V0E?oc=5"
     }
    ],
-   "time": "2026-12-19T11:31:43+00:00"
+   "time": "2026-12-20T11:05:22+00:00"
   },
   {
    "id": "sports-3",
    "topic": "sports",
-   "headline": "New Zealand lead despite another Head century",
-   "summary": "Australia opener Travis Head hits another big hundred in Adelaide but New Zealand build a slender lead on day three of the second Test.",
+   "headline": "‘Everyone is up for grabs’: Knicks reportedly willing to trade all but two players",
+   "summary": "Just six months after winning their first NBA championship in more than five decades, the New York Knicks are already struggling to defend their title.",
    "why": "",
    "sources": [
     {
-     "name": "BBC",
-     "url": "https://www.bbc.co.uk/sport/cricket/articles/cwrkgkjkr12ko?at_medium=RSS&at_campaign=rss"
+     "name": "The Comeback",
+     "url": "https://sports.yahoo.com/nba/articles/everyone-grabs-knicks-reportedly-willing-112024301.html"
+    },
+    {
+     "name": "CBS Sports",
+     "url": "https://www.cbssports.com/nba/news/knicks-trade-rumors-mikal-bridges-josh-hart-og-anunoby-championship-defense/"
     }
    ],
-   "time": "2026-12-19T10:21:17+00:00"
+   "time": "2026-12-20T11:20:24+00:00"
   },
   {
    "id": "culture-1",
    "topic": "culture",
-   "headline": "What to Know About ‘Dunesday,’ the Parallel Releases of ‘Dune’ and ‘Avengers’",
-   "summary": "The simultaneous release of two megawatt films, “Avengers: Doomsday” and “Dune: Part Three,” has rivaled the fever of “Barbenheimer” — and will likely out-earn it.",
+   "headline": "Chinese premiere of Dune: Part Three cancelled",
+   "summary": "Denis Villeneuve, the director of “Dune: Part Three,” breaks down his photographic influences, from war reports to desert documentarians.",
    "why": "",
    "sources": [
     {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/18/movies/avengers-doomsday-dune-part-three-dunesday-release.html"
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss"
     },
     {
-     "name": "NPR",
-     "url": "https://www.npr.org/2026/12/18/nx-s1-6071888/dune-part-three-avengers-doomsday-dunesday-guide"
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/video/movies/100000011297089/dune-part-three-scene.html"
     }
    ],
-   "time": "2026-12-18T20:36:27+00:00"
+   "time": "2026-12-20T03:56:01+00:00"
   },
   {
    "id": "culture-2",
    "topic": "culture",
-   "headline": "Justin Timberlake tells documentary he was abused as a toddler",
-   "summary": "The singer publicly disclosed the allegations in a new documentary. His parents said the abuse happened at a day care center linked to a Baptist church when he was 3.",
+   "headline": "'Wait Wait' for December 19, 2026: With Not My Job guest Freida Pinto",
+   "summary": "This week, Wait Wait is live in Chicago with host Peter Sagal, guest judge and scorekeeper Bill Kurtis, special guest Freida Pinto and panelists Shantira Jackson , Tom Papa, and Sureni Weerasekera",
    "why": "",
    "sources": [
     {
-     "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/cw05334vvlv8o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/17/arts/music/justin-timberlake-abuse-documentary.html"
+     "name": "NPR",
+     "url": "https://www.npr.org/2026/12/19/g-s1-160346/wait-wait-for-december-19-2026-with-not-my-job-guest-freida-pinto"
     }
    ],
-   "time": "2026-12-18T12:49:23+00:00"
+   "time": "2026-12-19T17:30:00+00:00"
   },
   {
    "id": "culture-3",
    "topic": "culture",
-   "headline": "'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony",
-   "summary": "The newly unsealed court records also detail the suspect's possible motive and evidence from authorities alleging she used ChatGPT to plan the attack.",
+   "headline": "Strictly Come Dancing crowns its latest winner",
+   "summary": "The three remaining couples took to the dance floor for the final of the BBC One show on Saturday.",
    "why": "",
    "sources": [
     {
      "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss"
+     "url": "https://www.bbc.co.uk/news/articles/c6x2999jqdnzo?at_medium=RSS&at_campaign=rss"
     }
    ],
-   "time": "2026-12-19T00:33:50+00:00"
+   "time": "2026-12-19T21:49:01+00:00"
   }
- ],
- "weather": {
-  "location": "San Antonio, TX",
-  "today": {
-   "date": "2026-12-19",
-   "emoji": "☁️",
-   "desc": "Cloudy",
-   "summary": "Cloudy today, with a high of 66° and a low of 42°. No rain expected.",
-   "high": 66,
-   "low": 42,
-   "rain": 1,
-   "feels_high": 60,
-   "feels_low": 35,
-   "precip_in": 0,
-   "wind": 11,
-   "gust": 23,
-   "uv": 4,
-   "sunrise": "7:23 AM",
-   "sunset": "5:39 PM",
-   "slots": [
-    {
-     "label": "Morning",
-     "temp": 43,
-     "emoji": "☀️",
-     "desc": "Clear",
-     "rain": 0
-    },
-    {
-     "label": "Midday",
-     "temp": 61,
-     "emoji": "☀️",
-     "desc": "Clear",
-     "rain": 0
-    },
-    {
-     "label": "Afternoon",
-     "temp": 66,
-     "emoji": "☀️",
-     "desc": "Clear",
-     "rain": 0
-    },
-    {
-     "label": "Evening",
-     "temp": 53,
-     "emoji": "☁️",
-     "desc": "Cloudy",
-     "rain": 0
-    }
-   ]
-  },
-  "days": [
-   {
-    "date": "2026-12-20",
-    "emoji": "☁️",
-    "desc": "Cloudy",
-    "high": 59,
-    "low": 47,
-    "rain": 23
-   },
-   {
-    "date": "2026-12-21",
-    "emoji": "🌦️",
-    "desc": "Light drizzle",
-    "high": 73,
-    "low": 58,
-    "rain": 26
-   },
-   {
-    "date": "2026-12-22",
-    "emoji": "🌫️",
-    "desc": "Foggy",
-    "high": 78,
-    "low": 59,
-    "rain": 21
-   },
-   {
-    "date": "2026-12-23",
-    "emoji": "🌦️",
-    "desc": "Light drizzle",
-    "high": 65,
-    "low": 49,
-    "rain": 16
-   },
-   {
-    "date": "2026-12-24",
-    "emoji": "⛅",
-    "desc": "Partly cloudy",
-    "high": 58,
-    "low": 42,
-    "rain": 1
-   },
-   {
-    "date": "2026-12-25",
-    "emoji": "☁️",
-    "desc": "Cloudy",
-    "high": 62,
-    "low": 41,
-    "rain": 0
-   },
-   {
-    "date": "2026-12-26",
-    "emoji": "☀️",
-    "desc": "Clear",
-    "high": 72,
-    "low": 46,
-    "rain": 3
-   }
-  ]
- }
+ ]
 }
