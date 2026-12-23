@@ -1,0 +1,748 @@
+{
+ "date": "2026-12-23",
+ "generated_at": "2026-12-23T11:43:45+00:00",
+ "ai_summaries": true,
+ "topics": [
+  {
+   "id": "weather",
+   "name": "Weather",
+   "emoji": "🌤️",
+   "default_on": true
+  },
+  {
+   "id": "myteams",
+   "name": "My Teams",
+   "emoji": "🏆",
+   "default_on": true
+  },
+  {
+   "id": "local",
+   "name": "Local · San Antonio",
+   "emoji": "📍",
+   "default_on": true
+  },
+  {
+   "id": "us",
+   "name": "U.S.",
+   "emoji": "🇺🇸",
+   "default_on": true
+  },
+  {
+   "id": "politics",
+   "name": "Politics",
+   "emoji": "🏛️",
+   "default_on": true
+  },
+  {
+   "id": "world",
+   "name": "World",
+   "emoji": "🌍",
+   "default_on": true
+  },
+  {
+   "id": "tech",
+   "name": "Tech",
+   "emoji": "💻",
+   "default_on": true
+  },
+  {
+   "id": "science",
+   "name": "Science & Health",
+   "emoji": "🔬",
+   "default_on": true
+  },
+  {
+   "id": "business",
+   "name": "Business (light)",
+   "emoji": "💼",
+   "default_on": true
+  },
+  {
+   "id": "sports",
+   "name": "Sports",
+   "emoji": "🏈",
+   "default_on": false
+  },
+  {
+   "id": "culture",
+   "name": "Culture & Entertainment",
+   "emoji": "🎬",
+   "default_on": false
+  }
+ ],
+ "overview": [
+  {
+   "topic": "world",
+   "text": "Trump and new Israeli Prime Minister Eisenkot met at Mar-a-Lago and said there is no immediate plan for new military action against Iran."
+  },
+  {
+   "topic": "world",
+   "text": "Russia struck Ukraine overnight, killing at least 10 people, hours before a planned Christmas ceasefire was due to begin."
+  },
+  {
+   "topic": "politics",
+   "text": "Trump confirmed a deal to sell the Red Cross headquarters to his library foundation; Democrats vow to fight it."
+  },
+  {
+   "topic": "science",
+   "text": "The CDC unveiled a plan to regain measles elimination status as U.S. cases approach 10,000."
+  },
+  {
+   "topic": "science",
+   "text": "SpaceX caught both a Starship and its Super Heavy booster in a historic first."
+  },
+  {
+   "topic": "culture",
+   "text": "Clint Eastwood, the actor and Oscar-winning director, has died at 96."
+  }
+ ],
+ "upcoming": [
+  {
+   "team": "Spurs",
+   "opponent": "Nets",
+   "home": false,
+   "matchup": "Spurs at Nets",
+   "time": "6:30 PM",
+   "start": "2026-12-23T18:30:00-06:00",
+   "today": true,
+   "tv": "NBA League Pass, DAZN (YES)",
+   "record": "25-6",
+   "opp_record": "11-18",
+   "live": false
+  },
+  {
+   "team": "Cowboys",
+   "opponent": "Jaguars",
+   "home": true,
+   "matchup": "Cowboys vs. Jaguars",
+   "time": "7:20 PM",
+   "start": "2026-12-27T19:20:00-06:00",
+   "today": false,
+   "tv": "NBC",
+   "record": "5-9",
+   "opp_record": "10-4",
+   "live": false
+  },
+  {
+   "team": "UTSA",
+   "opponent": "Air Force",
+   "home": false,
+   "matchup": "UTSA at Air Force",
+   "time": "4:30 PM",
+   "start": "2026-12-23T16:30:00-06:00",
+   "today": true,
+   "tv": "ESPN",
+   "record": "11-2",
+   "opp_record": "9-3",
+   "live": false
+  }
+ ],
+ "stories": [
+  {
+   "id": "local-5",
+   "topic": "local",
+   "headline": "San Antonio forecast: hard freeze possible before Christmas",
+   "summary": "Forecasters say temperatures near or below 32 degrees are likely in South Texas on Christmas Eve and Christmas morning.",
+   "why": "Residents may need to protect pipes, plants, pets and holiday travel plans.",
+   "sources": [
+    {
+     "name": "MySA",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdVFKdVh2TTdMTE51Q3psNGxxbHpsUTRLbUZvQWF1YmdiLWJpeEpDdURqOV9KbElkaTlPTF9hY1NSX0hEd3cyejR3TExqc010OG04YWNfZjVwcDdNS0lFNzF0ZkduTGtHVmZuUlBvWENDOWtJVENxS3FCXzg5cGJLUlRHY3lyNFZqQ2dLMHRQRlRZdWtyV3JjeE9mTU1IZw?oc=5"
+    },
+    {
+     "name": "San Antonio Express-News",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNMmVGaWtvYWhmdXJUSzFyVVltaHBqOHVzeUIydUN4a1FZVzg0aEFBVk1Qa3Uxb3gxWHBUVzRHMTJmTVFmRC1FY3R5Q2VPMUxTQXJKNWUtXzhwRXlEN3hXanlxWmdQQ19pNFl1WDJLYVBCcU1rdUF3X2czWHFsdkRKdTdxR2J6akxTb1NnY1NrVURUYjhtRmtQbUFKUk12NmY0NEp3UFpsQVJJS0NNNGg5ZXhfN2ZTVkNrUmdIejU5S0w?oc=5"
+    }
+   ],
+   "time": "2026-12-23T10:08:27+00:00"
+  },
+  {
+   "id": "local-6",
+   "topic": "local",
+   "headline": "San Antonio announces winter holiday schedule for city services",
+   "summary": "The city released its holiday schedule for city services over the winter holidays.",
+   "why": "It shows which city services will be affected during the holidays.",
+   "sources": [
+    {
+     "name": "City of San Antonio (.gov)",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNVjltYTE1MGJoV3RsdWRoQWx1Ri1sMDFLNVVkYTlQZTRxbVJBdVRKaXBmRlIzVHZDTTdhYXRxUzhSWE1fTTctblJBRWp2Wk9rTkFGRnBTSDBwYTBLS1VEaFZVa3BIWmR6ME1Cc1p0RU5CaURzZnFScFV6Yk5wd1ZwNEtzQnNJWkFGNUxldU9kUGZEdVd6bkVwOUJPbUZ5eTJHRWN0VnpR?oc=5"
+    },
+    {
+     "name": "Texas Public Radio | TPR",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQN0ExWVZ6NUVPeVRGVHNwYlRkZWh2dGdUUHE0M3NRVXBUYng3RHczOHhUakpSandkWmVKa3c1WGU3SUdhSlNKVUxUel8xd3dyRElUOVdYLUFBbktULS1GMnNJcXdEc3hXUVA3VDdTZUh4TGVVdmxxeWluOXhFNlhOY3FSdk5BSU5hb3BGdXVEaExuV3dxT20w?oc=5"
+    }
+   ],
+   "time": "2026-12-22T18:01:18+00:00"
+  },
+  {
+   "id": "local-2",
+   "topic": "local",
+   "headline": "Woman shot nine times, man dead in far northwest Bexar County",
+   "summary": "A man was found dead and a woman was shot several times on a road in far northwest Bexar County, in what authorities suspect was a murder-suicide attempt.",
+   "why": "",
+   "sources": [
+    {
+     "name": "WOAI",
+     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNTEZRYzcwQWdieHdyd0xKU1pUWjJ0UHl0VjFOTlhia1Z4ZlAwSGllQ01RcXZFZGRwcGdJWkUyRXl3UnJiVUlvczYzN0d5b0M5ZEVCQ3BhMVllaGFxemNzZkYxVW1zbXZhTmw3RmJnR3VBRkI4bUZQV2stWGJHOE1mbzdXS05Vdk1SV1VtNWdvbllFdGtjYUhCUkVEU25LQzhOVTFUSjl0Z2pFd0lsODlDcDNjdWlJZWxCanB5cVhGUjhTYXF3RWJURnNWbjBDbm1ySFJv?oc=5"
+    },
+    {
+     "name": "kens5.com",
+     "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxNa1A2RW1pU3pUY1Z4Q2syTHpCb3ZkS3U1QlFvdmZDUWFtWHFrV21Dc1ZocXFJZnU1SjBrVzhDTGxqUHc2M1BRc2ZVd3BfTEl2akI3QkZHb2I4Y0tsSFNPTGZIQV83NmJXMjh3ejUwZnRFekdvVUJyWGNRcXlCY2k2SG5ITFVfU1kwZ0h3eUZhOUxuYXlUc0Z3TklHeDdyWTVuUGViMGM2SDhZN05INU1NVXotRGU1SDJKUlRab0ZPa0xUVEY0TE9lMVQ0NGd1amJydTJRNkRZQU4xZ1RZRWdvOXNwN29jM3JoYnZmdEREamlxOWIzbG1BQTdOaVFTUFhtY0dRYUt3cEg2NVh6M1Y1b3VXTnJsWG40NktHTjdjYVVUUXlfYmxuVl9COEdCcVBTZDZn?oc=5"
+    },
+    {
+     "name": "KABB",
+     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQNHJmRWJybDg1REM0UGsyc3c0SkdNUE81LVJFM0N5ZDI0bVF3WWFHanZScFR6YmkzUXRkeTRnc2NrVE9IQmQtb3N6LUNNZTEwU0JPX0FPM2VDQ2dtY05LRXJKYTZSMU9EVEdVa3I1TmRJYzEyU2ZodFlUZ2c1dWZzb2lUQ2drRXhCU2szX0hvc1Y2LXpVUW5YZEpBd3o5OVo4SFA2R0lFQ3BMYkFyRzc2cEVLOU9oaWNINWVEZGUxRjdYOFFqTmtHMWNTa2FGd3oyOWN6b2ZR?oc=5"
+    }
+   ],
+   "time": "2026-12-22T23:45:39+00:00"
+  },
+  {
+   "id": "us-1",
+   "topic": "us",
+   "headline": "Ex-ambassador who spied for Cuba agrees to lose U.S. citizenship",
+   "summary": "Victor Manuel Rocha, 76, convicted in 2024 of working for Cuba for decades, agreed to be stripped of citizenship. He also withdrew a sworn admission that he began spying before becoming a citizen.",
+   "why": "",
+   "sources": [
+    {
+     "name": "ABC News",
+     "url": "https://abcnews.com/US/wireStory/former-us-ambassador-spied-cuba-agrees-stripped-american-139110534"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/us-news/2026/dec/22/victor-manuel-rocha-ambassador-cuba-spy-citizenship"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/victor-manuel-rocha-cuba-spy-us-citizenship/"
+    }
+   ],
+   "time": "2026-12-22T14:18:33+00:00"
+  },
+  {
+   "id": "us-7",
+   "topic": "us",
+   "headline": "U.S. has sent more than 200 deportees to Central African Republic",
+   "summary": "Internal government documents show the Trump administration deported over 200 people to the war-torn country, which is not where they came from. CBS reports many are stranded there.",
+   "why": "Shows how far deportation policy now reaches into third countries.",
+   "sources": [
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/us-deportations-central-african-republic/"
+    }
+   ],
+   "time": "2026-12-23T01:36:07+00:00"
+  },
+  {
+   "id": "us-6",
+   "topic": "us",
+   "headline": "U.S. ramps up military training near Guantanamo Bay amid Cuba tensions",
+   "summary": "Military sources told CBS News that U.S. forces are conducting a series of training events near Guantanamo Bay.",
+   "why": "Signals rising U.S.-Cuba tensions.",
+   "sources": [
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/united-states-cuba-military-activity-havana/"
+    }
+   ],
+   "time": "2026-12-23T04:34:00+00:00"
+  },
+  {
+   "id": "politics-1",
+   "topic": "politics",
+   "headline": "Trump confirms Red Cross headquarters sale to his library foundation",
+   "summary": "Trump arranged for his library foundation to buy the Red Cross headquarters near the White House. Red Cross officials say they weren't consulted, and will meet with the White House.",
+   "why": "Democrats say they will use their majority to try to stop it.",
+   "sources": [
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/red-cross-dc-headquaters-trump-administration/"
+    },
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "ABC News",
+     "url": "https://abcnews.com/US/wireStory/red-cross-meet-white-house-report-headquarters-sold-139113501"
+    }
+   ],
+   "time": "2026-12-23T11:32:19+00:00"
+  },
+  {
+   "id": "politics-2",
+   "topic": "politics",
+   "headline": "Trump names Jarrod Agen White House communications director",
+   "summary": "Agen, an energy official, was tapped after a series of White House departures in recent months, including two press secretaries.",
+   "why": "",
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/22/us/politics/trump-jarrod-agen-white-house-communications-director.html"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/jarrod-agen-steven-cheung-white-house-communications-director/"
+    }
+   ],
+   "time": "2026-12-22T23:13:08+00:00"
+  },
+  {
+   "id": "politics-5",
+   "topic": "politics",
+   "headline": "ICE fires rookie officer who fatally shot motorist in Maine",
+   "summary": "ICE dismissed David Brouillette, who fatally shot a Colombian motorist, after scrutiny over his work history and past domestic violence complaints.",
+   "why": "",
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/22/us/ice-david-brouillette-maine-shooting.html"
+    }
+   ],
+   "time": "2026-12-23T00:47:33+00:00"
+  },
+  {
+   "id": "world-1",
+   "topic": "world",
+   "headline": "Trump, Eisenkot say no immediate plan for new Iran military action",
+   "summary": "Trump hosted Israel's new prime minister at Mar-a-Lago in their first meeting since Netanyahu was ousted. They discussed Iran, Gaza, the West Bank and U.S. aid.",
+   "why": "Their stance could shape Middle East policy.",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2026/12/23/nx-s1-6089887/trump-eisenkot"
+    },
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/gadi-eisenkot-president-trump-iran-regime-change-funding-first-meeting/"
+    }
+   ],
+   "time": "2026-12-23T10:59:03+00:00"
+  },
+  {
+   "id": "world-2",
+   "topic": "world",
+   "headline": "Russian strikes kill at least 10 in Ukraine before Christmas truce",
+   "summary": "Missiles and drones hit Ukraine overnight, plunging Kyiv into darkness, hours before the first of three holiday ceasefires was due to begin.",
+   "why": "Tests whether the planned truce will hold.",
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/deadly-russian-strikes-hit-ukraine-ahead-of-christmas-ceasefire?traffic_source=rss"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/video/russia-ukraine-intensify-fighting-ahead-planned-christmas-ceasefire/"
+    }
+   ],
+   "time": "2026-12-23T10:15:38+00:00"
+  },
+  {
+   "id": "world-10",
+   "topic": "world",
+   "headline": "Somali refugees ordered to leave U.S. by Feb. 15 or face deportation",
+   "summary": "Homeland Security Secretary Markwayne Mullin said Somali refugees have until February 15 to self-deport and collect $3,000, or face deportation.",
+   "why": "",
+   "sources": [
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/us-news/2026/dec/22/homeland-security-somali-refugees-leave-or-be-deported"
+    }
+   ],
+   "time": "2026-12-23T00:55:17+00:00"
+  },
+  {
+   "id": "tech-2",
+   "topic": "tech",
+   "headline": "FTC sues Roblox and its CEO over child safety claims",
+   "summary": "With Pennsylvania and Utah, the FTC alleges Roblox deceived parents about safety features and failed to protect children's personal information.",
+   "why": "Affects millions of families whose kids use the platform.",
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "The Verge",
+     "url": "https://www.theverge.com/policy/1060985/roblox-ftc-child-safety-lawsuit"
+    }
+   ],
+   "time": "2026-12-22T21:27:12+00:00"
+  },
+  {
+   "id": "tech-1",
+   "topic": "tech",
+   "headline": "Live-action Legend of Zelda gets first trailer",
+   "summary": "Nintendo is capping off The Legend of Zelda's 40th anniversary in a big way: Today, the company released the very first trailer for the upcoming live-action film.",
+   "why": "",
+   "sources": [
+    {
+     "name": "Ars Technica",
+     "url": "https://arstechnica.com/culture/2026/12/live-action-legend-of-zelda-gets-first-trailer/"
+    },
+    {
+     "name": "The Verge",
+     "url": "https://www.theverge.com/entertainment/1060930/the-legend-of-zelda-movie-trailer"
+    },
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cx5yy8ep0plpo?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "time": "2026-12-22T19:30:18+00:00"
+  },
+  {
+   "id": "tech-3",
+   "topic": "tech",
+   "headline": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
+   "summary": "Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its \"Expert Review\" AI feature that used the names of Verge staff members and other experts without permission.",
+   "why": "",
+   "sources": [
+    {
+     "name": "The Verge",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement"
+    },
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/22/business/grammarly-authors-ai-lawsuit-settled.html"
+    }
+   ],
+   "time": "2026-12-22T23:28:05+00:00"
+  },
+  {
+   "id": "science-2",
+   "topic": "science",
+   "headline": "CDC unveils plan to regain measles elimination status",
+   "summary": "U.S. measles cases are nearing 10,000 with at least 22 deaths, weeks after the country lost its elimination status. The CDC announced a strategy to regain it.",
+   "why": "Measles is spreading widely, with deaths.",
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/22/health/cdc-measles-elimination-plan.html"
+    },
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2026/12/23/nx-s1-6089087/cdc-unveils-plan-to-regain-measles-eliminations-status-in-the-u-s"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/cdc-measles-elimination-status-plan/"
+    }
+   ],
+   "time": "2026-12-23T10:22:37+00:00"
+  },
+  {
+   "id": "science-1",
+   "topic": "science",
+   "headline": "SpaceX catches Starship and booster in first double catch",
+   "summary": "SpaceX recovered a Starship on its return from space, matching the catch of its Super Heavy booster in a historic first.",
+   "why": "A major step toward reusable spaceflight.",
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/22/science/spacex-starship-double-catch.html"
+    },
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/videos/cqe88v2gn5nmo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/spacex-launches-starship-to-orbit-in-latest-test-of-worlds-most-powerful-rocket/"
+    }
+   ],
+   "time": "2026-12-23T01:19:18+00:00"
+  },
+  {
+   "id": "science-5",
+   "topic": "science",
+   "headline": "Flu, Covid and RSV 'tripledemic' threatens U.S. this winter",
+   "summary": "All three respiratory viruses are circulating at once. CDC campaigns focus on testing and treatment and barely mention vaccines.",
+   "why": "",
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/22/health/tripledemic-flu-covid-rsv-cdc.html"
+    }
+   ],
+   "time": "2026-12-22T18:22:01+00:00"
+  },
+  {
+   "id": "business-8",
+   "topic": "business",
+   "headline": "AI chip export bills draw backlash from China and allies",
+   "summary": "Congress passed controls on AI chip exports, and China has warned of countermeasures. Europe and Japan have also criticized the measure, which awaits Trump's approval.",
+   "why": "Could reshape tech trade and prompt retaliation.",
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/22/business/economy/chip-export-trade-markets-retaliation.html"
+    }
+   ],
+   "time": "2026-12-23T01:11:17+00:00"
+  },
+  {
+   "id": "business-1",
+   "topic": "business",
+   "headline": "'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic",
+   "summary": "The milestone comes after a record-breaking weekend for Dune: Part Three and Avengers: Doomsday.",
+   "why": "",
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cxj004drvqj2o?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "time": "2026-12-23T03:03:02+00:00"
+  },
+  {
+   "id": "business-2",
+   "topic": "business",
+   "headline": "AI made 2026 stranger than science fiction. Here's why 2027 could be even weirder",
+   "summary": "AI agents went rogue. Driverless cars created jobs for human door closers. But amid all the utopian and apocalyptic predictions coming out of Silicon Valley, perhaps the strangest thing was how normal the American job market looked.",
+   "why": "",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/sections/planet-money/2026/12/22/g-s1-160433/ai-made-2026-stranger-than-science-fiction-heres-why-2027-could-be-even-weirder"
+    }
+   ],
+   "time": "2026-12-22T11:00:00+00:00"
+  },
+  {
+   "id": "sports-2",
+   "topic": "sports",
+   "headline": "NBA approves Las Vegas expansion team in reported $13bn deal",
+   "summary": "The NBA approved a 31st franchise in Las Vegas, accepting a bid from a group led by Nancy Walton Laurie and Bill Laurie.",
+   "why": "",
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/sport/basketball/articles/cm9qqvpyd8ydo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "CBS Sports",
+     "url": "https://www.cbssports.com/nba/news/nba-expansion-las-vegas-draft-roster-fees/"
+    }
+   ],
+   "time": "2026-12-22T23:50:17+00:00"
+  },
+  {
+   "id": "sports-1",
+   "topic": "sports",
+   "headline": "Steelers land QB Austin Simmons in A+ 2027 NFL mock draft",
+   "summary": "In a fresh 7-round PFN 2027 NFL Mock Draft simulation, the Pittsburgh Steelers earn an A+ grade by landing Missouri QB Austin Simmons and Rutgers WR KJ Duff.",
+   "why": "",
+   "sources": [
+    {
+     "name": "Steelers Wire",
+     "url": "https://sports.yahoo.com/nfl/articles/steelers-land-qb-austin-simmons-113130005.html"
+    },
+    {
+     "name": "Draft Wire",
+     "url": "https://sports.yahoo.com/nfl/articles/2027-nfl-mock-draft-trades-113127783.html"
+    }
+   ],
+   "time": "2026-12-23T11:31:30+00:00"
+  },
+  {
+   "id": "sports-3",
+   "topic": "sports",
+   "headline": "Announcers revealed for Jaguars vs. Cowboys Week 16 game",
+   "summary": "The announcers have been revealed for the Jacksonville Jaguars' Week 16 Sunday Night Football matchup with the Dallas Cowboys.",
+   "why": "",
+   "sources": [
+    {
+     "name": "Jaguars Wire",
+     "url": "https://sports.yahoo.com/nfl/articles/announcers-revealed-jaguars-vs-cowboys-112520795.html"
+    },
+    {
+     "name": "Colts Wire",
+     "url": "https://sports.yahoo.com/nfl/articles/announcers-revealed-colts-vs-bengals-111929683.html"
+    }
+   ],
+   "time": "2026-12-23T11:25:20+00:00"
+  },
+  {
+   "id": "culture-1",
+   "topic": "culture",
+   "headline": "Clint Eastwood, actor and Oscar-winning director, dies at 96",
+   "summary": "Eastwood rose from the TV western Rawhide to a landmark career acting in and directing films across many genres, including Dirty Harry and Unforgiven.",
+   "why": "",
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html"
+    },
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2026/12/22/522888620/clint-eastwood-who-went-from-leading-man-to-oscar-winning-director-dies-at-96"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/clint-eastwood-dies-age-96-oscar-winning-icon-cinema/"
+    }
+   ],
+   "time": "2026-12-23T10:04:07+00:00"
+  },
+  {
+   "id": "culture-2",
+   "topic": "culture",
+   "headline": "Abuelitas pass on the holiday tradition of tamale making to San Antonio schoolkids",
+   "summary": "In San Antonio, local abuelitas are teaching elementary school students the art of making tamales, passing down a cherished holiday tradition and the stories behind it to a new generation.",
+   "why": "",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2026/12/21/nx-s1-6062193/abuelitas-pass-on-the-holiday-tradition-of-tamale-making-to-san-antonio-schoolkids"
+    },
+    {
+     "name": "MySA",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPclBDNG1RLUZPcUNmemdZYk9MUzNWd1ZOb01vN1dVOWZwT2R0UDlOSVFYaGdWNFhMUjlnNzJHc1B0eV9kQTlUZjJtNWJ2UHVnQmxmTktYeXVOb3ZZS0ZWdFVtdE5qOXRWRk1paTZIMldyZVJVWnlteTFLY3d5c0ozYlZrNmJ2aHU3UHZBd2l1M2E3bmc?oc=5"
+    },
+    {
+     "name": "Texas Public Radio | TPR",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOQk01OE1zY240cUducnNIeTNhclZmdzVLaGpxODljVE80MEpwdVA4M3ZhTUoxQURXVm5uek9xamVNYi1JVzhoUEhpTmtNYUk4U2dsTzNJcDd0X2ltQjNEVkNYT29DSlNiRUM5ZWNXTHhBREpoOW5kMFdsM01nTHJ6OUJGRldmWDRteGp6ZnZpRmdyV0pCWXVsaTJ4S2lJVlVOTk5oenQ0UC1wb0JQTmEyYUdlSQ?oc=5"
+    }
+   ],
+   "time": "2026-12-23T00:27:23+00:00"
+  },
+  {
+   "id": "culture-3",
+   "topic": "culture",
+   "headline": "Clint Eastwood: The Man With No Name who became a giant of American cinema",
+   "summary": "As an actor, Eastwood often portrayed a rugged and solitary hero. As a director, he shepherded several Oscar-nominated performances.",
+   "why": "",
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cle0xl2xxx7o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/23-12-clint-eastwood-dies-96-hollywood-actor-director?traffic_source=rss"
+    },
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-photos-pictures.html"
+    }
+   ],
+   "time": "2026-12-23T04:49:35+00:00"
+  }
+ ],
+ "weather": {
+  "location": "San Antonio, TX",
+  "today": {
+   "date": "2026-12-23",
+   "emoji": "☁️",
+   "desc": "Cloudy",
+   "summary": "Cloudy today, with a high of 62° and a low of 39°. Only a 21% chance of rain. Windy, with gusts up to 34 mph.",
+   "high": 62,
+   "low": 39,
+   "rain": 21,
+   "feels_high": 56,
+   "feels_low": 33,
+   "precip_in": 0,
+   "wind": 19,
+   "gust": 34,
+   "uv": 4,
+   "sunrise": "7:25 AM",
+   "sunset": "5:41 PM",
+   "slots": [
+    {
+     "label": "Morning",
+     "temp": 48,
+     "emoji": "☀️",
+     "desc": "Clear",
+     "rain": 0
+    },
+    {
+     "label": "Midday",
+     "temp": 56,
+     "emoji": "☀️",
+     "desc": "Clear",
+     "rain": 0
+    },
+    {
+     "label": "Afternoon",
+     "temp": 55,
+     "emoji": "☀️",
+     "desc": "Clear",
+     "rain": 0
+    },
+    {
+     "label": "Evening",
+     "temp": 45,
+     "emoji": "🌙",
+     "desc": "Clear",
+     "rain": 0
+    }
+   ]
+  },
+  "days": [
+   {
+    "date": "2026-12-24",
+    "emoji": "☀️",
+    "desc": "Clear",
+    "high": 55,
+    "low": 31,
+    "rain": 0
+   },
+   {
+    "date": "2026-12-25",
+    "emoji": "☀️",
+    "desc": "Clear",
+    "high": 64,
+    "low": 40,
+    "rain": 0
+   },
+   {
+    "date": "2026-12-26",
+    "emoji": "☀️",
+    "desc": "Clear",
+    "high": 72,
+    "low": 49,
+    "rain": 1
+   },
+   {
+    "date": "2026-12-27",
+    "emoji": "☀️",
+    "desc": "Clear",
+    "high": 64,
+    "low": 45,
+    "rain": 0
+   },
+   {
+    "date": "2026-12-28",
+    "emoji": "☀️",
+    "desc": "Clear",
+    "high": 66,
+    "low": 43,
+    "rain": 2
+   },
+   {
+    "date": "2026-12-29",
+    "emoji": "☁️",
+    "desc": "Cloudy",
+    "high": 60,
+    "low": 45,
+    "rain": 9
+   },
+   {
+    "date": "2026-12-30",
+    "emoji": "☁️",
+    "desc": "Cloudy",
+    "high": 68,
+    "low": 44,
+    "rain": 17
+   }
+  ]
+ }
+}

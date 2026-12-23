@@ -1,8 +1,8 @@
 {
- "date": "2026-12-22",
- "generated_at": "2026-12-22T11:43:53+00:00",
- "url": "https://cdn.jsdelivr.net/gh/croyal008/daily-brief@184ce96dba9eee4e60c995ff37a933398338f043/brief-20261222-1146.mp3",
- "duration": 402.0,
+ "date": "2026-12-23",
+ "generated_at": "2026-12-23T11:43:45+00:00",
+ "url": "https://cdn.jsdelivr.net/gh/croyal008/daily-brief@5d8b0c65610c71484de05abc27eacd717c4f97dc/brief-20261223-1146.mp3",
+ "duration": 410.9,
  "voice": "Azure en-US-Phoebe:DragonHDOmniLatestNeural",
  "style": "host",
  "chapters": [
@@ -11,85 +11,92 @@
    "label": "Intro",
    "sid": null,
    "topic": null,
-   "text": "Morning, it's Tuesday, December twenty-second. Three days to Christmas, one big Spurs win to celebrate, and a Congress that agreed on something 331 to nothing. Let's get into it."
+   "text": "Morning. It's Wednesday, December twenty-third, two days out from Christmas, and the news didn't get the memo about taking the week off. Let's get into it."
   },
   {
-   "t": 11.25,
+   "t": 8.5,
    "label": "🌤️ Weather",
    "sid": null,
    "topic": "weather",
-   "text": "San Antonio gets light drizzle today, though the rain odds are only twelve percent. It's sixty this morning, 65 at midday, and a high of 69 this afternoon before dropping back to 60 tonight. Breezy, with gusts up to 17. Wednesday brings rain and a high of 60, then Thursday dips to 38 overnight, so grab the jacket. After that it warms up fast, 73 Saturday and 76 Sunday."
+   "text": "Cloudy and windy in San Antonio today, with a high of 62, a low of 39, and just a 21 percent shot at rain. Gusts hit 34 miles an hour, and it feels like 33 to 56, so grab a jacket. It's 48 this morning, 56 at midday, and 45 by evening. Thursday is the cold one, with a low of 31. Then it clears up: 64 Friday, 72 Saturday."
   },
   {
-   "t": 34.0,
+   "t": 31.35,
    "label": "🏆 My Teams",
-   "sid": "team-san-antonio-spurs",
+   "sid": null,
    "topic": "myteams",
-   "text": "The Spurs took care of the Bucks last night, 118 to 103, and they're now 25 and 6. Dylan Harper did the heavy lifting with 30 points and 7 assists. Thirty and seven from a guy who, in basketball years, is still basically unpacking. A very good way to head into the holiday."
+   "text": "The Spurs are 25 and 6 and heading to Brooklyn to face the Nets, who are 11 and 18. Tip-off is 6:30 tonight on NBA League Pass and on DAZN, which is carrying the YES network feed. A team that good, against a team that bad, on the road, is supposed to make this boring. Boring is the goal."
   },
   {
-   "t": 49.9,
-   "label": "🏈 Sports",
-   "sid": "sports-1",
-   "topic": "sports",
-   "text": "Patriots fans got a Christmas present early. New England went into Kansas City on Monday night and beat the Chiefs, 23 to 20, with a late touchdown to finish it. That moves them to 8 and 6 and seventh in the AFC, and they're doing it without starting quarterback Drake Maye, who got hurt earlier this season. Credit goes to coach Mike Vrabel and offensive coordinator Josh McDaniels. The Patriots have already blown past their entire 2024 point total with three games left. And Denver, 11 and 3, needed New England to lose to lock up a playoff berth. Instead the Broncos get to sit and wait. The Patriots close against the Jets, the Broncos, and the 1 and 13 Dolphins, so double-digit wins are right there."
+   "t": 49.25,
+   "label": "🏆 My Teams",
+   "sid": null,
+   "topic": "myteams",
+   "text": "UTSA, 11 and 2, goes to Air Force, 9 and 3, at 4:30 this afternoon on ESPN. The Roadrunners have the better record, but Air Force is no pushover with that nine-win résumé. Settle in with a snack."
   },
   {
-   "t": 86.95,
+   "t": 62.9,
    "label": "🎬 Culture & Entertainment",
    "sid": "culture-1",
    "topic": "culture",
-   "text": "Lance Henriksen has died at 86. If you've seen a sci-fi movie from the eighties, you know that face and that voice. He was Bishop, the polite android in Aliens, and Detective Vukovich in The Terminator, both for James Cameron. Then he led the TV series Millennium, playing an ex-FBI profiler who could see inside a killer's mind. He didn't start acting until 30, and he still piled up more than 250 credits, including Dog Day Afternoon. His family remembered his impish, irreverent sense of humor and his fearless heart. Years ago he said he played Bishop as a creation who knew he'd outlive everyone he was talking to. That's a lot of thought for a robot, and it's why the character stuck."
+   "text": "Clint Eastwood has died at his ranch in Carmel, California, of natural causes. He was 96. His representative said he passed peacefully, and he leaves behind eight children, nine grandchildren and a sister. The arc is wild when you line it up. Drafted into the Army in 1951, he got spotted on a base by a Universal Pictures executive, partly because he was six foot four. Early on he did Francis in the Navy, a comedy with a talking mule. Then came the TV western Rawhide, then the Man With No Name spaghetti westerns, where he barely said a word and became a star anyway. Dirty Harry followed. Then he turned director and made Unforgiven, Mystic River, Million Dollar Baby and Letters from Iwo Jima. Unforgiven won Best Picture and Best Director. So the guy who started opposite a talking mule ended up collecting Oscars for directing. Not bad for someone who reportedly never cared to study acting."
   },
   {
-   "t": 123.95,
+   "t": 113.3,
+   "label": "🏈 Sports",
+   "sid": "sports-2",
+   "topic": "sports",
+   "text": "Las Vegas is getting an NBA team. The league approved a 31st franchise there, with a group led by Walmart heiress Nancy Walton Laurie and her husband Bill, a former owner of the NHL's St. Louis Blues. Reports put the franchise fee at ten and a half billion dollars, and with a new arena the total reaches about thirteen billion. The team is expected to start playing in the 2029-30 season. Bill Laurie lost out on bids for the Nuggets, Grizzlies and Hornets before this one, so eventually somebody said yes to the man. And thirty-one is an awkward number for a league, so Seattle is expected to get a team too. The Sonics left for Oklahoma City back in 2008. Vegas already has the Raiders, the Golden Knights, the Aces, and the Athletics are due in 2028. Everyday low prices, apparently, don't apply to expansion fees."
+  },
+  {
+   "t": 159.4,
+   "label": "💻 Tech",
+   "sid": "tech-1",
+   "topic": "tech",
+   "text": "The first trailer for the live-action Legend of Zelda movie is out, timed to the series' fortieth anniversary. Sony Pictures is making it with Nintendo, and Wes Ball, who directed the Maze Runner movies, is in the director's chair. The film is an origin story for the three leads: Link, played by Benjamin Evan Ainsworth, Princess Zelda, played by Bo Bragason, and the villain Ganondorf, played by Uli Latukefu. Dichen Lachman is Impa. Nintendo's Shigeru Miyamoto introduced the trailer himself. This has been a long road. A computer-animated pitch back in 2007 got killed, apparently because the 1993 live-action Super Mario Bros. flopped so badly. Then The Super Mario Bros. Movie made a fortune in 2023, and suddenly Nintendo was interested. Greed makes a very good brave hero."
+  },
+  {
+   "t": 202.2,
+   "label": "💼 Business (light)",
+   "sid": "business-1",
+   "topic": "business",
+   "text": "Domestic box office just crossed ten billion dollars for the year, the first time since 2019. The push came from Dunesday, last weekend's double-feature collision of Avengers: Doomsday and Dune: Part Three. Together they pulled in four hundred sixty-five million dollars, the biggest opening weekend ever. Doomsday took three hundred sixty-five million of that, and Dune took seventy-eight million, so one of these movies brought the capes and one brought the sand. It's not just those two. The Odyssey, Toy Story 5 and Spider-Man: Brand New Day have all been huge, and Spider-Man is the year's top earner so far. Even a couple of cheap indie horror movies, Obsession and Backrooms, turned out to be money machines. Streaming did not kill the movies after all. It just made them put on a bigger show."
+  },
+  {
+   "t": 245.9,
+   "label": "🔬 Science & Health",
+   "sid": "science-1",
+   "topic": "science",
+   "text": "SpaceX pulled off a first. On Flight 16, the Super Heavy booster was caught by the launch tower shortly after liftoff, and then the Starship upper stage came back from space and was caught too. That makes it the first time both halves of an orbital rocket have been recovered on the same launch. SpaceX had caught each piece separately on earlier flights, never together. The idea is full reuse, which is how you make going to space cheap enough to do constantly. A rocket the size of a skyscraper being plucked out of the sky by giant mechanical arms was already a ridiculous sentence. Now it's happening twice per launch. Somewhere a very large pair of chopsticks had a very good week."
+  },
+  {
+   "t": 281.7,
    "label": "🏛️ Politics",
    "sid": "politics-1",
    "topic": "politics",
-   "text": "Lauren Boebert is leaving Congress thirteen days early. The Colorado Republican lost her seat in November after six years, and on Monday she resigned with a farewell speech heavy on scripture. She says she's saving taxpayers her salary while she celebrates Christmas and New Year's with her family. She also says she's not going to sit there and siphon dollars, and that she'd go start her private-sector life, adding, maybe catch me on Cameo. So the plan is a short sabbatical, then selling shoutouts. Her biggest line was that she came to fight for the forgotten and Lord knows she never did it quietly, which is hard to argue with. Before she left, Congress sent along her bill to finish a Colorado water pipeline, the Arkansas Valley Conduit. She says Trump backs it. And she's not done fighting, she promises."
+   "text": "The Red Cross headquarters in Washington is sitting next to the White House, and the president wants it. Trump said Tuesday a contract has been signed for his presidential library foundation to buy the building, mainly to give the cramped West Wing more room. He told the Wall Street Journal it wouldn't house his library and that he'd donate it to the White House after his term. Later the same day, he told reporters he didn't know that they'd be able to get it. Then he asked whether they could just take a piece of it. So that's a signed contract for something he isn't sure he can buy, and a fallback plan of buying only the part he likes. The Red Cross says nobody consulted them, and they'll meet with the White House."
   },
   {
-   "t": 166.3,
-   "label": "🌍 World",
-   "sid": "world-1",
-   "topic": "world",
-   "text": "Congress just passed three bills limiting how America's most advanced AI chips get sold overseas, including the AI OVERWATCH Act and the MATCH Act. The Senate was unanimous on Sunday, and the House followed Monday, 331 to 0. That's veto-proof, in case Trump gets ideas. Companies will also have to track their chips to stop smuggling to restricted countries. What lit the fuse was Nvidia CEO Jensen Huang revealing he'd had an affair with a businesswoman suspected of being a Chinese spy. So the one thing that could unite Republicans and Democrats this year turns out to be pillow talk with national security implications. Trump has publicly defended Huang, for what it's worth. China says Washington is using security as an excuse to hold back its technology and has threatened countermeasures, and the European Union isn't happy either. Both were already annoyed about new tariffs last month."
-  },
-  {
-   "t": 214.7,
+   "t": 316.2,
    "label": "🇺🇸 U.S.",
-   "sid": "us-2",
+   "sid": "us-6",
    "topic": "us",
-   "text": "The American Red Cross wants a word with the White House. The Washington Post reported that the administration has a deal to sell the charity's century-old headquarters, a three-building property covering a city block near the White House, to Donald Trump's presidential library foundation. The price is 25 million dollars, which is a quarter of the property's estimated value. Not bad for a block of prime Washington real estate. The catch is that Congress named the site the Red Cross's permanent headquarters back in 1913. Red Cross president Cliff Holtz says he sees no legal basis for selling it and that the group wasn't consulted. The General Services Administration, which manages federal property, says the sale followed all applicable laws and keeps the 1913 statute and the historic protections in place. Both the GSA and the White House have agreed to meet, so that conversation should be interesting."
+   "text": "The U.S. military is running what it calls training events near Guantanamo Bay, the American naval base on the island of Cuba. Military sources told CBS the drills include seizing vessels, personnel recovery and casualty evacuation. Hundreds of troops, including Marines and special operations forces, are already in the area, and a naval hospital ship is passing by on its way to Latin America. It's smaller than the January buildup before the capture of Venezuela's Nicolas Maduro, but it's not normal either. Marco Rubio calls Cuba a failed state. Trump has repeatedly said he might take it. The U.S. has also had a fuel blockade on the island since January. Cuba's president warned that attackers would meet hell on Earth, and Mexico's president warned against military action."
   },
   {
-   "t": 260.65,
-   "label": "🇺🇸 U.S.",
-   "sid": "us-1",
-   "topic": "us",
-   "text": "Israel's new prime minister, Gadi Eisenkot, sits down with Donald Trump at Mar-a-Lago today at 5 p.m. local time. It's closed to the press. It's their first face-to-face since Eisenkot, a former military chief of staff, took over from Benjamin Netanyahu on December tenth. Netanyahu's big selling point was that he could handle Washington, and Trump endorsed him before the Israeli election, so this is a first date where one of them backed the other guy. The relationship is badly frayed by the wars in Gaza and Iran and by violence against Palestinians in the West Bank. A former U.S. Middle East negotiator called it the most stressed he's ever seen it. The clock matters too. In under two weeks Democrats, many of whom ran on ending the Iran war and limiting support for Israel, take over both houses of Congress."
-  },
-  {
-   "t": 303.65,
-   "label": "🌍 World",
-   "sid": "world-4",
-   "topic": "world",
-   "text": "Ukraine says it has completely halted rail traffic to Crimea after another round of strikes on the Crimean Bridge, also called the Kerch Bridge. It's the only structure linking Russia to the occupied peninsula, so wrecking it has long been a Ukrainian goal. Ukraine's General Staff says it hit the rail section more than twenty times in a multi-stage operation, with FP-5 Flamingo missiles striking where the arch meets the bridge. The Russian-installed regional head says Ukraine fired over 200 drones and missiles. Short-distance trains were running again Monday, but long-distance passengers are being stopped before the bridge and ferried across the Kerch Strait. A bridge replaced by a boat. Ukraine's defense minister says the bridge belongs at the bottom of the Black Sea. Separately, Moscow says it hit a major bridge over the Dnipro river in Zaporizhzhia, which Ukraine hasn't commented on."
-  },
-  {
-   "t": 350.95,
+   "t": 359.15,
    "label": "⚡ Quick hits",
    "sid": null,
    "topic": null,
-   "text": "A few more. Here at home, attorneys for the man shot by an ICE agent in San Antonio pressed a federal court for answers. He appeared by video from a hospital room, and his lawyers worry he could be moved to a detention site soon. Officials are also urging Bexar County pet owners to watch for screwworm after a confirmed case in a dog. In Buffalo, Payton Gendron was convicted of federal hate crimes for killing ten Black people at a supermarket in 2022, and the sentencing phase starts in January with the death penalty on the table. A big winter storm has knocked out power for hundreds of thousands on the West Coast and is heading east, with Seattle's airport the hardest hit for cancellations. And Frankie Valli, whose life inspired the musical Jersey Boys, has died at 91 on Sunday."
+   "text": "Quick hits. South Texas is looking at temperatures near or below freezing on Christmas Eve and Christmas morning, so bring in the plants. Russian missiles and drones killed at least ten people in Kyiv, Zaporizhzhia and Dnipro, hours before the first of three 48-hour holiday ceasefires is due to start tonight. Victor Manuel Rocha, the former U.S. ambassador sentenced to fifteen years for spying for Cuba, agreed to lose his American citizenship. He also walked back his admission that he started spying in 1973, and now says it was 1979. The FTC is suing Roblox and its CEO, saying the company put revenue ahead of child safety, and Roblox calls the claims flawed. And Homeland Security says Somali refugees without green cards have until February fifteenth to leave and take three thousand dollars and a flight, or face deportation."
   },
   {
-   "t": 393.4,
+   "t": 404.35,
    "label": "Wrapping up",
    "sid": null,
    "topic": null,
-   "text": "That's your Tuesday. Enjoy the mild San Antonio drizzle while it lasts, because Thursday's low of 38 is coming. Go Spurs, and I'll catch you tomorrow."
+   "text": "That's the show. Bundle up for Thursday, root for the Spurs to keep it boring, and have a great Christmas week. Talk tomorrow."
   }
  ],
- "backup_url": "https://github.com/croyal008/daily-brief/releases/download/podcast/brief-20261222-1146.mp3"
+ "backup_url": "https://github.com/croyal008/daily-brief/releases/download/podcast/brief-20261223-1146.mp3"
 }
