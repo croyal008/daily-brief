@@ -281,20 +281,22 @@ def ask_claude(system: str, user: str, schema: dict, label: str):
         import anthropic
     except ImportError:
         return None
-    model = os.environ.get("PODCAST_MODEL", "").strip() or os.environ.get("BRIEF_MODEL", "").strip() or "claude-sonnet-5-5"
+    model = os.environ.get("PODCAST_MODEL", "").strip() or os.environ.get("BRIEF_MODEL", "").strip() or "claude-sonnet-5-6"
     kwargs = dict(
         model=model, max_tokens=16000, system=system,
         messages=[{"role": "user", "content": user}],
         output_config={"effort": "high", "format": {"type": "json_schema", "schema": schema}},
     )
-    if model in ("claude-opus-5-5", "claude-opus-5", "claude-sonnet-5-5", "claude-fable-5-2", "claude-fable-5-1"):
+    if model in ("claude-opus-5-6", "claude-sonnet-5-6", "claude-opus-5-5", "claude-opus-5", "claude-sonnet-5-5", "claude-fable-5-2", "claude-fable-5-1"):
         kwargs.update(betas=["server-side-fallback-2026-07-01"], fallbacks="default")
     try:
         resp = anthropic.Anthropic().beta.messages.create(**kwargs)
+        if resp.stop_reason == "schema_enforcement_failed":  # rare on 5.6: one resend usually works
+            resp = anthropic.Anthropic().beta.messages.create(**kwargs)
     except anthropic.APIError as e:
         print(f"! {label}: Anthropic error ({e.__class__.__name__}: {e})", file=sys.stderr)
         return None
-    if resp.stop_reason in ("refusal", "max_tokens"):
+    if resp.stop_reason in ("refusal", "max_tokens", "schema_enforcement_failed"):
         print(f"! {label} stopped early ({resp.stop_reason}).", file=sys.stderr)
         return None
     try:
@@ -462,7 +464,7 @@ def punch_up(segs: list[dict]) -> list[dict]:
         import anthropic
     except ImportError:
         return segs
-    model = os.environ.get("PODCAST_MODEL", "").strip() or os.environ.get("BRIEF_MODEL", "").strip() or "claude-sonnet-5-5"
+    model = os.environ.get("PODCAST_MODEL", "").strip() or os.environ.get("BRIEF_MODEL", "").strip() or "claude-sonnet-5-6"
     numbered = "\n\n".join(f"[{i}] ({s.get('label', '')})\n{s['text']}" for i, s in enumerate(segs))
     kwargs = dict(
         model=model,
@@ -471,10 +473,12 @@ def punch_up(segs: list[dict]) -> list[dict]:
         messages=[{"role": "user", "content": f"Today's plain script, {len(segs)} segments:\n\n{numbered}"}],
         output_config={"effort": "high", "format": {"type": "json_schema", "schema": PODCAST_SCHEMA}},
     )
-    if model in ("claude-opus-5-5", "claude-opus-5", "claude-sonnet-5-5", "claude-fable-5-2", "claude-fable-5-1"):
+    if model in ("claude-opus-5-6", "claude-sonnet-5-6", "claude-opus-5-5", "claude-opus-5", "claude-sonnet-5-5", "claude-fable-5-2", "claude-fable-5-1"):
         kwargs.update(betas=["server-side-fallback-2026-07-01"], fallbacks="default")
     try:
         resp = anthropic.Anthropic().beta.messages.create(**kwargs)
+        if resp.stop_reason == "schema_enforcement_failed":  # rare on 5.6: one resend usually works
+            resp = anthropic.Anthropic().beta.messages.create(**kwargs)
     except anthropic.AuthenticationError:
         print("! Anthropic key rejected: podcast uses the plain script.", file=sys.stderr)
         return segs
@@ -487,7 +491,7 @@ def punch_up(segs: list[dict]) -> list[dict]:
     except anthropic.APIConnectionError as e:
         print(f"! Could not reach Anthropic ({e}): plain script.", file=sys.stderr)
         return segs
-    if resp.stop_reason in ("refusal", "max_tokens"):
+    if resp.stop_reason in ("refusal", "max_tokens", "schema_enforcement_failed"):
         print(f"! Host rewrite stopped early ({resp.stop_reason}): plain script.", file=sys.stderr)
         return segs
     try:

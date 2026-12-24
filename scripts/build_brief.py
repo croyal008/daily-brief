@@ -38,7 +38,7 @@ TEAMS_FILE = ROOT / "scripts" / "my_teams.json"
 MY_TEAMS_TOPIC = {"id": "myteams", "name": "My Teams", "emoji": "🏆", "default_on": True}
 
 LOCAL_TZ = ZoneInfo(os.environ.get("BRIEF_TIMEZONE", "").strip() or "America/Chicago")
-MODEL = os.environ.get("BRIEF_MODEL", "").strip() or "claude-sonnet-5-5"
+MODEL = os.environ.get("BRIEF_MODEL", "").strip() or "claude-sonnet-5-6"
 MAX_AGE_HOURS = 36          # ignore anything older than this
 HISTORY_DAYS = 5            # don't repeat a story shown in the last N days
 ARCHIVE_DAYS = 14           # how many past days the app can look back on
@@ -440,11 +440,13 @@ def ai_brief(candidates: dict[str, list[dict]], config: dict, history: list[dict
         messages=[{"role": "user", "content": user}],
         output_config={"effort": "medium", "format": {"type": "json_schema", "schema": BRIEF_SCHEMA}},
     )
-    if MODEL in ("claude-opus-5-5", "claude-opus-5", "claude-sonnet-5-5", "claude-fable-5-2", "claude-fable-5-1"):
+    if MODEL in ("claude-opus-5-6", "claude-sonnet-5-6", "claude-opus-5-5", "claude-opus-5", "claude-sonnet-5-5", "claude-fable-5-2", "claude-fable-5-1"):
         # If a safety filter wrongly declines, the API retries on another model in the same call.
         kwargs.update(betas=["server-side-fallback-2026-07-01"], fallbacks="default")
     try:
         resp = client.beta.messages.create(**kwargs)
+        if resp.stop_reason == "schema_enforcement_failed":  # rare on 5.6: one resend usually works
+            resp = client.beta.messages.create(**kwargs)
     except anthropic.AuthenticationError:
         print("! The Anthropic API key was rejected: check the ANTHROPIC_API_KEY secret.", file=sys.stderr)
         return None
@@ -458,7 +460,7 @@ def ai_brief(candidates: dict[str, list[dict]], config: dict, history: list[dict
         print(f"! Could not reach the Anthropic API: {e}", file=sys.stderr)
         return None
 
-    if resp.stop_reason in ("refusal", "max_tokens"):
+    if resp.stop_reason in ("refusal", "max_tokens", "schema_enforcement_failed"):
         print(f"! Claude stopped early ({resp.stop_reason}): using simple summaries.", file=sys.stderr)
         return None
     text = "".join(b.text for b in resp.content if b.type == "text")
