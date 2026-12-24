@@ -1,9 +1,9 @@
 {
- "date": "2026-12-23",
- "generated_at": "2026-12-23T11:43:45+00:00",
- "url": "https://cdn.jsdelivr.net/gh/croyal008/daily-brief@5d8b0c65610c71484de05abc27eacd717c4f97dc/brief-20261223-1146.mp3",
- "duration": 410.9,
- "voice": "Azure en-US-Phoebe:DragonHDOmniLatestNeural",
+ "date": "2026-12-24",
+ "generated_at": "2026-12-24T11:43:34+00:00",
+ "url": "https://cdn.jsdelivr.net/gh/croyal008/daily-brief@cebd33987c25de4d35970f15e9d1050fefd81d63/brief-20261224-1147.mp3",
+ "duration": 403.5,
+ "voice": "Kokoro af_heart",
  "style": "host",
  "chapters": [
   {
@@ -11,92 +11,85 @@
    "label": "Intro",
    "sid": null,
    "topic": null,
-   "text": "Morning. It's Wednesday, December twenty-third, two days out from Christmas, and the news didn't get the memo about taking the week off. Let's get into it."
+   "text": "Merry Christmas Eve. It's Thursday, December 24th, and here's everything you need before a relative corners you with an opinion."
   },
   {
-   "t": 8.5,
+   "t": 9.07,
    "label": "🌤️ Weather",
    "sid": null,
    "topic": "weather",
-   "text": "Cloudy and windy in San Antonio today, with a high of 62, a low of 39, and just a 21 percent shot at rain. Gusts hit 34 miles an hour, and it feels like 33 to 56, so grab a jacket. It's 48 this morning, 56 at midday, and 45 by evening. Thursday is the cold one, with a low of 31. Then it clears up: 64 Friday, 72 Saturday."
+   "text": "Jacket, yes. It's 33 this morning, feeling as low as 26, with gusts up to 31. Clear and dry, topping out at 57. We freeze tonight, down to 31 by Christmas morning, so cover the plants and bring in the pets. Then Saturday hits 73, because Texas."
   },
   {
-   "t": 31.35,
+   "t": 28.23,
    "label": "🏆 My Teams",
-   "sid": null,
+   "sid": "team-san-antonio-spurs",
    "topic": "myteams",
-   "text": "The Spurs are 25 and 6 and heading to Brooklyn to face the Nets, who are 11 and 18. Tip-off is 6:30 tonight on NBA League Pass and on DAZN, which is carrying the YES network feed. A team that good, against a team that bad, on the road, is supposed to make this boring. Boring is the goal."
+   "text": "Your Spurs survived the Brooklyn Nets, 94 to 90. Not exactly art, but it counts the same, and they're now 26 and 6, which is absurd. Victor Wembanyama, the extremely tall Frenchman you may have noticed, put up 25 points and 16 rebounds."
   },
   {
-   "t": 49.25,
+   "t": 45.9,
    "label": "🏆 My Teams",
-   "sid": null,
+   "sid": "team-utsa-roadrunners",
    "topic": "myteams",
-   "text": "UTSA, 11 and 2, goes to Air Force, 9 and 3, at 4:30 this afternoon on ESPN. The Roadrunners have the better record, but Air Force is no pushover with that nine-win résumé. Settle in with a snack."
+   "text": "Less joy from the Roadrunners. U-T-S-A got smacked by Air Force, 31 to 7. Seven points. That's a rough night, and they're now 11 and 3. Still, eleven wins is a hell of a haul, so grumble for a minute and then be nice."
   },
   {
-   "t": 62.9,
-   "label": "🎬 Culture & Entertainment",
-   "sid": "culture-1",
-   "topic": "culture",
-   "text": "Clint Eastwood has died at his ranch in Carmel, California, of natural causes. He was 96. His representative said he passed peacefully, and he leaves behind eight children, nine grandchildren and a sister. The arc is wild when you line it up. Drafted into the Army in 1951, he got spotted on a base by a Universal Pictures executive, partly because he was six foot four. Early on he did Francis in the Navy, a comedy with a talking mule. Then came the TV western Rawhide, then the Man With No Name spaghetti westerns, where he barely said a word and became a star anyway. Dirty Harry followed. Then he turned director and made Unforgiven, Mystic River, Million Dollar Baby and Letters from Iwo Jima. Unforgiven won Best Picture and Best Director. So the guy who started opposite a talking mule ended up collecting Oscars for directing. Not bad for someone who reportedly never cared to study acting."
-  },
-  {
-   "t": 113.3,
-   "label": "🏈 Sports",
-   "sid": "sports-2",
-   "topic": "sports",
-   "text": "Las Vegas is getting an NBA team. The league approved a 31st franchise there, with a group led by Walmart heiress Nancy Walton Laurie and her husband Bill, a former owner of the NHL's St. Louis Blues. Reports put the franchise fee at ten and a half billion dollars, and with a new arena the total reaches about thirteen billion. The team is expected to start playing in the 2029-30 season. Bill Laurie lost out on bids for the Nuggets, Grizzlies and Hornets before this one, so eventually somebody said yes to the man. And thirty-one is an awkward number for a league, so Seattle is expected to get a team too. The Sonics left for Oklahoma City back in 2008. Vegas already has the Raiders, the Golden Knights, the Aces, and the Athletics are due in 2028. Everyday low prices, apparently, don't apply to expansion fees."
-  },
-  {
-   "t": 159.4,
-   "label": "💻 Tech",
-   "sid": "tech-1",
-   "topic": "tech",
-   "text": "The first trailer for the live-action Legend of Zelda movie is out, timed to the series' fortieth anniversary. Sony Pictures is making it with Nintendo, and Wes Ball, who directed the Maze Runner movies, is in the director's chair. The film is an origin story for the three leads: Link, played by Benjamin Evan Ainsworth, Princess Zelda, played by Bo Bragason, and the villain Ganondorf, played by Uli Latukefu. Dichen Lachman is Impa. Nintendo's Shigeru Miyamoto introduced the trailer himself. This has been a long road. A computer-animated pitch back in 2007 got killed, apparently because the 1993 live-action Super Mario Bros. flopped so badly. Then The Super Mario Bros. Movie made a fortune in 2023, and suddenly Nintendo was interested. Greed makes a very good brave hero."
-  },
-  {
-   "t": 202.2,
-   "label": "💼 Business (light)",
-   "sid": "business-1",
-   "topic": "business",
-   "text": "Domestic box office just crossed ten billion dollars for the year, the first time since 2019. The push came from Dunesday, last weekend's double-feature collision of Avengers: Doomsday and Dune: Part Three. Together they pulled in four hundred sixty-five million dollars, the biggest opening weekend ever. Doomsday took three hundred sixty-five million of that, and Dune took seventy-eight million, so one of these movies brought the capes and one brought the sand. It's not just those two. The Odyssey, Toy Story 5 and Spider-Man: Brand New Day have all been huge, and Spider-Man is the year's top earner so far. Even a couple of cheap indie horror movies, Obsession and Backrooms, turned out to be money machines. Streaming did not kill the movies after all. It just made them put on a bigger show."
-  },
-  {
-   "t": 245.9,
-   "label": "🔬 Science & Health",
-   "sid": "science-1",
-   "topic": "science",
-   "text": "SpaceX pulled off a first. On Flight 16, the Super Heavy booster was caught by the launch tower shortly after liftoff, and then the Starship upper stage came back from space and was caught too. That makes it the first time both halves of an orbital rocket have been recovered on the same launch. SpaceX had caught each piece separately on earlier flights, never together. The idea is full reuse, which is how you make going to space cheap enough to do constantly. A rocket the size of a skyscraper being plucked out of the sky by giant mechanical arms was already a ridiculous sentence. Now it's happening twice per launch. Somewhere a very large pair of chopsticks had a very good week."
-  },
-  {
-   "t": 281.7,
-   "label": "🏛️ Politics",
-   "sid": "politics-1",
-   "topic": "politics",
-   "text": "The Red Cross headquarters in Washington is sitting next to the White House, and the president wants it. Trump said Tuesday a contract has been signed for his presidential library foundation to buy the building, mainly to give the cramped West Wing more room. He told the Wall Street Journal it wouldn't house his library and that he'd donate it to the White House after his term. Later the same day, he told reporters he didn't know that they'd be able to get it. Then he asked whether they could just take a piece of it. So that's a signed contract for something he isn't sure he can buy, and a fallback plan of buying only the part he likes. The Red Cross says nobody consulted them, and they'll meet with the White House."
-  },
-  {
-   "t": 316.2,
+   "t": 61.99,
    "label": "🇺🇸 U.S.",
    "sid": "us-6",
    "topic": "us",
-   "text": "The U.S. military is running what it calls training events near Guantanamo Bay, the American naval base on the island of Cuba. Military sources told CBS the drills include seizing vessels, personnel recovery and casualty evacuation. Hundreds of troops, including Marines and special operations forces, are already in the area, and a naval hospital ship is passing by on its way to Latin America. It's smaller than the January buildup before the capture of Venezuela's Nicolas Maduro, but it's not normal either. Marco Rubio calls Cuba a failed state. Trump has repeatedly said he might take it. The U.S. has also had a fuel blockade on the island since January. Cuba's president warned that attackers would meet hell on Earth, and Mexico's president warned against military action."
+   "text": "Now, if you're picking anyone up at the airport today, check that flight first. By Wednesday night more than ten thousand flights had been delayed and over four hundred canceled, with plenty of trouble at Chicago O'Hare, Atlanta, Dallas, Orlando and Kansas City. And the weather isn't done. Parts of central Iowa got more than a foot of snow, stranding drivers and causing dozens of crashes. Today there are severe storms and strong winds expected from the lower Great Lakes down to Florida. Buffalo could get heavy lake-effect snow, which is when cold air slurps moisture off Lake Erie and dumps it right on the neighbors. Then overnight, heavy rain could bring flooding from New York to Maine. So if your most exhausting relative is connecting through Chicago, you may be getting a very peaceful Christmas."
   },
   {
-   "t": 359.15,
+   "t": 109.52,
+   "label": "🏈 Sports",
+   "sid": "sports-3",
+   "topic": "sports",
+   "text": "In golf, Tiger Woods just kept every door open for 2027. He's 51, he's barely played the last few years, and that inactivity let one of his membership perks lapse. So before Wednesday's deadline he cashed in a different one, an exemption for the top 25 on the career money list, which lets him enter any PGA Tour event he wants next season. Matt Kuchar, Davis Love the Third and Webb Simpson are reportedly doing the same. The timing matters, because in 2028 the tour splits into two tiers, and the top one gets a lot harder to crash. Tiger's also already in three of the four majors, with the U.S. Open the odd one out. So he's officially cleared to play around wherever he likes. Historically, not something he waited on paperwork for."
+  },
+  {
+   "t": 157.18,
+   "label": "🏈 Sports",
+   "sid": "sports-2",
+   "topic": "sports",
+   "text": "A much heavier one from the fight world. Dustin Poirier, one of the most beloved guys the UFC has had, the man who beat Conor McGregor twice, says he has permanent brain damage. He's 37. Scans showed the two sides of his brain aren't communicating properly, and he says the thin wall between them is splitting from trauma. He traces it to a 2017 fight where Eddie Alvarez landed illegal knees to his head. On the drive home to Louisiana he felt motion sick, and within weeks his wife was noticing big changes in him. Mood swings, counseling, antidepressants. And then he fought for eight more years, even winning an interim title. He says there weren't regular brain scans during his career, so doctors have a hard time pinning down when the damage happened. Which is a pretty damning thing to learn about a sport built on hitting people in the head."
+  },
+  {
+   "t": 208.57,
+   "label": "🏛️ Politics",
+   "sid": "politics-1",
+   "topic": "politics",
+   "text": "Down at Mar-a-Lago, President Trump signed a farm bill, the giant package that covers both farm support and food stamps. It's the first new one since 2018, it runs 1,370 pages, and it's projected to cost about 1.4 trillion dollars over ten years. It props up farmers, allows higher-ethanol gas year-round, and renews SNAP, the food stamp program. To get it passed, lawmakers agreed to delay Republican-led food stamp cuts. Delay, not cancel. Farmers could use the help, since the Iran war and Trump's own tariffs have pushed up their costs, and his trade fights have squeezed exports. He did the signing on the club's lawn with John Deere tractors behind him, and joked that it's a farm, in a way, because it's got grass. By that standard, a lot of college sophomores are about to apply for crop insurance."
+  },
+  {
+   "t": 260.24,
+   "label": "🌍 World",
+   "sid": "world-1",
+   "topic": "world",
+   "text": "Overseas, Russia and Ukraine have started a 48-hour Christmas ceasefire, brokered by the U.S. The lead-up was brutal. Russian strikes killed at least 20 people across Ukraine, at least six of them in Kyiv, the capital, and left parts of the city without power, heat or water. President Zelenskyy and several European leaders want the pause stretched, with Kyiv proposing at least two weeks. Trust in the Kremlin is, let's say, limited. Meanwhile Elon Musk's SpaceX has confirmed it slowed down Starlink, its satellite internet, in Ukraine back in October, claiming unauthorized drone use. Ukraine relies on it to fight off Russian drones, says it got no warning, and the limits still apply in Russian-occupied areas. SpaceX says the U.S. Air Force agrees it's within the contract. Nothing like finding out your wartime lifeline comes with terms and conditions."
+  },
+  {
+   "t": 311.55,
+   "label": "🎬 Culture & Entertainment",
+   "sid": "culture-3",
+   "topic": "culture",
+   "text": "And the sixth and final season of Emily in Paris lands on Netflix today. That's Lily Collins as the American marketing whiz abroad, plus Gabriel, the hot chef who's been on, off and on top of her for years. This round goes to Paris, Greece and Monaco. The French originally hated it for being wall-to-wall clichés, but President Emmanuel Macron called it good for the country's image, and Vice President J.D. Vance is such a fan he dragged Shakespeare into it. Collins says she's open to a spin-off, and co-star Ashley Park says it doesn't feel like the end. So it's a farewell in the Cher sense."
+  },
+  {
+   "t": 349.41,
    "label": "⚡ Quick hits",
    "sid": null,
    "topic": null,
-   "text": "Quick hits. South Texas is looking at temperatures near or below freezing on Christmas Eve and Christmas morning, so bring in the plants. Russian missiles and drones killed at least ten people in Kyiv, Zaporizhzhia and Dnipro, hours before the first of three 48-hour holiday ceasefires is due to start tonight. Victor Manuel Rocha, the former U.S. ambassador sentenced to fifteen years for spying for Cuba, agreed to lose his American citizenship. He also walked back his admission that he started spying in 1973, and now says it was 1979. The FTC is suing Roblox and its CEO, saying the company put revenue ahead of child safety, and Roblox calls the claims flawed. And Homeland Security says Somali refugees without green cards have until February fifteenth to leave and take three thousand dollars and a flight, or face deportation."
+   "text": "Quick ones before the eggnog. A warehouse under construction near Laredo collapsed Wednesday, killing three workers and injuring three more, and the cause is under investigation. Here in town, a San Antonio police officer is in critical condition after a crash on Wurzbach Parkway. In northwestern Pakistan, a suicide bomber attacked mourners at a funeral, killing at least 27 people. William Kennedy, who won a Pulitzer for Ironweed and spent a career turning Albany, New York into great fiction, has died at 98. And diesel is under five bucks a gallon for the first time in months, down from over six fifty in September. Still pricey, but the truckers hauling your last-minute junk will take it."
   },
   {
-   "t": 404.35,
+   "t": 394.04,
    "label": "Wrapping up",
    "sid": null,
    "topic": null,
-   "text": "That's the show. Bundle up for Thursday, root for the Spurs to keep it boring, and have a great Christmas week. Talk tomorrow."
+   "text": "That's the show. Cover your plants, check your flights, and if anyone asks what's new, you're now dangerously qualified. Merry Christmas Eve, and go Spurs."
   }
  ],
- "backup_url": "https://github.com/croyal008/daily-brief/releases/download/podcast/brief-20261223-1146.mp3"
+ "backup_url": "https://github.com/croyal008/daily-brief/releases/download/podcast/brief-20261224-1147.mp3"
 }

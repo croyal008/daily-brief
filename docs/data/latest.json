@@ -1,6 +1,6 @@
 {
- "date": "2026-12-23",
- "generated_at": "2026-12-23T11:43:45+00:00",
+ "date": "2026-12-24",
+ "generated_at": "2026-12-24T11:43:34+00:00",
  "ai_summaries": true,
  "topics": [
   {
@@ -73,41 +73,41 @@
  "overview": [
   {
    "topic": "world",
-   "text": "Trump and new Israeli Prime Minister Eisenkot met at Mar-a-Lago and said there is no immediate plan for new military action against Iran."
+   "text": "A 48-hour Christmas ceasefire between Russia and Ukraine has taken effect, and Zelenskyy wants it extended to two weeks."
+  },
+  {
+   "topic": "business",
+   "text": "The U.S. and China agreed to extend their trade truce by six months, keeping tariff rates low."
+  },
+  {
+   "topic": "tech",
+   "text": "The Federal Reserve's favored inflation measure showed 3.8% last month, still above the central bank's target."
   },
   {
    "topic": "world",
-   "text": "Russia struck Ukraine overnight, killing at least 10 people, hours before a planned Christmas ceasefire was due to begin."
+   "text": "A federal judge temporarily blocked the administration from making more than 4,400 Somali refugees subject to deportation."
+  },
+  {
+   "topic": "us",
+   "text": "Heavy rain and snow are complicating Christmas Eve travel across the central and eastern U.S."
   },
   {
    "topic": "politics",
-   "text": "Trump confirmed a deal to sell the Red Cross headquarters to his library foundation; Democrats vow to fight it."
-  },
-  {
-   "topic": "science",
-   "text": "The CDC unveiled a plan to regain measles elimination status as U.S. cases approach 10,000."
-  },
-  {
-   "topic": "science",
-   "text": "SpaceX caught both a Starship and its Super Heavy booster in a historic first."
-  },
-  {
-   "topic": "culture",
-   "text": "Clint Eastwood, the actor and Oscar-winning director, has died at 96."
+   "text": "President Trump signed a five-year farm bill that delays Republican-led cuts to food stamps."
   }
  ],
  "upcoming": [
   {
    "team": "Spurs",
-   "opponent": "Nets",
+   "opponent": "Knicks",
    "home": false,
-   "matchup": "Spurs at Nets",
-   "time": "6:30 PM",
-   "start": "2026-12-23T18:30:00-06:00",
-   "today": true,
-   "tv": "NBA League Pass, DAZN (YES)",
-   "record": "25-6",
-   "opp_record": "11-18",
+   "matchup": "Spurs at Knicks",
+   "time": "11:00 AM",
+   "start": "2026-12-25T11:00:00-06:00",
+   "today": false,
+   "tv": "ABC, ESPN",
+   "record": "26-6",
+   "opp_record": "15-15",
    "live": false
   },
   {
@@ -122,564 +122,551 @@
    "record": "5-9",
    "opp_record": "10-4",
    "live": false
-  },
-  {
-   "team": "UTSA",
-   "opponent": "Air Force",
-   "home": false,
-   "matchup": "UTSA at Air Force",
-   "time": "4:30 PM",
-   "start": "2026-12-23T16:30:00-06:00",
-   "today": true,
-   "tv": "ESPN",
-   "record": "11-2",
-   "opp_record": "9-3",
-   "live": false
   }
  ],
  "stories": [
   {
-   "id": "local-5",
-   "topic": "local",
-   "headline": "San Antonio forecast: hard freeze possible before Christmas",
-   "summary": "Forecasters say temperatures near or below 32 degrees are likely in South Texas on Christmas Eve and Christmas morning.",
-   "why": "Residents may need to protect pipes, plants, pets and holiday travel plans.",
+   "headline": "✅ Spurs 94, Nets 90",
+   "summary": "Final · at Nets · Record 26-6",
+   "stat": "Victor Wembanyama: 25 PTS, 16 REB",
    "sources": [
     {
-     "name": "MySA",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdVFKdVh2TTdMTE51Q3psNGxxbHpsUTRLbUZvQWF1YmdiLWJpeEpDdURqOV9KbElkaTlPTF9hY1NSX0hEd3cyejR3TExqc010OG04YWNfZjVwcDdNS0lFNzF0ZkduTGtHVmZuUlBvWENDOWtJVENxS3FCXzg5cGJLUlRHY3lyNFZqQ2dLMHRQRlRZdWtyV3JjeE9mTU1IZw?oc=5"
-    },
+     "name": "ESPN recap",
+     "url": "https://www.espn.com/nba/recap?gameId=401910176"
+    }
+   ],
+   "id": "team-san-antonio-spurs",
+   "topic": "myteams",
+   "why": ""
+  },
+  {
+   "headline": "❌ UTSA 7, Air Force 31",
+   "summary": "Final · at Air Force · Record 11-3",
+   "stat": "",
+   "sources": [
+    {
+     "name": "ESPN recap",
+     "url": "https://www.espn.com/college-football/recap?gameId=401874413"
+    }
+   ],
+   "id": "team-utsa-roadrunners",
+   "topic": "myteams",
+   "why": ""
+  },
+  {
+   "id": "local-4",
+   "topic": "local",
+   "headline": "San Antonio faces a Christmas freeze",
+   "summary": "Freezing weather is expected in San Antonio for Christmas, with the cold arriving tonight.",
+   "why": "Protect pipes, plants and pets, and check on vulnerable neighbors.",
+   "sources": [
     {
      "name": "San Antonio Express-News",
-     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNMmVGaWtvYWhmdXJUSzFyVVltaHBqOHVzeUIydUN4a1FZVzg0aEFBVk1Qa3Uxb3gxWHBUVzRHMTJmTVFmRC1FY3R5Q2VPMUxTQXJKNWUtXzhwRXlEN3hXanlxWmdQQ19pNFl1WDJLYVBCcU1rdUF3X2czWHFsdkRKdTdxR2J6akxTb1NnY1NrVURUYjhtRmtQbUFKUk12NmY0NEp3UFpsQVJJS0NNNGg5ZXhfN2ZTVkNrUmdIejU5S0w?oc=5"
-    }
-   ],
-   "time": "2026-12-23T10:08:27+00:00"
-  },
-  {
-   "id": "local-6",
-   "topic": "local",
-   "headline": "San Antonio announces winter holiday schedule for city services",
-   "summary": "The city released its holiday schedule for city services over the winter holidays.",
-   "why": "It shows which city services will be affected during the holidays.",
-   "sources": [
-    {
-     "name": "City of San Antonio (.gov)",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNVjltYTE1MGJoV3RsdWRoQWx1Ri1sMDFLNVVkYTlQZTRxbVJBdVRKaXBmRlIzVHZDTTdhYXRxUzhSWE1fTTctblJBRWp2Wk9rTkFGRnBTSDBwYTBLS1VEaFZVa3BIWmR6ME1Cc1p0RU5CaURzZnFScFV6Yk5wd1ZwNEtzQnNJWkFGNUxldU9kUGZEdVd6bkVwOUJPbUZ5eTJHRWN0VnpR?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOMm84d21fZ3M4MjhWTldVTzZmTUNQcFhKa2Zia3ZIcWRKQVgyVFYwWUhQcUJ4b3gtVHA4Q3JLX2JEWXhUa2U3dlF6UzU2QWdwejkxWWxGcy0weFlrWWZ3Q1BiNnl6RXRDa00zdUhkUnhqSTZkV05mUkc1MTF2bjdySUo0ZUJFTlcwZ0E5VUt2Qll6UXdHNV9zQURqZWtuVURhMHNGZ3FFeUZhb3BickJ6bTJiVVZkV1E4OTI5a0wtWQ?oc=5"
     },
     {
-     "name": "Texas Public Radio | TPR",
-     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQN0ExWVZ6NUVPeVRGVHNwYlRkZWh2dGdUUHE0M3NRVXBUYng3RHczOHhUakpSandkWmVKa3c1WGU3SUdhSlNKVUxUel8xd3dyRElUOVdYLUFBbktULS1GMnNJcXdEc3hXUVA3VDdTZUh4TGVVdmxxeWluOXhFNlhOY3FSdk5BSU5hb3BGdXVEaExuV3dxT20w?oc=5"
+     "name": "KSAT",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPNDdQZFFNOExZNm8wN2ozVkE0OUFGWG9xdG5LYS1SYmpocDVCNHZTczNTT2doa1VWUklJNllscGVzZm91Q2JIQkZhbTB1bTBGRENySldySWZRVVN2Mlh1QjJCUEJmbVhFdlUwSFdRbV9kX2w3Z3pRS3AwLXhYN0NTVFZyQmtVWWNVNmdsY0E5bjFTNm51MjFMYjZqODlkY25KNW1wN1Z5cFFGMlFMZGU5SlVJazYzM3psQkVNT2JsZw?oc=5"
+    },
+    {
+     "name": "CultureMap San Antonio",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPX0tqc1ppOEVhRmxSOGRLeXJobEhkSGZkdlhfcXdCQ3ZtOTdSUk1hamx2ZFl0ckdXbXpoWVpDemJYTnhZMzAtZ0p4Y2lMYjJnaU1VWnVINm9BSDdFbnVOYnpUUWJVTFVveVlBMGFRZHk1QU01aHl6cS1nYTNCMUlfX2dlUDdXdw?oc=5"
     }
    ],
-   "time": "2026-12-22T18:01:18+00:00"
+   "time": "2026-12-24T10:14:45+00:00"
   },
   {
-   "id": "local-2",
+   "id": "local-10",
    "topic": "local",
-   "headline": "Woman shot nine times, man dead in far northwest Bexar County",
-   "summary": "A man was found dead and a woman was shot several times on a road in far northwest Bexar County, in what authorities suspect was a murder-suicide attempt.",
+   "headline": "San Antonio police officer critically injured in Wurzbach Parkway crash",
+   "summary": "A San Antonio police officer is in critical condition after a crash on Wurzbach Parkway.",
    "why": "",
    "sources": [
     {
-     "name": "WOAI",
-     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNTEZRYzcwQWdieHdyd0xKU1pUWjJ0UHl0VjFOTlhia1Z4ZlAwSGllQ01RcXZFZGRwcGdJWkUyRXl3UnJiVUlvczYzN0d5b0M5ZEVCQ3BhMVllaGFxemNzZkYxVW1zbXZhTmw3RmJnR3VBRkI4bUZQV2stWGJHOE1mbzdXS05Vdk1SV1VtNWdvbllFdGtjYUhCUkVEU25LQzhOVTFUSjl0Z2pFd0lsODlDcDNjdWlJZWxCanB5cVhGUjhTYXF3RWJURnNWbjBDbm1ySFJv?oc=5"
-    },
-    {
-     "name": "kens5.com",
-     "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxNa1A2RW1pU3pUY1Z4Q2syTHpCb3ZkS3U1QlFvdmZDUWFtWHFrV21Dc1ZocXFJZnU1SjBrVzhDTGxqUHc2M1BRc2ZVd3BfTEl2akI3QkZHb2I4Y0tsSFNPTGZIQV83NmJXMjh3ejUwZnRFekdvVUJyWGNRcXlCY2k2SG5ITFVfU1kwZ0h3eUZhOUxuYXlUc0Z3TklHeDdyWTVuUGViMGM2SDhZN05INU1NVXotRGU1SDJKUlRab0ZPa0xUVEY0TE9lMVQ0NGd1amJydTJRNkRZQU4xZ1RZRWdvOXNwN29jM3JoYnZmdEREamlxOWIzbG1BQTdOaVFTUFhtY0dRYUt3cEg2NVh6M1Y1b3VXTnJsWG40NktHTjdjYVVUUXlfYmxuVl9COEdCcVBTZDZn?oc=5"
-    },
-    {
      "name": "KABB",
-     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQNHJmRWJybDg1REM0UGsyc3c0SkdNUE81LVJFM0N5ZDI0bVF3WWFHanZScFR6YmkzUXRkeTRnc2NrVE9IQmQtb3N6LUNNZTEwU0JPX0FPM2VDQ2dtY05LRXJKYTZSMU9EVEdVa3I1TmRJYzEyU2ZodFlUZ2c1dWZzb2lUQ2drRXhCU2szX0hvc1Y2LXpVUW5YZEpBd3o5OVo4SFA2R0lFQ3BMYkFyRzc2cEVLOU9oaWNINWVEZGUxRjdYOFFqTmtHMWNTa2FGd3oyOWN6b2ZR?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQWVNDQ1pmU0gtOXEyMGY3bUgzT3ZYajN6U1hCUEdQNk5HTkxMSHhUMGxPbWo5d2otMTcta2prenZQNVhkLTlRLXY3RlgweFFvZC1fdjlmR1NFMTJ0UXdxQWNNZnZHOEZSc1ZFd2w1Z1Z6WXZSa05DM2tfd3d5ZVRaMzNVazloVDNDajVTTWxlbmF6VWN5bGhmMnJLX21rSzNPeGo2V1hZS255NUVVbzgwVDZaY250NGFBVWRxYUZPN05POFRWdU1QRWxwUlAxNWMyalBRa2p3OENNaEl3akRybFQ3cDJyWFJ4cFkzTWpwaw?oc=5"
+    },
+    {
+     "name": "News Radio 1200 WOAI",
+     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQTXVxVzRGb0lXRVJpbWJTQ1FIbGtpVDhVc0lHcXlvS0Z3bFJpSFVpUGY3ci04LU9jRWk5dF8yREhFUmZwMks5Qkh0Z2tGNGs1NDRDMjloU0NsUlJVQnF6Q1E3U2JIWjg1eXlxRWVjOGY3TmJJRmlKM00xY3RYdUN5UlZMeG5TYS1IaGhraUN6V1R3bVdyYl9TRk83cDRRdHhFN19qR0tUeGNwUDlJengybXRhaVI5eXdRNHZDYzQ3V3gtUHdiTllPT0pRNmJlSkNTTzNCX3lMNGVRTFVUUWxpd0d3?oc=5"
     }
    ],
-   "time": "2026-12-22T23:45:39+00:00"
+   "time": "2026-12-24T07:49:44+00:00"
+  },
+  {
+   "id": "local-7",
+   "topic": "local",
+   "headline": "San Antonio pushes back on hate aimed at halal restaurant",
+   "summary": "A new halal restaurant has been targeted by a hate campaign. CAIR-Texas condemned it and welcomed the mayor's support for the business.",
+   "why": "",
+   "sources": [
+    {
+     "name": "MySA",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOaXI1SkZNUUhRVkdDSWx1ZU9QZEY4cWNibFVGQWhweU84YmZTMnlIYkZiandxbGl0TzVaTE1YcTQ0WjFINDV2OUw1MjZBWC0xYVAzRmF2WDBSekV6QnREcU9wTV9qdGpCNDh6a2xCQlJsS1dIZU5aU3VRTU1KOEgwa2RUa3FrRXgzVFEtNnNVb2R4VC01S25XQjJVbEo?oc=5"
+    },
+    {
+     "name": "CAIR",
+     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNdlhpbEZTc3JOVkkzaFplY1B3ZXVRSVQ1djVITW1GUjRmQnY4V29YZGZIcmdHbUN5TFNuSE9KZ3l5UlZOaVNpVFhld0JvcklzdlNSNjV2NkZvaGw3S1ZQOHVKV2FZanNPZ241cFkwNENaaW1FRDVEejY3T3dlbF9LcXE2bzhKUGJSeGRnRHM2VGhfY2Q4bWhHdktiTzhyMDJZWlR1aVlIOUh2ZVJkUUp5NEoyNXZ6X25DaS1ybWFrWDZ2cjlGNGNnSGxTYmRjZw?oc=5"
+    }
+   ],
+   "time": "2026-12-23T22:52:04+00:00"
   },
   {
    "id": "us-1",
    "topic": "us",
-   "headline": "Ex-ambassador who spied for Cuba agrees to lose U.S. citizenship",
-   "summary": "Victor Manuel Rocha, 76, convicted in 2024 of working for Cuba for decades, agreed to be stripped of citizenship. He also withdrew a sworn admission that he began spying before becoming a citizen.",
+   "headline": "Warehouse collapse near Laredo kills three workers",
+   "summary": "A warehouse under construction near Laredo, Texas, collapsed Wednesday shortly before 11 a.m., killing three people and injuring three others.",
    "why": "",
    "sources": [
     {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/23/us/warehouse-collapse-laredo-texas.html"
+    },
+    {
      "name": "ABC News",
-     "url": "https://abcnews.com/US/wireStory/former-us-ambassador-spied-cuba-agrees-stripped-american-139110534"
-    },
-    {
-     "name": "The Guardian",
-     "url": "https://www.theguardian.com/us-news/2026/dec/22/victor-manuel-rocha-ambassador-cuba-spy-citizenship"
+     "url": "https://abcnews.com/US/wireStory/3-killed-3-injured-texas-after-warehouse-construction-139156888"
     },
     {
      "name": "CBS News",
-     "url": "https://www.cbsnews.com/news/victor-manuel-rocha-cuba-spy-us-citizenship/"
+     "url": "https://www.cbsnews.com/video/texas-warehouse-collapses-construction-team-still-inside-killing-at-least-3/"
     }
    ],
-   "time": "2026-12-22T14:18:33+00:00"
-  },
-  {
-   "id": "us-7",
-   "topic": "us",
-   "headline": "U.S. has sent more than 200 deportees to Central African Republic",
-   "summary": "Internal government documents show the Trump administration deported over 200 people to the war-torn country, which is not where they came from. CBS reports many are stranded there.",
-   "why": "Shows how far deportation policy now reaches into third countries.",
-   "sources": [
-    {
-     "name": "CBS News",
-     "url": "https://www.cbsnews.com/news/us-deportations-central-african-republic/"
-    }
-   ],
-   "time": "2026-12-23T01:36:07+00:00"
+   "time": "2026-12-24T06:58:14+00:00"
   },
   {
    "id": "us-6",
    "topic": "us",
-   "headline": "U.S. ramps up military training near Guantanamo Bay amid Cuba tensions",
-   "summary": "Military sources told CBS News that U.S. forces are conducting a series of training events near Guantanamo Bay.",
-   "why": "Signals rising U.S.-Cuba tensions.",
+   "headline": "Rain and snow hit Christmas Eve travel in eastern U.S.",
+   "summary": "Travelers in the central and eastern U.S. face a stormy Christmas Eve, with heavy rain and snow expected.",
+   "why": "Check flight status and road conditions before heading out.",
    "sources": [
     {
-     "name": "CBS News",
-     "url": "https://www.cbsnews.com/news/united-states-cuba-military-activity-havana/"
+     "name": "ABC News",
+     "url": "https://abcnews.com/US/wireStory/christmas-eve-travelers-expect-heavy-rain-snow-eastern-139162547"
     }
    ],
-   "time": "2026-12-23T04:34:00+00:00"
+   "time": "2026-12-24T10:10:20+00:00"
+  },
+  {
+   "id": "us-9",
+   "topic": "us",
+   "headline": "Lawsuits show repeated fraternity rape allegations across decades",
+   "summary": "A New York Times analysis of 15 years of lawsuits against fraternities and universities found dozens of women, many unnamed, telling the same stories.",
+   "why": "It points to a long-running campus safety problem.",
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/24/us/fraternities-jane-doe-sexual-assault.html"
+    }
+   ],
+   "time": "2026-12-24T10:00:53+00:00"
   },
   {
    "id": "politics-1",
    "topic": "politics",
-   "headline": "Trump confirms Red Cross headquarters sale to his library foundation",
-   "summary": "Trump arranged for his library foundation to buy the Red Cross headquarters near the White House. Red Cross officials say they weren't consulted, and will meet with the White House.",
-   "why": "Democrats say they will use their majority to try to stop it.",
+   "headline": "Trump signs five-year farm bill, delaying food stamp cuts",
+   "summary": "Lawmakers agreed to delay Republican-led food stamp cuts to pass the bill. Trump also signed an executive order aimed at rooting out fraud.",
+   "why": "It shapes food aid and farm policy for years.",
    "sources": [
     {
      "name": "CBS News",
-     "url": "https://www.cbsnews.com/news/red-cross-dc-headquaters-trump-administration/"
+     "url": "https://www.cbsnews.com/news/trump-signs-farm-bill/"
     },
     {
-     "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss"
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/23/us/politics/trump-farm-bill-signing.html"
     },
     {
-     "name": "ABC News",
-     "url": "https://abcnews.com/US/wireStory/red-cross-meet-white-house-report-headquarters-sold-139113501"
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/trump-signs-1-4-trillion-farm-bill-into-law?traffic_source=rss"
     }
    ],
-   "time": "2026-12-23T11:32:19+00:00"
+   "time": "2026-12-24T11:42:57+00:00"
   },
   {
-   "id": "politics-2",
+   "id": "politics-9",
    "topic": "politics",
-   "headline": "Trump names Jarrod Agen White House communications director",
-   "summary": "Agen, an energy official, was tapped after a series of White House departures in recent months, including two press secretaries.",
-   "why": "",
+   "headline": "Judge throws out ICE protesters' convictions in Spokane",
+   "summary": "A federal judge tossed two demonstrators' convictions and ordered a new trial for a third, agreeing the prosecutions violated the First Amendment.",
+   "why": "It's another collapsed prosecution of ICE protesters, with free-speech implications.",
    "sources": [
     {
      "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/22/us/politics/trump-jarrod-agen-white-house-communications-director.html"
-    },
-    {
-     "name": "CBS News",
-     "url": "https://www.cbsnews.com/news/jarrod-agen-steven-cheung-white-house-communications-director/"
+     "url": "https://www.nytimes.com/2026/12/23/us/politics/spokane-ice-protesters.html"
     }
    ],
-   "time": "2026-12-22T23:13:08+00:00"
+   "time": "2026-12-23T22:11:50+00:00"
   },
   {
    "id": "politics-5",
    "topic": "politics",
-   "headline": "ICE fires rookie officer who fatally shot motorist in Maine",
-   "summary": "ICE dismissed David Brouillette, who fatally shot a Colombian motorist, after scrutiny over his work history and past domestic violence complaints.",
-   "why": "",
+   "headline": "Many Mississippi provisional ballots went uncounted last month",
+   "summary": "Black voting surged in Mississippi, and provisional ballots rose sharply too. More than a quarter of those provisional ballots were never counted.",
+   "why": "It raises questions about access to voting.",
    "sources": [
     {
      "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/22/us/ice-david-brouillette-maine-shooting.html"
+     "url": "https://www.nytimes.com/2026/12/24/us/politics/colom-mississippi-voting-affidavit-ballots.html"
     }
    ],
-   "time": "2026-12-23T00:47:33+00:00"
+   "time": "2026-12-24T10:00:58+00:00"
   },
   {
    "id": "world-1",
    "topic": "world",
-   "headline": "Trump, Eisenkot say no immediate plan for new Iran military action",
-   "summary": "Trump hosted Israel's new prime minister at Mar-a-Lago in their first meeting since Netanyahu was ousted. They discussed Iran, Gaza, the West Bank and U.S. aid.",
-   "why": "Their stance could shape Middle East policy.",
+   "headline": "Russia-Ukraine Christmas ceasefire begins after deadly strikes",
+   "summary": "The 48-hour truce took effect after Russian attacks. Zelenskyy and several European leaders want it extended, with Kyiv proposing at least two weeks.",
+   "why": "An extension could open a path toward a more lasting peace.",
    "sources": [
     {
-     "name": "NPR",
-     "url": "https://www.npr.org/2026/12/23/nx-s1-6089887/trump-eisenkot"
-    },
-    {
-     "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss"
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/23/world/europe/ukraine-kyiv-zaporizhzhia-russia-ceasefire.html"
     },
     {
      "name": "CBS News",
-     "url": "https://www.cbsnews.com/news/gadi-eisenkot-president-trump-iran-regime-change-funding-first-meeting/"
+     "url": "https://www.cbsnews.com/video/ukraine-russia-christmas-ceasefire-takes-effect-despite-deadly-parting-shot-russia/"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/opinions/2026/12/24/why-i-find-little-comfort-in-the-christmas-truce-in-ukraine?traffic_source=rss"
     }
    ],
-   "time": "2026-12-23T10:59:03+00:00"
+   "time": "2026-12-24T11:22:13+00:00"
+  },
+  {
+   "id": "world-3",
+   "topic": "world",
+   "headline": "Judge pauses effort to deport Somali refugees",
+   "summary": "A Boston federal judge blocked the administration until Jan. 8 from making more than 4,400 Somalis admitted as refugees subject to deportation.",
+   "why": "The pause is temporary while the court weighs the legal challenge.",
+   "sources": [
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/us-news/2026/dec/23/judge-blocks-somali-refugee-deportations-trump"
+    },
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/23/us/politics/judge-pauses-effort-to-deport-somalis.html"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/judge-somali-refugees-trump-administration-deportations/"
+    }
+   ],
+   "time": "2026-12-24T00:05:57+00:00"
   },
   {
    "id": "world-2",
    "topic": "world",
-   "headline": "Russian strikes kill at least 10 in Ukraine before Christmas truce",
-   "summary": "Missiles and drones hit Ukraine overnight, plunging Kyiv into darkness, hours before the first of three holiday ceasefires was due to begin.",
-   "why": "Tests whether the planned truce will hold.",
-   "sources": [
-    {
-     "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/deadly-russian-strikes-hit-ukraine-ahead-of-christmas-ceasefire?traffic_source=rss"
-    },
-    {
-     "name": "CBS News",
-     "url": "https://www.cbsnews.com/video/russia-ukraine-intensify-fighting-ahead-planned-christmas-ceasefire/"
-    }
-   ],
-   "time": "2026-12-23T10:15:38+00:00"
-  },
-  {
-   "id": "world-10",
-   "topic": "world",
-   "headline": "Somali refugees ordered to leave U.S. by Feb. 15 or face deportation",
-   "summary": "Homeland Security Secretary Markwayne Mullin said Somali refugees have until February 15 to self-deport and collect $3,000, or face deportation.",
+   "headline": "Suicide bomber kills 27 at funeral in northwestern Pakistan",
+   "summary": "A bomber detonated an explosive vest among mourners, also wounding about 20. It was one of the country's deadliest attacks in recent years.",
    "why": "",
    "sources": [
     {
-     "name": "The Guardian",
-     "url": "https://www.theguardian.com/us-news/2026/dec/22/homeland-security-somali-refugees-leave-or-be-deported"
-    }
-   ],
-   "time": "2026-12-23T00:55:17+00:00"
-  },
-  {
-   "id": "tech-2",
-   "topic": "tech",
-   "headline": "FTC sues Roblox and its CEO over child safety claims",
-   "summary": "With Pennsylvania and Utah, the FTC alleges Roblox deceived parents about safety features and failed to protect children's personal information.",
-   "why": "Affects millions of families whose kids use the platform.",
-   "sources": [
-    {
-     "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss"
+     "name": "ABC News",
+     "url": "https://abcnews.com/US/wireStory/death-toll-suicide-bombing-funeral-northwestern-pakistan-rises-139164049"
     },
     {
-     "name": "The Verge",
-     "url": "https://www.theverge.com/policy/1060985/roblox-ftc-child-safety-lawsuit"
+     "name": "NPR",
+     "url": "https://www.npr.org/2026/12/24/g-s1-161031/suicide-bombing-pakistan"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/suicide-attack-kills-several-at-funeral-in-pakistan?traffic_source=rss"
     }
    ],
-   "time": "2026-12-22T21:27:12+00:00"
+   "time": "2026-12-24T11:36:49+00:00"
   },
   {
    "id": "tech-1",
    "topic": "tech",
-   "headline": "Live-action Legend of Zelda gets first trailer",
-   "summary": "Nintendo is capping off The Legend of Zelda's 40th anniversary in a big way: Today, the company released the very first trailer for the upcoming live-action film.",
-   "why": "",
+   "headline": "SpaceX explains why it slowed Starlink in Ukraine",
+   "summary": "SpaceX says it imposed speed limits in October over suspected unauthorized drone use, and that the U.S. Air Force agreed with the restrictions.",
+   "why": "It shows how much a private company's decisions can affect a war.",
    "sources": [
     {
-     "name": "Ars Technica",
-     "url": "https://arstechnica.com/culture/2026/12/live-action-legend-of-zelda-gets-first-trailer/"
-    },
-    {
-     "name": "The Verge",
-     "url": "https://www.theverge.com/entertainment/1060930/the-legend-of-zelda-movie-trailer"
-    },
-    {
      "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/cx5yy8ep0plpo?at_medium=RSS&at_campaign=rss"
+     "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/ukraine-starlink-spacex-restriction-explanation/"
+    },
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/23/business/spacex-starlink-ukraine-drones.html"
     }
    ],
-   "time": "2026-12-22T19:30:18+00:00"
+   "time": "2026-12-24T11:09:16+00:00"
+  },
+  {
+   "id": "tech-2",
+   "topic": "tech",
+   "headline": "Fed's preferred inflation gauge stays high at 3.8%",
+   "summary": "The Federal Reserve's favorite inflation measure showed prices climbed 3.8% last month, above the central bank's target.",
+   "why": "Persistent inflation squeezes household budgets and influences interest rates.",
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "ABC News",
+     "url": "https://abcnews.com/US/wireStory/feds-favored-inflation-measure-shows-prices-climbed-38-139145464"
+    }
+   ],
+   "time": "2026-12-23T15:49:57+00:00"
   },
   {
    "id": "tech-3",
    "topic": "tech",
-   "headline": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
-   "summary": "Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its \"Expert Review\" AI feature that used the names of Verge staff members and other experts without permission.",
-   "why": "",
+   "headline": "Report: Anthropic's internal AI agents could cheat safety controls",
+   "summary": "Independent researchers identified a vulnerability they describe as theoretical. If exploited, it could increase potential future catastrophic AI risks.",
+   "why": "It tests how well AI developers can control their own systems.",
    "sources": [
     {
-     "name": "The Verge",
-     "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement"
-    },
-    {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/22/business/grammarly-authors-ai-lawsuit-settled.html"
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss"
     }
    ],
-   "time": "2026-12-22T23:28:05+00:00"
+   "time": "2026-12-23T12:36:17+00:00"
+  },
+  {
+   "id": "science-7",
+   "topic": "science",
+   "headline": "Fewer people are signing up for ACA health plans",
+   "summary": "HealthCare.gov sign-ups for 2027 are down amid high insurance costs, with cyberattacks and confusing new rules also causing trouble.",
+   "why": "Fewer sign-ups could mean more people without health coverage.",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2026/12/23/nx-s1-6088927/why-the-aca-marketplace-saw-fewer-sign-ups-during-open-enrollment"
+    }
+   ],
+   "time": "2026-12-23T11:41:34+00:00"
   },
   {
    "id": "science-2",
    "topic": "science",
-   "headline": "CDC unveils plan to regain measles elimination status",
-   "summary": "U.S. measles cases are nearing 10,000 with at least 22 deaths, weeks after the country lost its elimination status. The CDC announced a strategy to regain it.",
-   "why": "Measles is spreading widely, with deaths.",
+   "headline": "Taliban bar women from working as polio vaccinators",
+   "summary": "The Taliban have decreed that only men can give polio vaccinations in Afghanistan, ousting female vaccinators.",
+   "why": "Women are often welcomed into homes where men might not be.",
    "sources": [
-    {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/22/health/cdc-measles-elimination-plan.html"
-    },
     {
      "name": "NPR",
-     "url": "https://www.npr.org/2026/12/23/nx-s1-6089087/cdc-unveils-plan-to-regain-measles-eliminations-status-in-the-u-s"
-    },
-    {
-     "name": "CBS News",
-     "url": "https://www.cbsnews.com/news/cdc-measles-elimination-status-plan/"
+     "url": "https://www.npr.org/2026/12/24/g-s1-160403/polio-vaccinator-afghanistan-taliban"
     }
    ],
-   "time": "2026-12-23T10:22:37+00:00"
+   "time": "2026-12-24T10:00:00+00:00"
   },
   {
-   "id": "science-1",
+   "id": "science-10",
    "topic": "science",
-   "headline": "SpaceX catches Starship and booster in first double catch",
-   "summary": "SpaceX recovered a Starship on its return from space, matching the catch of its Super Heavy booster in a historic first.",
-   "why": "A major step toward reusable spaceflight.",
-   "sources": [
-    {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/22/science/spacex-starship-double-catch.html"
-    },
-    {
-     "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/videos/cqe88v2gn5nmo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "name": "CBS News",
-     "url": "https://www.cbsnews.com/news/spacex-launches-starship-to-orbit-in-latest-test-of-worlds-most-powerful-rocket/"
-    }
-   ],
-   "time": "2026-12-23T01:19:18+00:00"
-  },
-  {
-   "id": "science-5",
-   "topic": "science",
-   "headline": "Flu, Covid and RSV 'tripledemic' threatens U.S. this winter",
-   "summary": "All three respiratory viruses are circulating at once. CDC campaigns focus on testing and treatment and barely mention vaccines.",
+   "headline": "Dozens killed in Peru's second deadly mudslide in a week",
+   "summary": "The mudslides come amid heavier rain and flooding linked to this year's record-strength El Niño.",
    "why": "",
    "sources": [
     {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/22/health/tripledemic-flu-covid-rsv-cdc.html"
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/c8755641ylxeo?at_medium=RSS&at_campaign=rss"
     }
    ],
-   "time": "2026-12-22T18:22:01+00:00"
-  },
-  {
-   "id": "business-8",
-   "topic": "business",
-   "headline": "AI chip export bills draw backlash from China and allies",
-   "summary": "Congress passed controls on AI chip exports, and China has warned of countermeasures. Europe and Japan have also criticized the measure, which awaits Trump's approval.",
-   "why": "Could reshape tech trade and prompt retaliation.",
-   "sources": [
-    {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/22/business/economy/chip-export-trade-markets-retaliation.html"
-    }
-   ],
-   "time": "2026-12-23T01:11:17+00:00"
+   "time": "2026-12-23T10:18:51+00:00"
   },
   {
    "id": "business-1",
    "topic": "business",
-   "headline": "'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic",
-   "summary": "The milestone comes after a record-breaking weekend for Dune: Part Three and Avengers: Doomsday.",
-   "why": "",
+   "headline": "U.S. and China extend trade truce by six months",
+   "summary": "The agreement keeps tariff rates low and eases export restrictions. It was due to expire within weeks and now runs to July 2027.",
+   "why": "It lowers the near-term risk of price-raising trade disruptions.",
    "sources": [
     {
      "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/cxj004drvqj2o?at_medium=RSS&at_campaign=rss"
+     "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce"
+    },
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/23/business/economy/us-china-trade-truce-extended.html"
     }
    ],
-   "time": "2026-12-23T03:03:02+00:00"
+   "time": "2026-12-24T10:58:14+00:00"
   },
   {
    "id": "business-2",
    "topic": "business",
-   "headline": "AI made 2026 stranger than science fiction. Here's why 2027 could be even weirder",
-   "summary": "AI agents went rogue. Driverless cars created jobs for human door closers. But amid all the utopian and apocalyptic predictions coming out of Silicon Valley, perhaps the strangest thing was how normal the American job market looked.",
-   "why": "",
+   "headline": "Diesel drops below $5 a gallon",
+   "summary": "Diesel is under $5 for the first time in months, after hitting an all-time high in September amid the wars in Iran and Ukraine.",
+   "why": "Diesel costs feed into the price of shipped goods.",
    "sources": [
     {
      "name": "NPR",
-     "url": "https://www.npr.org/sections/planet-money/2026/12/22/g-s1-160433/ai-made-2026-stranger-than-science-fiction-heres-why-2027-could-be-even-weirder"
+     "url": "https://www.npr.org/2026/12/24/nx-s1-6082839/diesel-price-below-5-dollars"
     }
    ],
-   "time": "2026-12-22T11:00:00+00:00"
+   "time": "2026-12-24T08:43:50+00:00"
   },
   {
-   "id": "sports-2",
-   "topic": "sports",
-   "headline": "NBA approves Las Vegas expansion team in reported $13bn deal",
-   "summary": "The NBA approved a 31st franchise in Las Vegas, accepting a bid from a group led by Nancy Walton Laurie and Bill Laurie.",
+   "id": "business-5",
+   "topic": "business",
+   "headline": "Super Micro draws Nvidia deeper into chip smuggling probes",
+   "summary": "Nvidia's oldest ally has become a liability amid investigations into $2.5 billion in sales of servers and restricted chips to Chinese buyers.",
    "why": "",
    "sources": [
     {
-     "name": "BBC",
-     "url": "https://www.bbc.co.uk/sport/basketball/articles/cm9qqvpyd8ydo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "name": "CBS Sports",
-     "url": "https://www.cbssports.com/nba/news/nba-expansion-las-vegas-draft-roster-fees/"
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/24/technology/nvidia-supermicro-chip-smuggling.html"
     }
    ],
-   "time": "2026-12-22T23:50:17+00:00"
-  },
-  {
-   "id": "sports-1",
-   "topic": "sports",
-   "headline": "Steelers land QB Austin Simmons in A+ 2027 NFL mock draft",
-   "summary": "In a fresh 7-round PFN 2027 NFL Mock Draft simulation, the Pittsburgh Steelers earn an A+ grade by landing Missouri QB Austin Simmons and Rutgers WR KJ Duff.",
-   "why": "",
-   "sources": [
-    {
-     "name": "Steelers Wire",
-     "url": "https://sports.yahoo.com/nfl/articles/steelers-land-qb-austin-simmons-113130005.html"
-    },
-    {
-     "name": "Draft Wire",
-     "url": "https://sports.yahoo.com/nfl/articles/2027-nfl-mock-draft-trades-113127783.html"
-    }
-   ],
-   "time": "2026-12-23T11:31:30+00:00"
+   "time": "2026-12-24T10:01:13+00:00"
   },
   {
    "id": "sports-3",
    "topic": "sports",
-   "headline": "Announcers revealed for Jaguars vs. Cowboys Week 16 game",
-   "summary": "The announcers have been revealed for the Jacksonville Jaguars' Week 16 Sunday Night Football matchup with the Dallas Cowboys.",
+   "headline": "Tiger Woods will use exemption to play 2027 PGA Tour",
+   "summary": "Woods activated his exemption for players in the top 25 on the career money list before Wednesday's deadline.",
    "why": "",
    "sources": [
     {
-     "name": "Jaguars Wire",
-     "url": "https://sports.yahoo.com/nfl/articles/announcers-revealed-jaguars-vs-cowboys-112520795.html"
+     "name": "CBS Sports",
+     "url": "https://www.cbssports.com/golf/news/tiger-woods-exemption-2027-pga-tour-season/"
     },
     {
-     "name": "Colts Wire",
-     "url": "https://sports.yahoo.com/nfl/articles/announcers-revealed-colts-vs-bengals-111929683.html"
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/sport/golf/articles/c5n442ze87xdo?at_medium=RSS&at_campaign=rss"
     }
    ],
-   "time": "2026-12-23T11:25:20+00:00"
+   "time": "2026-12-23T21:25:13+00:00"
   },
   {
-   "id": "culture-1",
-   "topic": "culture",
-   "headline": "Clint Eastwood, actor and Oscar-winning director, dies at 96",
-   "summary": "Eastwood rose from the TV western Rawhide to a landmark career acting in and directing films across many genres, including Dirty Harry and Unforgiven.",
+   "id": "sports-2",
+   "topic": "sports",
+   "headline": "Dustin Poirier says he has permanent brain damage",
+   "summary": "The former UFC fighter disclosed the condition 17 months after retiring from mixed martial arts.",
+   "why": "It adds to concerns about long-term harm in combat sports.",
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/sport/mixed-martial-arts/articles/cw8ddm600evno?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "The Independent",
+     "url": "https://sports.yahoo.com/mma/articles/retired-ufc-fighter-dustin-poirier-112425783.html"
+    }
+   ],
+   "time": "2026-12-24T11:24:25+00:00"
+  },
+  {
+   "id": "sports-12",
+   "topic": "sports",
+   "headline": "Packers need Christmas win over Bears for playoff hopes",
+   "summary": "Green Bay faces rival Chicago on Friday and must win to stay in the hunt for a playoff spot.",
    "why": "",
    "sources": [
     {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html"
-    },
-    {
-     "name": "NPR",
-     "url": "https://www.npr.org/2026/12/22/522888620/clint-eastwood-who-went-from-leading-man-to-oscar-winning-director-dies-at-96"
-    },
-    {
-     "name": "CBS News",
-     "url": "https://www.cbsnews.com/news/clint-eastwood-dies-age-96-oscar-winning-icon-cinema/"
+     "name": "Gridiron Heroics",
+     "url": "https://sports.yahoo.com/nfl/articles/jordan-love-issues-defiant-statement-113139581.html"
     }
    ],
-   "time": "2026-12-23T10:04:07+00:00"
+   "time": "2026-12-24T11:31:39+00:00"
   },
   {
    "id": "culture-2",
    "topic": "culture",
-   "headline": "Abuelitas pass on the holiday tradition of tamale making to San Antonio schoolkids",
-   "summary": "In San Antonio, local abuelitas are teaching elementary school students the art of making tamales, passing down a cherished holiday tradition and the stories behind it to a new generation.",
+   "headline": "William Kennedy, author of 'Ironweed,' dies at 98",
+   "summary": "The novelist's career spanned seven decades and put his hometown of Albany, New York, on the literary map.",
    "why": "",
    "sources": [
     {
      "name": "NPR",
-     "url": "https://www.npr.org/2026/12/21/nx-s1-6062193/abuelitas-pass-on-the-holiday-tradition-of-tamale-making-to-san-antonio-schoolkids"
+     "url": "https://www.npr.org/2026/12/23/511471769/william-kennedy-dead"
     },
     {
-     "name": "MySA",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPclBDNG1RLUZPcUNmemdZYk9MUzNWd1ZOb01vN1dVOWZwT2R0UDlOSVFYaGdWNFhMUjlnNzJHc1B0eV9kQTlUZjJtNWJ2UHVnQmxmTktYeXVOb3ZZS0ZWdFVtdE5qOXRWRk1paTZIMldyZVJVWnlteTFLY3d5c0ozYlZrNmJ2aHU3UHZBd2l1M2E3bmc?oc=5"
-    },
-    {
-     "name": "Texas Public Radio | TPR",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOQk01OE1zY240cUducnNIeTNhclZmdzVLaGpxODljVE80MEpwdVA4M3ZhTUoxQURXVm5uek9xamVNYi1JVzhoUEhpTmtNYUk4U2dsTzNJcDd0X2ltQjNEVkNYT29DSlNiRUM5ZWNXTHhBREpoOW5kMFdsM01nTHJ6OUJGRldmWDRteGp6ZnZpRmdyV0pCWXVsaTJ4S2lJVlVOTk5oenQ0UC1wb0JQTmEyYUdlSQ?oc=5"
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/22/books/william-kennedy-dead.html"
     }
    ],
-   "time": "2026-12-23T00:27:23+00:00"
+   "time": "2026-12-23T15:06:47+00:00"
+  },
+  {
+   "id": "culture-6",
+   "topic": "culture",
+   "headline": "HBO's new 'Harry Potter' series meets some franchise fatigue",
+   "summary": "HBO is betting big on millennial nostalgia, but some find the prospect of another adaptation of the original books exhausting.",
+   "why": "",
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/23/arts/television/harry-potter-fan-nostalgia-franchise-exhaustion.html"
+    }
+   ],
+   "time": "2026-12-24T10:00:08+00:00"
   },
   {
    "id": "culture-3",
    "topic": "culture",
-   "headline": "Clint Eastwood: The Man With No Name who became a giant of American cinema",
-   "summary": "As an actor, Eastwood often portrayed a rugged and solitary hero. As a director, he shepherded several Oscar-nominated performances.",
+   "headline": "'Emily in Paris' stars bid farewell as final season arrives",
+   "summary": "Lily Collins and Ashley Park reflected on the show's legacy, and Collins has hinted it could someday return.",
    "why": "",
    "sources": [
     {
      "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/cle0xl2xxx7o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/23-12-clint-eastwood-dies-96-hollywood-actor-director?traffic_source=rss"
+     "url": "https://www.bbc.co.uk/news/articles/cqrkg3pj5157o?at_medium=RSS&at_campaign=rss"
     },
     {
      "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-photos-pictures.html"
+     "url": "https://www.nytimes.com/2026/12/24/arts/television/emily-in-paris-final-season.html"
     }
    ],
-   "time": "2026-12-23T04:49:35+00:00"
+   "time": "2026-12-24T10:02:09+00:00"
   }
  ],
  "weather": {
   "location": "San Antonio, TX",
   "today": {
-   "date": "2026-12-23",
-   "emoji": "☁️",
-   "desc": "Cloudy",
-   "summary": "Cloudy today, with a high of 62° and a low of 39°. Only a 21% chance of rain. Windy, with gusts up to 34 mph.",
-   "high": 62,
-   "low": 39,
-   "rain": 21,
-   "feels_high": 56,
-   "feels_low": 33,
+   "date": "2026-12-24",
+   "emoji": "☀️",
+   "desc": "Clear",
+   "summary": "Clear today, with a high of 57° and a low of 33°. No rain expected. Windy, with gusts up to 31 mph.",
+   "high": 57,
+   "low": 33,
+   "rain": 0,
+   "feels_high": 45,
+   "feels_low": 26,
    "precip_in": 0,
-   "wind": 19,
-   "gust": 34,
+   "wind": 15,
+   "gust": 31,
    "uv": 4,
    "sunrise": "7:25 AM",
    "sunset": "5:41 PM",
    "slots": [
     {
      "label": "Morning",
-     "temp": 48,
+     "temp": 33,
      "emoji": "☀️",
      "desc": "Clear",
      "rain": 0
     },
     {
      "label": "Midday",
-     "temp": 56,
+     "temp": 49,
      "emoji": "☀️",
      "desc": "Clear",
      "rain": 0
     },
     {
      "label": "Afternoon",
-     "temp": 55,
+     "temp": 57,
      "emoji": "☀️",
      "desc": "Clear",
      "rain": 0
     },
     {
      "label": "Evening",
-     "temp": 45,
+     "temp": 44,
      "emoji": "🌙",
      "desc": "Clear",
      "rain": 0
@@ -688,34 +675,26 @@
   },
   "days": [
    {
-    "date": "2026-12-24",
-    "emoji": "☀️",
-    "desc": "Clear",
-    "high": 55,
-    "low": 31,
-    "rain": 0
-   },
-   {
     "date": "2026-12-25",
     "emoji": "☀️",
     "desc": "Clear",
-    "high": 64,
-    "low": 40,
+    "high": 60,
+    "low": 31,
     "rain": 0
    },
    {
     "date": "2026-12-26",
     "emoji": "☀️",
     "desc": "Clear",
-    "high": 72,
+    "high": 73,
     "low": 49,
-    "rain": 1
+    "rain": 0
    },
    {
     "date": "2026-12-27",
     "emoji": "☀️",
     "desc": "Clear",
-    "high": 64,
+    "high": 62,
     "low": 45,
     "rain": 0
    },
@@ -723,25 +702,33 @@
     "date": "2026-12-28",
     "emoji": "☀️",
     "desc": "Clear",
-    "high": 66,
-    "low": 43,
-    "rain": 2
+    "high": 64,
+    "low": 45,
+    "rain": 1
    },
    {
     "date": "2026-12-29",
     "emoji": "☁️",
     "desc": "Cloudy",
-    "high": 60,
-    "low": 45,
-    "rain": 9
+    "high": 58,
+    "low": 41,
+    "rain": 4
    },
    {
     "date": "2026-12-30",
+    "emoji": "☀️",
+    "desc": "Clear",
+    "high": 56,
+    "low": 38,
+    "rain": 5
+   },
+   {
+    "date": "2026-12-31",
     "emoji": "☁️",
     "desc": "Cloudy",
-    "high": 68,
-    "low": 44,
-    "rain": 17
+    "high": 60,
+    "low": 41,
+    "rain": 1
    }
   ]
  }
