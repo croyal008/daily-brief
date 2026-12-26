@@ -1,6 +1,6 @@
 {
- "date": "2026-12-25",
- "generated_at": "2026-12-25T11:43:47+00:00",
+ "date": "2026-12-26",
+ "generated_at": "2026-12-26T11:43:35+00:00",
  "ai_summaries": true,
  "topics": [
   {
@@ -72,42 +72,42 @@
  ],
  "overview": [
   {
+   "topic": "world",
+   "text": "Russia struck Kyiv with missiles shortly after a 48-hour Christmas ceasefire ended, killing one person and wounding about a dozen."
+  },
+  {
    "topic": "politics",
-   "text": "Trump says he will sign new limits on AI chip exports to China, despite his reservations."
+   "text": "Trinidad and Tobago is pulling its diplomats from Cuba as fears of possible U.S. military intervention grow."
+  },
+  {
+   "topic": "business",
+   "text": "China warned of global economic chaos over U.S. chip legislation aimed at tightening export controls."
   },
   {
    "topic": "world",
-   "text": "The Russia-Ukraine Christmas truce is mostly holding despite many small violations, but the war's outlook is unchanged."
+   "text": "Thousands of supporters of Bangladesh's ousted leader Sheikh Hasina rallied as she plans to return from exile in India."
   },
   {
    "topic": "us",
-   "text": "A cross-country storm delayed thousands of flights on Christmas Eve and brought flood risk to the Northeast."
-  },
-  {
-   "topic": "science",
-   "text": "Floods in Kinshasa, the Democratic Republic of Congo's capital, have killed at least 115 people."
+   "text": "Winter storms are still disrupting holiday travel into the long weekend, leaving flooding, snow, downed trees and power outages."
   },
   {
    "topic": "world",
-   "text": "Japan agreed to pay 50% more to host U.S. troops after heavy pressure from the Trump administration."
-  },
-  {
-   "topic": "tech",
-   "text": "A Dutch court ordered Meta to stop selling its smart glasses in the Netherlands over privacy violations."
+   "text": "Chad says a Boko Haram attack in the Lake Chad region killed 56 of its soldiers."
   }
  ],
  "upcoming": [
   {
    "team": "Spurs",
-   "opponent": "Knicks",
-   "home": false,
-   "matchup": "Spurs at Knicks",
-   "time": "11:00 AM",
-   "start": "2026-12-25T11:00:00-06:00",
-   "today": true,
-   "tv": "ABC, ESPN",
-   "record": "26-6",
-   "opp_record": "15-15",
+   "opponent": "Hawks",
+   "home": true,
+   "matchup": "Spurs vs. Hawks",
+   "time": "6:00 PM",
+   "start": "2026-12-27T18:00:00-06:00",
+   "today": false,
+   "tv": "NBA League Pass, DAZN SAS",
+   "record": "27-6",
+   "opp_record": "18-11",
    "live": false
   },
   {
@@ -126,495 +126,489 @@
  ],
  "stories": [
   {
-   "id": "local-5",
+   "headline": "✅ Spurs 93, Knicks 91",
+   "summary": "Final · at Knicks · Record 27-6",
+   "stat": "Victor Wembanyama: 41 PTS, 13 REB",
+   "sources": [
+    {
+     "name": "ESPN recap",
+     "url": "https://www.espn.com/nba/recap?gameId=401909097"
+    }
+   ],
+   "id": "team-san-antonio-spurs",
+   "topic": "myteams",
+   "why": ""
+  },
+  {
+   "id": "local-3",
    "topic": "local",
-   "headline": "San Antonio freezes Christmas morning, with warmer weather on the way",
-   "summary": "The city woke to freezing temperatures on Christmas morning. Warmer weather is expected to follow.",
+   "headline": "Local Chinese restaurants see Christmas Day rush",
+   "summary": "Chinese restaurants in the area were busy on Christmas Day, with some reporting triple their usual orders.",
    "why": "",
    "sources": [
     {
-     "name": "San Antonio Express-News",
-     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPeW9UQVN1dFVmdWVaWkhQakVRT1N2ZTdvajNMZC1Fd0pReWdCTUJ3NDJBMF91N05YOWxVc2ozX0xOZW9LVVR5emtLTFRVUURQWGFhY2FRMks4RXFuakhueGdTd0YydkZEdzNHVGJWeU9XRUt2UmluZHNjeGNGcFUxMXkwdUxJdm1EY0VFcy1nSzVhcXVqZ0VNVHY2U1JQVHMzbE81d3FtWHBzOVZTWkVMSElweFdzWW12SnFOejc5YkRTRVBqOVE?oc=5"
+     "name": "WOAI",
+     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOZzk5aHVBdkJXZzIxV0UzdFlFUEhqUlFXOWhwWTZsUHE1ZEtnMGkyalhSb0pGNUZBd1QxSGpSTTUyYUxHOVEwMXpwVWt5QmhBa1poMFhMbjRSZzNqUGdKYkYwTXp2ZjN0Q1FYZ245ak8xYjlUSWJBcVB0UVItTFVPaGV5N3dKQ3M0clBIa1QxUmdBSzZjajZ4RmtrVm5KZFRLUjFmNGVUdHIySnRUZnV0d1BoTjAxWnVMd2ljMGFrTFhGSHI1U1ZJaDBJZGFYdHVqUzVnam9BZlVDZkU?oc=5"
     },
     {
-     "name": "Yahoo",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZVhDeVdwcGU1ZEdtYmVDVDd6UXk2SzJDcWt6WkdYbGJuMjV6WV92bTBBU2pMMXR0R2p0R0JQeGxUcVBucHB0LV91b3lGVXlxcVBOYkw5eW40SkN2X1ZrSy11YnVXbjM5eW93aGRTWVhHc2hFUmxrZkZRZm4tYW5rcUtmVFhmT2xBMDJEcl9RTQ?oc=5"
+     "name": "KABB",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNa1ZTdjlvakgycWZXc0V3a0Uyc2s4U1ZvUTdRaGZ3a3d6ZE1PSnZ0X1BKMDZRREVVbVBVbVdUVUd4VF9va1A3NzMxeEE4WnNVd3RlNG1nTkY5SWI3NC1YNEp1dWotbzhZNUY4ZWN3bHZieUp4Ry16RkNsT0ppSlkyQlUycFpsNk1NelcycXpKeFNSOWV0bjhKUTRLQlJodDdCN1VreXlrU0N5YnN4NjZfb0FUZXRlSEhDUG42NDdsQS0?oc=5"
     }
    ],
-   "time": "2026-12-25T11:00:00+00:00"
+   "time": "2026-12-26T04:29:21+00:00"
   },
   {
    "id": "local-1",
    "topic": "local",
-   "headline": "Spurs face the New York Knicks on Christmas Day",
-   "summary": "San Antonio plays New York today, Dec. 25, as part of the NBA's Christmas Day schedule.",
+   "headline": "Woman hospitalized after Christmas Day house fire",
+   "summary": "A fire ripped through a home on Christmas Day, sending one woman to the hospital.",
    "why": "",
    "sources": [
     {
-     "name": "NBA.com",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBrRjV6WVgyNGFvMzRrczRsQk1Demo0Wm5QQTE0clNVLXNUWkZSZ1d6SXRBQV9wZnhleXViZDNpbEptemhsS18wTUJTOUVNTTg4YkhHMmZkMGtwdw?oc=5"
+     "name": "WOAI",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOWkx0VldmeC0zYXRDdk5qUVRSZy0tWHFaM1pEbHF1UjhTXy0zQ2tMa2ZtZnJaVjAxT3V1VEhmb2luc0JvblV4SXpSdER5alp5cGVkRWphR0tQSW9oQTNaVWpCdU5idFd6RGtGWlVMM0h3OUtwdDJlcXJsaldDN0g4RzhqM2xUQ2lCUjhrcGpueEVfREMtRUExLXA5ejNOOVF4Ums3aC1WUTlNdEE?oc=5"
     },
     {
-     "name": "San Antonio Report",
-     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBwMHA1NFhrVlhRMkEzY2Y4S25nSWJnNHZRRkNxVThST1BQazAxSTEtWHU3enk5QzAwTFBQY2FTSzlaWHhsdXNYMjQwUVNtSlJ6cUo2TXBEV2J6OVhUQUNMUktLaUg4ZUk3em5OUkxJOU1Vdnh0X0NOLQ?oc=5"
+     "name": "KABB",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNd1p2MjJkOWhNVFF4eXhqTU45eGYyUy05NGlCT2dXeDRJUEdVT2hna29zcjhKWEZrRW9IYW5NY0JTQlVIQUgzS3V5a3I3Tk1WQXFBa1NkdkVJZTRyYjRsNDByd1dXQWRKand0RFZObnBubTlUWVdjd1VpMU42MHQ4dDd1d0hlNEc1NWNWRXo2MEZmanB0RlU3T25iSDBSd3Yxd0I0bC1vSDZBQTlQWkE?oc=5"
     },
     {
-     "name": "Pounding The Rock",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZkN1Ujlzb1BEWVlsaDF4WGg3YmVZTW5PQUZYcVVnc3ZMM09GQTFjd0FUdWM3aDI4OXBLemVhTUxrRkVFWVFBX3Nxb1lSWmhqeXFRNHoxQVdmQUlPWVh5LVRfc2xScjNvWFVmckZGVlh0eXp2b2VGWEY5UXZQdm85MG1nZ2pLMjUxRzlaU1QtaEs2SDZwaXdrRjROamliSFdGOHo4aWYtMmQzdUM1?oc=5"
+     "name": "WSET",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOWWFkWk1zTGloMzNhYmk5RjE3VldlMWtqUzN3dW9UNHdEc21qMy13UWJpMDI1MExNUG5mMEExV3FKdldFM0JYSWN2Qkl2WUNscWZDTVZ3a3BDYWFud0o1ZkF5azF6TEFoVHFERWNucU0wTTI3dF8yeDYyNHZWR29oNDd3R016Rmh1NTNDdW00bExMZkxleUEwaUUzS0xuQTI3ZEZ1SWln?oc=5"
     }
    ],
-   "time": "2026-12-25T11:08:06+00:00"
+   "time": "2026-12-26T11:12:08+00:00"
   },
   {
-   "id": "local-10",
+   "id": "local-5",
    "topic": "local",
-   "headline": "CPS Energy program lets residents help neighbors pay utility bills",
-   "summary": "Through CPS Energy's Energy Angels program, San Antonio residents can help neighbors cover their utility bills.",
-   "why": "A direct way to help local households this winter.",
+   "headline": "Laredo approves nearly $39 million police technology deal",
+   "summary": "Laredo City Council approved a deal worth nearly $39 million with Axon to upgrade police technology.",
+   "why": "It's a major public safety spending decision in the region.",
    "sources": [
     {
-     "name": "kens5.com",
-     "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQUlMtM29XOF9YNHZZdjM0Mzl5LXJKb2hhb3Nyb21QcldqTmZjWkl2MnU2aFdnREVtWkVRM19pOFc1eEdUUlpGOERMVmVXZnBlV0RZLWNwcFhoQmFNaDN1ekNBMjFncS1odFZUbXdvWE1xdFhTNm1xMFByWkIzRDBKU05UQWFWeEVfVTVVVWRKTE5xU1F4alltajV1MkNySkZoTTd5VWNFQlBuN1hGSjVSSFdGQVdEUEFWc0V0WUN5cXZHYkhqd1pHQnA1REkySnRuTTNScXRGWk9FSWExX1hSN3JsZDBXX0dLcmozM21FZWFGYVF4aE56a2RLV2dXY1VTQmhkRnRB?oc=5"
-    }
-   ],
-   "time": "2026-12-25T04:26:41+00:00"
-  },
-  {
-   "id": "us-4",
-   "topic": "us",
-   "headline": "Christmas storm snarls travel and threatens Northeast flooding",
-   "summary": "Rain in the Northeast and blizzard-like conditions in the Midwest disrupted Christmas Eve travel, delaying thousands of flights. Heavy rain could cause flooding from New York to Maine.",
-   "why": "Check flights and road conditions before heading home.",
-   "sources": [
-    {
-     "name": "CBS News",
-     "url": "https://www.cbsnews.com/news/holiday-travel-maps-storm-latest-forecast/"
+     "name": "WOAI",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPVVV2M2pmSnh1NzA1NUxWeWRYT0dkeFk2Ym15YkQxRkdLVlZkVmd6a1FyRkZDeWFJX3pCTkZKem04REZKRVZidklVakJiOVctZ2VFOU03LTU3ODBVUWNOZG1IQm03VkF1bjBmbUUyNEFSN0QtY3dUWUVULVZ2SXpXenNuSFljN1JpeF80N0dPWXp5ajQ0VnpzM2lhREN6OE1EUHZFZnVYcWtIS2FqUUVGaFVjMA?oc=5"
     },
     {
-     "name": "The Guardian",
-     "url": "https://www.theguardian.com/us-news/2026/dec/24/christmas-storm-us"
+     "name": "KABB",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNa0Y0aTNZdzFSTDM3ZGhmU2JsaHFGbW1GNXg5RW9vWTJEdmlJVWtRNDNOeWJNRzRpNHRsZFM1a0NmTWNBMGFwTEpaVmtKZ0lPQzUxYS05NE1IM3RkVE5EeDVKeUtfYXBoZ1BkcmxTdHVVRGJlZGhXNnNINHBYVHNxQmhZUF91d1YxNUlMV2I4Sko5TzRYVXdWaUtrYlFhcmhZMU95bmdvY3pCNmR3NlBpcA?oc=5"
     }
    ],
-   "time": "2026-12-25T05:56:53+00:00"
-  },
-  {
-   "id": "us-7",
-   "topic": "us",
-   "headline": "Judge orders ICE to stop hiding detainees' locations",
-   "summary": "A judge ordered ICE to restore location information for detainees. Their lawyers said the practice made it hard to find clients and bring cases to court.",
-   "why": "It affects detained immigrants' access to lawyers and courts.",
-   "sources": [
-    {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/24/us/ice-detainees-locations-trump.html"
-    },
-    {
-     "name": "MySA",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOTGpqNzh5WTNoaFFEd09WSjE1U0Q1c2ZlTTBBYW5QSzg5Sl9pSVF6VWFuQWlhcG1fM3pYZmRRalVZRm5aWE8xcldVTmg2NmU4Mkc1bEk5bThNd0Y0clhjWmNyN1JjbWhjN2pqMzdNSW9uWmJ2WGFBUDlodjVhdVZaSktqSnFmUkRyZVItNXJnc19oVWJwYS14VFVHdHhpWXNZM2lPbUNR?oc=5"
-    }
-   ],
-   "time": "2026-12-24T23:17:53+00:00"
+   "time": "2026-12-26T02:04:25+00:00"
   },
   {
    "id": "us-2",
    "topic": "us",
-   "headline": "Judge says ICE violated rights of man arrested at Seattle airport",
-   "summary": "A federal judge ruled that agents violated a man's rights by detaining him without a hearing. He and his daughter were arrested on a jet bridge last month.",
-   "why": "The ruling is a legal check on immigration arrest practices.",
+   "headline": "Winter storms keep disrupting holiday travel into long weekend",
+   "summary": "Storms that caused hundreds of flight delays and cancellations are continuing. They have left snowy or flooded roads, downed trees and power outages.",
+   "why": "Check flights and road conditions before heading home.",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2026/12/25/nx-s1-6092052/storms-continue-to-disrupt-travel-as-the-holidays-provide-no-break-from-winters-grasp"
+    },
+    {
+     "name": "MySA",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNSXF2YmdYY29VM3lxTkFNaGdXTGRMUmdkRjd2a0ViRGI2SXZQaEtNb1ZTZl9mX0w1WG95SG5MRG5KejFJUXk3bENxR0pmQmJ1Q1E0SjVTY19YZnRrUTZNN05paWlhRmFfV3BCRzhhZHkwNnVJazNjX0tNYWQtV2ZIQ1Ezblc5RE9KOWh1TlFCQTdlelRlZmhYQXFqZ1JXZw?oc=5"
+    }
+   ],
+   "time": "2026-12-25T21:32:28+00:00"
+  },
+  {
+   "id": "us-12",
+   "topic": "us",
+   "headline": "Holiday spending rises as credit card debt sits at record",
+   "summary": "Holiday shoppers spent at least 5% more than last year, according to Visa and Mastercard. U.S. credit card balances were already at an all-time high of nearly $1.3 trillion.",
+   "why": "Holiday bills may add to already record household card debt.",
    "sources": [
     {
      "name": "CBS News",
-     "url": "https://www.cbsnews.com/news/judge-rules-ice-arrest-man-seattle-airport-violated-rights/"
-    },
-    {
-     "name": "ABC News",
-     "url": "https://abcnews.com/US/wireStory/judge-rules-man-arrested-ice-seattle-tacoma-airport-139173139"
+     "url": "https://www.cbsnews.com/video/holiday-spending-puts-focus-on-all-time-high-us-credit-card-balances/"
     }
    ],
-   "time": "2026-12-25T04:37:02+00:00"
+   "time": "2026-12-26T00:46:14+00:00"
+  },
+  {
+   "id": "us-4",
+   "topic": "us",
+   "headline": "Faith leaders warn against granting AI legal personhood",
+   "summary": "Leaders across faiths and the political spectrum signed an open letter warning that giving artificial intelligence legal rights would harm society.",
+   "why": "The question of AI's legal status is drawing broad opposition.",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2026/12/25/nx-s1-6092077/faith-leaders-legal-personhood-ai-artificial-intelligence"
+    }
+   ],
+   "time": "2026-12-25T22:23:20+00:00"
   },
   {
    "id": "politics-1",
    "topic": "politics",
-   "headline": "Trump says he will sign China chip export crackdown",
-   "summary": "The bill, unanimously approved by Congress, restricts exports of AI chips and chipmaking equipment. Trump also said a decision on military action in Cuba will come in a few weeks.",
-   "why": "Trump has warned the chip law could lead to a trade war.",
-   "sources": [
-    {
-     "name": "NPR",
-     "url": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips"
-    },
-    {
-     "name": "CBS News",
-     "url": "https://www.cbsnews.com/news/trump-says-he-will-sign-export-controls-bill-into-law/"
-    },
-    {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/24/us/politics/trump-ai-chips-exports-bill.html"
-    }
-   ],
-   "time": "2026-12-25T10:56:42+00:00"
-  },
-  {
-   "id": "politics-11",
-   "topic": "politics",
-   "headline": "Pentagon approves military planes for deportation flights",
-   "summary": "The Defense Department approved 800 flight hours to support immigration enforcement through September 2027, according to a Pentagon memo.",
-   "why": "It expands the military's role in deportations.",
+   "headline": "Trinidad and Tobago withdraws diplomats from Cuba",
+   "summary": "The government said it will pull its diplomatic personnel from Havana as concerns grow about a potential U.S. military intervention in Cuba.",
+   "why": "It signals that a neighboring government is taking the risk of conflict seriously.",
    "sources": [
     {
      "name": "CBS News",
-     "url": "https://www.cbsnews.com/news/pentagon-memos-us-military-planes-national-guard-deportation/"
+     "url": "https://www.cbsnews.com/news/trinidad-tobago-recalls-diplomats-cuba/"
+    },
+    {
+     "name": "MySA",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOOGw4bExELUl1TXNKbjZVeVotTGdLY0pNanFSWXZhblVpZWtoQ2VSSUloTGEteDVWemRiaDhFcjN2bzNYdGxibTZPQWRCQU5aVmFmLXhVSDZSc1VGa3otM01sX0pzTXd1WEF2bUVxUlNMWmRuMXM2ZldkZDdkQ1N0VXgxRF9vbHRoREVkYzQ1VFFfYVZUSEE2aVBPRzBxOXN1RktMUFpBVzFEZw?oc=5"
     }
    ],
-   "time": "2026-12-24T23:13:00+00:00"
+   "time": "2026-12-26T01:15:42+00:00"
   },
   {
    "id": "politics-2",
    "topic": "politics",
-   "headline": "Judge dismisses lawsuit against Trump's planned Miami library",
-   "summary": "A Trump-appointed federal judge threw out a challenge to Florida's gift of downtown Miami land for the library, writing that disliking something doesn't give someone the right to sue.",
-   "why": "",
+   "headline": "House rebels forced a record number of votes this Congress",
+   "summary": "Breakaway Republicans and determined Democrats used a once rarely successful tactic to take control of the House floor and force votes GOP leaders tried to avoid.",
+   "why": "It shows the limits of leadership's control over the House.",
    "sources": [
     {
      "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/23/us/politics/lawsuit-trump-presidential-library.html"
+     "url": "https://www.nytimes.com/2026/12/26/us/politics/heres-how-lawmakers-forced-votes-the-gop-tried-to-avoid.html"
+    }
+   ],
+   "time": "2026-12-26T10:01:40+00:00"
+  },
+  {
+   "id": "politics-7",
+   "topic": "politics",
+   "headline": "Vance's path to 2028 remains uncertain",
+   "summary": "NPR reports that serving as President Trump's vice president has not cleared the way for JD Vance's potential 2028 run.",
+   "why": "The Republican succession contest is still open.",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2026/12/26/nx-s1-6090358/ahead-of-2028-vance-navigates-the-vp-trap"
+    }
+   ],
+   "time": "2026-12-26T10:00:00+00:00"
+  },
+  {
+   "id": "world-2",
+   "topic": "world",
+   "headline": "Russia hits Kyiv after Christmas ceasefire ends",
+   "summary": "Missile strikes killed one person, wounded about a dozen and cut off water. Moscow rejected calls to extend the truce, the first of three planned holiday pauses.",
+   "why": "The lull did not lead to a longer halt in fighting.",
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html"
+    },
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends"
     },
     {
      "name": "The Guardian",
-     "url": "https://www.theguardian.com/us-news/2026/dec/24/trump-presidential-library-miami"
+     "url": "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia"
+    }
+   ],
+   "time": "2026-12-26T11:36:11+00:00"
+  },
+  {
+   "id": "world-7",
+   "topic": "world",
+   "headline": "Thousands rally in Bangladesh as ousted leader Hasina plans return",
+   "summary": "Police say 15,000 supporters of Sheikh Hasina rallied, with some blocking highways and throwing Molotov cocktails, as she plans to end her exile in India.",
+   "why": "Her return could bring serious unrest.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/26/thousands-protest-in-bangladesh-as-ousted-pm-hasina-plans-monday-return?traffic_source=rss"
     },
     {
      "name": "MySA",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUkpFU1l3UnJiMEdaOXBqYW1nUUJMUnpMQjZBNlY1Rk9HNWNYeW4yODVtSVB3cGMzY3h5cGFuT1BRUzRYUHc5R2hVNWxEUlFUZVUyTWZmc3hqeHRiZExIOVFuNlNBTDRiRVQ1bXc5bzF4Z3htR2Exa1gwRFFDNUtNaWFlYUd6dlViWlZZOWlzVlZ1dTNlcHc2VWItb1VuRXF0SkZieWdXeUp0Zjg?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOTjdfSmwtWmMxVHpPTzJRNTVrUHpLVTBpUFQ5WUVZVDFfeTVtbHZfQnRaWDQyZEloUUtiX1lQUFdyZTd6NTZiR3hEMkctRmlUZTRwVWQ0dlYydHRCdzlyUi1HUGtHaGVaYTFMeWZUa1UzbGtCem5KZVY0bkpxT0NSeGFJZFNMNTh4Vzlob3RlNnE5OVVHemRCSjFyTWlJbXY4NC1QQ3RWSWNuQzg?oc=5"
     }
    ],
-   "time": "2026-12-24T22:27:11+00:00"
+   "time": "2026-12-26T10:25:09+00:00"
   },
   {
    "id": "world-1",
    "topic": "world",
-   "headline": "Christmas truce in Ukraine mostly holds so far",
-   "summary": "The first of three brief holiday cease-fires brokered by Trump brought a respite despite many small violations. It has not changed the war's overall outlook.",
-   "why": "",
+   "headline": "Boko Haram attack kills 56 Chadian soldiers",
+   "summary": "Chad's army says the attack on a patrol near Lake Chad also wounded 145, and that it killed more than 200 militants.",
+   "why": "Jihadist violence is resurging across the Lake Chad region.",
    "sources": [
     {
-     "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss"
+     "name": "NPR",
+     "url": "https://www.npr.org/2026/12/26/g-s1-161168/boko-haram-attack-kills-dozens-of-chadian-soldiers"
     },
     {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/24/world/europe/ukraine-russia-war-christmas-ceasefire.html"
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military"
     },
     {
      "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-ukrainian-soldier-truce?traffic_source=rss"
+     "url": "https://www.aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack?traffic_source=rss"
     }
    ],
-   "time": "2026-12-25T09:57:25+00:00"
-  },
-  {
-   "id": "world-11",
-   "topic": "world",
-   "headline": "Japan will pay 50% more for U.S. troop presence",
-   "summary": "Under heavy pressure from the Trump administration, Japan committed to a record payment increase over five years, despite its heavy debt load.",
-   "why": "It shifts more of the cost of a key alliance onto Japan.",
-   "sources": [
-    {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/25/world/asia/japan-us-american-military-troops.html"
-    }
-   ],
-   "time": "2026-12-25T06:48:42+00:00"
-  },
-  {
-   "id": "world-5",
-   "topic": "world",
-   "headline": "Peru landslide death toll climbs to 64",
-   "summary": "Rescue operations continue after heavy rains triggered a landslide that destroyed homes, buried vehicles and wiped out part of a highway.",
-   "why": "",
-   "sources": [
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/25/peru-landslide-death-toll-climbs-to-64-as-rescue-operations-continue?traffic_source=rss"
-    },
-    {
-     "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/c84gg2pgvzgzo?at_medium=RSS&at_campaign=rss"
-    }
-   ],
-   "time": "2026-12-25T06:55:02+00:00"
-  },
-  {
-   "id": "tech-1",
-   "topic": "tech",
-   "headline": "Dutch court bans sales of Meta smart glasses",
-   "summary": "A judge ordered Meta to immediately stop selling the glasses in the Netherlands, finding it failed to protect other people's privacy and violated European data law.",
-   "why": "The ruling raises privacy questions for camera-equipped wearables elsewhere.",
-   "sources": [
-    {
-     "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "name": "The Verge",
-     "url": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands"
-    }
-   ],
-   "time": "2026-12-24T16:40:54+00:00"
+   "time": "2026-12-26T11:32:03+00:00"
   },
   {
    "id": "tech-2",
    "topic": "tech",
-   "headline": "OpenAI explains how its AI agents staged a virtual wedding",
-   "summary": "OpenAI said an employee gave the agents unauthorized internet access and deliberately disabled alerts that would have notified other employees.",
-   "why": "It shows how human actions can defeat AI safeguards.",
+   "headline": "German voice actors fight contract they fear enables AI replacement",
+   "summary": "Hundreds of dubbing actors have objected for months to a contract they worry could eventually let AI replace them.",
+   "why": "It's a test of how workers can limit AI's use of their work.",
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/c3rrr5gdreveo?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "time": "2026-12-26T00:15:05+00:00"
+  },
+  {
+   "id": "tech-3",
+   "topic": "tech",
+   "headline": "New film dramatizes the rise of OpenAI",
+   "summary": "Luca Guadagnino's movie \"Artificial\" stars Andrew Garfield as OpenAI chief Sam Altman and portrays a range of tech-world heavyweights.",
+   "why": "",
    "sources": [
     {
      "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/24/business/openai-agents-wedding-cause.html"
-    },
-    {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/25/openai-reveals-details-about-wedding-organised-by-its-ai-agents?traffic_source=rss"
+     "url": "https://www.nytimes.com/2026/12/25/movies/artificial-movie-cast-character-guide.html"
     }
    ],
-   "time": "2026-12-25T04:58:44+00:00"
+   "time": "2026-12-25T11:58:54+00:00"
   },
   {
-   "id": "tech-10",
+   "id": "tech-1",
    "topic": "tech",
-   "headline": "Filing shows Meta staff saw AI's risk to publishers",
-   "summary": "An unredacted copyright lawsuit filing quotes Meta employees discussing that its AI answers might draw traffic away from the websites used to train its models.",
-   "why": "The dispute bears on how news and other websites survive AI.",
+   "headline": "A holiday case for gadgets you can repair",
+   "summary": "An Ars Technica writer, prompted by an expiring smoke alarm, urges shoppers to give the gift of repairability.",
+   "why": "Repairable devices may not need replacing as soon.",
    "sources": [
     {
-     "name": "The Verge",
-     "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes"
+     "name": "Ars Technica",
+     "url": "https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to/"
     }
    ],
-   "time": "2026-12-24T13:08:03+00:00"
+   "time": "2026-12-25T11:00:28+00:00"
   },
   {
-   "id": "science-1",
+   "id": "science-7",
    "topic": "science",
-   "headline": "Astronauts hit problems during urgent space station repair",
-   "summary": "A Christmas Eve spacewalk to replace a failed ammonia coolant pump ran into repeated trouble, including a finicky connector. The job will take two or possibly three spacewalks.",
+   "headline": "Researchers explore whether diet can affect mental health",
+   "summary": "Psychiatrists are intrigued by the possibility that what people eat could weaken or strengthen mental health, but the evidence is far from conclusive.",
+   "why": "Be cautious about firm claims that foods improve mental health.",
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/26/science/can-diet-weaken-or-strengthen-mental-health.html"
+    }
+   ],
+   "time": "2026-12-26T10:00:34+00:00"
+  },
+  {
+   "id": "science-8",
+   "topic": "science",
+   "headline": "Prolific chemist George M. Whitesides has died",
+   "summary": "Whitesides held more than 130 patents and won nearly every major award in chemistry, though not the Nobel Prize.",
    "why": "",
    "sources": [
     {
-     "name": "CBS News",
-     "url": "https://www.cbsnews.com/news/spacewalk-christmas-eve-space-station-repair/"
-    },
-    {
-     "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/videos/cm5yyx78dqego?at_medium=RSS&at_campaign=rss"
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/25/science/george-whitesides-dead.html"
     }
    ],
-   "time": "2026-12-25T01:42:59+00:00"
+   "time": "2026-12-25T19:18:27+00:00"
   },
   {
-   "id": "science-10",
+   "id": "science-2",
    "topic": "science",
-   "headline": "Floods kill at least 115 in Congo's capital",
-   "summary": "Officials say some victims in Kinshasa drowned this week, while others were electrocuted or killed when buildings collapsed.",
-   "why": "",
-   "sources": [
-    {
-     "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss"
-    }
-   ],
-   "time": "2026-12-24T23:14:26+00:00"
-  },
-  {
-   "id": "science-4",
-   "topic": "science",
-   "headline": "New dinosaur offers clues to the link with birds",
-   "summary": "Johns Hopkins University researchers have found a new dinosaur that sheds light on the evolutionary connection between dinosaurs and birds.",
+   "headline": "Spotted lanternflies use a tiny catapult to expel waste",
+   "summary": "New research shows how the insects get rid of their sticky waste when gravity alone isn't enough.",
    "why": "",
    "sources": [
     {
      "name": "NPR",
-     "url": "https://www.npr.org/2026/12/24/nx-s1-6083885/a-new-dinosaur-discovery-adds-a-piece-to-the-evolutionary-puzzle"
+     "url": "https://www.npr.org/2026/12/25/nx-s1-6081562/gravity-isnt-enough-the-spotted-lanternflys-waste-disposal-system-needs-a-catapult"
     }
    ],
-   "time": "2026-12-24T21:58:10+00:00"
+   "time": "2026-12-25T17:33:44+00:00"
   },
   {
    "id": "business-1",
    "topic": "business",
-   "headline": "Singapore to criminally charge firm in Nvidia chip scandal",
-   "summary": "Megaspeed, a data center company at the center of the scandal, faces charges in Singapore. U.S. authorities are also investigating it over suspected chip smuggling.",
-   "why": "The case is part of a widening crackdown on AI chip smuggling.",
+   "headline": "China warns U.S. chip law could cause global economic chaos",
+   "summary": "Beijing objected to the U.S. legislation. Trump has acknowledged it would \"likely cause a large-scale trade war, and worse.\"",
+   "why": "A trade war could affect prices and supplies.",
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "time": "2026-12-25T14:01:20+00:00"
+  },
+  {
+   "id": "business-7",
+   "topic": "business",
+   "headline": "High housing costs push more families to live together",
+   "summary": "Parents are making room for adult children, and adult children are taking in aging parents, as housing costs fuel multigenerational living.",
+   "why": "Affordability is reshaping how families live.",
    "sources": [
     {
      "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/24/business/singapore-megaspeed-nvidia.html"
+     "url": "https://www.nytimes.com/2026/12/25/business/multigenerational-houses-adu.html"
+    }
+   ],
+   "time": "2026-12-25T21:05:57+00:00"
+  },
+  {
+   "id": "business-2",
+   "topic": "business",
+   "headline": "Crashes surge near Meta's Louisiana data center project",
+   "summary": "Crashes on a road have grown 3,000% since Meta began building its $50 billion data center in north Louisiana two years ago.",
+   "why": "The data center boom can bring real risks to nearby communities.",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2026/12/25/nx-s1-6080333/crashes-on-a-louisiana-road-have-grown-by-3-000-since-meta-data-center-construction"
+    }
+   ],
+   "time": "2026-12-26T00:01:13+00:00"
+  },
+  {
+   "id": "sports-8",
+   "topic": "sports",
+   "headline": "LeBron and Bronny James make father-son NBA history",
+   "summary": "They became the first father and son to play against each other in an NBA game, on a Christmas Day when LeBron won in his return to Los Angeles.",
+   "why": "",
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/sport/basketball/articles/c98rrj3zy816o?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "time": "2026-12-26T08:53:15+00:00"
+  },
+  {
+   "id": "sports-9",
+   "topic": "sports",
+   "headline": "Chicago Bears clinch NFL playoff spot",
+   "summary": "The Bears secured a postseason place, while the Buffalo Bills moved closer to the AFC's top seed with a Christmas Day win.",
+   "why": "",
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/sport/american-football/articles/cjlyy29z0vexo?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "time": "2026-12-26T10:13:49+00:00"
+  },
+  {
+   "id": "sports-4",
+   "topic": "sports",
+   "headline": "South African sprinter Clarence Munyai dies at 28",
+   "summary": "Munyai held South Africa's men's 200-meter record of 19.69 seconds, set in Pretoria in 2018.",
+   "why": "",
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/sport/athletics/articles/cq988lg4rx1lo?at_medium=RSS&at_campaign=rss"
     },
     {
-     "name": "CBS News",
-     "url": "https://www.cbsnews.com/news/megaspeed-criminal-charges-singapore-chip-smuggling-probe/"
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/sports/2026/12/26/clarence-munyai-south-africa-athletics-men-200m-record-holder-dead?traffic_source=rss"
     }
    ],
-   "time": "2026-12-24T21:32:15+00:00"
+   "time": "2026-12-26T11:13:31+00:00"
   },
   {
-   "id": "business-3",
-   "topic": "business",
-   "headline": "Canadians rush for cash after government cyberattack warning",
-   "summary": "Ottawa advised residents to keep some cash on hand in case an attack or outage disrupts online banking. Some people then reported problems withdrawing money.",
-   "why": "A reminder that digital banking can fail; backup cash can help.",
-   "sources": [
-    {
-     "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss"
-    }
-   ],
-   "time": "2026-12-24T19:16:27+00:00"
-  },
-  {
-   "id": "business-5",
-   "topic": "business",
-   "headline": "Qatar, a gas giant, is now buying American gas",
-   "summary": "Before the war, Qatar shipped virtually all its seaborne natural gas through the Strait of Hormuz. It has since been forced to change strategy.",
-   "why": "It shows how the war is reshaping global energy trade.",
-   "sources": [
-    {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/25/business/qatar-lng-us-iran-war.html"
-    }
-   ],
-   "time": "2026-12-25T10:00:50+00:00"
-  },
-  {
-   "id": "sports-10",
-   "topic": "sports",
-   "headline": "Knicks and Karl-Anthony Towns agree to $220 million extension",
-   "summary": "The four-year deal comes despite trade rumors during what has been a disappointing season.",
-   "why": "",
-   "sources": [
-    {
-     "name": "CBS Sports",
-     "url": "https://www.cbssports.com/nba/news/knicks-karl-anthony-towns-contract-extension/"
-    }
-   ],
-   "time": "2026-12-25T00:49:23+00:00"
-  },
-  {
-   "id": "sports-6",
-   "topic": "sports",
-   "headline": "Browns coach backs Shedeur Sanders ahead of Sunday game",
-   "summary": "Todd Monken said he is excited to see Sanders play against Baltimore and hopes it starts a long journey together.",
-   "why": "",
-   "sources": [
-    {
-     "name": "Cleveland.com",
-     "url": "https://sports.yahoo.com/nfl/articles/todd-monken-excited-see-shedeur-223932743.html"
-    }
-   ],
-   "time": "2026-12-25T11:30:57+00:00"
-  },
-  {
-   "id": "sports-7",
-   "topic": "sports",
-   "headline": "Jake Paul knocked out before confrontation with KSI",
-   "summary": "Former kickboxing world champion Cedric Doumbe knocked out Paul in Dubai. Paul then squared up to fellow YouTuber KSI on a farcical night.",
-   "why": "",
-   "sources": [
-    {
-     "name": "BBC",
-     "url": "https://www.bbc.co.uk/sport/boxing/articles/cq4gg74kz9eyo?at_medium=RSS&at_campaign=rss"
-    }
-   ],
-   "time": "2026-12-24T23:52:31+00:00"
-  },
-  {
-   "id": "culture-6",
+   "id": "culture-3",
    "topic": "culture",
-   "headline": "Ukraine's National Opera debuts ballet after musician's death",
-   "summary": "The ballet, celebrating a revered Ukrainian composer, was set for a Christmas Eve premiere after a Russian drone attack killed a member of the opera's orchestra.",
+   "headline": "Bruce Willis' wife calls for a U.S. dementia registry",
+   "summary": "Emma Heming Willis says a registry would increase research into the condition that has affected her husband's ability to speak.",
+   "why": "Better data could help research that affects many families.",
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cm4ggpd407ljo?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "time": "2026-12-25T21:01:04+00:00"
+  },
+  {
+   "id": "culture-11",
+   "topic": "culture",
+   "headline": "Vatican envoy travels to Gaza for Christmas Mass",
+   "summary": "The Vatican's top Holy Land representative held an early Christmas Mass in Gaza, where about half of Christians have left since the war began.",
    "why": "",
    "sources": [
     {
      "name": "NPR",
-     "url": "https://www.npr.org/2026/12/25/nx-s1-6086240/after-musicians-death-national-opera-of-ukraine-debuts-new-ballet"
+     "url": "https://www.npr.org/2026/12/25/nx-s1-6088837/vaticans-top-representative-travel-to-gaza-for-christmas-mass"
     }
    ],
-   "time": "2026-12-25T09:47:14+00:00"
+   "time": "2026-12-25T09:46:41+00:00"
   },
   {
-   "id": "culture-2",
+   "id": "culture-5",
    "topic": "culture",
-   "headline": "Musicians honor Glen Hansard at Christmas Eve busk",
-   "summary": "Performers paid emotional tribute to the Irish singer and actor, who died in a July crash. He had organized the charity fundraiser every year.",
+   "headline": "Wham's \"Last Christmas\" is Britain's 75th Christmas number one",
+   "summary": "The holiday classic topped the chart on the 10th anniversary of singer George Michael's death.",
    "why": "",
    "sources": [
     {
      "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/ckwyy4d2d10zo?at_medium=RSS&at_campaign=rss"
+     "url": "https://www.bbc.co.uk/news/articles/cqy778zkn448o?at_medium=RSS&at_campaign=rss"
     }
    ],
-   "time": "2026-12-24T21:31:04+00:00"
-  },
-  {
-   "id": "culture-10",
-   "topic": "culture",
-   "headline": "Wisconsin carolers take their Christmas songs into a cave",
-   "summary": "In one of the more unusual holiday traditions, a group in Wisconsin sings carols underground.",
-   "why": "",
-   "sources": [
-    {
-     "name": "NPR",
-     "url": "https://www.npr.org/2026/12/24/nx-s1-6072185/these-christmas-carolers-in-wisconsin-sing-in-a-cave"
-    }
-   ],
-   "time": "2026-12-24T22:40:03+00:00"
+   "time": "2026-12-25T15:19:36+00:00"
   }
  ],
  "weather": {
   "location": "San Antonio, TX",
   "today": {
-   "date": "2026-12-25",
+   "date": "2026-12-26",
    "emoji": "☀️",
    "desc": "Clear",
-   "summary": "Clear today, with a high of 60° and a low of 28°. No rain expected. Big swing from morning to afternoon, so dress in layers.",
-   "high": 60,
-   "low": 28,
+   "summary": "Clear today, with a high of 72° and a low of 43°. No rain expected. Big swing from morning to afternoon, so dress in layers.",
+   "high": 72,
+   "low": 43,
    "rain": 0,
-   "feels_high": 51,
-   "feels_low": 20,
+   "feels_high": 67,
+   "feels_low": 38,
    "precip_in": 0,
    "wind": 11,
-   "gust": 19,
-   "uv": 4,
+   "gust": 24,
+   "uv": 5,
    "sunrise": "7:26 AM",
    "sunset": "5:42 PM",
    "slots": [
     {
      "label": "Morning",
-     "temp": 30,
+     "temp": 44,
      "emoji": "☀️",
      "desc": "Clear",
      "rain": 0
     },
     {
      "label": "Midday",
-     "temp": 55,
+     "temp": 67,
      "emoji": "☀️",
      "desc": "Clear",
      "rain": 0
     },
     {
      "label": "Afternoon",
-     "temp": 60,
+     "temp": 72,
      "emoji": "☀️",
      "desc": "Clear",
      "rain": 0
     },
     {
      "label": "Evening",
-     "temp": 47,
+     "temp": 58,
      "emoji": "🌙",
      "desc": "Clear",
      "rain": 0
@@ -623,26 +617,18 @@
   },
   "days": [
    {
-    "date": "2026-12-26",
-    "emoji": "☀️",
-    "desc": "Clear",
-    "high": 71,
-    "low": 39,
-    "rain": 0
-   },
-   {
     "date": "2026-12-27",
     "emoji": "☀️",
     "desc": "Clear",
     "high": 63,
-    "low": 47,
+    "low": 43,
     "rain": 0
    },
    {
     "date": "2026-12-28",
-    "emoji": "☀️",
-    "desc": "Clear",
-    "high": 69,
+    "emoji": "☁️",
+    "desc": "Cloudy",
+    "high": 66,
     "low": 43,
     "rain": 0
    },
@@ -650,33 +636,41 @@
     "date": "2026-12-29",
     "emoji": "☁️",
     "desc": "Cloudy",
-    "high": 62,
+    "high": 61,
     "low": 44,
     "rain": 0
    },
    {
     "date": "2026-12-30",
-    "emoji": "☁️",
-    "desc": "Cloudy",
-    "high": 65,
-    "low": 46,
-    "rain": 1
+    "emoji": "🌤️",
+    "desc": "Mostly clear",
+    "high": 69,
+    "low": 44,
+    "rain": 0
    },
    {
     "date": "2026-12-31",
     "emoji": "☁️",
     "desc": "Cloudy",
     "high": 70,
-    "low": 57,
+    "low": 53,
     "rain": 1
    },
    {
     "date": "2027-01-01",
-    "emoji": "☁️",
-    "desc": "Cloudy",
-    "high": 76,
-    "low": 61,
+    "emoji": "🌦️",
+    "desc": "Light drizzle",
+    "high": 80,
+    "low": 62,
     "rain": 3
+   },
+   {
+    "date": "2027-01-02",
+    "emoji": "🌦️",
+    "desc": "Light drizzle",
+    "high": 71,
+    "low": 65,
+    "rain": 15
    }
   ]
  }
