@@ -1,8 +1,8 @@
 {
- "date": "2026-12-27",
- "generated_at": "2026-12-27T11:43:48+00:00",
- "url": "https://cdn.jsdelivr.net/gh/croyal008/daily-brief@98013aebc94f39de4ead66ad372ee4870d81dbb1/brief-20261227-1147.mp3",
- "duration": 467.8,
+ "date": "2026-12-28",
+ "generated_at": "2026-12-28T11:43:39+00:00",
+ "url": "https://cdn.jsdelivr.net/gh/croyal008/daily-brief@4177f6fc72b516d5841dcb8cfb5fcfcea3fa5055/brief-20261228-1147.mp3",
+ "duration": 424.4,
  "voice": "Kokoro af_heart",
  "style": "host",
  "chapters": [
@@ -11,85 +11,85 @@
    "label": "Intro",
    "sid": null,
    "topic": null,
-   "text": "Morning. It's Sunday, December 27th, that murky stretch where nobody knows what day it is and dinner is whatever's still in foil. Here's what you need."
+   "text": "Hey, happy Monday, December twenty-eighth. You may be deep in that leftovers haze between holidays, but the U.S. military very much isn't. Let's catch you up."
   },
   {
-   "t": 10.46,
+   "t": 11.12,
    "label": "🌤️ Weather",
    "sid": null,
    "topic": "weather",
-   "text": "Around San Antonio it's clear and dry, topping out at 64, but breezy, with gusts up to 25, so grab a jacket. A strong cold front is moving in, and Monday morning drops to 36. Then it climbs all the way to 79 by Friday, with showers possible next Sunday."
+   "text": "First, San Antonio. It's a cold start, around 35 and feeling as low as 27, then a cloudy, dry climb to 66. So, layers. The rest of the week keeps warming, with 73 for New Year's Eve, a foggy 75 on New Year's Day, and maybe some drizzle Sunday."
   },
   {
-   "t": 30.26,
-   "label": "📍 Local · San Antonio",
-   "sid": "local-12",
-   "topic": "local",
-   "text": "Your Spurs are twenty-seven and six, which is just a lovely thing to say out loud. The catch tonight is that Victor Wembanyama, the very tall French reason for much of that, is listed as doubtful with an ankle injury. So don't count on him. The Hawks come in at eighteen and twelve, so this isn't a freebie. Six o'clock, on NBA League Pass or Da Zone."
-  },
-  {
-   "t": 52.9,
+   "t": 30.58,
    "label": "🏆 My Teams",
-   "sid": null,
+   "sid": "team-san-antonio-spurs",
    "topic": "myteams",
-   "text": "Then at seven twenty, the Cowboys take on the Jaguars on NBC. Dallas is five and nine, Jacksonville is ten and four, and the network is still putting this in prime time, because America will watch the Cowboys do absolutely anything. Including, quite possibly, this."
+   "text": "Now your teams, and we're starting with the good one. The Spurs flattened the Atlanta Hawks, 132 to 96, and did it without Victor Wembanyama, their absurdly tall French superstar. Winning by thirty-six while your best player takes the night off is just rude. I loved it. Dylan Harper, the second-year guard whose dad Ron won a pile of rings, ran the show with 26 points, 8 assists and 3 steals. That's 28 and 6, people. Well, person."
   },
   {
-   "t": 71.49,
-   "label": "🏈 Sports",
-   "sid": "sports-4",
-   "topic": "sports",
-   "text": "Up I thirty-five, Texas is one win from something no Longhorns team has pulled off in more than 130 years: beating seven ranked opponents in one season. Darrell Royal, the legend the stadium's named for, never did it. Neither did Mack Brown's 2005 national champions. Number six came in the first round of the College Football Playoff, a 44 to 18 flattening of Boise State, and the list also includes a one point thriller over Ohio State when the Buckeyes were ranked first. Next up, on New Year's Day in the Rose Bowl, is number four Wake Forest. Yes, Wake Forest, number four in the country. Take a moment. Win that, and Texas is in the playoff semifinals for the third time in four seasons. And nobody can say they coasted there, since they've played the toughest schedule of anyone in the field."
+   "t": 61.02,
+   "label": "🏆 My Teams",
+   "sid": "team-dallas-cowboys",
+   "topic": "myteams",
+   "text": "And then there's the Cowboys. They lost to Jacksonville 30 to 24 on Sunday night. They dug out of a 14-point hole and even grabbed the lead, which was nice of them, getting our hopes up like that. Dak Prescott went 26 of 41 for 287 yards, three touchdowns and two interceptions, so the full Dak experience. The real problem was on the ground, where the Jaguars outrushed Dallas 177 to 78. That's five and ten. Oof."
   },
   {
-   "t": 123.81,
-   "label": "💻 Tech",
-   "sid": "tech-1",
-   "topic": "tech",
-   "text": "Now to Jensen Huang, the leather jacket guy who runs Nvidia, the company whose chips power the AI boom. He resigned after two affairs became public, one with a subordinate and one with a businesswoman who had ties to China's intelligence community. Washington frets for years about Nvidia's hardware ending up in China, and Jensen's out there delivering it personally. Well, the board has now taken him back. Plenty of Silicon Valley cheered that on, including Elon Musk and Travis Kalanick, who got pushed out of Uber himself, so, hell of a character witness. A writer at The Verge calls the comeback a transparently terrible idea, especially after Huang dug himself in deeper testifying to Congress days later. The argument is that Nestlé and Accenture both ditched CEOs for sleeping with staff, but Silicon Valley treats founders like the Holy Trinity with stock options. Apparently you can screw around, as long as you were there in the garage."
-  },
-  {
-   "t": 183.67,
-   "label": "🎬 Culture & Entertainment",
-   "sid": "culture-1",
-   "topic": "culture",
-   "text": "Over in Britain, Christmas Day telly got crashed by an eleven year old wizard. HBO's new Harry Potter series pulled 2.7 million UK viewers for its first episode on day one. That made it the first streaming only show to crack the Christmas Day top ten, in a country where that list normally belongs to the BBC and its main rival, ITV. The King's Christmas message still won comfortably with at least five million, so the monarchy survives another year. The new Harry, Ron and Hermione are Dominic McLaughlin, Alastair Stout and Arabella Stanton, with John Lithgow as Dumbledore and Nick Frost as Hagrid. The plan is seven full series, which means three children have just agreed to go through puberty in front of the entire internet. The internet, famously, will be very normal about it."
-  },
-  {
-   "t": 232.39,
-   "label": "🏛️ Politics",
-   "sid": "politics-3",
-   "topic": "politics",
-   "text": "The big one in Washington: lawmakers in both parties are warning the Trump administration off a potential military operation against Cuba without a vote from Congress, which they say could be unconstitutional. This follows months of American economic pressure on the island. Hakeem Jeffries, the top House Democrat and set to be Speaker in the new year, says flatly not to do it. Republican Senator Bill Cassidy says nobody's even tried to make the case that Cuba is a serious threat. And Senator Rand Paul, also a Republican, asked if we could please not start a new war, since some of us are still trying to stop the last one. He means Iran, which the administration went to war with in February, also without asking. Congress has since passed resolutions telling the president to end it. The White House's position is that the 1973 law behind that, the War Powers Resolution, is itself unconstitutional. So a warning from Congress may only go so far."
-  },
-  {
-   "t": 294.36,
-   "label": "🏛️ Politics",
-   "sid": "politics-5",
-   "topic": "politics",
-   "text": "Israel had a violent night. Benjamin Netanyahu, replaced this month as prime minister by former army chief Gadi Eisenkot, summoned thousands into the streets against the new government. Some clashed with police and poured onto Tel Aviv's main highway, where officers turned a water cannon on them. Police say 31 officers were hurt and about a hundred people arrested. The protests have carried a strong anti-Arab streak, with Netanyahu and his allies casting Israel's own Palestinian citizens as a threat. Eisenkot warned beforehand about dangerous incitement, and says people have been arrested for threatening elected officials. He's also not easing up abroad. On Saturday, Israel killed Hezbollah's top military commander, Bilal Abu Issa, in an airstrike south of Beirut. Hezbollah, the Iran backed group in Lebanon, has confirmed it. It's the biggest hit on the group since Eisenkot took over, so watch for what Hezbollah does next."
-  },
-  {
-   "t": 355.28,
+   "t": 92.08,
    "label": "🇺🇸 U.S.",
-   "sid": "us-8",
+   "sid": "us-5",
    "topic": "us",
-   "text": "If you've got people flying home from the East Coast, tell them to check their flights now. After days of ugly holiday weather, the weekend's been a breather, but a nor'easter, one of those big coastal storms named for its northeast winds, is due Monday. The National Weather Service says it's likely to develop explosively. Expect hard rain and strong winds in places like New York and New Jersey, some of which are still drying out from the last round, and up to a foot of snow in the higher parts of upstate New York. Forecasters there say Monday's commute could range from very difficult to impossible, with power outages likely. Heavy rain could also hit parts of California, including San Francisco. So more cancellations and delays are a pretty safe bet, right in the thick of everyone trying to get home."
+   "text": "Okay, the big one. President Trump says the U.S. has launched airstrikes on Cuba. He says the goal is to wipe out a Cuban drone and missile program, though it's not clear Cuba actually has one, and American military officials haven't been publicly flagging any threat. F-35 fighter jets did the job. Before dawn, Havana was calm, but ambulances and fire crews were heading into a military shipyard the U.S. says it hit. This follows months of threats and an economic squeeze that's made life much worse for ordinary Cubans. It's also the most direct clash on the island since the Bay of Pigs, the botched CIA-backed invasion back in 1961. A Kremlin aide called it unprovoked. The White House is calling these \"precision strikes,\" which is a phrase it leaned on during this year's Iran war to say, please don't call this the big kind. Watch what Havana and Moscow do next."
   },
   {
-   "t": 405.56,
+   "t": 149.02,
+   "label": "🏛️ Politics",
+   "sid": "politics-1",
+   "topic": "politics",
+   "text": "Trump also had a busy Sunday on China. Congress unanimously passed a bill tightening the screws on selling China the equipment that makes computer chips. Earlier in the week, Trump said he'd sign it. Now he says he won't, calling it hostile and insulting to China. But he's not blocking it either. He'll let it move ahead without his signature, so China gets the restrictions plus a note saying he didn't enjoy it. Beijing complained anyway. The bigger deal is that in the same post, he appeared to call Taiwan part of China. Taiwan is a self-governing democracy that China claims, and the U.S. has spent decades very carefully not saying that, while selling Taiwan weapons. Taiwan, unsurprisingly, said no thank you."
+  },
+  {
+   "t": 193.09,
+   "label": "🌍 World",
+   "sid": "world-2",
+   "topic": "world",
+   "text": "Over in South Asia, Sheikh Hasina tried to go home today. She ran Bangladesh until 2024, when massive protests sent her fleeing to India. She's since been sentenced to death for ordering a crackdown the UN estimates killed some 1,400 people. At 79, she showed up at the border anyway and found the gate chained and blocked with shipping containers. She wanted to know why she can't enter her own country. The chief prosecutor answered that if she does, they'll carry out the sentence. So that chain might be the nicest thing anyone there has done for her. Violence flared, with at least one person dead and twenty hurt. She says she'll try again, and observers think she's testing how strong the current government really is."
+  },
+  {
+   "t": 237.78,
+   "label": "🔬 Science & Health",
+   "sid": "science-2",
+   "topic": "science",
+   "text": "On the health front, Congo's Ebola outbreak has now passed 14,000 confirmed cases, with more than 7,000 deaths since May. That's about half of everyone confirmed infected. This is a rare type called Bundibugyo, and there's no approved vaccine or specific treatment for it, though trials are running. The hardest hit area is Ituri province, in the northeast. What makes it so tough to stop is that this is also a conflict zone. Government forces are fighting rebel groups, and there have been more than 130 attacks on health facilities. Add deep mistrust in some communities, and just the other day seven young people were arrested for trying to set a medical center on fire. So the virus is only part of the fight."
+  },
+  {
+   "t": 283.22,
+   "label": "🏈 Sports",
+   "sid": "sports-5",
+   "topic": "sports",
+   "text": "For something much happier, go to darts. Beau Greaves, a 22-year-old from Doncaster in England, just became the first woman ever to reach the last sixteen of the PDC World Championship, which is the big one. She was down two sets to one against Jack Drayton and won four to two, throwing ten 180s, the maximum you can score with three darts. She's been so dominant in women's events, winning 63 of the last 100 she's played, that her reward is she's now ranked too high to enter them. She's banked sixty thousand pounds so far. Next up is Rob Cross, the 2018 champ, and further down the road there's a possible quarterfinal with world number one Luke Littler. I would cancel things for that."
+  },
+  {
+   "t": 327.7,
+   "label": "💼 Business (light)",
+   "sid": "business-5",
+   "topic": "business",
+   "text": "Pour one out in Paris. The BHV, a department store that opened in 1856, shut its doors for good on Sunday. A street hawker founded it, it started out big on tools and hardware, and it became the place you went because it had everything. One longtime customer said there were a thousand and one things in there. But it's struggled for years, went into restructuring in November, and no rescue bid made the cut. Then there's last year's scandal, when it let Shein, the Chinese fast-fashion giant, open its first permanent shop inside. For a grand old Parisian institution, that's basically getting caught in bed with a polyester crop top."
+  },
+  {
+   "t": 369.49,
    "label": "⚡ Quick hits",
    "sid": null,
    "topic": null,
-   "text": "Quick ones. Serbia votes for president today, after a student movement toppled strongman Aleksandar Vucic's government. A chemistry professor backed by the students is the favorite, and hanging over it all are deadly blasts at an explosives factory, with talk of Russian sabotage that Moscow denies. The Vikings lost 17 to 10 to Washington after Kirk Cousins threw a late interception at the goal line with a teammate wide open, and the home crowd let him hear it. Hamilton says its China tour is off because local governments won't sign off. A hit musical about telling your rulers to get lost? Can't imagine the holdup. A major pickleball franchiser has filed for bankruptcy, suggesting there's a limit to how many buildings America can fill with that little popping noise. And here at home, donating to the San Antonio Food Bank could land you Alamo Bowl tickets."
+   "text": "Quick hits. A nor'easter is soaking and blowing around the East Coast through Tuesday, with more than 60 million people under flood alerts, so check on anyone flying. In Cameroon, at least 21 people died in a crush outside a concert by the rapper Tiakola, who's canceled the rest of his African tour. Some genuinely good news: U.S. murders are down 15 percent, and crime has now fallen four years running. Avengers: Doomsday is still number one with 118 million dollars, despite the series' steepest second-weekend drop. And Ruth Jones says the British sitcom Gavin and Stacey is done for good, because nobody wants to watch that couple argue about taking the bins out."
   },
   {
-   "t": 458.03,
+   "t": 413.72,
    "label": "Wrapping up",
    "sid": null,
    "topic": null,
-   "text": "That's your Sunday. Root hard for the Spurs, watch the Cowboys at your own emotional risk, and cover your plants if they're the delicate type. Talk to you tomorrow."
+   "text": "That's your Monday. Wear the jacket this morning, lose it by lunch, and enjoy that Spurs record, because somebody in this house of teams has to carry the Cowboys. Talk tomorrow."
   }
  ],
- "backup_url": "https://github.com/croyal008/daily-brief/releases/download/podcast/brief-20261227-1147.mp3"
+ "backup_url": "https://github.com/croyal008/daily-brief/releases/download/podcast/brief-20261228-1147.mp3"
 }
