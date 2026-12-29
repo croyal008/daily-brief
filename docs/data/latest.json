@@ -1,6 +1,6 @@
 {
- "date": "2026-12-28",
- "generated_at": "2026-12-28T11:43:39+00:00",
+ "date": "2026-12-29",
+ "generated_at": "2026-12-29T11:43:35+00:00",
  "ai_summaries": true,
  "topics": [
   {
@@ -72,28 +72,28 @@
  ],
  "overview": [
   {
-   "topic": "us",
-   "text": "President Trump says the U.S. has launched airstrikes on Cuba, which the Kremlin condemned as unprovoked."
-  },
-  {
    "topic": "politics",
-   "text": "Trump says he will not sign a bill tightly limiting AI chip exports, reversing his earlier stated plan."
-  },
-  {
-   "topic": "politics",
-   "text": "Vance and Bessent sent Iran's leaders a letter in early December seeking direct talks, U.S. officials said."
+   "text": "Trump says a \"new and deadly threat\" prompted the Cuba strikes and warns, \"We're not finished.\""
   },
   {
    "topic": "world",
-   "text": "Bangladesh's ousted leader Sheikh Hasina was denied entry as she tried to return, and violence flared at home."
+   "text": "Cuba vows not to surrender as China and the EU condemn the attack and the U.N. Security Council prepares to meet."
+  },
+  {
+   "topic": "us",
+   "text": "A powerful East Coast storm killed at least three people and cut power to hundreds of thousands of homes and businesses."
+  },
+  {
+   "topic": "politics",
+   "text": "Trump has twice said Taiwan is part of China, breaking with a half-century of U.S. policy."
+  },
+  {
+   "topic": "world",
+   "text": "Putin made a rare admission that a Russian cruise missile entered Finnish airspace, calling it unintentional."
   },
   {
    "topic": "science",
-   "text": "Congo reports more than 14,000 confirmed Ebola cases and 7,066 deaths since May."
-  },
-  {
-   "topic": "science",
-   "text": "A powerful nor'easter threatens flooding in New York, Philadelphia and Washington."
+   "text": "A new type of blood test can detect brain changes linked to Alzheimer's, and more patients are asking about it."
   }
  ],
  "upcoming": [
@@ -104,7 +104,7 @@
    "matchup": "Spurs at Grizzlies",
    "time": "7:00 PM",
    "start": "2026-12-29T19:00:00-06:00",
-   "today": false,
+   "today": true,
    "tv": "NBA League Pass, DAZN SAS",
    "record": "28-6",
    "opp_record": "22-12",
@@ -120,571 +120,551 @@
    "today": false,
    "tv": "Fox",
    "record": "5-10",
-   "opp_record": "8-5-1",
+   "opp_record": "8-6-1",
    "live": false
   }
  ],
  "stories": [
   {
-   "headline": "✅ Spurs 132, Hawks 96",
-   "summary": "Final · vs. Hawks · Record 28-6",
-   "stat": "Dylan Harper: 26 PTS, 8 AST, 3 STL",
-   "sources": [
-    {
-     "name": "ESPN recap",
-     "url": "https://www.espn.com/nba/recap?gameId=401910202"
-    }
-   ],
-   "id": "team-san-antonio-spurs",
-   "topic": "myteams",
-   "why": ""
-  },
-  {
-   "headline": "❌ Cowboys 24, Jaguars 30",
-   "summary": "Final · vs. Jaguars · Record 5-10",
-   "stat": "Dak Prescott: 26/41, 287 YDS, 3 TD, 2 INT",
-   "sources": [
-    {
-     "name": "ESPN recap",
-     "url": "https://www.espn.com/nfl/recap?gameId=401873154"
-    }
-   ],
-   "id": "team-dallas-cowboys",
-   "topic": "myteams",
-   "why": ""
-  },
-  {
    "id": "local-1",
    "topic": "local",
-   "headline": "Spurs rout Hawks 132-96 without Wembanyama",
-   "summary": "San Antonio cruised past Atlanta while Victor Wembanyama sat out, with Dylan Harper helping lead the way.",
+   "headline": "San Antonians split over U.S. strikes on Cuba",
+   "summary": "Members of the city's Cuban community reacted to the missile strikes. Demonstrators protested the military action, while others voiced support.",
    "why": "",
    "sources": [
     {
-     "name": "NBA.com",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNSlU2MXBZdjJSVFk5aDJoMTJZMHVqcEt5a1c2RU1tTTVGd1NyODlDaEs5YmxQeXlsbVd1NUphVWVUTmdFTkpZSXp4OVBROF9aMk1EWkVLOUptcGpLS3A5aVpfN2taTlZ4UV9FLTZjQmNaT0k4anlmQlpTX0dtTmZtci1hSkJfeWNORlE?oc=5"
+     "name": "KSAT",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOTUNLT0JCblRtZEpXeUpIRkt5LW9NaHlsa2FDLU9XRlQ3SXVhbklnX3dpdTg0eW5XYmgwOFN2UUtYYUdyTHJwS1dpREg3NUNHazNGOUt1YWtiT1Z6cjh5NWRDYXJKX0tmSlk3SHd1MlcyRlFabnBvMndHVmtTdVVXT05XYjI1MjVkY2pTdmJlMXRFSEhnRl9CV1RqeTFadFU3NUw0a1Q4MzFrQ1Y1?oc=5"
     },
     {
-     "name": "Pounding The Rock",
-     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZVFOaFlxSzJiYWl2S3c5ektHdkthQl9ubFRQSmdHNVVvR1plUDNFYy1QRHpnNUJmQmxFelc1OXdVelJ4aW1NOGwwdXNTZE1DWTFfdE9tWTRHSVF5bDd1eV9CbXNkZEozbERGdFdDSmRVUEhteUJ5ajVlQ210ektQZ3hPaUhSdXdKSG1sUmViMVRxTGp4LWhxYmhfbzNVb2FCME93ZWZlY0laTFZyWGhoVTNkbFNUMVA1LVVxUllMLUEwQQ?oc=5"
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/video/us-strikes-cuba-trump-military-operation-cuban-reaction/"
     },
     {
-     "name": "Yahoo Sports",
-     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1TWDU2dmxYWk9odktWdktmNkJDR2xYXzNqZUFxRzRzQWtBYzExR0QxRzA5cDdLbkZITVdnY0x6TzFOcmFsU2FLSGNZcGQzd2MwcE10NFljbTBpU3IxNHlpejNYOGNOYWgtUlRUUFpGeTVCMGJrS2U5c1hsZmQ?oc=5"
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/politics/2026/dec/29/uk-us-cuba-strike-ed-miliband"
     }
    ],
-   "time": "2026-12-28T11:00:00+00:00"
+   "time": "2026-12-29T09:05:45+00:00"
   },
   {
-   "id": "local-2",
+   "id": "local-9",
    "topic": "local",
-   "headline": "UT System invests over $470 million in UT San Antonio",
-   "summary": "The UT System investments are aimed at accelerating UT San Antonio's rise as a research university.",
-   "why": "A major investment in one of the city's key institutions.",
+   "headline": "Project Marvel, possible tax rate hike loom over 2027",
+   "summary": "Local outlets flag Project Marvel and another possible tax rate increase among the San Antonio political stories to follow next year.",
+   "why": "City decisions on both could affect your tax bill.",
    "sources": [
     {
-     "name": "UT San Antonio Today",
-     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQakdBeXd2Zll5bXJuX25pVzNTQ0I4dS04TldJaVgzdUc0ZWJ0ck0tZlB4dVkwVEp6bkJJNDNackprZ3F1cW8zZG1aM2lBdXRyMWFBVDBOT3BRc0N2MmNCeHA1WTNtX053M0FJZzB3LU1DTERyM3B6ZkZLQUtLOGFtQ1BFemRpRGxVbWZOZUw1Ti1rdldhdlVaODZPUGpNbTQyS3BiZTNXcUxudm4xb0h1UmtINXhXbFJBUUF4Y2lub2g1TDhYM0lYeGhPWU5HdjFZdXhnOTRncEFqWmc?oc=5"
+     "name": "kens5.com",
+     "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPcl9sODgzcXk0dUYyeGN1NEUwUDloVDI3VExqTDBNWF9PLVRrOHBCVXMybHB2c24xcm40SlBFN1JTZERqZmdBR1E4Ty1JS1pUdGZpT3BZTUNTYm43N2loSWVCeWJvbEx5VFhvZDF5NjFjamEwSkdPVnkwZHhkYXJvSzVpdk9MOXZOUEpkNHAyeVVvdXczVVVGZ3QtclRKV0hTaVhsUDRlaUFhN2htcTJlWTMzYlU2YVVKQXN5ck1ndURNZG9YeFFiemREUHRnUlN2SURwckhEdTdWNmdFSV9HOG5FN0lwRHpldFFJcmtFZTRya1VqekZiNzkyRnI1Wk5YSmFlanhydzY?oc=5"
     },
     {
-     "name": "Forbes",
-     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBxbHVuLVF3YUxNd1QwVjVXbDVKd0NnV0F3Z3JqU3ZXTmxLSFlsNXYtZTJWZXFydnBiYmZxZ3dkY3g1OG1lR2Y2NHdmbFFQOHlZc3FoM01fbHNLX1YxMmpKSno4UzZwbWNIaE5MUnRZVWVZODF1R0RsTWgxNA?oc=5"
+     "name": "KSAT",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNajdhdldkQXBRLWNpbE5lVHF6LVRKWkxZQjhxbmJoaUpUUFlEbEViakp3eFByMUVIdFV5N2ZUOHFvY3p3czFGWndyUTNFQjlKY2FkT3RyY1FMYVFkWmY0Mkctci1PNGdybUFwdy04TmViS0tBY2ZNRjE5UUlVc1NjMmkwVVQ1VVZDRDVnV2dIcVl3TDdhWFNZYXR1MjRtQQ?oc=5"
     }
    ],
-   "time": "2026-12-28T09:16:07+00:00"
+   "time": "2026-12-29T01:05:51+00:00"
   },
   {
-   "id": "local-4",
+   "id": "local-10",
    "topic": "local",
-   "headline": "Another cold front possible Monday before San Antonio warms",
-   "summary": "San Antonio may get another cold front Monday, but warmer weather is expected to follow.",
-   "why": "Plan for chilly conditions before the warmup.",
+   "headline": "Holiday visitors and Alamo Bowl fans lift local sales",
+   "summary": "San Antonio businesses are seeing a surge in sales driven by holiday travelers and fans in town for the Alamo Bowl.",
+   "why": "",
    "sources": [
     {
-     "name": "San Antonio Express-News",
-     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOTVR2cnVtcndfcHR1eVpudXlpU2l6T0NyT3NZZnZFSl8tcnNUUFhpR3JvLTBvWDRUNkhtOEhKOENZbE9NdHh2ZXpLamQzWlRDUm9uUVluWjFwWVI1ZnFrVjBIaGdRbTBMcG4yZkowNUdpX0pDR245NFMzT3NpUjFsdVZKcEJDNGJHeXphNjJDaGFFZHVUV29UVk16NGR4UDdfUEVweGxXTnNfek1XaE5OTUstdTlkcXZnZmZYQlQ5NjZ3LUxiNTYw?oc=5"
+     "name": "WOAI",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxORTU1dDNkQ0lJY3ZXdEwwUUdpTXNNZzVTNHdoZUpMQm5qRlNlUldld2VjRzZnY1dhODczZGJGYkxyNFhURzBvejRlQ3R0cUdBX1ZENXZuTXRobEVlV1k2b3RBV092VFVzcEo1OE84cUxVX1Z6RFlMb1h2SzJEeUUzWXFhOF9LWm12YlI0NXEyNXRUdnNJSzNua0phTkJUMHdMMjRuNTBBcGlDX2xoRk13YmR1V0RIUS1aN0FYVA?oc=5"
     },
     {
-     "name": "Yahoo",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPaW9sN1RHeGRoQldvWUZQMzFnY1R1Z3EtX3lCYkFzNHQwMXM3dDhpSUwzU01BUEJPamZFcWRIdXhkQkI0M2xtRTduTHZVSEEzVUpETUJGR2toTmF3aVNxNWFCendFTWxGNmQxVUVmbm5Db3lJUGhaeE5PUGF3c3hTblB3SzhnUXdfS0l5cnN0RVV4YXh0dU9xT3RR?oc=5"
+     "name": "KABB",
+     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQRXFsZlRpX0xRTW11dkJYX29hai1xSWZoQUY1NGhzdVRKTzZsWmhVd1RzYjlWUTVIT3BzLXJ2QXZuOGRJNGhJOENIMFJuNEVOUXNtWm9EcVppaTBmSzhRcENoLUZYb3JDeWJHTzJfbnRkQmszMXZ4RDRlOXVseGNXZUdZTVBpM3JXNUxNRmc3azZUOXJjTV9BalIydnpOaHVhN0c5ZU9lV0lLNi1zNDlYVVZFV1RsaU9Wa1o3Q1I2cElfMTNmS3I1a09tdUc?oc=5"
     }
    ],
-   "time": "2026-12-28T11:00:00+00:00"
-  },
-  {
-   "id": "us-5",
-   "topic": "us",
-   "headline": "Trump says U.S. launched airstrikes on Cuba",
-   "summary": "The strikes are a major escalation after months of threats against the island. A Kremlin aide condemned them as unprovoked and unprecedented.",
-   "why": "Military action close to U.S. shores could have wide diplomatic and security consequences.",
-   "sources": [
-    {
-     "name": "ABC News",
-     "url": "https://abcnews.com/US/wireStory/trump-us-launched-strikes-cubas-drone-missile-program-139204916"
-    }
-   ],
-   "time": "2026-12-28T11:06:18+00:00"
+   "time": "2026-12-29T05:26:17+00:00"
   },
   {
    "id": "us-1",
    "topic": "us",
-   "headline": "Six hospitalized after shooting at Northern California Sikh temple",
-   "summary": "Gunfire broke out Sunday at a busy temple in French Camp. Police say one suspect has been arrested.",
+   "headline": "Deadly storm batters East Coast, knocking out power",
+   "summary": "At least three people died Monday as heavy snow, rain and wind hit the eastern seaboard. Falling trees and outages disrupted post-Christmas travel.",
+   "why": "Check flights and roads if you're traveling east.",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2026/12/29/nx-s1-6095010/powerful-storm-east-coast"
+    },
+    {
+     "name": "ABC News",
+     "url": "https://abcnews.com/US/wireStory/dead-powerful-storm-hits-east-coast-rain-snow-139211008"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/us-news/2026/dec/28/us-weather-storm-rain-snow"
+    }
+   ],
+   "time": "2026-12-29T08:18:19+00:00"
+  },
+  {
+   "id": "us-4",
+   "topic": "us",
+   "headline": "One dead in California Sikh temple shooting",
+   "summary": "Authorities now report one man dead and five people hospitalized after Sunday's shooting in French Camp. The New York Times reports a detained person was released.",
    "why": "",
    "sources": [
     {
-     "name": "ABC News",
-     "url": "https://abcnews.com/US/wireStory/shooting-northern-california-sikh-temple-leaves-6-hospitalized-139203780"
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/28/us/sikh-temple-shooting-california.html"
     },
     {
      "name": "The Guardian",
      "url": "https://www.theguardian.com/us-news/2026/dec/28/sikh-temple-shooting-northern-california"
     }
    ],
-   "time": "2026-12-28T11:06:14+00:00"
+   "time": "2026-12-29T00:50:59+00:00"
   },
   {
-   "id": "us-3",
+   "id": "us-2",
    "topic": "us",
-   "headline": "Crime falls for a fourth straight year",
-   "summary": "Crime rates continue to decline after a pandemic-era rise. Researchers are studying how to sustain the trend.",
-   "why": "Understanding what is working could shape long-term public safety policy.",
+   "headline": "Woman killed by Oregon police officer was unarmed",
+   "summary": "State investigators say the woman, shot earlier this month outside a grocery store in rural Oregon, had no weapon.",
+   "why": "The finding raises questions about the officer's use of deadly force.",
+   "sources": [
+    {
+     "name": "ABC News",
+     "url": "https://abcnews.com/US/wireStory/woman-shot-oregon-police-officer-parking-lot-unarmed-139227508"
+    },
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/28/us/politics/burns-oregon-police-shooting-timmerman.html"
+    }
+   ],
+   "time": "2026-12-29T08:50:29+00:00"
+  },
+  {
+   "id": "politics-3",
+   "topic": "politics",
+   "headline": "Trump cites new threat for Cuba strikes, warns of more",
+   "summary": "Trump says the predawn strikes targeted offensive weaponry amid a \"new and deadly threat.\" He has pushed for regime change, while experts question the threat Havana's weapons posed.",
+   "why": "Further U.S. military action remains possible.",
+   "sources": [
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/live-updates/cuba-trump-us-military-strikes-havana/"
+    },
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strikes-trump.html"
+    }
+   ],
+   "time": "2026-12-29T09:18:35+00:00"
+  },
+  {
+   "id": "politics-2",
+   "topic": "politics",
+   "headline": "Congress divides over Cuba strikes",
+   "summary": "Democrats called the strikes \"reckless,\" while most Republicans approve. Cuba denies having any offensive military capability or intentions.",
+   "why": "The split sets up a fight over presidential war powers.",
+   "sources": [
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/cuba-strikes-trump-havana-congress-reactions-war-powers/"
+    },
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2026/12/28/nx-s1-6094042/military-analyst-calls-u-s-strikes-on-cuba-reckless"
+    }
+   ],
+   "time": "2026-12-29T03:40:00+00:00"
+  },
+  {
+   "id": "politics-7",
+   "topic": "politics",
+   "headline": "Trump's Taiwan remarks hint at major policy shift",
+   "summary": "The president has twice said Taiwan is part of China, contradicting a half-century of U.S. policy and reinforcing Beijing's claims to the democratic island.",
+   "why": "A policy change could reshape U.S.-China relations and Asian security.",
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/28/us/politics/trump-taiwan-china.html"
+    }
+   ],
+   "time": "2026-12-28T22:50:08+00:00"
+  },
+  {
+   "id": "world-4",
+   "topic": "world",
+   "headline": "Cuba vows no surrender as condemnation of strikes grows",
+   "summary": "President Miguel Díaz-Canel struck a defiant tone after Trump threatened to \"go all the way.\" China and the EU condemned the strikes, and the U.N. Security Council planned emergency talks.",
+   "why": "",
+   "sources": [
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/29/cuba-leader-no-surrender-us-trump-threatens-more-strikes"
+    },
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/28/world/americas/trump-cuba-leader.html"
+    }
+   ],
+   "time": "2026-12-29T05:34:15+00:00"
+  },
+  {
+   "id": "world-1",
+   "topic": "world",
+   "headline": "Putin admits Russian missile crossed into Finland",
+   "summary": "The Russian president said a cruise missile entered Finnish airspace last week because of a technical malfunction, a rare admission from Moscow.",
+   "why": "Finland is a NATO member, so such incidents carry escalation risk.",
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/c9m223jg817po?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2026/12/29/g-s1-161471/russia-finland-missile"
+    }
+   ],
+   "time": "2026-12-29T06:29:50+00:00"
+  },
+  {
+   "id": "world-9",
+   "topic": "world",
+   "headline": "Storm floods Gaza tents, putting families at risk",
+   "summary": "Gaza's Winter Emergency Committee warns that 230,000 families face flooding risk as a storm brings more rain, calling the danger extreme.",
+   "why": "",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/29/gaza-tents-flooded-as-officials-warn-storm-poses-extreme-danger?traffic_source=rss"
+    }
+   ],
+   "time": "2026-12-29T10:59:24+00:00"
+  },
+  {
+   "id": "tech-2",
+   "topic": "tech",
+   "headline": "Anthropic pulls Claude feature that silently scanned computers",
+   "summary": "The company removed a hidden module from its Claude Desktop app that gathered information about some users' devices, following backlash that called it \"spyware.\"",
+   "why": "Desktop AI apps may collect more about your computer than you realize.",
+   "sources": [
+    {
+     "name": "The Verge",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner"
+    }
+   ],
+   "time": "2026-12-29T11:11:29+00:00"
+  },
+  {
+   "id": "tech-7",
+   "topic": "tech",
+   "headline": "Cyberattack keeps Nature and other science sites offline",
+   "summary": "Publisher Springer Nature suspended some systems after detecting an attack on Dec. 24. Nature, BioMed Central and other websites have been unavailable for days.",
+   "why": "Access to widely used research is disrupted.",
+   "sources": [
+    {
+     "name": "The Verge",
+     "url": "https://www.theverge.com/tech/1062898/springer-nature-outage-cyberattack"
+    }
+   ],
+   "time": "2026-12-28T16:19:35+00:00"
+  },
+  {
+   "id": "tech-1",
+   "topic": "tech",
+   "headline": "Coal declines despite Trump's efforts to prop it up",
+   "summary": "Coal is down more than 6% from a year ago, while wind and solar continue to expand.",
+   "why": "It shows where the country's energy mix is heading.",
+   "sources": [
+    {
+     "name": "Ars Technica",
+     "url": "https://arstechnica.com/science/2026/12/trumps-attempts-to-prop-up-coal-arent-working/"
+    }
+   ],
+   "time": "2026-12-28T21:06:04+00:00"
+  },
+  {
+   "id": "science-5",
+   "topic": "science",
+   "headline": "New blood test detects Alzheimer's-related brain changes",
+   "summary": "A new type of blood test can pick up changes associated with Alzheimer's disease, and a growing number of patients are asking doctors about it.",
+   "why": "It could be worth discussing with your doctor if you're concerned.",
    "sources": [
     {
      "name": "NPR",
-     "url": "https://www.npr.org/2026/12/28/nx-s1-6089181/crime-murder-continues-steady-declines"
+     "url": "https://www.npr.org/2026/12/28/nx-s1-6019546-e1/new-blood-test-can-detect-changes-associated-with-alzheimers-disease"
+    }
+   ],
+   "time": "2026-12-28T22:04:32+00:00"
+  },
+  {
+   "id": "science-9",
+   "topic": "science",
+   "headline": "Scientists weigh whether GLP-1 drugs could slow aging",
+   "summary": "GLP-1s have been shown to combat obesity, diabetes, sleep apnea and heart disease. Some experts think they may also fight aging, though the science is unsettled.",
+   "why": "",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2026/12/28/nx-s1-6072199/glp1-longevity-drug-aging-disease"
     }
    ],
    "time": "2026-12-28T10:00:00+00:00"
   },
   {
-   "id": "politics-1",
-   "topic": "politics",
-   "headline": "Trump now says he won't sign AI chip export bill",
-   "summary": "The bill aims to curb advanced chip flows to China. Taiwan separately rejected Trump's reference to it as part of China while he criticized the measure.",
-   "why": "It affects AI security, China relations and Taiwan.",
-   "sources": [
-    {
-     "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/27/us/politics/trump-says-he-will-not-sign-ai-chip-bills.html"
-    },
-    {
-     "name": "CBS News",
-     "url": "https://www.cbsnews.com/news/trump-chip-export-bill-will-not-sign-allow-to-move-forward/"
-    }
-   ],
-   "time": "2026-12-28T08:29:23+00:00"
-  },
-  {
-   "id": "politics-8",
-   "topic": "politics",
-   "headline": "Vance and Bessent sought direct talks with Iran by letter",
-   "summary": "Their early December letter to Iran's leaders sought to bypass intermediaries and move past \"neither peace nor war,\" U.S. officials said.",
-   "why": "Direct talks could change the course of the conflict with Iran.",
-   "sources": [
-    {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/27/us/politics/vance-bessent-iran-letter.html"
-    }
-   ],
-   "time": "2026-12-28T03:34:55+00:00"
-  },
-  {
-   "id": "politics-12",
-   "topic": "politics",
-   "headline": "Secret report found Air Force unprepared for Iran war",
-   "summary": "A study commissioned by the Air Force identified failures in the conflict's first weeks and warned they could leave the U.S. vulnerable against China.",
-   "why": "It raises serious questions about military readiness.",
-   "sources": [
-    {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/27/us/politics/air-force-iran-war-china.html"
-    }
-   ],
-   "time": "2026-12-27T17:48:19+00:00"
-  },
-  {
-   "id": "world-2",
-   "topic": "world",
-   "headline": "Sheikh Hasina denied entry to Bangladesh as violence flares",
-   "summary": "The ousted prime minister, who faces a death sentence, appeared at the Indian border and vowed to try again. At least one person died and 20 were injured.",
-   "why": "Her return bid risks further unrest.",
-   "sources": [
-    {
-     "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "name": "The Guardian",
-     "url": "https://www.theguardian.com/world/2026/dec/28/ousted-prime-minister-sheikh-hasina-denied-entry-into-bangladesh"
-    }
-   ],
-   "time": "2026-12-28T10:58:53+00:00"
-  },
-  {
-   "id": "world-1",
-   "topic": "world",
-   "headline": "At least 21 die in crush at Cameroon concert venue",
-   "summary": "Thousands tried to pass through small entrances at a Yaoundé stadium before a show by rapper Tiakola. Organizers have been detained.",
-   "why": "",
-   "sources": [
-    {
-     "name": "The Guardian",
-     "url": "https://www.theguardian.com/world/2026/dec/27/stadium-crush-tiakola-french-rapper-cameroon"
-    },
-    {
-     "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/27/world/africa/cameroon-crowd-crush-concert-tiakola.html"
-    }
-   ],
-   "time": "2026-12-28T01:13:42+00:00"
-  },
-  {
-   "id": "world-5",
-   "topic": "world",
-   "headline": "Student-backed professor wins Serbia's presidential election in landslide",
-   "summary": "Radomir Saičić, a chemistry professor and political newcomer, won about 85% in a race boycotted by the main opposition.",
-   "why": "It cements the student movement's October victory over the long-ruling nationalists.",
-   "sources": [
-    {
-     "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "name": "The Guardian",
-     "url": "https://www.theguardian.com/world/2026/dec/27/serbias-saicic-set-to-win-presidential-election-exit-polls-suggest"
-    }
-   ],
-   "time": "2026-12-28T03:10:33+00:00"
-  },
-  {
-   "id": "tech-3",
-   "topic": "tech",
-   "headline": "AI-enabled hacking puts everyday infrastructure at risk",
-   "summary": "A New York Times piece warns that AI may pose its biggest threat to the systems daily life depends on, as attacks become easier.",
-   "why": "Disruptions could hit services people routinely take for granted.",
-   "sources": [
-    {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/23/magazine/ai-hacking-infrastructure-swarms.html"
-    }
-   ],
-   "time": "2026-12-27T16:40:22+00:00"
-  },
-  {
-   "id": "tech-1",
-   "topic": "tech",
-   "headline": "India looks to AI to tackle huge court backlog",
-   "summary": "Indian courts have more than 50 million pending cases, and tools such as Adalat AI and Nyaay AI raise hopes of faster justice.",
-   "why": "It's a large real-world test of AI in public institutions.",
-   "sources": [
-    {
-     "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/cj93rx4wy4dro?at_medium=RSS&at_campaign=rss"
-    }
-   ],
-   "time": "2026-12-28T00:20:31+00:00"
-  },
-  {
-   "id": "tech-2",
-   "topic": "tech",
-   "headline": "Essay argues AI images are upending photography",
-   "summary": "A New York Times essay contends AI-generated pictures are driving the biggest rupture in visual culture in 200 years.",
-   "why": "It bears on how much you can trust what you see.",
-   "sources": [
-    {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/28/arts/design/death-of-photograph-ai-images.html"
-    }
-   ],
-   "time": "2026-12-28T10:02:31+00:00"
-  },
-  {
-   "id": "science-2",
-   "topic": "science",
-   "headline": "Congo's confirmed Ebola cases top 14,000",
-   "summary": "The Health Ministry reported 14,001 cases, including 7,066 deaths, since the outbreak was declared in May.",
-   "why": "About half of recorded cases have been fatal.",
-   "sources": [
-    {
-     "name": "NPR",
-     "url": "https://www.npr.org/2026/12/27/g-s1-161236/number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says"
-    }
-   ],
-   "time": "2026-12-27T19:07:38+00:00"
-  },
-  {
-   "id": "science-8",
-   "topic": "science",
-   "headline": "Thousands of legal immigrants are losing Medicare and Medicaid",
-   "summary": "The Trump administration and Republican-controlled Congress narrowed eligibility, leaving longtime beneficiaries without access to care.",
-   "why": "",
-   "sources": [
-    {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/22/business/immigrants-health-insurance-trump.html"
-    }
-   ],
-   "time": "2026-12-27T18:52:02+00:00"
-  },
-  {
    "id": "science-4",
    "topic": "science",
-   "headline": "Northeast braces for powerful nor'easter and possible flooding",
-   "summary": "New York, Philadelphia and Washington are under flood watches ahead of the storm.",
-   "why": "Expect possible travel trouble if you're headed to or through the region.",
+   "headline": "Quadrantid meteor shower to peak January 3–4",
+   "summary": "The shower, known for \"fireball\" meteors, will give sky watchers a show as 2027 begins.",
+   "why": "",
    "sources": [
     {
      "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/c3x22jev7rpqo?at_medium=RSS&at_campaign=rss"
+     "url": "https://www.bbc.co.uk/weather/articles/cmewvj7g5k0xo?at_medium=RSS&at_campaign=rss"
     }
    ],
-   "time": "2026-12-27T22:04:40+00:00"
+   "time": "2026-12-29T07:06:39+00:00"
   },
   {
    "id": "business-3",
    "topic": "business",
-   "headline": "Warm weather disrupts Peru's potato harvest",
-   "summary": "The pre-Christmas shortfall forced Lima's chicken restaurants to ration or change their fries.",
-   "why": "It shows how unusual weather can quickly hit food supplies.",
+   "headline": "Some U.S. cities seek public power over private utilities",
+   "summary": "Frustrated by outages, poor service and rising electricity costs, residents and local leaders in some places want to break from investor-owned utilities.",
+   "why": "The outcome could affect what people pay for electricity.",
    "sources": [
     {
      "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/27/world/americas/el-nino-weather-peru-potatoes.html"
+     "url": "https://www.nytimes.com/2026/12/28/business/energy-environment/electric-utilities-local-power.html"
     }
    ],
-   "time": "2026-12-27T10:01:58+00:00"
+   "time": "2026-12-28T18:18:04+00:00"
   },
   {
-   "id": "business-5",
+   "id": "business-1",
    "topic": "business",
-   "headline": "Historic Paris department store BHV closes after 170 years",
-   "summary": "The store, opened in 1856, is shutting after years of difficulties and recent failed takeover bids.",
-   "why": "",
+   "headline": "Bets before Cuba strikes raise insider trading suspicions",
+   "summary": "New accounts on Polymarket, a prediction market, wagered on a U.S. attack hours before missiles hit, then withdrew their profits.",
+   "why": "It raises the question of whether someone traded on military secrets.",
    "sources": [
     {
-     "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss"
+     "name": "NPR",
+     "url": "https://www.npr.org/2026/12/29/nx-s1-6094138/why-well-timed-polymarket-trades-on-cuban-strikes-raise-suspicion-of-insider-trading"
     }
    ],
-   "time": "2026-12-27T16:09:39+00:00"
+   "time": "2026-12-29T10:00:00+00:00"
   },
   {
    "id": "business-4",
    "topic": "business",
-   "headline": "'Avengers: Doomsday' stays on top despite steep drop",
-   "summary": "The Marvel sequel earned $118 million in North America, though its second-weekend decline was the series' steepest.",
-   "why": "",
+   "headline": "Senators say TikTok settlement funds went to Trump project",
+   "summary": "Democratic senators said TikTok provided details showing a legal settlement was routed to the president's Washington makeover without congressional approval. Commerce Secretary Lutnick's department was used to move the money.",
+   "why": "It raises questions about Congress's control over public spending.",
    "sources": [
     {
      "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/27/business/media/avengers-doomsday-movies-box-office-sales.html"
+     "url": "https://www.nytimes.com/2026/12/28/us/politics/tiktok-settlement-payment.html"
     }
    ],
-   "time": "2026-12-27T18:38:12+00:00"
+   "time": "2026-12-28T18:52:58+00:00"
   },
   {
    "id": "sports-4",
    "topic": "sports",
-   "headline": "Jaguars hold off Cowboys 30-24",
-   "summary": "Trevor Lawrence threw two touchdown passes in his return as Jacksonville improved to 11-4 with a win in Dallas.",
-   "why": "",
-   "sources": [
-    {
-     "name": "SB Nation",
-     "url": "https://sports.yahoo.com/nfl/articles/three-reasons-why-jaguars-beat-112743867.html"
-    },
-    {
-     "name": "MySA",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOUjZELUZPMzF6QVVoZHc5bG8xYWZUakRLRDI4ZVFxUHN4WG9JRjJUdHdiWDQ2S3Roa0FIMFRlTC1oNzlVdjFzazhjeWZ3cjRHWTc0bFVrY0JOTS1TMklZRi1MREdCTmxmUHdmbzZ1RVRkclp5b1ZfaWZwMldYSFZEQjVuZ1J0YkVFZGtzWU9JQ0xsLUJFOTY5OGRRYkZGS3g2Z1lKbQ?oc=5"
-    }
-   ],
-   "time": "2026-12-28T11:27:43+00:00"
-  },
-  {
-   "id": "sports-9",
-   "topic": "sports",
-   "headline": "Broncos and Lions join Bears in NFL playoffs",
-   "summary": "Denver and Detroit have clinched postseason spots as the AFC and NFC races take shape.",
+   "headline": "Jets rout Patriots 34-0 in stunning Week 16 result",
+   "summary": "New England was shut out, one of several AFC playoff hopefuls to squander a chance. The Giants also lost to the Lions on Monday.",
    "why": "",
    "sources": [
     {
      "name": "CBS Sports",
-     "url": "https://www.cbssports.com/nfl/news/nfl-playoff-picture-2026-updated-afc-nfc-standings-bears-broncos-lions/"
+     "url": "https://www.cbssports.com/nfl/news/nfl-week-16-grades-2026-patriots-fail-seahawks-christmas/"
     }
    ],
-   "time": "2026-12-28T04:58:02+00:00"
+   "time": "2026-12-29T04:50:33+00:00"
   },
   {
-   "id": "sports-5",
+   "id": "sports-1",
    "topic": "sports",
-   "headline": "Beau Greaves makes darts world championship history",
-   "summary": "Greaves beat Jack Drayton 4-2 to become the first woman to reach the last 16 of the PDC World Championship.",
+   "headline": "Australian football star Jarman Impey dies in boating accident",
+   "summary": "The 31-year-old Hawthorn defender, an All-Australian, died in an accident on the Murray River, prompting tributes from coach Sam Mitchell and others.",
    "why": "",
    "sources": [
     {
      "name": "BBC",
-     "url": "https://www.bbc.co.uk/sport/darts/articles/cvj665rwz70wo?at_medium=RSS&at_campaign=rss"
+     "url": "https://www.bbc.co.uk/sport/articles/c64gg0rjjzjzo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/australia-news/2026/dec/29/missing-man-boat-capsize-murray-river-torrumbarry-victoria-nsw-border-ntwnfb"
     }
    ],
-   "time": "2026-12-27T23:45:03+00:00"
+   "time": "2026-12-29T09:48:37+00:00"
+  },
+  {
+   "id": "sports-3",
+   "topic": "sports",
+   "headline": "Ferrari considers Christian Horner for team boss",
+   "summary": "Ferrari has approached the former Red Bull Racing chief about its vacant role. One report says the idea faces opposition from Ferrari's CEO.",
+   "why": "",
+   "sources": [
+    {
+     "name": "Motorsport",
+     "url": "https://sports.yahoo.com/f1/articles/ferrari-considers-christian-horner-team-111650954.html"
+    },
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/sport/formula1/articles/cqd00j2734pxo?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "time": "2026-12-29T11:16:50+00:00"
   },
   {
    "id": "culture-1",
    "topic": "culture",
-   "headline": "Remembering the actors, writers and artists lost in 2026",
-   "summary": "NPR looks back at cultural figures who died this year and the ways their work moved audiences.",
+   "headline": "El-Sayed set to become first Muslim U.S. senator",
+   "summary": "Abdul El-Sayed of Michigan will be sworn in when the new Congress convenes Jan. 3. NPR explores what the milestone means to American Muslims.",
    "why": "",
    "sources": [
     {
      "name": "NPR",
-     "url": "https://www.npr.org/2026/12/28/nx-s1-6022250/obituaries-2026"
+     "url": "https://www.npr.org/2026/12/29/nx-s1-6068146/what-the-first-muslim-u-s-senator-will-mean-to-these-american-muslims"
     }
    ],
-   "time": "2026-12-28T11:00:00+00:00"
+   "time": "2026-12-29T10:00:00+00:00"
   },
   {
-   "id": "culture-2",
+   "id": "culture-11",
    "topic": "culture",
-   "headline": "Ruth Jones rules out more 'Gavin and Stacey'",
-   "summary": "Jones told The Times that her hit show will not return to television.",
-   "why": "",
-   "sources": [
-    {
-     "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/cwd00jjkvlgpo?at_medium=RSS&at_campaign=rss"
-    }
-   ],
-   "time": "2026-12-27T15:45:04+00:00"
-  },
-  {
-   "id": "culture-3",
-   "topic": "culture",
-   "headline": "Miami Basquiat show reveals hidden imagery in paintings",
-   "summary": "Special lighting brings out figures and phrases within Jean-Michel Basquiat's work, raising questions about whether he obscured them intentionally.",
+   "headline": "Netflix's 'Emily in Paris' comes to an end",
+   "summary": "A lavish fashion show at the Grand Palais marked the series' finale. Cast and crew expressed gratitude, while Paris had mixed feelings.",
    "why": "",
    "sources": [
     {
      "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/27/arts/design/basquiat-hidden-imagery-miami.html"
+     "url": "https://www.nytimes.com/2026/12/29/arts/television/emily-in-paris-season-6.html"
     }
    ],
-   "time": "2026-12-28T02:02:40+00:00"
+   "time": "2026-12-29T10:01:21+00:00"
+  },
+  {
+   "id": "culture-3",
+   "topic": "culture",
+   "headline": "Hunters donate venison to West Virginia food banks",
+   "summary": "Hunters are giving deer to food banks, which in some states offer venison as a lean source of meat.",
+   "why": "",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2026/12/28/nx-s1-6080225/hunters-donate-deer-to-food-banks-in-west-virginia"
+    }
+   ],
+   "time": "2026-12-28T22:34:13+00:00"
   }
  ],
  "weather": {
   "location": "San Antonio, TX",
   "today": {
-   "date": "2026-12-28",
+   "date": "2026-12-29",
    "emoji": "☁️",
    "desc": "Cloudy",
-   "summary": "Cloudy today, with a high of 66° and a low of 34°. No rain expected. Big swing from morning to afternoon, so dress in layers.",
-   "high": 66,
-   "low": 34,
+   "summary": "Cloudy today, with a high of 62° and a low of 39°. No rain expected.",
+   "high": 62,
+   "low": 39,
    "rain": 0,
-   "feels_high": 58,
-   "feels_low": 27,
+   "feels_high": 54,
+   "feels_low": 32,
    "precip_in": 0,
    "wind": 8,
    "gust": 16,
-   "uv": 5,
+   "uv": 4,
    "sunrise": "7:27 AM",
-   "sunset": "5:43 PM",
+   "sunset": "5:44 PM",
    "slots": [
     {
      "label": "Morning",
-     "temp": 35,
-     "emoji": "☀️",
-     "desc": "Clear",
+     "temp": 39,
+     "emoji": "☁️",
+     "desc": "Cloudy",
      "rain": 0
     },
     {
      "label": "Midday",
-     "temp": 60,
-     "emoji": "☀️",
-     "desc": "Clear",
+     "temp": 59,
+     "emoji": "☁️",
+     "desc": "Cloudy",
      "rain": 0
     },
     {
      "label": "Afternoon",
-     "temp": 66,
-     "emoji": "☀️",
-     "desc": "Clear",
+     "temp": 61,
+     "emoji": "☁️",
+     "desc": "Cloudy",
      "rain": 0
     },
     {
      "label": "Evening",
-     "temp": 51,
-     "emoji": "🌙",
-     "desc": "Clear",
+     "temp": 52,
+     "emoji": "☁️",
+     "desc": "Cloudy",
      "rain": 0
     }
    ]
   },
   "days": [
    {
-    "date": "2026-12-29",
-    "emoji": "☁️",
-    "desc": "Cloudy",
-    "high": 61,
-    "low": 37,
-    "rain": 0
-   },
-   {
     "date": "2026-12-30",
-    "emoji": "☁️",
-    "desc": "Cloudy",
-    "high": 66,
-    "low": 44,
-    "rain": 0
+    "emoji": "⛅",
+    "desc": "Partly cloudy",
+    "high": 67,
+    "low": 38,
+    "rain": 1
    },
    {
     "date": "2026-12-31",
     "emoji": "☁️",
     "desc": "Cloudy",
     "high": 73,
-    "low": 51,
+    "low": 50,
     "rain": 0
    },
    {
     "date": "2027-01-01",
-    "emoji": "🌫️",
-    "desc": "Foggy",
-    "high": 75,
-    "low": 57,
-    "rain": 1
+    "emoji": "🌦️",
+    "desc": "Light drizzle",
+    "high": 71,
+    "low": 58,
+    "rain": 0
    },
    {
     "date": "2027-01-02",
-    "emoji": "🌫️",
-    "desc": "Foggy",
-    "high": 75,
-    "low": 60,
-    "rain": 8
+    "emoji": "🌦️",
+    "desc": "Light drizzle",
+    "high": 78,
+    "low": 61,
+    "rain": 12
    },
    {
     "date": "2027-01-03",
     "emoji": "🌦️",
-    "desc": "Drizzle",
-    "high": 76,
-    "low": 59,
-    "rain": 30
+    "desc": "Light drizzle",
+    "high": 69,
+    "low": 60,
+    "rain": 53
    },
    {
     "date": "2027-01-04",
-    "emoji": "☀️",
-    "desc": "Clear",
-    "high": 75,
-    "low": 57,
-    "rain": 2
+    "emoji": "⛅",
+    "desc": "Partly cloudy",
+    "high": 78,
+    "low": 58,
+    "rain": 3
+   },
+   {
+    "date": "2027-01-05",
+    "emoji": "🌦️",
+    "desc": "Drizzle",
+    "high": 78,
+    "low": 60,
+    "rain": 7
    }
   ]
  }

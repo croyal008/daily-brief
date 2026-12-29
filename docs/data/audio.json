@@ -1,8 +1,8 @@
 {
- "date": "2026-12-28",
- "generated_at": "2026-12-28T11:43:39+00:00",
- "url": "https://cdn.jsdelivr.net/gh/croyal008/daily-brief@4177f6fc72b516d5841dcb8cfb5fcfcea3fa5055/brief-20261228-1147.mp3",
- "duration": 424.4,
+ "date": "2026-12-29",
+ "generated_at": "2026-12-29T11:43:35+00:00",
+ "url": "https://cdn.jsdelivr.net/gh/croyal008/daily-brief@7b17718a81e756c2cdcbb76c0e1ff8a17570a6bb/brief-20261229-1147.mp3",
+ "duration": 390.8,
  "voice": "Kokoro af_heart",
  "style": "host",
  "chapters": [
@@ -11,85 +11,78 @@
    "label": "Intro",
    "sid": null,
    "topic": null,
-   "text": "Hey, happy Monday, December twenty-eighth. You may be deep in that leftovers haze between holidays, but the U.S. military very much isn't. Let's catch you up."
+   "text": "Hey, it's Tuesday, December twenty-ninth, that dead week between Christmas and New Year's when nothing's supposed to happen. Somebody forgot to tell the Pentagon."
   },
   {
-   "t": 11.12,
+   "t": 10.91,
    "label": "🌤️ Weather",
    "sid": null,
    "topic": "weather",
-   "text": "First, San Antonio. It's a cold start, around 35 and feeling as low as 27, then a cloudy, dry climb to 66. So, layers. The rest of the week keeps warming, with 73 for New Year's Eve, a foggy 75 on New Year's Day, and maybe some drizzle Sunday."
+   "text": "Quick look outside first. Cloudy and dry today, high of sixty-two, but you're starting at thirty-nine and it could feel like thirty-two, so take the jacket. Then it warms up fast: seventy-three Thursday, seventy-eight Saturday, with some drizzle heading into the weekend. Sunday's your best chance of getting wet, about a coin flip."
   },
   {
-   "t": 30.58,
+   "t": 31.2,
    "label": "🏆 My Teams",
-   "sid": "team-san-antonio-spurs",
+   "sid": null,
    "topic": "myteams",
-   "text": "Now your teams, and we're starting with the good one. The Spurs flattened the Atlanta Hawks, 132 to 96, and did it without Victor Wembanyama, their absurdly tall French superstar. Winning by thirty-six while your best player takes the night off is just rude. I loved it. Dylan Harper, the second-year guard whose dad Ron won a pile of rings, ran the show with 26 points, 8 assists and 3 steals. That's 28 and 6, people. Well, person."
+   "text": "Your Spurs are in Memphis tonight, seven o'clock, on NBA League Pass or DAZN. They're twenty-eight and six, which is frankly obscene. The Grizzlies are twenty-two and twelve, so don't go penciling in a free one."
   },
   {
-   "t": 61.02,
-   "label": "🏆 My Teams",
-   "sid": "team-dallas-cowboys",
-   "topic": "myteams",
-   "text": "And then there's the Cowboys. They lost to Jacksonville 30 to 24 on Sunday night. They dug out of a 14-point hole and even grabbed the lead, which was nice of them, getting our hopes up like that. Dak Prescott went 26 of 41 for 287 yards, three touchdowns and two interceptions, so the full Dak experience. The real problem was on the ground, where the Jaguars outrushed Dallas 177 to 78. That's five and ten. Oof."
-  },
-  {
-   "t": 92.08,
-   "label": "🇺🇸 U.S.",
-   "sid": "us-5",
-   "topic": "us",
-   "text": "Okay, the big one. President Trump says the U.S. has launched airstrikes on Cuba. He says the goal is to wipe out a Cuban drone and missile program, though it's not clear Cuba actually has one, and American military officials haven't been publicly flagging any threat. F-35 fighter jets did the job. Before dawn, Havana was calm, but ambulances and fire crews were heading into a military shipyard the U.S. says it hit. This follows months of threats and an economic squeeze that's made life much worse for ordinary Cubans. It's also the most direct clash on the island since the Bay of Pigs, the botched CIA-backed invasion back in 1961. A Kremlin aide called it unprovoked. The White House is calling these \"precision strikes,\" which is a phrase it leaned on during this year's Iran war to say, please don't call this the big kind. Watch what Havana and Moscow do next."
-  },
-  {
-   "t": 149.02,
-   "label": "🏛️ Politics",
-   "sid": "politics-1",
-   "topic": "politics",
-   "text": "Trump also had a busy Sunday on China. Congress unanimously passed a bill tightening the screws on selling China the equipment that makes computer chips. Earlier in the week, Trump said he'd sign it. Now he says he won't, calling it hostile and insulting to China. But he's not blocking it either. He'll let it move ahead without his signature, so China gets the restrictions plus a note saying he didn't enjoy it. Beijing complained anyway. The bigger deal is that in the same post, he appeared to call Taiwan part of China. Taiwan is a self-governing democracy that China claims, and the U.S. has spent decades very carefully not saying that, while selling Taiwan weapons. Taiwan, unsurprisingly, said no thank you."
-  },
-  {
-   "t": 193.09,
+   "t": 45.33,
    "label": "🌍 World",
-   "sid": "world-2",
+   "sid": "world-4",
    "topic": "world",
-   "text": "Over in South Asia, Sheikh Hasina tried to go home today. She ran Bangladesh until 2024, when massive protests sent her fleeing to India. She's since been sentenced to death for ordering a crackdown the UN estimates killed some 1,400 people. At 79, she showed up at the border anyway and found the gate chained and blocked with shipping containers. She wanted to know why she can't enter her own country. The chief prosecutor answered that if she does, they'll carry out the sentence. So that chain might be the nicest thing anyone there has done for her. Violence flared, with at least one person dead and twenty hurt. She says she'll try again, and observers think she's testing how strong the current government really is."
+   "text": "Now the big one. Early Monday the U.S. bombed a naval shipyard and military site in Havana, the first direct American military hit on Cuba since the Bay of Pigs, that botched CIA-backed invasion in 1961. Trump says Cuba had drones and other weapons meant to strike us, and he's warning he's not done. Cuba calls that a bogus pretext, and President Díaz-Canel showed up in military uniform yelling, quote, nobody here surrenders, damn it. Britain, which usually trots along on American military adventures like a golden retriever, says it can't support this one. China, France and the EU condemned it, while Colombia's president cheered. In Congress, most Republicans are on board. Democrats say it's illegal without a vote, and they take over both the House and Senate next week, so that fight's coming. Here in San Antonio, the Cuban community is split, some protesting, some very much in favor."
   },
   {
-   "t": 237.78,
-   "label": "🔬 Science & Health",
-   "sid": "science-2",
-   "topic": "science",
-   "text": "On the health front, Congo's Ebola outbreak has now passed 14,000 confirmed cases, with more than 7,000 deaths since May. That's about half of everyone confirmed infected. This is a rare type called Bundibugyo, and there's no approved vaccine or specific treatment for it, though trials are running. The hardest hit area is Ituri province, in the northeast. What makes it so tough to stop is that this is also a conflict zone. Government forces are fighting rebel groups, and there have been more than 130 attacks on health facilities. Add deep mistrust in some communities, and just the other day seven young people were arrested for trying to set a medical center on fire. So the virus is only part of the fight."
-  },
-  {
-   "t": 283.22,
-   "label": "🏈 Sports",
-   "sid": "sports-5",
-   "topic": "sports",
-   "text": "For something much happier, go to darts. Beau Greaves, a 22-year-old from Doncaster in England, just became the first woman ever to reach the last sixteen of the PDC World Championship, which is the big one. She was down two sets to one against Jack Drayton and won four to two, throwing ten 180s, the maximum you can score with three darts. She's been so dominant in women's events, winning 63 of the last 100 she's played, that her reward is she's now ranked too high to enter them. She's banked sixty thousand pounds so far. Next up is Rob Cross, the 2018 champ, and further down the road there's a possible quarterfinal with world number one Luke Littler. I would cancel things for that."
-  },
-  {
-   "t": 327.7,
+   "t": 104.31,
    "label": "💼 Business (light)",
-   "sid": "business-5",
+   "sid": "business-1",
    "topic": "business",
-   "text": "Pour one out in Paris. The BHV, a department store that opened in 1856, shut its doors for good on Sunday. A street hawker founded it, it started out big on tools and hardware, and it became the place you went because it had everything. One longtime customer said there were a thousand and one things in there. But it's struggled for years, went into restructuring in November, and no rescue bid made the cut. Then there's last year's scandal, when it let Shein, the Chinese fast-fashion giant, open its first permanent shop inside. For a grand old Parisian institution, that's basically getting caught in bed with a polyester crop top."
+   "text": "You know who apparently had a great Monday? Somebody called wobblypuma. On Polymarket, a site where you bet on real-world events, that brand new account put down a thousand bucks on a U.S. strike about an hour before the missiles landed, and cleared around ten grand. It wasn't alone. A research firm called BetInt found at least sixty-one accounts created in the days beforehand that bet almost entirely on the attack happening. One turned five thousand dollars into nearly fifty thousand more. Now, a suspiciously great guess isn't proof of insider trading. But just weeks ago a jury convicted an Army Special Forces soldier of wire fraud for betting on the removal of Venezuela's leader, so the warning label was pretty fresh. Somewhere there may be a very nervous person whose entire legacy will be the word wobblypuma in a federal indictment."
   },
   {
-   "t": 369.49,
+   "t": 155.98,
+   "label": "🏛️ Politics",
+   "sid": "politics-7",
+   "topic": "politics",
+   "text": "This one could end up just as huge. Trump has now twice said that Taiwan is part of China. Taiwan's the self-governing democracy that Beijing claims as its own, and that makes most of the world's most advanced computer chips. For half a century, Washington has carefully acknowledged China's claim without ever endorsing it. Generations of diplomats have tiptoed around that sentence like it's wired to explode, and he just said it. Twice. Watch whether his own team tries to walk it back, because China will happily take that as a yes."
+  },
+  {
+   "t": 190.09,
+   "label": "🎬 Culture & Entertainment",
+   "sid": "culture-1",
+   "topic": "culture",
+   "text": "A genuine first is coming Sunday. Abdul El-Sayed, a doctor who used to run Detroit's health department, gets sworn in as Michigan's new senator, making him the first Muslim American ever to serve in the Senate. The House got its first Muslim member back in 2007, so the upper chamber took its sweet time. The campaign got ugly, with opponents calling him a jihadist. Amir Makled, a Dearborn lawyer who just won his own statewide race for University of Michigan regent, told NPR his daughters came home from school scared that people would vote against El-Sayed just for his religion. Makled told them to have faith, their neighbors would look out for them. Turns out the neighbors did, and calling the doctor a terrorist wasn't the closer somebody thought it was."
+  },
+  {
+   "t": 237.53,
+   "label": "🏈 Sports",
+   "sid": "sports-3",
+   "topic": "sports",
+   "text": "Over in Formula One, Ferrari's shopping for a new team boss, and they've approached Christian Horner. He's the guy who built Red Bull into a championship machine, left abruptly last year, and yes, is married to Ginger Spice. Ferrari's previous boss, Fred Vasseur, quit two weeks ago for personal reasons. The chairman is seriously considering Horner, and Enzo Ferrari's son is in favor. The problem is the CEO, Benedetto Vigna, who's currently filling in as team boss himself. Horner reportedly wants to skip him and answer straight to the chairman. Weirdly, the CEO isn't wild about a new hire whose opening request is never having to deal with the CEO. Horner had also said he'd want a piece of any team he joined, but Ferrari's the exception. He'd just like the control instead."
+  },
+  {
+   "t": 286.49,
+   "label": "🔬 Science & Health",
+   "sid": "science-9",
+   "topic": "science",
+   "text": "And the Ozempic family of drugs may have a new party trick. These are the GLP-ones, which mimic a gut hormone that curbs appetite. They already treat diabetes, obesity and sleep apnea, and big studies link them to less heart and kidney disease, even fewer of some cancers. So longevity types are asking whether they slow aging itself. A professor at the University of Texas Medical Branch is running a trial on exactly that, and one private doctor told NPR she already prescribes them to people in great shape, as prevention. The science is very much unsettled. But imagine it works: you live to a hundred and ten, with a face that looks like it gave up at ninety."
+  },
+  {
+   "t": 329.52,
    "label": "⚡ Quick hits",
    "sid": null,
    "topic": null,
-   "text": "Quick hits. A nor'easter is soaking and blowing around the East Coast through Tuesday, with more than 60 million people under flood alerts, so check on anyone flying. In Cameroon, at least 21 people died in a crush outside a concert by the rapper Tiakola, who's canceled the rest of his African tour. Some genuinely good news: U.S. murders are down 15 percent, and crime has now fallen four years running. Avengers: Doomsday is still number one with 118 million dollars, despite the series' steepest second-weekend drop. And Ruth Jones says the British sitcom Gavin and Stacey is done for good, because nobody wants to watch that couple argue about taking the bins out."
+   "text": "Speed round. A nasty East Coast storm killed at least three people Monday and stranded drivers for hours on Interstate eighty-one in Virginia, including one family stuck for twelve. Vladimir Putin admitted a Russian cruise missile strayed into Finland last week before the Finns shot it down, and he actually apologized, which is about as common as a Putin election loss. Anthropic, which makes Claude, the AI writing this very script, pulled a hidden feature that was quietly collecting information about some users' computers. It says it was a fraud test that didn't read chats or files, but people called it spyware, so update your app. The Jets beat the Patriots thirty-four to nothing. Not a typo. And Emily in Paris wrapped for good with a fashion show at the Grand Palais. Paris had mixed feelings, which after all that is practically a hug."
   },
   {
-   "t": 413.72,
+   "t": 379.7,
    "label": "Wrapping up",
    "sid": null,
    "topic": null,
-   "text": "That's your Monday. Wear the jacket this morning, lose it by lunch, and enjoy that Spurs record, because somebody in this house of teams has to carry the Cowboys. Talk tomorrow."
+   "text": "That's your Tuesday. Enjoy the Spurs, wear the jacket, and if a brand new account named something like wobblypuma starts betting big tonight, maybe keep the TV on. Talk tomorrow."
   }
  ],
- "backup_url": "https://github.com/croyal008/daily-brief/releases/download/podcast/brief-20261228-1147.mp3"
+ "backup_url": "https://github.com/croyal008/daily-brief/releases/download/podcast/brief-20261229-1147.mp3"
 }
