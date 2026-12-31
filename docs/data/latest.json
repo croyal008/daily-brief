@@ -1,6 +1,6 @@
 {
- "date": "2026-12-30",
- "generated_at": "2026-12-30T11:43:38+00:00",
+ "date": "2026-12-31",
+ "generated_at": "2026-12-31T11:43:41+00:00",
  "ai_summaries": true,
  "topics": [
   {
@@ -72,28 +72,28 @@
  ],
  "overview": [
   {
-   "topic": "world",
-   "text": "The U.S. defended its Cuba strikes at an emergency U.N. Security Council meeting, where even major allies showed skepticism."
+   "topic": "politics",
+   "text": "Rubio told Raúl Castro's grandson the U.S. still wants a deal with Cuba but could strike again without progress."
   },
   {
    "topic": "politics",
-   "text": "Trump says the U.S. is having \"extremely good talks\" with Cuba following the airstrikes."
+   "text": "Trump is weighing new major strikes on Iran but has not made a final decision."
+  },
+  {
+   "topic": "world",
+   "text": "An avalanche buried a village in Indian-controlled Kashmir, killing at least 65 people, an Indian minister said."
   },
   {
    "topic": "us",
-   "text": "A wave of states will begin enforcing Medicaid work requirements Friday, and hospitals and nonprofits expect \"chaos.\""
+   "text": "A powerful storm is hammering Southern California, forcing the first weather postponement in the Rose Parade's history."
   },
   {
-   "topic": "us",
-   "text": "A massive winter storm is hitting California, threatening flooding, blizzard conditions and disrupted New Year's plans."
+   "topic": "business",
+   "text": "Trump signed a law banning Chinese cars from the U.S. market for years to come."
   },
   {
    "topic": "tech",
-   "text": "Google says a hacker used an employee's credentials to steal code from two Gemini AI models."
-  },
-  {
-   "topic": "local",
-   "text": "The man shot by an ICE officer in San Antonio recently suffered a stroke, his attorney says."
+   "text": "Snapchat will limit teens' daily use as part of a child safety settlement worth up to $500 million."
   }
  ],
  "upcoming": [
@@ -104,7 +104,7 @@
    "matchup": "Spurs at Hornets",
    "time": "12:00 PM",
    "start": "2026-12-31T12:00:00-06:00",
-   "today": false,
+   "today": true,
    "tv": "NBA TV, DAZN SAS",
    "record": "29-6",
    "opp_record": "14-18",
@@ -126,553 +126,539 @@
  ],
  "stories": [
   {
-   "headline": "✅ Spurs 123, Grizzlies 104",
-   "summary": "Final · at Grizzlies · Record 29-6",
-   "stat": "Victor Wembanyama: 25 PTS, 9 REB, 7 BLK",
-   "sources": [
-    {
-     "name": "ESPN recap",
-     "url": "https://www.espn.com/nba/recap?gameId=401910215"
-    }
-   ],
-   "id": "team-san-antonio-spurs",
-   "topic": "myteams",
-   "why": ""
-  },
-  {
-   "id": "local-2",
+   "id": "local-3",
    "topic": "local",
-   "headline": "Man shot by ICE officer in San Antonio suffered stroke",
-   "summary": "An attorney for the Honduran man shot by a U.S. Immigration and Customs Enforcement officer in San Antonio says his client suffered a stroke last week.",
-   "why": "It's a significant health development in a local federal shooting case.",
+   "headline": "San Antonio police warn against New Year's celebratory gunfire",
+   "summary": "The police chief and department are warning residents about the dangers of firing guns in celebration as New Year's Eve arrives.",
+   "why": "Celebratory gunfire can endanger people nearby.",
    "sources": [
     {
      "name": "KSAT",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZ1ZLUGQyZGRJVjI5TnREd0NUY1ZTOEdHWjkzckRabjljWkZ1U0FKTWxnSmQ0WXFvWk5EUGRzc3pUa1ZuZHhfN3pSaGJFazRwOUd0bXVMd1dHWklXOUZ3amhJemtNOVc3bzRkOEJmZzJtajNqUUNZX19vQlpESVlvZF9xaFFPM29uaEI0WkdPVjV3VThFa3ZrbTJYeXZFUQ?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOcVpxTDZLaG5uTTVGNmRjOFQweUtVeHNpNDZMZEpEQUstcW1HdUdacFRTdzI0NlBITEJYYzd4bUNNcEdqMDQ5Nzh1dlRDcDczVDBVY1NlanEyT0I5d0RoTlBkSjhUeWh0ZmQ1TWRCN2c4aUcyYldBWFFSMzl1YlFtUGNieE1Ub0VsN0dGbFczYUxma2NDUDRNWklWMU1TTFVvdmZKVHhmNTV1TElza3B4UVNxWnRwVjRYSjNkYXpBOEM?oc=5"
     },
     {
-     "name": "ABC News",
-     "url": "https://abcnews.com/US/wireStory/man-shot-ice-officer-san-antonio-recently-suffered-139248125"
-    },
-    {
-     "name": "Texas Public Radio | TPR",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOUDZYVDF4YlB0QTR6MFM5a0NSdHlURHdkdDR3Ri1lNHVRSjdhcml3QUxUenUycFY0Y2RCcFplRElnM2pFZFJWLTBsbUQwWjF3OWlBWDlvdGdhWHFHMXhIUzVzUFI4WkdyOXBqaDBYZDRveU9MTVM3SlpqUlJiRjhtQVQ5cVpRQlJBbkEzTi1GZ2xJZVM3ME5VRm5BdkItZ1otWGRGTHVnQ0dMbXVlVFFoX0s2UGk?oc=5"
+     "name": "San Antonio Current",
+     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPQ2plWk40ZV83cXM3LUhGUWNzNzgxYXZyaF9iX1lQM2s1MHdiUmdnYjhzMnZFamdBbFRWeXdRdmlGXzR1bVZkcS1kanA3X0MzalJzRktFQWoyVmJlc3dQU1NQWjJEelBEZVRacE45eExWTmZzRjNEZDc0cFhnOVgzeklQNUd2UldvZlNNZzg4elloVDFoZHprMTByTnFrZC1MZDlLNVQ4N1lMVzFUUVd3R0VQWTl2SVp6bnZ0cVl2VVpNdXJ5NGdnR09rd2tfdFhl?oc=5"
     }
    ],
-   "time": "2026-12-30T06:58:35+00:00"
+   "time": "2026-12-31T04:11:46+00:00"
   },
   {
-   "id": "local-1",
+   "id": "local-4",
    "topic": "local",
-   "headline": "Spurs beat Memphis, carry six-game winning streak into Charlotte matchup",
-   "summary": "San Antonio defeated the Memphis Grizzlies, extending its winning run to six games. Charlotte is up next.",
+   "headline": "Warm New Year's Day ahead; where San Antonians can use fireworks",
+   "summary": "San Antonio is set for a warm start to 2027. Local outlets are also outlining where residents can set off fireworks to ring in the year.",
+   "why": "Check where fireworks are allowed before tonight.",
+   "sources": [
+    {
+     "name": "kens5.com",
+     "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOT0JkU2JnbV9lb3RjUnlhenlxZTJvU203R1BzY180bUVoZ3h3UjRzdS1Tb3FsRnh1czg5ZER4c2hHdDQxNmNwcXcwT0RibENkMUxXT1BpcEljNjVsWW9oajJYWC1maE9kMWVqV1JwTzlrOUEwZUFZOEtvU2FQOEhtUEN3TjIxRWZXLTEtZTBwMDFBVldkanRwTF93RXNJMHF1eUpiNERYb21mcGsxbHdaV3dDdkFlcmhQYUV6RUdGclRDQVE5MkdHb2RPU0FfRks1Y2JXcWl6NzdYWGpwNnFUY09HUFAwMzRkOW92cldxV0Y?oc=5"
+    },
+    {
+     "name": "San Antonio Express-News",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOLWlKTkNfZXZoZGFKdlRCd3hCTWJIc0llakQ3ejFpVmc2S0NJQjdLQmRodU9JU2w4RzU1WUlEaUhCRFFNT1RHUWd1b0ZrMVZ3dUNIbTlxV2dpRWNBSExmSkZvaVN1TW0ycWZBX08zZnVYcm15dkNDUUd1TjQ1bGJLM2h3ckNTUG5Tcm9CVFJYRUJnZkJZdkpENw?oc=5"
+    }
+   ],
+   "time": "2026-12-30T23:05:20+00:00"
+  },
+  {
+   "id": "local-5",
+   "topic": "local",
+   "headline": "Activity at East Side ICE facility raises questions about its status",
+   "summary": "Activity seen at an ICE facility on San Antonio's East Side has prompted questions about where the site stands.",
    "why": "",
    "sources": [
     {
-     "name": "Pounding The Rock",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNSm5lMVBRdUVoTjdzaFY1ZTVLZnFwTldPNGhfSmZGLW1VWDYyRkZaaUY0OGRSdGl4a3dDcGZPNC1rUVdHa0pDckxBcUMwVWRULTR0UzBLR0ttUk9WaWxYYlk4UjNySGFFVnI2SHpBUXNhc3REbTZfaGxRakZNWVh5aWRaSXBRQXZYOWJuT1lFNGFnWUFXXzJmVzZxd2NiLTE1?oc=5"
-    },
-    {
-     "name": "ABC News - Breaking News, Latest News and Videos",
-     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPSTZjZXFsRnJManlaNzk1TjlQY2txNndYXzFFcWd4OWt1Wk5iZlpxb0FlY2pkTmZ0a0FiaS1WZGk2bnZPbXhQZFpCNDJ5a3BySnN6TURjMFVfc1VPZVVpQ3F6aHZTbVFvRkFJVXV3R08wdlphZU9vX0tuY0xia1EwdE95by1jVUxlaUQ2SWlBMVctNThJeVow0gGcAUFVX3lxTE5kM19PcDlkRUZIMUxxSjlnZ2FObmFBM2lnU3JBY0t5OTU0RFdodjkwb2h1cEE5UFhKcm5tYUV0UjZXVDRhcmk2MnFwdlZhWGdJZW9JWjVSc3h1UkkwQ0F2ZFBQQzJ4c0Z0ZU16NW9HRGRBYWk4Q3VQY1Awb2JrWmw5NDFhZEhKQnBDWnc2NjRDTWJmRFRMeE55TER0cA?oc=5"
-    },
-    {
      "name": "KABB",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOOUlfaU8wNEJQbURjUjNnc0NIVWdkU2V5RE9iZGpHc2l4WDh4LVJSZWgybzNieDNHOTk5NW5DX1dGdXZuN2VCbXAyMWpESFBDcFhoNWo2RlJuSy1aYXpQRndIVDVtZGdSTzFxanFYcWpoR2JCOVFjVFVjSWgweFlJdVNJelZWdFBSSnY3S1Z0M1Y3QjBnaFV2Y1lTUEhwZ0hGR2dXOEJvcFB2VXF4dEV3aVA1cGRtOVpY?oc=5"
-    }
-   ],
-   "time": "2026-12-30T09:13:15+00:00"
-  },
-  {
-   "id": "local-9",
-   "topic": "local",
-   "headline": "City cites Archer Apartments as residents report 16 days without hot water",
-   "summary": "Residents of the Archer Apartments say their hot water has been out for 16 days. The city has issued a violation.",
-   "why": "Tenants are going without a basic service for more than two weeks.",
-   "sources": [
-    {
-     "name": "KABB",
-     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOVUgtMDVlWG5La3V4ZmIydTNqUEtwaVpCMmJMaDZBQm90U3N5U0xtQmZTTEgzR292aU9lRk1odXoyeHMySDJsOEs0MUgySnR6Ym1YWTQ3MzlsVjdCUWlhVXRUdGdJaXlvQzExam1kd0pPYTF3VFUtRHpTQUEyd3J3M3hESmUtbURfR0NzaU1oeHg2Q1EwOGcxUGw2cVQtNm5EVGNvNlUzZHIzNzFSbmVYMlpxenI1NEhwUkFGck41WFgweGc?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTnVFWm51RHlncHpWOXg3ZHR0c1VLOHZFWVFjQ0VwMmU2Ty1IRTd4T0FGR19OYkl6Z2FibDNnWXowZFdzVFZBdXltTUFRQ1hzNF9hRGNyZlZobHN6dW5KZ1hua2Rib3VFQ0IxRHNwanJVU3Awd2hzWWZzMVA1dlJfSVRjRmJYMUZ3blRhQnloanlRd3JaSFUxR3ZIMU5OM0NiQVFKM1dEWHdXSHJrT3c?oc=5"
     },
     {
      "name": "WOAI",
-     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPRVNjMGhGNnJBSXgxNHpOTHFiR28yelJfSDdoRGIwbEp2MmYySnpLYmRCbHlLQV9xRzhtWG1xWkdRMTJUTmJKV3M1N0dCcHpqTTZON1BUQnFjR2VRaS1tV2VSNURpWENLZGVJQlAtd0Zia3poSjlockV4eVJJUlJaWklSY3RSVVFvWEIwc3puSXNBaXRmQ3FMbnc0VEhrSFBTT2NPUThsSHNHel9nMzdLbzRfXzRTTWZEWW1BM1Fadkg?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNRlZBWjZsbkptTnVNYzFqN0hIZXhPRklDWGE0VUZpUzRpamo2cFlEeXJXdkJVNnlKamZIeDNOU19IbXNNd3U2UkRBa05UbkFfU3ZZT2ZSZG9DMmJGdEFWUWhVcV9WdGxzaERnejNuYklYRHBGdWh0bldydFBfaXdTZGFXelpYeGdyZFFkUVlCaWU0N1hoR19nS1FMYjZQOWpla0Myd2hKb3R0NmgxaU9BY2djMGw2TnpWUmtmWHQ1em5GT0U5Ul9CcQ?oc=5"
     }
    ],
-   "time": "2026-12-30T05:07:00+00:00"
-  },
-  {
-   "id": "us-10",
-   "topic": "us",
-   "headline": "Medicaid work requirements begin in a wave of states Friday",
-   "summary": "States are about to start enforcing new work rules. Hospitals and nonprofits are scrambling to help recipients stay enrolled, and they expect \"chaos.\"",
-   "why": "Recipients could lose health coverage under the new rules.",
-   "sources": [
-    {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/30/us/politics/work-requirements-are-coming-for-medicaid-are-families-ready.html"
-    }
-   ],
-   "time": "2026-12-30T10:00:47+00:00"
+   "time": "2026-12-31T07:30:22+00:00"
   },
   {
    "id": "us-1",
    "topic": "us",
-   "headline": "Massive winter storm hits California, threatening floods and blizzards",
-   "summary": "The storm began moving through late Tuesday, bringing the prospect of several days of soaking rain, powerful winds and high surf along the coast.",
-   "why": "It could disrupt New Year's travel and plans.",
+   "headline": "New Mexico report faults failure to investigate Epstein ranch abuse",
+   "summary": "A nearly yearlong legislative study found authorities did not follow up on reports of abuse at Epstein's ranch. Workers reported seeing young women but said they didn't believe they were underage or in trouble.",
+   "why": "It details official failures that allowed abuse to go unchecked.",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2026/12/30/nx-s1-6096529/epstein-new-mexico-zorro-ranch"
+    },
+    {
+     "name": "ABC News",
+     "url": "https://abcnews.com/US/wireStory/staff-epsteins-new-mexico-ranch-young-women-red-139269726"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/us-news/2026/dec/31/epstein-allegedly-trafficked-woman-from-uk-to-new-mexico-ranch-report-says"
+    }
+   ],
+   "time": "2026-12-31T10:47:07+00:00"
+  },
+  {
+   "id": "us-5",
+   "topic": "us",
+   "headline": "California storm brings floods, blizzards and Rose Parade delay",
+   "summary": "The storm set a Bay Area hourly rain record and is now slamming Southern California. For the first time due to weather, the Rose Parade was postponed, to Saturday.",
+   "why": "Flooding, high winds and mountain snow threaten holiday travel and celebrations.",
    "sources": [
     {
      "name": "ABC News",
-     "url": "https://abcnews.com/US/wireStory/massive-storm-moves-california-blizzard-conditions-heavy-rain-139253500"
-    },
-    {
-     "name": "NPR",
-     "url": "https://www.npr.org/2026/12/30/g-s1-161654/monster-storms-california"
+     "url": "https://abcnews.com/US/wireStory/massive-winter-storm-slams-southern-california-after-bringing-139276351"
     },
     {
      "name": "MySA",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNRDlUb0Zxekw1c3VnRU5xYXh5N1lFbV9tVG9Zc3piLWpMdVF0c0hEblJ0UGlkd0lkcmhQLVh1bjB4WkFoQkppVjJwOHkxS0VMZnhNWkZsWHZZNzJtMUdWWFZoR24tSkUyZXpMYnl0TmNxQk1EQ2VSWFVQa2FkQUpxeXZPV3d2alN2RWM0T2hXb1lxWFB3SzNZR2c0bDNFR2F1WEU5VzVVSQ?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNMVBELWlmMXB5RlhDdklSNS1OSFlLSDJEZGd4RlNxVTZlTjlzZ29QaFNnRVEtUDBQWlZIQjFtZlF5UmlWdFFaR0RNcHFEYlRxN3Z5b0Izam9JYTd0cEdXdndzODlvTGxqNDVmOUdrcEF2VW94S2VBTHdIYXBpQ0RMVWxoWHMtUWpYem5nWk0xQnAyRFNrRUZTX3JIdmFRSEpENmFR?oc=5"
     }
    ],
-   "time": "2026-12-30T06:58:37+00:00"
+   "time": "2026-12-31T08:18:42+00:00"
   },
   {
-   "id": "us-2",
+   "id": "us-4",
    "topic": "us",
-   "headline": "Sikh temple leaders say California shooting stemmed from rivalry",
-   "summary": "Leaders of the Northern California temple say its members had no connection to the attack, which killed one person and wounded five.",
+   "headline": "Tulsa Race Massacre site becomes a national monument",
+   "summary": "President Trump signed a bill designating the site of the 1921 massacre, one of the worst episodes of racial terror in U.S. history, as a national monument.",
    "why": "",
    "sources": [
     {
      "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/29/us/skih-temple-shooting-california.html"
+     "url": "https://www.nytimes.com/2026/12/30/us/politics/trump-tulsa-race-massacre-monument.html"
     },
     {
-     "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/c63ee4ne5k4wo?at_medium=RSS&at_campaign=rss"
+     "name": "ABC News",
+     "url": "https://abcnews.com/US/wireStory/trump-signs-bill-designating-1921-tulsa-race-massacre-139262956"
     }
    ],
-   "time": "2026-12-30T01:22:22+00:00"
+   "time": "2026-12-30T20:59:29+00:00"
   },
   {
    "id": "politics-1",
    "topic": "politics",
-   "headline": "Trump says U.S. is holding \"extremely good talks\" with Cuba",
-   "summary": "Trump gave no further details of the talks while hosting Latin American leaders. He also suggested Cuba's weapons could have come from Iran.",
-   "why": "Talks could shape whether there are further strikes.",
+   "headline": "Rubio spoke with Castro's grandson after U.S. strikes on Cuba",
+   "summary": "The secretary of state said on the call that the U.S. still seeks a deal and could take further military action if there is no progress.",
+   "why": "It signals a diplomatic channel is open, with more strikes possible.",
    "sources": [
     {
      "name": "CBS News",
-     "url": "https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/"
-    },
-    {
-     "name": "The Guardian",
-     "url": "https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates"
-    }
-   ],
-   "time": "2026-12-30T11:20:22+00:00"
-  },
-  {
-   "id": "politics-10",
-   "topic": "politics",
-   "headline": "Medical billing arbitrators approved $263 million ER bill typo",
-   "summary": "The government's system for settling medical billing disputes has awarded doctors huge sums by mistake, including $96 million when $9,600 was intended.",
-   "why": "It exposes serious errors in how disputed medical bills are decided.",
-   "sources": [
-    {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/30/upshot/doctors-billing-disputes-errors.html"
-    }
-   ],
-   "time": "2026-12-30T10:01:21+00:00"
-  },
-  {
-   "id": "politics-9",
-   "topic": "politics",
-   "headline": "Over 1,000 small businesses ask incoming Democratic Congress for tariff relief",
-   "summary": "More than 1,000 small businesses signed a letter to Democrats who will lead the next Congress, seeking relief from Trump administration tariffs.",
-   "why": "Tariffs affect business costs and can affect consumer prices.",
-   "sources": [
-    {
-     "name": "NPR",
-     "url": "https://www.npr.org/2026/12/30/nx-s1-6054015/over-1-000-small-businesses-ask-new-democrat-led-congress-for-tariff-relief"
-    }
-   ],
-   "time": "2026-12-30T09:43:15+00:00"
-  },
-  {
-   "id": "world-3",
-   "topic": "world",
-   "headline": "U.S. defends Cuba strikes at emergency U.N. Security Council meeting",
-   "summary": "Ambassador Mike Waltz said Trump acted to protect the homeland from a growing offensive military threat. Even major U.S. allies showed skepticism.",
-   "why": "The strikes are testing U.S. relationships abroad.",
-   "sources": [
-    {
-     "name": "NPR",
-     "url": "https://www.npr.org/2026/12/29/nx-s1-6095061/un-security-council-emergency-meeting-trump-cuba-attack"
+     "url": "https://www.cbsnews.com/news/rubio-raul-guillermo-rodriguez-castro-call/"
     },
     {
      "name": "New York Times",
-     "url": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump/cuba-attack-un-security-council"
-    }
-   ],
-   "time": "2026-12-29T22:45:09+00:00"
-  },
-  {
-   "id": "world-1",
-   "topic": "world",
-   "headline": "Analysts say targeted Cuban drones posed no immediate mainland threat",
-   "summary": "The U.S. released images of what may have been drones hit in the strikes. Independent analysts say they posed no immediate security risk to the mainland.",
-   "why": "It raises questions about the administration's justification for the attack.",
-   "sources": [
+     "url": "https://www.nytimes.com/2026/12/29/us/politics/rubio-castro-cuba-strike.html"
+    },
     {
      "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss"
-    },
+     "url": "https://www.bbc.co.uk/news/videos/c83vv9ry3v1ro?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "time": "2026-12-31T04:44:31+00:00"
+  },
+  {
+   "id": "politics-8",
+   "topic": "politics",
+   "headline": "Trump weighs new round of major strikes against Iran",
+   "summary": "Administration officials met to discuss options, and Israel's military was on high alert. Trump has not decided, and the timing and scale of any attack are unclear.",
+   "why": "New strikes would be a major escalation involving U.S. forces.",
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/30/us/politics/trump-iran-strikes.html"
+    }
+   ],
+   "time": "2026-12-31T03:13:00+00:00"
+  },
+  {
+   "id": "politics-3",
+   "topic": "politics",
+   "headline": "CIA assessed Cuban-made drones couldn't reach the U.S.",
+   "summary": "Two U.S. officials confirmed to CBS News that the CIA judged the drones incapable of reaching the United States.",
+   "why": "It bears on the threat picture surrounding the Cuba strikes.",
+   "sources": [
     {
      "name": "CBS News",
-     "url": "https://www.cbsnews.com/video/timeline-leading-us-strikes-on-cuba/"
+     "url": "https://www.cbsnews.com/news/cia-cuba-made-drones-us/"
     },
     {
      "name": "New York Times",
-     "url": "https://www.nytimes.com/video/us/100000011368192/why-trump-ordered-strikes-on-cuba.html"
+     "url": "https://www.nytimes.com/2026/12/31/world/americas/cuban-officials-say-they-are-digging-in-for-a-fight.html"
     }
    ],
-   "time": "2026-12-30T07:34:28+00:00"
+   "time": "2026-12-31T05:01:19+00:00"
+  },
+  {
+   "id": "world-4",
+   "topic": "world",
+   "headline": "Kashmir avalanche kills at least 65 in remote village",
+   "summary": "An avalanche buried a village in Indian-controlled Kashmir amid some of the area's heaviest snowfall in half a century, according to officials and news reports.",
+   "why": "",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2026/12/31/nx-s1-6097252/india-65-people-killed-avalanche-himalayan-kashmir"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/31/live-about-60-feared-dead-as-avalanche-hits-india-administered-kashmir?traffic_source=rss"
+    }
+   ],
+   "time": "2026-12-31T11:13:35+00:00"
   },
   {
    "id": "world-2",
    "topic": "world",
-   "headline": "Mongolia enthrones 11-year-old Buddhist leader, drawing China's criticism",
-   "summary": "Mongolia has named an 11-year-old boy as its highest Buddhist leader, a move China criticized.",
-   "why": "Choosing Tibetan Buddhist leaders is a political flashpoint between China and the Dalai Lama.",
+   "headline": "Tour bus crash in eastern Turkey kills 23",
+   "summary": "A coach taking New Year's travelers to Georgia skidded off an icy road early Thursday and fell about 50 meters. Another 25 people were injured.",
+   "why": "",
    "sources": [
     {
-     "name": "NPR",
-     "url": "https://www.npr.org/2026/12/29/g-s1-161551/mongolia-enthrones-11-year-old-boy-as-new-spiritual-leader-drawing-chinas-criticism"
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cxg55q0zp831o?at_medium=RSS&at_campaign=rss"
     },
     {
-     "name": "Al Jazeera",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/mongolia-names-11-year-old-boy-as-its-highest-buddhist-leader?traffic_source=rss"
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/31/world/europe/turkey-bus-crash.html"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/food/2026/dec/31/turkey-bus-crash-tourists-killed"
     }
    ],
-   "time": "2026-12-30T09:00:49+00:00"
+   "time": "2026-12-31T11:08:35+00:00"
+  },
+  {
+   "id": "world-3",
+   "topic": "world",
+   "headline": "Russia and Ukraine swap prisoners during New Year ceasefire",
+   "summary": "The two sides exchanged hundreds more prisoners as a two-day truce appeared to hold. Another ceasefire is set for Jan. 6 to 8 for Orthodox Christmas.",
+   "why": "Repeated holiday truces offer a rare pause in the war.",
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2026/12/31/g-s1-161835/russia-ukraine-ceasefire"
+    }
+   ],
+   "time": "2026-12-31T11:25:36+00:00"
   },
   {
    "id": "tech-1",
    "topic": "tech",
-   "headline": "Google says hacker stole code from two Gemini AI models",
-   "summary": "The intruder used a Google employee's credentials to breach a company platform used to test its latest AI tools.",
-   "why": "Even leading AI developers are vulnerable to breaches.",
+   "headline": "Snapchat will limit teens' time under child safety settlement",
+   "summary": "Snap agreed to a settlement with states worth up to $500 million. Changes include a 90-minute daily limit for teens, nighttime restrictions and new controls over its algorithmic feed.",
+   "why": "Families with teens will see the app change.",
    "sources": [
     {
-     "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/29/technology/google-attacker-stole-code-ai-models.html"
+     "name": "The Verge",
+     "url": "https://www.theverge.com/tech/1063552/snapchat-child-safety-lawsuit-settlement"
     },
     {
-     "name": "MySA",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOX1JBaUhkcGxFamZQYWhwTHphbm9VXzB4NkJHNXI2MjBtNjVtMFlRTHdrWlRPR3RPdzRGUGpkUEtCYVljSmJQTTY1TURlNXZ4UkhiTXRtLWt3d1dGc2I4RkNoOTdFaG1KUzVPTWNOMHNVcTdwZEtxTjJ1TWxPLThManc4bGxLYzNuTXVHckt4ek8tSlZ6WDlCWmhnTU44NVFMNHFZ?oc=5"
-    },
-    {
-     "name": "CBS News",
-     "url": "https://www.cbsnews.com/news/alphabet-gemini-code-stolen-cloud-breach/"
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss"
     }
    ],
-   "time": "2026-12-30T09:17:06+00:00"
+   "time": "2026-12-30T18:02:06+00:00"
   },
   {
-   "id": "tech-2",
+   "id": "tech-3",
    "topic": "tech",
-   "headline": "Top AI chiefs to testify before Congress on safety in February",
-   "summary": "Executives including Musk, Altman and Zuckerberg are set to face lawmakers in the first major hearing before the new Democratic-led House.",
-   "why": "It could signal how Congress plans to approach AI oversight.",
+   "headline": "Judge lets California youth social media law take effect",
+   "summary": "A federal judge rejected a bid by Google, Meta and TikTok to block the law, clearing new limits on the companies to start Jan. 1.",
+   "why": "It targets features considered psychologically exploitative of children and teens.",
    "sources": [
     {
      "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/29/technology/musk-altman-zuckerberg-congress-ai-safety.html"
+     "url": "https://www.nytimes.com/2026/12/30/technology/google-meta-tiktok-california-law-judge.html"
     },
     {
-     "name": "CBS News",
-     "url": "https://www.cbsnews.com/news/ai-ceos-to-testify-before-congress-in-february/"
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/technology/2026/dec/30/california-social-media-law-meta-google-tiktok"
     }
    ],
-   "time": "2026-12-29T21:31:26+00:00"
+   "time": "2026-12-31T00:57:15+00:00"
   },
   {
-   "id": "tech-6",
+   "id": "tech-7",
    "topic": "tech",
-   "headline": "Documents show how Singapore firm funneled Nvidia chips to China",
-   "summary": "Internal documents show how Megaspeed executive Alice Huang, with help from others, turned the obscure company into a conduit for American AI chips.",
-   "why": "It shows how advanced U.S. technology reached China.",
+   "headline": "Musk's SpaceX covertly used Anthropic AI to train Grok",
+   "summary": "SpaceX engineers secretly used Anthropic's models to train the Grok chatbot, the New York Times reports. Anthropic discovered it and cut off access.",
+   "why": "It shows how fiercely AI companies are competing.",
    "sources": [
     {
      "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/29/technology/nvidia-jensen-huang-megaspeed-china-ai-chips.html"
+     "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html"
     }
    ],
-   "time": "2026-12-30T10:17:27+00:00"
+   "time": "2026-12-30T18:35:09+00:00"
   },
   {
-   "id": "science-4",
+   "id": "science-9",
    "topic": "science",
-   "headline": "Spacewalking astronauts replace faulty pump on International Space Station",
-   "summary": "Joshua Kutryk and Anil Menon completed the station's third spacewalk in a week to repair a cooling system that failed last week.",
+   "headline": "East Coast storm death toll reported at six",
+   "summary": "Parts of the eastern U.S. have had power cuts, falling trees and road problems after a fresh round of severe weather.",
    "why": "",
    "sources": [
     {
-     "name": "NPR",
-     "url": "https://www.npr.org/2026/12/29/nx-s1-6095121/spacewalk-to-replace-faulty-pump-on-iss-successful"
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss"
     }
    ],
-   "time": "2026-12-29T20:40:14+00:00"
+   "time": "2026-12-30T12:01:59+00:00"
   },
   {
-   "id": "science-10",
+   "id": "science-12",
    "topic": "science",
-   "headline": "Congressional report faults New Jersey organ group and New York hospital",
-   "summary": "The report says a New Jersey organ procurement organization and a New York hospital engaged in unethical actions that put patients at risk.",
-   "why": "Transplant patients depend on these organizations following ethical practices.",
-   "sources": [
-    {
-     "name": "NPR",
-     "url": "https://www.npr.org/2026/12/29/nx-s1-6095295/report-says-new-jersey-organ-transplant-organizations-practices-put-patients-at-risk"
-    }
-   ],
-   "time": "2026-12-29T22:08:49+00:00"
-  },
-  {
-   "id": "science-8",
-   "topic": "science",
-   "headline": "Cities try to rein in spread of smoke shops",
-   "summary": "Local officials are pushing back as retail smoke shops multiply. Baltimore has about 15 per square mile.",
-   "why": "Residents say the shops promote underage smoking and other drug use.",
-   "sources": [
-    {
-     "name": "NPR",
-     "url": "https://www.npr.org/2026/12/30/nx-s1-6091343/smoke-shops-vaping-youth-smoking-nicotine-marijuana-kratom-baltimore"
-    }
-   ],
-   "time": "2026-12-30T10:00:00+00:00"
-  },
-  {
-   "id": "business-6",
-   "topic": "business",
-   "headline": "GLP-1 demand is fueling a U.S. drug factory boom",
-   "summary": "Blockbuster GLP-1 medications are driving new manufacturing in states like North Carolina, though widely used generic drugs still come from overseas.",
-   "why": "It affects jobs and where Americans' medicines are made.",
+   "headline": "Even some skeptics say AI may be generating new ideas",
+   "summary": "A year ago, AI seemed able only to repeat or remix its training data. The New York Times reports it may recently have crossed a threshold.",
+   "why": "Original ideas from AI could change how research and other work get done.",
    "sources": [
     {
      "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/30/business/economy/america-drug-factories-glp1.html"
+     "url": "https://www.nytimes.com/2026/12/31/science/ai-new-ideas-revisited.html"
     }
    ],
-   "time": "2026-12-30T10:01:33+00:00"
+   "time": "2026-12-31T10:01:21+00:00"
+  },
+  {
+   "id": "science-7",
+   "topic": "science",
+   "headline": "Astronaut Luca Parmitano trains to pilot next Artemis mission",
+   "summary": "Parmitano is preparing to pilot NASA's next Artemis launch, planned for 2027.",
+   "why": "",
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/c95yy5vpmmnlo?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "time": "2026-12-30T06:05:25+00:00"
+  },
+  {
+   "id": "business-1",
+   "topic": "business",
+   "headline": "Trump signs law banning Chinese cars from U.S. market",
+   "summary": "The ban runs until at least 2042. It is framed as protecting American automakers from cheap electric vehicles and addressing national security concerns.",
+   "why": "It keeps low-cost Chinese EVs out of U.S. showrooms.",
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/31/us/politics/trump-us-chinese-cars-ban.html"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/31/us-bans-chinese-car-sales-until-at-least-2042-trump-signs-bill"
+    }
+   ],
+   "time": "2026-12-31T10:33:41+00:00"
   },
   {
    "id": "business-10",
    "topic": "business",
-   "headline": "Cuba tensions could raise costs on key energy shipping route",
-   "summary": "Waters around Cuba carry a large share of U.S. energy shipments. Analysts say rising tensions could increase insurance and freight costs.",
-   "why": "Higher shipping costs could ripple into energy markets.",
+   "headline": "Fed officials said progress against inflation had stalled",
+   "summary": "Minutes from December's meeting show some policymakers supported a half-point interest rate increase to help bring inflation closer to the 2% target.",
+   "why": "Higher rates would raise borrowing costs.",
    "sources": [
     {
      "name": "New York Times",
-     "url": "https://www.nytimes.com/2026/12/29/business/trump-cuba-strikes-us-oil-gas-shipping.html"
+     "url": "https://www.nytimes.com/2026/12/30/business/economy/inflation-fed-rates.html"
     }
    ],
-   "time": "2026-12-29T17:31:00+00:00"
+   "time": "2026-12-31T03:30:48+00:00"
   },
   {
-   "id": "business-2",
+   "id": "business-9",
    "topic": "business",
-   "headline": "Donations to Trump library foundation face renewed scrutiny",
-   "summary": "The foundation took in at least $132 million last year from lobbyists, companies and Trump appointees. Watchdogs and Democrats want to know whether donors received anything.",
-   "why": "The concern is whether money bought government favors.",
+   "headline": "Hyundai and Kia to pay $80 million over engine fires",
+   "summary": "A 50-state investigation found the companies knew of defects but waited years before recalling 2.5 million vehicles.",
+   "why": "Owners should make sure any open recalls have been addressed.",
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/30/automobiles/kia-hyundai-settlement-engine-fire-risk.html"
+    }
+   ],
+   "time": "2026-12-31T01:42:44+00:00"
+  },
+  {
+   "id": "sports-6",
+   "topic": "sports",
+   "headline": "Unbeaten Utah beats Miami to reach playoff semifinals",
+   "summary": "Devon Dampier and Wayshawn Parker powered the Utes to a Fiesta Bowl win in the College Football Playoff.",
+   "why": "",
+   "sources": [
+    {
+     "name": "CBS Sports",
+     "url": "https://www.cbssports.com/college-football/news/utah-dynamic-duo-devon-dampier-wayshawn-parker-cfp-semifinals/"
+    }
+   ],
+   "time": "2026-12-31T07:14:12+00:00"
+  },
+  {
+   "id": "sports-1",
+   "topic": "sports",
+   "headline": "College Football Playoff quarterfinals are under way",
+   "summary": "Updated brackets list scores, dates, kickoff times and TV details for the remaining quarterfinal games and other bowls.",
+   "why": "",
+   "sources": [
+    {
+     "name": "CBS Sports",
+     "url": "https://www.cbssports.com/college-football/news/college-football-playoff-schedule-quarterfinals-scores-results-2026-27/"
+    },
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/30/arts/queens-domain-review.html"
+    }
+   ],
+   "time": "2026-12-31T04:25:15+00:00"
+  },
+  {
+   "id": "sports-5",
+   "topic": "sports",
+   "headline": "Liverpool rallies to beat Aston Villa 5-2",
+   "summary": "A red card for Villa's Tyrone Mings helped Liverpool to an improbable comeback win, though concerns about the team's flaws remain.",
+   "why": "",
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/sport/football/articles/cmp331yd7r5lo?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "time": "2026-12-31T00:58:09+00:00"
+  },
+  {
+   "id": "culture-8",
+   "topic": "culture",
+   "headline": "New books, movies and music enter public domain in 2027",
+   "summary": "The new year brings another group of older works into the public domain.",
+   "why": "Public domain works can be freely shared and adapted.",
    "sources": [
     {
      "name": "NPR",
-     "url": "https://www.npr.org/2026/12/29/nx-s1-6093904/trump-presidential-library-foundation-donations-scrutiny"
+     "url": "https://www.npr.org/2026/12/31/nx-s1-6030638/here-are-some-of-the-books-movies-and-music-entering-the-public-domain-in-2027"
     }
    ],
-   "time": "2026-12-29T10:00:00+00:00"
+   "time": "2026-12-31T09:48:05+00:00"
   },
   {
-   "id": "sports-2",
-   "topic": "sports",
-   "headline": "Oklahoma State's Caleb Hawkins wins Pop-Tarts Bowl MVP, will return",
-   "summary": "The running back earned the game's MVP honor, with its toaster, and confirmed he is coming back next season.",
-   "why": "",
-   "sources": [
-    {
-     "name": "The Oklahoman",
-     "url": "https://sports.yahoo.com/college-football/articles/caleb-hawkins-gets-toaster-shows-113125356.html"
-    }
-   ],
-   "time": "2026-12-30T11:31:25+00:00"
-  },
-  {
-   "id": "sports-4",
-   "topic": "sports",
-   "headline": "Santos goalkeeper missing after deadly boat accident in Brazil",
-   "summary": "Diogenes Vinicius da Silva is missing after a boating accident east of Rio de Janeiro that killed three people.",
-   "why": "",
-   "sources": [
-    {
-     "name": "BBC",
-     "url": "https://www.bbc.co.uk/sport/football/articles/cvn004j7yxego?at_medium=RSS&at_campaign=rss"
-    }
-   ],
-   "time": "2026-12-30T08:23:09+00:00"
-  },
-  {
-   "id": "sports-12",
-   "topic": "sports",
-   "headline": "Raducanu prepares to return after seven months out injured",
-   "summary": "Emma Raducanu says she feels confident in her body but expects \"hiccups down the road\" as she gets ready to compete again.",
-   "why": "",
-   "sources": [
-    {
-     "name": "BBC",
-     "url": "https://www.bbc.co.uk/sport/tennis/articles/c98rrkzyvv3do?at_medium=RSS&at_campaign=rss"
-    }
-   ],
-   "time": "2026-12-30T09:34:42+00:00"
-  },
-  {
-   "id": "culture-1",
+   "id": "culture-12",
    "topic": "culture",
-   "headline": "Philomena Lee, adoption rights campaigner, dies at 93",
-   "summary": "Lee was forced to give up her young son to Irish nuns in 1955. Her decades-long search for him inspired an Oscar-nominated film.",
+   "headline": "'The Correspondent' leads many libraries' most-borrowed lists",
+   "summary": "NPR asked large library systems for their top checkouts. The novel ranked first in many, with \"Heated Rivalry\" and \"Yesteryear\" also showing strongly.",
+   "why": "",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2026/12/30/nx-s1-6073206/in-the-battle-for-top-library-checkouts-its-the-correspondent-vs-everyone-else"
+    }
+   ],
+   "time": "2026-12-30T17:10:12+00:00"
+  },
+  {
+   "id": "culture-11",
+   "topic": "culture",
+   "headline": "New Dune film still set for release in China",
+   "summary": "The release will go ahead despite a canceled premiere, reportedly tied to a costume designer citing the Dalai Lama as inspiration for an outfit.",
    "why": "",
    "sources": [
     {
      "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "name": "The Guardian",
-     "url": "https://www.theguardian.com/society/2026/dec/30/philomena-lee-whose-search-for-her-son-inspired-oscar-nominated-film-dies-aged-93"
+     "url": "https://www.bbc.co.uk/news/articles/cvzeede52dldo?at_medium=RSS&at_campaign=rss"
     }
    ],
-   "time": "2026-12-30T11:08:50+00:00"
-  },
-  {
-   "id": "culture-9",
-   "topic": "culture",
-   "headline": "HBO's Harry Potter draws record 46.8 million global viewers",
-   "summary": "The series beat HBO's previous record, held by House of the Dragon, by nearly 20 million viewers.",
-   "why": "",
-   "sources": [
-    {
-     "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/cqvggpd4z5dvo?at_medium=RSS&at_campaign=rss"
-    }
-   ],
-   "time": "2026-12-29T11:27:13+00:00"
-  },
-  {
-   "id": "culture-7",
-   "topic": "culture",
-   "headline": "Magazine pulls award-winning writer's stories over AI allegations",
-   "summary": "A journal removed stories by Australian writer Kailum Graves, citing \"troubling\" claims that they were AI-generated.",
-   "why": "Publishers are grappling with questions about AI authorship.",
-   "sources": [
-    {
-     "name": "BBC",
-     "url": "https://www.bbc.co.uk/news/articles/cjy55nv46xzpo?at_medium=RSS&at_campaign=rss"
-    }
-   ],
-   "time": "2026-12-30T07:09:20+00:00"
+   "time": "2026-12-30T12:51:21+00:00"
   }
  ],
  "weather": {
   "location": "San Antonio, TX",
   "today": {
-   "date": "2026-12-30",
-   "emoji": "☀️",
-   "desc": "Clear",
-   "summary": "Clear today, with a high of 67° and a low of 39°. No rain expected. Big swing from morning to afternoon, so dress in layers.",
-   "high": 67,
-   "low": 39,
+   "date": "2026-12-31",
+   "emoji": "🌫️",
+   "desc": "Foggy",
+   "summary": "Foggy today, with a high of 70° and a low of 52°. No rain expected.",
+   "high": 70,
+   "low": 52,
    "rain": 0,
-   "feels_high": 63,
-   "feels_low": 33,
+   "feels_high": 69,
+   "feels_low": 50,
    "precip_in": 0,
-   "wind": 6,
-   "gust": 13,
+   "wind": 10,
+   "gust": 16,
    "uv": 4,
-   "sunrise": "7:27 AM",
+   "sunrise": "7:28 AM",
    "sunset": "5:45 PM",
    "slots": [
     {
      "label": "Morning",
-     "temp": 40,
-     "emoji": "☀️",
-     "desc": "Clear",
+     "temp": 55,
+     "emoji": "🌫️",
+     "desc": "Foggy",
      "rain": 0
     },
     {
      "label": "Midday",
-     "temp": 62,
-     "emoji": "☀️",
-     "desc": "Clear",
+     "temp": 64,
+     "emoji": "☁️",
+     "desc": "Cloudy",
      "rain": 0
     },
     {
      "label": "Afternoon",
-     "temp": 67,
+     "temp": 70,
      "emoji": "☀️",
      "desc": "Clear",
      "rain": 0
     },
     {
      "label": "Evening",
-     "temp": 54,
-     "emoji": "🌙",
-     "desc": "Clear",
+     "temp": 60,
+     "emoji": "☁️",
+     "desc": "Cloudy",
      "rain": 0
     }
    ]
   },
   "days": [
    {
-    "date": "2026-12-31",
+    "date": "2027-01-01",
     "emoji": "🌫️",
     "desc": "Foggy",
-    "high": 70,
-    "low": 47,
-    "rain": 0
-   },
-   {
-    "date": "2027-01-01",
-    "emoji": "🌦️",
-    "desc": "Light drizzle",
-    "high": 70,
-    "low": 60,
+    "high": 75,
+    "low": 55,
     "rain": 0
    },
    {
     "date": "2027-01-02",
     "emoji": "☁️",
     "desc": "Cloudy",
-    "high": 76,
-    "low": 60,
-    "rain": 4
+    "high": 74,
+    "low": 62,
+    "rain": 10
    },
    {
     "date": "2027-01-03",
     "emoji": "🌦️",
-    "desc": "Drizzle",
-    "high": 77,
-    "low": 58,
-    "rain": 48
+    "desc": "Showers",
+    "high": 70,
+    "low": 57,
+    "rain": 41
    },
    {
     "date": "2027-01-04",
     "emoji": "☁️",
     "desc": "Cloudy",
-    "high": 77,
+    "high": 75,
     "low": 54,
     "rain": 1
    },
@@ -680,17 +666,25 @@
     "date": "2027-01-05",
     "emoji": "☁️",
     "desc": "Cloudy",
-    "high": 73,
-    "low": 56,
-    "rain": 3
+    "high": 72,
+    "low": 57,
+    "rain": 4
    },
    {
     "date": "2027-01-06",
-    "emoji": "⛅",
-    "desc": "Partly cloudy",
-    "high": 73,
-    "low": 53,
-    "rain": 6
+    "emoji": "☁️",
+    "desc": "Cloudy",
+    "high": 74,
+    "low": 56,
+    "rain": 4
+   },
+   {
+    "date": "2027-01-07",
+    "emoji": "☁️",
+    "desc": "Cloudy",
+    "high": 76,
+    "low": 59,
+    "rain": 4
    }
   ]
  }

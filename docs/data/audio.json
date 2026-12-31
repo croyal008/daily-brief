@@ -1,8 +1,8 @@
 {
- "date": "2026-12-30",
- "generated_at": "2026-12-30T11:43:38+00:00",
- "url": "https://cdn.jsdelivr.net/gh/croyal008/daily-brief@e006144c9577dd33759c11ddbedd30e36cd0b3b9/brief-20261230-1148.mp3",
- "duration": 476.7,
+ "date": "2026-12-31",
+ "generated_at": "2026-12-31T11:43:41+00:00",
+ "url": "https://cdn.jsdelivr.net/gh/croyal008/daily-brief@a5f647a12f21200fdea3b3e6c1f8d6c62c0453d1/brief-20261231-1147.mp3",
+ "duration": 462.3,
  "voice": "Kokoro af_heart",
  "style": "host",
  "chapters": [
@@ -11,85 +11,85 @@
    "label": "Intro",
    "sid": null,
    "topic": null,
-   "text": "Hey, it's Wednesday, December thirtieth. The year's almost out of here, and it is not leaving quietly. Let's get you caught up."
+   "text": "Happy New Year's Eve. It's Thursday, December 31st, and the year's trying to cram in a few more things before it leaves. Let's get you caught up."
   },
   {
-   "t": 8.52,
+   "t": 9.86,
    "label": "🌤️ Weather",
    "sid": null,
    "topic": "weather",
-   "text": "San Antonio's clear and dry today. It's around forty this morning, up to sixty-seven this afternoon, then fifty-four by evening, so wear layers you can peel off. It warms into the mid-seventies over the weekend, with drizzle possible Friday and about a coin flip's chance of rain Sunday."
+   "text": "San Antonio starts foggy and 55, climbs to 70 this afternoon, and sits around 60 this evening, with a low of 52. No rain, so grab a light jacket for midnight. New Year's Day is foggy and warmer at 75, and your next decent shot at showers is Sunday, around 40 percent."
   },
   {
-   "t": 27.79,
+   "t": 29.96,
    "label": "🏆 My Teams",
-   "sid": "team-san-antonio-spurs",
+   "sid": null,
    "topic": "myteams",
-   "text": "Your Spurs handled the Memphis Grizzlies, one twenty-three to one oh four. That's six straight wins and a twenty-nine and six record, which is frankly obscene. Victor Wembanyama had twenty-five points, nine rebounds and seven blocks. Seven! At some point Memphis should've stopped going near the rim out of self-respect. Charlotte's up next."
+   "text": "Your Spurs are twenty-nine and six, which is just obscene. Today they're in Charlotte to play the Hornets, who are fourteen and eighteen. It's a noon start on NBA TV or Da Zone, so you can watch the whole thing and still have all day to make terrible New Year's decisions. On paper this is a win. Please, fellas, don't make me regret saying that."
   },
   {
-   "t": 48.81,
-   "label": "🌍 World",
-   "sid": "world-1",
-   "topic": "world",
-   "text": "The big one is Cuba. On Monday President Trump ordered strikes on a shipyard in Havana, saying Cuba was building attack drones that could threaten the U.S. Independent analysts looked at the pictures and figure those drones posed little real danger to the mainland. Trump says there's more we haven't been shown, and that some of the tech could've come from Iran. The world's not buying it so far. The U N chief called the strikes a violation of international law, and even Britain says it can't support them. Our U N ambassador, Mike Waltz, says Trump was \"damn right.\" Now Trump says Secretary of State Marco Rubio is having \"extremely good talks\" with the Cubans, because nothing opens a dialogue like blowing up the other guy's shipyard. He also brought up the Bay of Pigs, the botched 1961 invasion by CIA-trained exiles, and called it \"an unsuccessful event.\" That is one hell of a gentle review. He wants a free Cuba and hasn't ruled out going further."
+   "t": 51.98,
+   "label": "🏈 Sports",
+   "sid": "sports-6",
+   "topic": "sports",
+   "text": "On to college football, where Utah is still unbeaten and headed to the playoff semifinals after handling Miami thirty-five to eighteen in the Fiesta Bowl. Quarterback Devon Dampier got a homecoming, playing just miles from where he grew up, but running back Wayshawn Parker stole it. He ran for 153 yards and two touchdowns, including an 85-yarder, the longest run in Utah bowl history. Asked about being the Peter Parker to Dampier's Spider-Man, he passed. He says he's Black Panther. After a run like that, call yourself whatever you want. Tomorrow brings the other three quarterfinals: Notre Dame against Iowa, Georgia against BYU, and Wake Forest against Texas in the Rose Bowl, where Arch Manning, nephew of Peyton and Eli, gets another shot at living up to the last name."
   },
   {
-   "t": 107.81,
+   "t": 100.52,
+   "label": "🇺🇸 U.S.",
+   "sid": "us-5",
+   "topic": "us",
+   "text": "About that Rose Bowl. California is getting absolutely hammered. A huge storm flooded the San Francisco Bay Area, setting an hourly rain record, with some Marin County streets under three feet of water. Now it's Southern California's turn. Most areas could get five to nine inches through Friday, and some foothills and mountains up to sixteen. Hillsides burned by past wildfires could turn into mudslides, and forecasters aren't even ruling out tornadoes around L.A. So the Rose Parade, the big New Year's procession of flower-covered floats in Pasadena, has been postponed to Saturday. It's the first time weather has ever pushed it back. Turns out there's a limit to how much you can water the flowers."
+  },
+  {
+   "t": 145.21,
+   "label": "🏛️ Politics",
+   "sid": "politics-3",
+   "topic": "politics",
+   "text": "Now the big, serious one. Early Monday the U.S. hit four warehouses in Havana holding drones and other weapons, with President Trump calling Cuba's drone program a deadly threat. The awkward part: two U.S. officials say the CIA had concluded Cuban-made drones couldn't even reach the United States. Top Democrats on the intelligence committees say they've seen no evidence of an imminent threat. Then, that same day, Secretary of State Marco Rubio got on the phone with Raulito, grandson of former leader Raúl Castro. Raulito has no official government job. He's his 95-year-old grandpa's bodyguard and adviser. Rubio's message was that Washington still wants a deal, and can hit again if there's no progress. Nothing says let's talk like calling the family right after you've bombed the neighborhood. Cuba's U.N. ambassador, for his part, flatly denies any talks happened at all."
+  },
+  {
+   "t": 203.04,
    "label": "🇺🇸 U.S.",
    "sid": "us-1",
    "topic": "us",
-   "text": "Out west, California's getting absolutely hammered. A huge winter storm started rolling in late Tuesday, and it's set to park there for several days, right on top of everyone's New Year's plans. We're talking gusts up to ninety miles an hour around San Francisco, and six to twelve feet of snow in parts of the Sierra Nevada, the big mountain range along the state's eastern side. Folks around Lake Tahoe already stripped the grocery shelves. Just north of San Francisco, a creek flooded Tuesday night and briefly forced evacuations. And Death Valley, of all places, is strongly encouraging visitors to get out. It normally gets about two inches of rain a year, and it could get most of that, or close to all of it, from this one system. If you know anybody driving through those mountain passes this week, tell them not to."
+   "text": "In New Mexico, state lawmakers just dropped a 328-page report on how Jeffrey Epstein got away with abusing women and girls at Zorro Ranch, his 10,000-acre spread near Santa Fe, mansion and private airstrip included. The answer is years of failure by state and federal institutions. Workers reported seeing young women there, but said they didn't believe the women were underage or in trouble. And in 2019 the state attorney general's office stopped gathering evidence after federal prosecutors said they were on the case. The lawmaker who chairs the survivors' commission says the warning signs were obvious, many in plain sight, just scattered across lots of institutions. Apparently everyone had a piece of it and nobody felt like doing the puzzle. The report wants several sexual assault laws overhauled, and the current attorney general is running a separate investigation."
   },
   {
-   "t": 156.77,
-   "label": "📍 Local · San Antonio",
-   "sid": "local-2",
-   "topic": "local",
-   "text": "Here at home, there's a troubling update on Jose Marcos Izaguirre, the Honduran man shot by an officer with ICE, Immigration and Customs Enforcement, on December fourth. He was coming back from his lunch break at a shopping plaza. He's been in the hospital ever since, and his attorney says he had a stroke there last week. It's not clear whether that's connected to the shooting, and doctors are still running tests. Izaguirre is suing the federal government, saying officers never identified themselves or gave a warning. ICE's version is that he was shot in the shoulder during a physical altercation with another officer, and it says he's still in federal custody and getting proper care. San Antonio police and Homeland Security are both investigating. This was the third shooting by an ICE officer in Texas this year, including a deadly one in Houston, so the pressure for accountability is building."
+   "t": 259.56,
+   "label": "💻 Tech",
+   "sid": "tech-1",
+   "topic": "tech",
+   "text": "If there's a teenager in your orbit, brace for whining. Snapchat is settling with a bunch of states for up to 500 million dollars over claims its app was built to hook kids. Teens get a 90-minute daily limit, though messaging and longer videos don't count, plus nighttime restrictions and more control over the feed. Meta, which owns Instagram and Facebook, already settled for about 17 billion, but says more than five billion of that only gets paid if TikTok and YouTube pony up and behave too. So, the classic defense of I'll clean my room when my brother does. Meanwhile, a federal judge just let a California law take effect tomorrow that bars apps from using manipulative hooks on kids, like autoplay and personalized recommendations. Google says it'll appeal, arguing parents know best."
   },
   {
-   "t": 212.84,
-   "label": "💼 Business (light)",
-   "sid": "business-2",
-   "topic": "business",
-   "text": "Now for a real estate deal. The Trump administration plans to sell the Red Cross's historic headquarters in Washington to Trump's presidential library foundation for twenty-five million dollars. The foundation is run by his son Eric. Must've been a brutal negotiation. The backlash has people taking a harder look at the money. The foundation took in at least a hundred thirty-two million last year from lobbyists, companies and Trump appointees, and it expects to hit a billion by the end of 2027. Because it's set up as a charity, it doesn't have to say who's giving. So it's a library where the one thing you can't check out is who paid for it. Senator Elizabeth Warren and other Democrats want to know what donors got in return, and they're vowing to investigate and block the building sale. One researcher at the watchdog group Public Citizen says it's starting to look like the ultimate slush fund."
-  },
-  {
-   "t": 269.61,
+   "t": 310.95,
    "label": "🎬 Culture & Entertainment",
-   "sid": "culture-9",
+   "sid": "culture-11",
    "topic": "culture",
-   "text": "Over in TV land, the boy wizard still prints money. HBO's new Harry Potter series has pulled more than forty-six million viewers worldwide since it dropped on Christmas Day. That crushes the network's old premiere record, held by the Game of Thrones prequel House of the Dragon, which had about twenty-nine million in its first three days. HBO Max also had its biggest day ever for new sign-ups. In Britain, though, it got beaten on Christmas Day by the King's annual speech, one old man at home with a noticeably smaller effects budget. The plan is one season for each of the seven books, spread over about ten years. So good luck to the casting department, because by the finale those sweet little kids are going to be hungover, paying rent and arguing with their agents."
+   "text": "Over at the movies, Dune Part Three is still set to open in China today, which was looking shaky. The premiere and preview screenings got yanked, reportedly because of one robe. Costume designer Jacqueline West told W magazine that an outfit Timothée Chalamet wears was inspired by something she saw the Dalai Lama wear. Beijing considers the exiled Tibetan spiritual leader a dangerous separatist, and has since he fled in 1959. So mentioning him is about the fastest way to torch your China rollout, in a market that lets in very few foreign films to begin with. The full release survived, though. Still, note to every costume designer on Earth: when a magazine asks what inspired the look, the answer is sand."
   },
   {
-   "t": 317.35,
+   "t": 356.99,
    "label": "🎬 Culture & Entertainment",
-   "sid": "culture-1",
+   "sid": "culture-12",
    "topic": "culture",
-   "text": "Philomena Lee has died at ninety-three. If the name rings a bell, it's probably because Judi Dench played her in the movie Philomena. As a young unmarried mother in Ireland in the 1950s, she was sent to one of those church-run homes built to hide women like her away, and the nuns forced her to give up her little boy for adoption to an American couple. She spent about fifty years trying to find him. He grew up as Michael Hess and became a senior lawyer for top Republicans, including in the Reagan and first Bush years. He was looking for her too. They never got to meet, because he died in 1995. Lee turned all that into a campaign for adoption rights that led to real change, which is a hell of a thing to build out of what was done to her."
+   "text": "And what was America reading this year? NPR asked big library systems, and one name kept landing at or near the top: The Correspondent, the first novel from Virginia Evans. It's a slow-burn word-of-mouth hit told entirely in letters, about Sybil, a divorced mom in her seventies who writes to friends, strangers, famous authors and the occasional possible love interest. One librarian's take is that people want emotional, human stories. In New York City, only one book beat it: Heated Rivalry, Rachel Reid's gay hockey romance, boosted by the hit HBO Max show. So New York looked at a tender novel about the lost art of letter writing and said, gorgeous, truly, but we'd like to watch two hockey players fuck."
   },
   {
-   "t": 363.19,
-   "label": "🏈 Sports",
-   "sid": "sports-2",
-   "topic": "sports",
-   "text": "And now, college football at its dumbest and best. Oklahoma State beat Clemson forty-four to twenty-one in the Pop-Tarts Bowl, and running back Caleb Hawkins was the MVP, with a hundred seventy-five yards and three touchdowns. His prize is a trophy that's also a working toaster. Perfect, since he says he doesn't own one and eats Pop-Tarts every single day. His coach insisted the trophy belongs on a mantel, said he'd buy the kid a regular toaster, then added that might be illegal. College players can now openly cash endorsement deals, and this man is sweating a kitchen appliance. The better news for Cowboys fans is that Hawkins says he's coming back next season, which matters a lot with their quarterback and leading receiver headed to the NFL."
-  },
-  {
-   "t": 410.36,
+   "t": 403.07,
    "label": "⚡ Quick hits",
    "sid": null,
    "topic": null,
-   "text": "Quick ones. Starting Friday, a wave of states begins enforcing Medicaid work requirements, and hospitals and nonprofits expect chaos as they try to keep people covered. The referees who settle medical billing fights signed off on a two hundred sixty-three million dollar typo on an emergency room bill, so maybe proofread those. Google says a hacker stole code from two of its Gemini AI models over Christmas, and the bosses of five big AI companies, Musk, Altman and Zuckerberg among them, will testify to Congress in February. In Brazil, search teams are looking for Diogenes, a twenty-five-year-old goalkeeper for the soccer club Santos, after a boat accident that killed three people, reportedly including his mother and baby son. And two astronauts finished swapping out a busted cooling pump on the International Space Station, so the crew up there can quit sweating it."
+   "text": "Quick hits. In Indian-controlled Kashmir, an avalanche buried a remote village and killed at least 65 people, amid some of the heaviest snow there in half a century. Russia and Ukraine traded 1,400 prisoners over two days, and their New Year ceasefire seems to be holding. Trump is weighing new major strikes on Iran, with no decision yet and Israel's military on high alert. He also signed a ban on Chinese cars that runs until at least 2042. And he signed a law making Tulsa's Greenwood district, the Black Wall Street that white mobs burned down in 1921, a national monument."
   },
   {
-   "t": 466.72,
+   "t": 443.81,
    "label": "Wrapping up",
    "sid": null,
    "topic": null,
-   "text": "That's your Wednesday. Tomorrow's New Year's Eve, looking foggy with a high of seventy, so if you can't see the fireworks, you can at least pretend they were great. Talk soon."
+   "text": "That's your year. One last thing from the San Antonio police: no celebratory gunfire tonight. The bullet comes back down, and it doesn't care that you were feeling festive. Stick to fireworks, where they're allowed. Go Spurs, kiss somebody who wants to be kissed, and I'll see you in 2027."
   }
  ],
- "backup_url": "https://github.com/croyal008/daily-brief/releases/download/podcast/brief-20261230-1148.mp3"
+ "backup_url": "https://github.com/croyal008/daily-brief/releases/download/podcast/brief-20261231-1147.mp3"
 }
