@@ -1,0 +1,701 @@
+{
+ "date": "2027-01-01",
+ "generated_at": "2027-01-01T11:43:23+00:00",
+ "ai_summaries": true,
+ "topics": [
+  {
+   "id": "weather",
+   "name": "Weather",
+   "emoji": "🌤️",
+   "default_on": true
+  },
+  {
+   "id": "myteams",
+   "name": "My Teams",
+   "emoji": "🏆",
+   "default_on": true
+  },
+  {
+   "id": "local",
+   "name": "Local · San Antonio",
+   "emoji": "📍",
+   "default_on": true
+  },
+  {
+   "id": "us",
+   "name": "U.S.",
+   "emoji": "🇺🇸",
+   "default_on": true
+  },
+  {
+   "id": "politics",
+   "name": "Politics",
+   "emoji": "🏛️",
+   "default_on": true
+  },
+  {
+   "id": "world",
+   "name": "World",
+   "emoji": "🌍",
+   "default_on": true
+  },
+  {
+   "id": "tech",
+   "name": "Tech",
+   "emoji": "💻",
+   "default_on": true
+  },
+  {
+   "id": "science",
+   "name": "Science & Health",
+   "emoji": "🔬",
+   "default_on": true
+  },
+  {
+   "id": "business",
+   "name": "Business (light)",
+   "emoji": "💼",
+   "default_on": true
+  },
+  {
+   "id": "sports",
+   "name": "Sports",
+   "emoji": "🏈",
+   "default_on": false
+  },
+  {
+   "id": "culture",
+   "name": "Culture & Entertainment",
+   "emoji": "🎬",
+   "default_on": false
+  }
+ ],
+ "overview": [
+  {
+   "topic": "world",
+   "text": "Trump says nothing is imminent against Iran after reports he was weighing major strikes; Iran says it is ready for war."
+  },
+  {
+   "topic": "business",
+   "text": "The U.S. raised tariffs on Canadian cars and auto parts from 25% to 35%, reigniting a trade fight."
+  },
+  {
+   "topic": "us",
+   "text": "Another powerful storm hit California on New Year's Day, flooding streets and causing mudslides in southern areas."
+  },
+  {
+   "topic": "us",
+   "text": "California's high court rejected Gov. Newsom's bid to commute hundreds of death sentences."
+  },
+  {
+   "topic": "world",
+   "text": "Cuba says it is ready for serious talks after U.S. strikes, but rejects demands that its leaders give up power."
+  },
+  {
+   "topic": "politics",
+   "text": "Chief Justice John Roberts warned of inappropriate political influence over the Supreme Court."
+  }
+ ],
+ "upcoming": [
+  {
+   "team": "Spurs",
+   "opponent": "Wizards",
+   "home": false,
+   "matchup": "Spurs at Wizards",
+   "time": "4:00 PM",
+   "start": "2027-01-01T16:00:00-06:00",
+   "today": true,
+   "tv": "NBA TV, DAZN SAS",
+   "record": "30-6",
+   "opp_record": "12-22",
+   "live": false
+  },
+  {
+   "team": "Cowboys",
+   "opponent": "Giants",
+   "home": true,
+   "matchup": "Cowboys vs. Giants",
+   "time": "12:00 PM",
+   "start": "2027-01-03T12:00:00-06:00",
+   "today": false,
+   "tv": "Fox",
+   "record": "5-10",
+   "opp_record": "8-6-1",
+   "live": false
+  }
+ ],
+ "stories": [
+  {
+   "headline": "✅ Spurs 115, Hornets 93",
+   "summary": "Final · at Hornets · Record 30-6",
+   "stat": "Victor Wembanyama: 31 PTS, 13 REB, 4 BLK",
+   "sources": [
+    {
+     "name": "ESPN recap",
+     "url": "https://www.espn.com/nba/recap?gameId=401910226"
+    }
+   ],
+   "id": "team-san-antonio-spurs",
+   "topic": "myteams",
+   "why": ""
+  },
+  {
+   "id": "local-3",
+   "topic": "local",
+   "headline": "Wembanyama makes Spurs history in win over Hornets",
+   "summary": "The Spurs beat Charlotte, with Victor Wembanyama dominating at the rim and throwing down half a dozen dunks.",
+   "why": "",
+   "sources": [
+    {
+     "name": "NBA.com",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxONkJYeDFraWxrLVNvb0I2VkNvRjVLWXJzcWJBVzBydjdTR3ZfcDNsb19iaUFjRlFtcnQzQnFRZU5tZTJ3MW1aenozc29YTlhaYi04Y2c2SzhLajR0XzJBbjJaSHRHMndGSnFVWHZ5a3Rjak55SEVQZ2lNbDZmRDBpN3NmcERBUlgxeDJWUjdidVdOMndVTXpF?oc=5"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTDNjamRlNDFHc0s3U05wTTNNSC1ac3UtOTRMRUJhWUtEYURiZ0hJelhmVkZXLTVFNFQ0TER3czdpbHZwYnRFcEhkZlJ2YkZTT3Z4dE5VSFc0Wm5fVVdJelUzTFFyRTliLVZWV3dmZmtHZThkcGgteG04Ul8zc1huRGVZLXQ3YTNDNF82dFVVM1FZYTlvVUU2NmNYNldKOHI3dHVaSDZ2SlhfSXBhSGww0gG0AUFVX3lxTFBGWE9yZ0hmdExoTXJiR0ZwMW1jQW5MWFlOTFRqVmQyRUEtVUdJQkNnYWRRQTVndDgwMnhIb2hEZVJscWpRYUhPU3ZaTHYtWlcza0FETl91VDFNRUtuYXl1N1I4Q09WaXpCZ204dF8tSm83c2JsNXNJM0ZmeGZDb2VFcWV6d2l1RHA1Ql80Ti1UUjFobDJ4QlFOT3MwRS1UWnFXdXFaZGNSUGNCMThzN1ZmaWdIeg?oc=5"
+    }
+   ],
+   "time": "2027-01-01T07:19:58+00:00"
+  },
+  {
+   "id": "local-1",
+   "topic": "local",
+   "headline": "Families welcome 2027 at Celebrate SA",
+   "summary": "San Antonio families rang in the new year at the city's annual Celebrate SA event.",
+   "why": "",
+   "sources": [
+    {
+     "name": "KSAT",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNS0NhcE12UFFtbGlSdTk3TEhtSTBjT3VJcGpnTFRYYlhZS3BfbGlnN3d2TWNfV1ZkZDNsNXZ5WEdNbFRVQnFfR3ZDMkZvQzBTWXRKd0swWWJmUi0zanJCRER5QWwtOUpfNjFzdzdoT1pKOEpkb2V2RVRZVU8zVXJyS2FYNFVQUldPbF95SVpiMUVHLWt0RENXYXdPNFh3ZVhVWFBR?oc=5"
+    },
+    {
+     "name": "San Antonio Report",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNNy10SVE2dmpxVkFxX1h5QTZWUWtWNlp2OFNpTzRTZTQxWDR3ajRwanU0am15Sk5qalhISGtvT0FmY1k1bEo5aUtnRzBBcDR1N0FJd1d0MDlFcEp3X1N1SXpRRTAyVFFoc3hyYS10b1VIRGItMzhyeVVEN3NsdElBVEkwSHJLQnRqd3RTeWtBX3RBWEV6a19YWmUtMXpRQQ?oc=5"
+    },
+    {
+     "name": "U.S. News Real Estate",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPVzJSZVJvbFdoX1pkWjgzRFl3ZnhRQ2xDVEZTVVk2eU5STGtQbGNURVlXSG5IaHBlSUVyMDFTaW9SUWhXLU01RjgyOVB6eVhwdjBkdWlsV3l5UDdpUzk1bWh3Y0J5RExHVHk2a3l3dncyNFJrRWtibEdLV0RpSkMydVBGR2M5Zw?oc=5"
+    }
+   ],
+   "time": "2027-01-01T03:44:34+00:00"
+  },
+  {
+   "id": "local-9",
+   "topic": "local",
+   "headline": "Bicyclist killed in head-on hit-and-run",
+   "summary": "A truck swerved into the wrong lane, struck a bicyclist head-on and drove off, WOAI reports. The rider died.",
+   "why": "",
+   "sources": [
+    {
+     "name": "WOAI",
+     "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxPZ05SRzI3NWZVMHlQYXdRSTdPNmRzZHc3TTh3aEtkeERZTFNZQWlWeHRPUlA2NVRLekZUc3dnWmlOZzJMVkZKc1FJYVFTQ24zeVhtYWZaLTJNMGJhT1JMWkttc2NGRVUyZ3pZYlA3ZjBJYkdlemtvVzJReFpUMGwtZkhSZU1GOUZ3NnJJOFJzZDhCQldPc0tJdE1ON1lEYVVMWTZLcmluQTAyckpMZUFnanlhV0o1UmVFdlR3NHVGaDBQZEUzZGZVcGNCVmNXYmIyam9lSGxiXzJmRE9DVGFvQzBFcDVxaFRYNDNLbGEtc3duRXJRVEJrRWNqNzljNmFZclR5MXd1RWRXNHJCSzdaUXVVa2lteEhSd1J5eXNrQ2I?oc=5"
+    }
+   ],
+   "time": "2026-12-31T22:35:39+00:00"
+  },
+  {
+   "id": "us-7",
+   "topic": "us",
+   "headline": "California storms bring floods, mudslides and a Los Angeles tornado",
+   "summary": "Another powerful storm drenched the state on New Year's Day, with blizzard conditions in the mountains and a tornado in Los Angeles. The postponed Rose Parade will go ahead Saturday.",
+   "why": "",
+   "sources": [
+    {
+     "name": "ABC News",
+     "url": "https://abcnews.com/US/wireStory/new-year-starts-california-drenching-rains-blizzard-conditions-139296188"
+    }
+   ],
+   "time": "2027-01-01T08:58:32+00:00"
+  },
+  {
+   "id": "us-1",
+   "topic": "us",
+   "headline": "California court blocks Newsom's mass death row commutations",
+   "summary": "The state's high court rejected the governor's request involving hundreds of death sentences. Newsom wants to grant clemency to all 548 people on death row before leaving office in January.",
+   "why": "It is a major setback on capital punishment for a possible presidential candidate.",
+   "sources": [
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/california-supreme-court-newsom-death-row-commutations/"
+    },
+    {
+     "name": "ABC News",
+     "url": "https://abcnews.com/US/wireStory/california-high-court-rejects-governors-request-commute-hundreds-139294286"
+    },
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2027/01/01/nx-s1-6098528/california-high-court-rejects-governors-request-commute-hundreds-death-row-sentences"
+    }
+   ],
+   "time": "2027-01-01T05:50:50+00:00"
+  },
+  {
+   "id": "us-10",
+   "topic": "us",
+   "headline": "New Texas attorney general won't enforce Ten Commandments classroom mandate",
+   "summary": "Nathan Johnson, the first Democrat in the office in a generation, also said he will move against restrictions on travel for abortions.",
+   "why": "It marks a sharp shift in how Texas law may be enforced.",
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2027/01/01/us/texas-new-attorney-general-sees-a-fight-ahead-with-trump.html"
+    }
+   ],
+   "time": "2027-01-01T10:01:01+00:00"
+  },
+  {
+   "id": "politics-7",
+   "topic": "politics",
+   "headline": "Chief Justice Roberts warns of political pressure on Supreme Court",
+   "summary": "In his year-end report, Roberts warned of \"inappropriate political influence\" and drew on history to argue that the other branches should respect the judiciary.",
+   "why": "It speaks to tension over the courts' independence.",
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/31/us/politics/chief-justice-roberts-supreme-court.html"
+    }
+   ],
+   "time": "2026-12-31T23:09:09+00:00"
+  },
+  {
+   "id": "politics-1",
+   "topic": "politics",
+   "headline": "EPA chief Lee Zeldin to double as acting U.N. ambassador",
+   "summary": "Trump named Zeldin to the role while he continues to run the EPA. He replaces Mike Waltz, who is becoming White House press secretary.",
+   "why": "The U.N. post changes hands amid several foreign policy crises.",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2027/01/01/nx-s1-6098034/epa-head-to-serve-as-acting-u-s-ambassador-to-the-u-n"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/lee-zeldin-acting-us-ambassador-un-replacing-mike-waltz/"
+    },
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/31/us/politics/epa-lee-zeldin-acting-un-ambassador.html"
+    }
+   ],
+   "time": "2027-01-01T09:16:06+00:00"
+  },
+  {
+   "id": "politics-12",
+   "topic": "politics",
+   "headline": "Three states challenge protections for mailing abortion pills",
+   "summary": "The states liken mailing the pills to starting a war. The Supreme Court may hear the unusual case, which concerns protections for doctors who prescribe them.",
+   "why": "The outcome could affect access to abortion pills across state lines.",
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/31/us/politics/the-docket-original-action-abortion.html"
+    }
+   ],
+   "time": "2026-12-31T20:33:34+00:00"
+  },
+  {
+   "id": "world-3",
+   "topic": "world",
+   "headline": "Trump says no Iran attack imminent as Tehran warns it's ready",
+   "summary": "After reports he was weighing major strikes, Trump said nothing is imminent. Iran's foreign minister said its forces are \"locked and loaded.\" Brent crude oil jumped more than 6% Thursday.",
+   "why": "A wider conflict could push fuel prices higher.",
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/30/us/politics/trump-iran-strikes.html"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/business/2026/dec/31/oil-price-donald-trump-weighing-up-fresh-strikes-iran"
+    }
+   ],
+   "time": "2027-01-01T06:13:43+00:00"
+  },
+  {
+   "id": "world-6",
+   "topic": "world",
+   "headline": "Cuba signals readiness for talks but vows not to yield power",
+   "summary": "Cuba says it is ready for \"serious\" talks with the U.S. after the strikes on Havana. The Trump administration wants its leaders to give up power, which they reject.",
+   "why": "",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2027/1/1/cuba-ready-for-serious-us-talks-after-attack-what-do-havana-trump-want?traffic_source=rss"
+    },
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/31/world/americas/cuba-fight-us-trump.html"
+    }
+   ],
+   "time": "2027-01-01T10:37:01+00:00"
+  },
+  {
+   "id": "world-7",
+   "topic": "world",
+   "headline": "Israeli strikes in Gaza kill at least 13 Palestinians",
+   "summary": "Rescuers reported at least 13 dead, while Al Jazeera put the toll at 15, including two children. Seven of the dead were from one family.",
+   "why": "",
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2027/1/1/israeli-attacks-in-gaza-kill-13-including-two-children?traffic_source=rss"
+    }
+   ],
+   "time": "2027-01-01T11:03:29+00:00"
+  },
+  {
+   "id": "tech-3",
+   "topic": "tech",
+   "headline": "Report details the downfall of Nvidia chief Jensen Huang",
+   "summary": "The New York Times reports that investigators closed in on Megaspeed executive Alice Huang, with whom Jensen Huang was having an affair, setting his fall in motion.",
+   "why": "Nvidia is central to the AI boom.",
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/30/technology/nvidia-jensen-huang-megaspeed-spy-trump.html"
+    }
+   ],
+   "time": "2026-12-31T02:43:03+00:00"
+  },
+  {
+   "id": "tech-4",
+   "topic": "tech",
+   "headline": "Woolworths puts cyberattack cost at $647 million",
+   "summary": "The Australian supermarket giant shut down its website after hackers gained access to its systems.",
+   "why": "It shows how costly a breach at an everyday retailer can be.",
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "time": "2026-12-31T01:52:39+00:00"
+  },
+  {
+   "id": "tech-9",
+   "topic": "tech",
+   "headline": "EPA keeps its online archive running for now",
+   "summary": "The agency had planned to shut its searchable web archive December 31. Dozens of health and environmental groups opposed the move.",
+   "why": "Scientists and advocates rely on its tens of thousands of historical records.",
+   "sources": [
+    {
+     "name": "The Verge",
+     "url": "https://www.theverge.com/policy/1063798/epa-web-archive-delay"
+    }
+   ],
+   "time": "2026-12-31T04:54:14+00:00"
+  },
+  {
+   "id": "science-11",
+   "topic": "science",
+   "headline": "Applying for federal disaster aid gets easier in 2027",
+   "summary": "Congress took steps to help disaster survivors access assistance, though it stopped short of approving major changes to FEMA.",
+   "why": "It could matter if a storm or flood hits your home.",
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2027/01/01/climate/disaster-aid-applications-fema.html"
+    }
+   ],
+   "time": "2027-01-01T10:01:21+00:00"
+  },
+  {
+   "id": "science-2",
+   "topic": "science",
+   "headline": "Report details New York hospital's organ deals for overseas patients",
+   "summary": "A congressional report found Montefiore Medical Center agreed to provide transplants to people from Abu Dhabi and negotiated other deals with Middle Eastern nations.",
+   "why": "It raises questions about who gets access to scarce U.S. organs.",
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/31/us/organ-transplants-tourism-foreign.html"
+    }
+   ],
+   "time": "2027-01-01T01:05:19+00:00"
+  },
+  {
+   "id": "science-1",
+   "topic": "science",
+   "headline": "Storm Eric brings snow and strong winds to UK",
+   "summary": "Weather warnings greeted the new year, with heavy rain, wind and snow forecast for England and Wales. A mountaineer died in Scotland's Cairngorms after a small avalanche.",
+   "why": "",
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/uk-news/2027/jan/01/storm-eric-ushers-in-uk-new-year-with-snow-ice-and-wind-warnings"
+    }
+   ],
+   "time": "2027-01-01T10:18:09+00:00"
+  },
+  {
+   "id": "business-1",
+   "topic": "business",
+   "headline": "U.S. raises tariffs on Canadian cars and parts to 35%",
+   "summary": "The White House lifted the rate from 25% on Canadian passenger vehicles and auto parts. That stops short of the doubling Trump had threatened.",
+   "why": "It escalates a trade war with a major auto supplier.",
+   "sources": [
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/trump-canada-auto-steel-tariffs-jan-1/"
+    },
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2026/12/31/nx-s1-6069851/us-canada-auto-tariffs-35-percent"
+    },
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "time": "2027-01-01T04:10:27+00:00"
+  },
+  {
+   "id": "business-6",
+   "topic": "business",
+   "headline": "AI is slowing hiring for younger workers",
+   "summary": "NPR reports that AI adoption hasn't caused many job losses so far, only slower hiring of younger workers. Uncertainty about what comes next is driving anxiety.",
+   "why": "Entry-level job seekers may feel the effects first.",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2027/01/01/nx-s1-6060149/how-is-ai-adoption-impacting-jobs"
+    }
+   ],
+   "time": "2027-01-01T09:12:44+00:00"
+  },
+  {
+   "id": "business-3",
+   "topic": "business",
+   "headline": "Meta AI chief apologizes for remarks about AI replacing workers",
+   "summary": "Alexandr Wang apologized to colleagues for comments at a private summer retreat, where he used harsh terms and a slur in predicting AI would supplant human labor.",
+   "why": "It offers a glimpse of how some AI leaders discuss workers' futures.",
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/31/science/meta-ai-chief-apologizes.html"
+    }
+   ],
+   "time": "2027-01-01T01:39:05+00:00"
+  },
+  {
+   "id": "sports-2",
+   "topic": "sports",
+   "headline": "Anthony Davis joins Warriors as Draymond Green goes to Wizards",
+   "summary": "A blockbuster trade sends the 10-time All-Star from Washington to Golden State. The Wizards are still weighing next steps for Green, a four-time champion.",
+   "why": "",
+   "sources": [
+    {
+     "name": "CBS Sports",
+     "url": "https://www.cbssports.com/nba/news/anthony-davis-trade-draymond-green-next-steps-landing-spots-warriors-wizards/"
+    },
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/sport/basketball/articles/cwz00d4850kmo?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "time": "2027-01-01T09:32:49+00:00"
+  },
+  {
+   "id": "sports-6",
+   "topic": "sports",
+   "headline": "Derrick Henry rewrites record books in Thursday night showing",
+   "summary": "The Ravens running back delivered a standout performance that set new marks in franchise and NFL history.",
+   "why": "",
+   "sources": [
+    {
+     "name": "CBS Sports",
+     "url": "https://www.cbssports.com/nfl/news/derrick-henry-ravens-tnf-performance-franchise-nfl-record-books/"
+    }
+   ],
+   "time": "2027-01-01T05:31:21+00:00"
+  },
+  {
+   "id": "sports-3",
+   "topic": "sports",
+   "headline": "Real Madrid signs 16-year-old JJ Gabriel",
+   "summary": "The young prospect joins from Manchester United, which he left in September in a dispute over first-team opportunities. He said he is \"fulfilling a dream.\"",
+   "why": "",
+   "sources": [
+    {
+     "name": "dpa international",
+     "url": "https://sports.yahoo.com/soccer/articles/jj-gabriel-fulfilling-dream-real-111825568.html"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/sports/2027/1/1/jj-gabriel-manchester-united-real-madrid-transfer-sign-football?traffic_source=rss"
+    }
+   ],
+   "time": "2027-01-01T11:18:25+00:00"
+  },
+  {
+   "id": "culture-2",
+   "topic": "culture",
+   "headline": "Louie Pérez, Los Lobos co-founder, dies at 73",
+   "summary": "The songwriter and multi-instrumentalist, who helped build the chart-topping Latin rock band behind \"La Bamba,\" died from a stroke.",
+   "why": "",
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/31/arts/music/louie-perez-dead.html"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/music/2027/jan/01/louie-perez-la-bamba-los-lobos-dies"
+    }
+   ],
+   "time": "2027-01-01T09:59:43+00:00"
+  },
+  {
+   "id": "culture-11",
+   "topic": "culture",
+   "headline": "Nigerian singer surrenders after concert no-show leads to deadly rampage",
+   "summary": "The singer turned himself in to police after his failure to appear at a concert sparked deadly violence.",
+   "why": "",
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cm0rrzk28w1ko?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "time": "2026-12-31T10:26:02+00:00"
+  },
+  {
+   "id": "culture-1",
+   "topic": "culture",
+   "headline": "Kiefer Sutherland charged over alleged assault of ride-share driver",
+   "summary": "The actor faces three misdemeanor charges, including assault and battery, over an incident in Los Angeles almost a year ago. He has previously claimed self-defense.",
+   "why": "",
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/culture/2027/jan/01/kiefer-sutherland-charged-alleged-assault-uber-driver"
+    }
+   ],
+   "time": "2027-01-01T03:16:35+00:00"
+  }
+ ],
+ "weather": {
+  "location": "San Antonio, TX",
+  "today": {
+   "date": "2027-01-01",
+   "emoji": "🌫️",
+   "desc": "Foggy",
+   "summary": "Foggy today, with a high of 74° and a low of 62°. No rain expected.",
+   "high": 74,
+   "low": 62,
+   "rain": 1,
+   "feels_high": 76,
+   "feels_low": 63,
+   "precip_in": 0,
+   "wind": 10,
+   "gust": 24,
+   "uv": 3,
+   "sunrise": "7:28 AM",
+   "sunset": "5:46 PM",
+   "slots": [
+    {
+     "label": "Morning",
+     "temp": 63,
+     "emoji": "🌫️",
+     "desc": "Foggy",
+     "rain": 1
+    },
+    {
+     "label": "Midday",
+     "temp": 68,
+     "emoji": "☁️",
+     "desc": "Cloudy",
+     "rain": 0
+    },
+    {
+     "label": "Afternoon",
+     "temp": 74,
+     "emoji": "☁️",
+     "desc": "Cloudy",
+     "rain": 0
+    },
+    {
+     "label": "Evening",
+     "temp": 65,
+     "emoji": "🌙",
+     "desc": "Clear",
+     "rain": 0
+    }
+   ]
+  },
+  "days": [
+   {
+    "date": "2027-01-02",
+    "emoji": "☁️",
+    "desc": "Cloudy",
+    "high": 75,
+    "low": 64,
+    "rain": 16
+   },
+   {
+    "date": "2027-01-03",
+    "emoji": "🌧️",
+    "desc": "Heavy drizzle",
+    "high": 73,
+    "low": 60,
+    "rain": 24
+   },
+   {
+    "date": "2027-01-04",
+    "emoji": "☁️",
+    "desc": "Cloudy",
+    "high": 76,
+    "low": 56,
+    "rain": 0
+   },
+   {
+    "date": "2027-01-05",
+    "emoji": "🌦️",
+    "desc": "Light drizzle",
+    "high": 77,
+    "low": 59,
+    "rain": 13
+   },
+   {
+    "date": "2027-01-06",
+    "emoji": "🌦️",
+    "desc": "Drizzle",
+    "high": 73,
+    "low": 60,
+    "rain": 13
+   },
+   {
+    "date": "2027-01-07",
+    "emoji": "☀️",
+    "desc": "Clear",
+    "high": 78,
+    "low": 60,
+    "rain": 3
+   },
+   {
+    "date": "2027-01-08",
+    "emoji": "⛅",
+    "desc": "Partly cloudy",
+    "high": 80,
+    "low": 60,
+    "rain": 18
+   }
+  ]
+ }
+}

@@ -1,8 +1,8 @@
 {
- "date": "2026-12-31",
- "generated_at": "2026-12-31T11:43:41+00:00",
- "url": "https://cdn.jsdelivr.net/gh/croyal008/daily-brief@a5f647a12f21200fdea3b3e6c1f8d6c62c0453d1/brief-20261231-1147.mp3",
- "duration": 462.3,
+ "date": "2027-01-01",
+ "generated_at": "2027-01-01T11:43:23+00:00",
+ "url": "https://cdn.jsdelivr.net/gh/croyal008/daily-brief@1aa4bdbb29ff77f19c81938f5e6fd4292d469a9e/brief-20270101-1147.mp3",
+ "duration": 415.9,
  "voice": "Kokoro af_heart",
  "style": "host",
  "chapters": [
@@ -11,85 +11,78 @@
    "label": "Intro",
    "sid": null,
    "topic": null,
-   "text": "Happy New Year's Eve. It's Thursday, December 31st, and the year's trying to cram in a few more things before it leaves. Let's get you caught up."
+   "text": "Happy New Year. It's Friday, January first, 2027, and if you're taking this in horizontally, no judgment. We've got Spurs, an affair in the chip business, and Jack Bauer with a legal problem."
   },
   {
-   "t": 9.86,
+   "t": 14.45,
    "label": "🌤️ Weather",
    "sid": null,
    "topic": "weather",
-   "text": "San Antonio starts foggy and 55, climbs to 70 this afternoon, and sits around 60 this evening, with a low of 52. No rain, so grab a light jacket for midnight. New Year's Day is foggy and warmer at 75, and your next decent shot at showers is Sunday, around 40 percent."
+   "text": "First, your San Antonio forecast. Foggy today, low sixties this morning, up to 74 this afternoon, with a low of 62 and basically no rain. It's mild, though gusts could hit 24. Saturday's cloudy, Sunday gets some heavy drizzle, and by next Friday we're up to 80. Winter's really giving it everything."
   },
   {
-   "t": 29.96,
+   "t": 36.13,
    "label": "🏆 My Teams",
-   "sid": null,
+   "sid": "team-san-antonio-spurs",
    "topic": "myteams",
-   "text": "Your Spurs are twenty-nine and six, which is just obscene. Today they're in Charlotte to play the Hornets, who are fourteen and eighteen. It's a noon start on NBA TV or Da Zone, so you can watch the whole thing and still have all day to make terrible New Year's decisions. On paper this is a win. Please, fellas, don't make me regret saying that."
+   "text": "Your Spurs closed out the year by flattening the Charlotte Hornets, 115 to 93. Victor Wembanyama had 31 points, 13 rebounds and 4 blocks, plus half a dozen dunks, which for a man that size is basically putting dishes away. Thirty and six! They're back at it today in Washington, four o'clock on NBA TV or DAZN, against a Wizards team that's twelve and twenty-two and in the middle of some serious redecorating."
   },
   {
-   "t": 51.98,
+   "t": 63.14,
    "label": "🏈 Sports",
-   "sid": "sports-6",
+   "sid": "sports-2",
    "topic": "sports",
-   "text": "On to college football, where Utah is still unbeaten and headed to the playoff semifinals after handling Miami thirty-five to eighteen in the Fiesta Bowl. Quarterback Devon Dampier got a homecoming, playing just miles from where he grew up, but running back Wayshawn Parker stole it. He ran for 153 yards and two touchdowns, including an 85-yarder, the longest run in Utah bowl history. Asked about being the Peter Parker to Dampier's Spider-Man, he passed. He says he's Black Panther. After a run like that, call yourself whatever you want. Tomorrow brings the other three quarterfinals: Notre Dame against Iowa, Georgia against BYU, and Wake Forest against Texas in the Rose Bowl, where Arch Manning, nephew of Peyton and Eli, gets another shot at living up to the last name."
+   "text": "About that. The Wizards have officially shipped Anthony Davis, a ten-time All-Star, to the Golden State Warriors. Back come Draymond Green, Moses Moody, Kristaps Porzingis and the Warriors' 2032 first-round pick, with no protections on it. But don't look for Draymond this afternoon. The four-time champ has permission to stay away while Washington tries to trade him again, which isn't easy when he's making 27 million dollars this season. Porzingis, who's been stuck with lingering health problems, is expected to be bought out. And if nobody wants Green, The Athletic reports the Wizards will hang on to him, because they value his toughness and his skill as a defensive communicator. Communicator. That's one word for it. Davis, meanwhile, had a jersey waiting in the Warriors' locker room before the deal was even official, and he could debut Saturday against Brooklyn."
   },
   {
-   "t": 100.52,
-   "label": "🇺🇸 U.S.",
-   "sid": "us-5",
-   "topic": "us",
-   "text": "About that Rose Bowl. California is getting absolutely hammered. A huge storm flooded the San Francisco Bay Area, setting an hourly rain record, with some Marin County streets under three feet of water. Now it's Southern California's turn. Most areas could get five to nine inches through Friday, and some foothills and mountains up to sixteen. Hillsides burned by past wildfires could turn into mudslides, and forecasters aren't even ruling out tornadoes around L.A. So the Rose Parade, the big New Year's procession of flower-covered floats in Pasadena, has been postponed to Saturday. It's the first time weather has ever pushed it back. Turns out there's a limit to how much you can water the flowers."
-  },
-  {
-   "t": 145.21,
-   "label": "🏛️ Politics",
-   "sid": "politics-3",
-   "topic": "politics",
-   "text": "Now the big, serious one. Early Monday the U.S. hit four warehouses in Havana holding drones and other weapons, with President Trump calling Cuba's drone program a deadly threat. The awkward part: two U.S. officials say the CIA had concluded Cuban-made drones couldn't even reach the United States. Top Democrats on the intelligence committees say they've seen no evidence of an imminent threat. Then, that same day, Secretary of State Marco Rubio got on the phone with Raulito, grandson of former leader Raúl Castro. Raulito has no official government job. He's his 95-year-old grandpa's bodyguard and adviser. Rubio's message was that Washington still wants a deal, and can hit again if there's no progress. Nothing says let's talk like calling the family right after you've bombed the neighborhood. Cuba's U.N. ambassador, for his part, flatly denies any talks happened at all."
-  },
-  {
-   "t": 203.04,
-   "label": "🇺🇸 U.S.",
-   "sid": "us-1",
-   "topic": "us",
-   "text": "In New Mexico, state lawmakers just dropped a 328-page report on how Jeffrey Epstein got away with abusing women and girls at Zorro Ranch, his 10,000-acre spread near Santa Fe, mansion and private airstrip included. The answer is years of failure by state and federal institutions. Workers reported seeing young women there, but said they didn't believe the women were underage or in trouble. And in 2019 the state attorney general's office stopped gathering evidence after federal prosecutors said they were on the case. The lawmaker who chairs the survivors' commission says the warning signs were obvious, many in plain sight, just scattered across lots of institutions. Apparently everyone had a piece of it and nobody felt like doing the puzzle. The report wants several sexual assault laws overhauled, and the current attorney general is running a separate investigation."
-  },
-  {
-   "t": 259.56,
+   "t": 115.19,
    "label": "💻 Tech",
-   "sid": "tech-1",
+   "sid": "tech-3",
    "topic": "tech",
-   "text": "If there's a teenager in your orbit, brace for whining. Snapchat is settling with a bunch of states for up to 500 million dollars over claims its app was built to hook kids. Teens get a 90-minute daily limit, though messaging and longer videos don't count, plus nighttime restrictions and more control over the feed. Meta, which owns Instagram and Facebook, already settled for about 17 billion, but says more than five billion of that only gets paid if TikTok and YouTube pony up and behave too. So, the classic defense of I'll clean my room when my brother does. Meanwhile, a federal judge just let a California law take effect tomorrow that bars apps from using manipulative hooks on kids, like autoplay and personalized recommendations. Google says it'll appeal, arguing parents know best."
+   "text": "Over in tech, the New York Times has the backstory on the downfall of Jensen Huang, the leather jacket guy at the top of Nvidia, whose chips power pretty much the whole AI boom. According to the Times, things started unraveling when investigators closed in on Alice Huang, an executive at a company called Megaspeed. And Jensen, it turns out, was having an affair with her. Nvidia has always made a big deal of working closely with its partners. Apparently the boss was doing it without the leather jacket. Or anything else. It's a wild way for one of the most powerful people in technology to come undone: years spent as the face of the future, tripped up by one of the oldest moves in the book."
   },
   {
-   "t": 310.95,
+   "t": 157.86,
    "label": "🎬 Culture & Entertainment",
-   "sid": "culture-11",
+   "sid": "culture-1",
    "topic": "culture",
-   "text": "Over at the movies, Dune Part Three is still set to open in China today, which was looking shaky. The premiere and preview screenings got yanked, reportedly because of one robe. Costume designer Jacqueline West told W magazine that an outfit Timothée Chalamet wears was inspired by something she saw the Dalai Lama wear. Beijing considers the exiled Tibetan spiritual leader a dangerous separatist, and has since he fled in 1959. So mentioning him is about the fastest way to torch your China rollout, in a market that lets in very few foreign films to begin with. The full release survived, though. Still, note to every costume designer on Earth: when a magazine asks what inspired the look, the answer is sand."
+   "text": "Kiefer Sutherland, Jack Bauer himself from the show 24, has been charged with three misdemeanors over an alleged run-in with an Uber driver near Sunset and Fairfax, smack in the middle of Hollywood. We're talking criminal threats, battery, and assault with force likely to cause serious injury. The driver wasn't hurt, and Sutherland has said he was defending himself. He was arrested last January and released on a 50 thousand dollar bond, so Jack Bauer could save the country in a day, but filing this took Los Angeles almost a year. Sutherland's 60 now, with some history, including 48 days in jail back in 2007 for drunk driving and violating probation. So this time he did the responsible thing and got a ride. And then, allegedly, all this."
   },
   {
-   "t": 356.99,
+   "t": 205.48,
    "label": "🎬 Culture & Entertainment",
-   "sid": "culture-12",
+   "sid": "culture-2",
    "topic": "culture",
-   "text": "And what was America reading this year? NPR asked big library systems, and one name kept landing at or near the top: The Correspondent, the first novel from Virginia Evans. It's a slow-burn word-of-mouth hit told entirely in letters, about Sybil, a divorced mom in her seventies who writes to friends, strangers, famous authors and the occasional possible love interest. One librarian's take is that people want emotional, human stories. In New York City, only one book beat it: Heated Rivalry, Rachel Reid's gay hockey romance, boosted by the hit HBO Max show. So New York looked at a tender novel about the lost art of letter writing and said, gorgeous, truly, but we'd like to watch two hockey players fuck."
+   "text": "Some sad music news. Louie Pérez, co-founder of Los Lobos, has died at 73 after a stroke. He met David Hidalgo in high school in Los Angeles, they pulled in three more school friends, and by 1973 they had a band. Pérez went from guitar to drums and back again, and he and Hidalgo wrote songs that ran rock and roll and rockabilly straight into norteño and other Mexican folk styles, a mix that makes plenty of sense to anybody in San Antonio. Most people know them for La Bamba, recorded for the movie about Ritchie Valens at his family's request. If that's all you know, try their 1984 album, How Will the Wolf Survive. The band says they shared more than five decades of music, friendship, laughter and brotherhood."
   },
   {
-   "t": 403.07,
+   "t": 254.88,
+   "label": "🇺🇸 U.S.",
+   "sid": "us-7",
+   "topic": "us",
+   "text": "California, meanwhile, started the year getting absolutely hammered. Another big storm brought flooded streets, mudslides and blizzard conditions in the mountains, with forecasts of up to ten inches of rain in Los Angeles and sixteen higher up. The Rose Parade, Pasadena's giant New Year's Day tradition, got bumped to Saturday, a step ABC News calls unprecedented. There was even a tornado, with 75 mile an hour winds, in Altadena, a community that already went through the Eaton Fire two years ago. A man named Neil Smith says the trailer he was in went flying and landed upside down on his neighbor's property. He crawled out unscathed and said he's glad to be walking. Over in Topanga Canyon, near Malibu, firefighters rescued several families trapped by a landslide and rising water."
+  },
+  {
+   "t": 304.28,
+   "label": "🌍 World",
+   "sid": "world-3",
+   "topic": "world",
+   "text": "Now the big one overseas. Several major outlets reported that President Trump met with his national security team Wednesday about whether to restart major combat against Iran. At a New Year's Eve event at Mar-a-Lago, his Florida club, he said nothing's imminent, but also that he wouldn't tell you if it were. Very soothing. He added that Iran is misbehaving, which is quite a word for a country you've been at war with. Iran's foreign minister says its forces are locked and loaded. Remember, the US and Israel attacked in February, killing Iran's supreme leader. The all-out fighting stopped, but the two sides still trade strikes, and a June deal to reopen the Strait of Hormuz, a crucial chokepoint for the world's oil, fell apart. Brent crude, the global oil benchmark, jumped over six percent Thursday, so keep an eye on the gas pump."
+  },
+  {
+   "t": 354.42,
    "label": "⚡ Quick hits",
    "sid": null,
    "topic": null,
-   "text": "Quick hits. In Indian-controlled Kashmir, an avalanche buried a remote village and killed at least 65 people, amid some of the heaviest snow there in half a century. Russia and Ukraine traded 1,400 prisoners over two days, and their New Year ceasefire seems to be holding. Trump is weighing new major strikes on Iran, with no decision yet and Israel's military on high alert. He also signed a ban on Chinese cars that runs until at least 2042. And he signed a law making Tulsa's Greenwood district, the Black Wall Street that white mobs burned down in 1921, a national monument."
+   "text": "Quick hits. Nathan Johnson, the first Democrat to be Texas attorney general in a generation, says he won't enforce the Ten Commandments classroom mandate, and he'll move against limits on abortion travel. Trump raised tariffs on Canadian cars and parts from 25 to 35 percent. After this week's US strikes on Havana, Cuba says it's open to serious talks, but its leaders aren't giving up power. California's Supreme Court blocked Governor Gavin Newsom's mass clemency for death row, though he says he'll still commute 167 sentences to life without parole. And Derrick Henry, allegedly slowing down, ran for 109 yards and two touchdowns and became the Ravens' all-time rushing touchdown leader, though they lost to the Bengals in overtime, 37 to 30."
   },
   {
-   "t": 443.81,
+   "t": 404.04,
    "label": "Wrapping up",
    "sid": null,
    "topic": null,
-   "text": "That's your year. One last thing from the San Antonio police: no celebratory gunfire tonight. The bullet comes back down, and it doesn't care that you were feeling festive. Stick to fireworks, where they're allowed. Go Spurs, kiss somebody who wants to be kissed, and I'll see you in 2027."
+   "text": "That's your first catch-up of the year. Spurs at four, jacket optional, and if your resolution is to stop sleeping with business contacts, you're already doing better than Jensen. Talk soon."
   }
  ],
- "backup_url": "https://github.com/croyal008/daily-brief/releases/download/podcast/brief-20261231-1147.mp3"
+ "backup_url": "https://github.com/croyal008/daily-brief/releases/download/podcast/brief-20270101-1147.mp3"
 }
