@@ -1,0 +1,685 @@
+{
+ "date": "2027-01-02",
+ "generated_at": "2027-01-02T11:43:34+00:00",
+ "ai_summaries": true,
+ "topics": [
+  {
+   "id": "weather",
+   "name": "Weather",
+   "emoji": "🌤️",
+   "default_on": true
+  },
+  {
+   "id": "myteams",
+   "name": "My Teams",
+   "emoji": "🏆",
+   "default_on": true
+  },
+  {
+   "id": "local",
+   "name": "Local · San Antonio",
+   "emoji": "📍",
+   "default_on": true
+  },
+  {
+   "id": "us",
+   "name": "U.S.",
+   "emoji": "🇺🇸",
+   "default_on": true
+  },
+  {
+   "id": "politics",
+   "name": "Politics",
+   "emoji": "🏛️",
+   "default_on": true
+  },
+  {
+   "id": "world",
+   "name": "World",
+   "emoji": "🌍",
+   "default_on": true
+  },
+  {
+   "id": "tech",
+   "name": "Tech",
+   "emoji": "💻",
+   "default_on": true
+  },
+  {
+   "id": "science",
+   "name": "Science & Health",
+   "emoji": "🔬",
+   "default_on": true
+  },
+  {
+   "id": "business",
+   "name": "Business (light)",
+   "emoji": "💼",
+   "default_on": true
+  },
+  {
+   "id": "sports",
+   "name": "Sports",
+   "emoji": "🏈",
+   "default_on": false
+  },
+  {
+   "id": "culture",
+   "name": "Culture & Entertainment",
+   "emoji": "🎬",
+   "default_on": false
+  }
+ ],
+ "overview": [
+  {
+   "topic": "world",
+   "text": "The U.S. and Israel launched major new strikes on Iran; Trump put the chance Iran's supreme leader was killed at “50-50.”"
+  },
+  {
+   "topic": "world",
+   "text": "Iran retaliated with attacks across the region, with explosions heard in Gulf states and several countries responding to missile threats."
+  },
+  {
+   "topic": "politics",
+   "text": "The strikes set up a clash with the new Democratic Congress, which takes over Sunday."
+  },
+  {
+   "topic": "business",
+   "text": "An economist warns continued fighting could mean higher energy costs and mortgage rates, and push the world closer to recession."
+  },
+  {
+   "topic": "us",
+   "text": "A New York Times analysis found 44 ICE officers with troubling backgrounds, including an agent who shot an immigrant."
+  },
+  {
+   "topic": "local",
+   "text": "Ron Nirenberg was sworn in as Bexar County judge on New Year's Day, promising change."
+  }
+ ],
+ "upcoming": [
+  {
+   "team": "Spurs",
+   "opponent": "Timberwolves",
+   "home": false,
+   "matchup": "Spurs at Timberwolves",
+   "time": "6:00 PM",
+   "start": "2027-01-03T18:00:00-06:00",
+   "today": false,
+   "tv": "NBA TV, DAZN MIN",
+   "record": "31-6",
+   "opp_record": "22-13",
+   "live": false
+  },
+  {
+   "team": "Cowboys",
+   "opponent": "Giants",
+   "home": true,
+   "matchup": "Cowboys vs. Giants",
+   "time": "12:00 PM",
+   "start": "2027-01-03T12:00:00-06:00",
+   "today": false,
+   "tv": "Fox",
+   "record": "5-10",
+   "opp_record": "8-6-1",
+   "live": false
+  }
+ ],
+ "stories": [
+  {
+   "headline": "✅ Spurs 120, Wizards 101",
+   "summary": "Final · at Wizards · Record 31-6",
+   "stat": "Victor Wembanyama: 24 PTS, 10 REB",
+   "sources": [
+    {
+     "name": "ESPN recap",
+     "url": "https://www.espn.com/nba/recap?gameId=401910235"
+    }
+   ],
+   "id": "team-san-antonio-spurs",
+   "topic": "myteams",
+   "why": ""
+  },
+  {
+   "id": "local-2",
+   "topic": "local",
+   "headline": "Ron Nirenberg sworn in as Bexar County judge",
+   "summary": "Nirenberg took office on New Year's Day, outlining the challenges ahead and promising change.",
+   "why": "The county judge leads Bexar County's government.",
+   "sources": [
+    {
+     "name": "KSAT",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQalBKU19QaVhsbzNXNlpwY1A2OWtoMmxFdzNNUE5lVGl4TFMzNi15TXE3MnV1VDF4aFVxaDV3eXE5ejVUWGZvb3BWaTNKYUFwbkRFdGFRZ2ZBLUtCUHZjRFNNM1d1OGV3bWVXSTlmNlphaUkxUWRWOUo0SnFHUVV1d0JrblFvVlFfQXRxSUFrckdaSHN1UlJVV1ZvNUtWQzBnbG5r?oc=5"
+    },
+    {
+     "name": "KABB",
+     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNSUs4ZW44Rko1dW52c2ZSZE4wN2dUb1pSUVpQM1RUdmN1SnB2SnBpcmgxeGVGZlkzWGtiazBxSGJ0MFhCZXFLdTg3R3pnZHV0RDJ4cTRTWWpHMEd3ZzdkZ196NDRFRzM3YlphNmxlTENVVzlVWHo2c3AxUzk2dFlqOVZ0ZjBQM3hSd282NEdSbUdsWWFiSE9oRVNjMTh0bk1Qem4xSDVlZGJiTVhLdXBQVnF2eUFoVF92aVRRMXVLSWZjRHRmQ1hGZ2FyU0pVdlplNHhndGF3?oc=5"
+    },
+    {
+     "name": "San Antonio Express-News",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOdlpQVXNFaktrVDktVDhVTnltSmgxd1hJRGE0cG51akNVamVHbDBNM1hrMl83eFRTdDBkUWZlWWlwUjVXaFc2Wk5ZMmtJak94OWNmYk5zV1hTZEV6amlPZEN5bW5YcHA3cnBYcnZVN0tYOFVYTFYybWd3YnVHSmItb2NrbTQtMUE?oc=5"
+    }
+   ],
+   "time": "2027-01-02T02:56:20+00:00"
+  },
+  {
+   "id": "local-8",
+   "topic": "local",
+   "headline": "Girl, 13, hit by suspected falling bullet on West Side",
+   "summary": "San Antonio police say a 13-year-old girl was struck by what is suspected to be a falling bullet just after 2027 began.",
+   "why": "It shows the danger of celebratory gunfire.",
+   "sources": [
+    {
+     "name": "KABB",
+     "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxPR1JVVDlMWFRwdFRUWTA5bWEtRXFTSm8tVWY5SVg5S0xwdU55cHAzWkwwZGNmcDdzaFFwMzBxZFdmdGFRaXhGOU9MWlo3dHNWOEREQlJSNUVBX09lUHdzcHlpbmtCMkNZSWpQcXpHQ21jVC1aSks5UUtHM2xwX2dpNlRick12QXk4QnNyUUM5djRTSkMxS1ZaVGxYR09PdTJ1dlJoajd4WVFSUkN1ZWh5VjFoX3dCX1FnT05JNlhCMTlMcTNmaHRpYmoxX1BkaFNORXNDeldZNzVrN0poRGIyVE5jdHc2U1NfcTlfaEN0TTFvSHhVbXlxeXJSNWdvRlNMVF9FQUthakJoT0hpeGk2VTF0T1F0b1N4Y2ViRWRfbHI?oc=5"
+    },
+    {
+     "name": "KSAT",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQMWkzS1JjRk5veVhmYjlNNzJJS0Q4OEI2dW5lVDlOZl8tb2s2amRQNFptbjlSU3h5WnpQQ1gxQXRJRG9oSkRCeEc0U3hCXzlzcFktUFdUUHFPc3hFNnJxcFRqbGJZTnBlb1B1d1ZMT2V4TFdWQUlwTFFEek1GSWxZV2MtYlo5SzlSTzJCU3VDb0NBaVlBTzRBc2o1RlR4NWdkRzJEU2ltMXRrVWd3ek03bzNZUHhnQi1Wb2g2c0ExSUdjTXBXa3c?oc=5"
+    }
+   ],
+   "time": "2027-01-02T01:05:39+00:00"
+  },
+  {
+   "id": "local-3",
+   "topic": "local",
+   "headline": "Fire destroys Leon Valley's historic Car-Vel Skate Center",
+   "summary": "A New Year's Day fire left the rink, open more than 60 years, a total loss. It is closing permanently.",
+   "why": "",
+   "sources": [
+    {
+     "name": "WOAI",
+     "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPWnBHQ0lrejl1aTdabDgyUHczNDBXMHVMY0tEdmdwUzhERS1fdk5lNWpvRFhTdkZlcHFucFhvaDlFRHdCeVJiQ1ZMSDBWTl9jazdMS3NndnFsNlRsMk50V0YtbGRJUkd3Q3BMVTA3ZGhuRm9qcW1xVzh2dlRIbURJTlF1MmpEVmpad2ZHdmtHeUkteUFkdjJzdDM0em5qSTkybUdxT0p4ZTYxTm1ZVmROSXVwbkJrakVZZWhFVF9jcWFGVF9zLVRzWGhHdDhSb2lnT0RWeWJlbHZwYlBmQmFmUVRlVko2M0dteU03dzhjQmo4UWhkU1F5ZEljOFNCcllMczh1Qw?oc=5"
+    },
+    {
+     "name": "MySA",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQeE16Wm9HRkZCakxmQ0xFbllNaGpiNURGcDFnakFocVBCZ2F5aHE4MTYwQU1EY29NY0QwbGhSTjBTWkdOSHppcFhnT1pxTU9vRm1teng2THZTdURYdjFCMU9oRVNWQzlBN2I2VFpnZ3JXV2VwV3FoODA5TnZJb29UbF9Qa21uaWYwZzl2eEc1Zw?oc=5"
+    },
+    {
+     "name": "KSAT",
+     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQemNMandMcFduWE1BS3o4bUFxV2Rzc2dzVHp0LUtMVUM4M0lhbWZ3TjVWTzBtU3FnWnp4Q1p5em80U0R6VDlCOS00N3NDcTl0eU5ubHN1TTZQTm5neXBpcWFnUnI4RG5uM1o0T0pGMGExR1Zrdk1LSU5ucFdBUnljdGM3LTVZcHZKTnBfZ3NONHZwWVNHdmpZWk9tVlhPUEFWV2pfaW5CQ1dtanZVb3JWRFJEVlFNcFdBVGttS1NPSTc0Q2hYVTg5cVVSUmx2cDlFUGtRS24tanRYMFZaRXlYUDZqMA?oc=5"
+    }
+   ],
+   "time": "2027-01-02T00:28:23+00:00"
+  },
+  {
+   "id": "us-4",
+   "topic": "us",
+   "headline": "U.S. says it used 'mother of all bombs' on Iran",
+   "summary": "The American military says it used the rarely deployed, extremely powerful weapon for the first time in the Iran war.",
+   "why": "It marks a notable step up in the firepower used.",
+   "sources": [
+    {
+     "name": "ABC News",
+     "url": "https://abcnews.com/US/wireStory/mother-bombs-us-military-iran-139309150"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/three-reasons-the-us-used-the-mother-of-all-bombs-on-iran?traffic_source=rss"
+    }
+   ],
+   "time": "2027-01-02T08:48:47+00:00"
+  },
+  {
+   "id": "us-11",
+   "topic": "us",
+   "headline": "Times finds dozens of new ICE hires with red flags",
+   "summary": "A New York Times analysis identified 44 officers with troubling backgrounds, including the agent who shot an immigrant in New York in October.",
+   "why": "It raises questions about how federal immigration officers are screened.",
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2027/01/02/us/ice-agent-hiring-problems.html"
+    }
+   ],
+   "time": "2027-01-02T10:00:50+00:00"
+  },
+  {
+   "id": "us-2",
+   "topic": "us",
+   "headline": "Wisconsin governor commutes Brendan Dassey's life sentence",
+   "summary": "Gov. Tony Evers commuted the sentence of Dassey, featured in “Making a Murderer.” He will leave prison for extended supervision in 2036.",
+   "why": "",
+   "sources": [
+    {
+     "name": "ABC News",
+     "url": "https://abcnews.com/US/wireStory/making-murderer-subject-gets-life-prison-sentence-commuted-139300507"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/making-a-murderer-brendan-dassey-life-prison-sentence-commuted/"
+    },
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2027/01/01/us/brendan-dassey-commutation-wisconsin-making-a-murderer-netflix.html"
+    }
+   ],
+   "time": "2027-01-01T21:54:17+00:00"
+  },
+  {
+   "id": "politics-8",
+   "topic": "politics",
+   "headline": "Iran strikes set up clash with incoming Democratic Congress",
+   "summary": "Missiles began falling on Iran roughly 36 hours before Democrats were due to take over Congress, setting the stage for a fight over who is in charge.",
+   "why": "The outcome could shape war decisions for the next two years.",
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2027/01/01/us/politics/trump-iran-war-power.html"
+    }
+   ],
+   "time": "2027-01-02T02:39:09+00:00"
+  },
+  {
+   "id": "politics-9",
+   "topic": "politics",
+   "headline": "Trump declassifies sensitive intelligence to justify renewed Iran war",
+   "summary": "The White House plans to detail some of the material on Saturday as the president makes his case for resuming the fight.",
+   "why": "It is the evidence the public will be asked to weigh.",
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2027/01/01/us/politics/trump-iran-intelligence.html"
+    }
+   ],
+   "time": "2027-01-02T02:44:00+00:00"
+  },
+  {
+   "id": "politics-2",
+   "topic": "politics",
+   "headline": "Commission approves Trump's overhaul of D.C. golf course",
+   "summary": "A planning commission controlled by the president's allies met New Year's Eve and advanced several of his favored D.C. projects.",
+   "why": "The rush came before Democrats take control of Congress.",
+   "sources": [
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/trump-ncpc-lincoln-memorial-dc-golf-course-hearing-new-years-eve/"
+    },
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2026/12/31/us/politics/trump-dc-construction-projects-planning-board.html"
+    }
+   ],
+   "time": "2027-01-01T10:07:39+00:00"
+  },
+  {
+   "id": "world-6",
+   "topic": "world",
+   "headline": "U.S. and Israel launch new wave of strikes on Iran",
+   "summary": "Israel says it targeted Supreme Leader Mojtaba Khamenei, and Trump put the chance he was killed at “50-50.” Iran says he is alive; there is no independent confirmation.",
+   "why": "This reopens a major war with an unclear end goal.",
+   "sources": [
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations"
+    },
+    {
+     "name": "MySA",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPc1pRam15bllkLUNqNGMwNkFoWXVQLXlIajVpSXNhQVZaM1NxWVdRTmRqNjg2MlBRMWpEVFNPYi1VZWQzajdseUwyWE9XTG5VWS1IMkt1ZVRDc3Ric2dteGZTU0dlZjlXc0tia1gwcE01T3lBaDBhMHBWdVM5dUNCSm9TOTVCa1NzR1doUWZNRXBVV0hDaWZhR3VEdkZVM3NGNE1fNWwydUJGUHBfVVE?oc=5"
+    }
+   ],
+   "time": "2027-01-02T11:38:04+00:00"
+  },
+  {
+   "id": "world-2",
+   "topic": "world",
+   "headline": "Iran strikes back across the Gulf region",
+   "summary": "Explosions were heard in Dubai, Qatar, Bahrain and Saudi Arabia, while Israel, Jordan and Kuwait said they were responding to missile threats.",
+   "why": "The conflict is spreading to countries across the region.",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2027/1/2/iran-pledges-military-response-after-new-us-israel-attacks-on-key-officials?traffic_source=rss"
+    },
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/videos/c699915z3329o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/irans-military-says-it-has-launched-a-crushing-response"
+    }
+   ],
+   "time": "2027-01-02T11:15:04+00:00"
+  },
+  {
+   "id": "world-10",
+   "topic": "world",
+   "headline": "Congo and rebels agree to one-month humanitarian ceasefire",
+   "summary": "The pause covers parts of eastern Congo, where fighting has made it harder to contain a deadly Ebola outbreak.",
+   "why": "It could help health workers fight the outbreak.",
+   "sources": [
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/world/2027/jan/01/dr-congo-ceasefire-rebel-groups"
+    }
+   ],
+   "time": "2027-01-01T15:49:49+00:00"
+  },
+  {
+   "id": "tech-6",
+   "topic": "tech",
+   "headline": "Anthropic says it sent user chat titles, location data to vendor",
+   "summary": "The company said it “unintentionally” shared Claude chat titles and location data with fraud-prevention firm Sift for more than two years.",
+   "why": "Claude users' information went somewhere it didn't need to go.",
+   "sources": [
+    {
+     "name": "The Verge",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift"
+    }
+   ],
+   "time": "2027-01-01T16:56:47+00:00"
+  },
+  {
+   "id": "tech-2",
+   "topic": "tech",
+   "headline": "AI recorder maker Plaud reports hack of user data",
+   "summary": "Plaud says a hacker may have accessed private recordings and conversations. Its AI voice recorders also produce transcripts and summaries.",
+   "why": "You could be affected if someone recorded you with one.",
+   "sources": [
+    {
+     "name": "The Verge",
+     "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder"
+    }
+   ],
+   "time": "2027-01-01T21:55:18+00:00"
+  },
+  {
+   "id": "tech-4",
+   "topic": "tech",
+   "headline": "Google raises Pixel 11 phone prices by up to $350",
+   "summary": "Increases apply across the lineup, with the Pro models hit hardest. One 512GB model went from $1,019 to $1,099.",
+   "why": "",
+   "sources": [
+    {
+     "name": "The Verge",
+     "url": "https://www.theverge.com/tech/1063999/google-pixel-11-price-hike"
+    }
+   ],
+   "time": "2027-01-01T18:03:32+00:00"
+  },
+  {
+   "id": "science-2",
+   "topic": "science",
+   "headline": "Women struggle to fill estrogen patch prescriptions",
+   "summary": "The FDA says the menopause treatment is available, but women have had trouble getting it for months amid rising demand and few drugmakers.",
+   "why": "Experts' advice: call your pharmacist and doctor, and don't just cut patches in half.",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2027/01/02/nx-s1-6097375/estrogen-patch-estradiol-menopause-fda-shortage"
+    }
+   ],
+   "time": "2027-01-02T10:00:00+00:00"
+  },
+  {
+   "id": "science-11",
+   "topic": "science",
+   "headline": "Plug-in solar kits draw safety questions after New York veto",
+   "summary": "The small kits plug into wall outlets and could cut energy bills, but a safety expert warns of potentially serious hazards.",
+   "why": "Anyone considering one should weigh the risks against savings.",
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2027/01/02/climate/plug-in-solar-kits-safety-new-york.html"
+    }
+   ],
+   "time": "2027-01-02T10:01:19+00:00"
+  },
+  {
+   "id": "science-5",
+   "topic": "science",
+   "headline": "Solar eclipse and meteor showers among 2027 sky highlights",
+   "summary": "The year's astronomical events include a remarkable solar eclipse, summer shooting stars and an unusually low full moon.",
+   "why": "",
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/weather/articles/cj7520xvewpwo?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "time": "2027-01-02T01:17:07+00:00"
+  },
+  {
+   "id": "business-12",
+   "topic": "business",
+   "headline": "Economist warns Iran conflict could tip world toward recession",
+   "summary": "Mohamed El-Erian says higher energy costs and mortgage rates are “almost inevitable” if the latest escalation continues.",
+   "why": "Both would hit household budgets directly.",
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cmwyywkxe011o?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "time": "2027-01-02T10:51:56+00:00"
+  },
+  {
+   "id": "business-4",
+   "topic": "business",
+   "headline": "New Iran strikes disrupt flights in the Persian Gulf",
+   "summary": "Renewed fighting is affecting a region with some of the world's busiest airports, threatening a recovery in aviation and tourism.",
+   "why": "Check your itinerary if you're flying through the Gulf.",
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2027/01/02/business/iran-war-flights-grounded-qatar-uae.html"
+    }
+   ],
+   "time": "2027-01-02T07:55:13+00:00"
+  },
+  {
+   "id": "business-7",
+   "topic": "business",
+   "headline": "New scholarship donations offer a federal tax credit",
+   "summary": "The groups receiving donations will give families money for costs like tuition and tutoring. A lawsuit claims private schools will benefit at public schools' expense.",
+   "why": "It could affect both your taxes and school funding.",
+   "sources": [
+    {
+     "name": "New York Times",
+     "url": "https://www.nytimes.com/2027/01/01/your-money/want-a-federal-tax-credit-you-can-donate-to-a-new-scholarship-group.html"
+    }
+   ],
+   "time": "2027-01-01T14:00:05+00:00"
+  },
+  {
+   "id": "sports-7",
+   "topic": "sports",
+   "headline": "Notre Dame beats Iowa, will face Utah in Sugar Bowl",
+   "summary": "Quarterback CJ Carr overcame mistakes to throw for 311 yards and three touchdowns, sending the Irish to the playoff semifinals.",
+   "why": "",
+   "sources": [
+    {
+     "name": "CBS Sports",
+     "url": "https://www.cbssports.com/college-football/news/cj-carr-adversity-notre-dame-iowa-college-football-playoff/"
+    },
+    {
+     "name": "Hawkeyes Wire",
+     "url": "https://sports.yahoo.com/college-football/articles/iowa-football-explains-failed-fake-111524463.html"
+    }
+   ],
+   "time": "2027-01-02T11:15:24+00:00"
+  },
+  {
+   "id": "sports-8",
+   "topic": "sports",
+   "headline": "Georgia tops BYU 31-15 to reach playoff semifinals",
+   "summary": "The Bulldogs won the Peach Bowl to advance in the College Football Playoff.",
+   "why": "",
+   "sources": [
+    {
+     "name": "College Sports Network",
+     "url": "https://sports.yahoo.com/college-football/articles/thinking-nobody-come-see-fans-113123717.html"
+    }
+   ],
+   "time": "2027-01-02T11:31:23+00:00"
+  },
+  {
+   "id": "sports-3",
+   "topic": "sports",
+   "headline": "Brazilian striker Arthur Sales dies after training injury",
+   "summary": "The 24-year-old Mamelodi Sundowns player suffered a serious head injury in training last month.",
+   "why": "",
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/sport/football/articles/cwm223yggr3no?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/sports/2027/1/2/mamelodi-sundowns-arthur-sales-brazil-dead-training-ground-injury?traffic_source=rss"
+    }
+   ],
+   "time": "2027-01-02T05:59:33+00:00"
+  },
+  {
+   "id": "culture-3",
+   "topic": "culture",
+   "headline": "Pope Leo urges peace in New Year's message",
+   "summary": "Leo XIV called for peace and salvation for a world he described as dominated by the “worship of power” and thirst for technological progress.",
+   "why": "",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2027/01/01/g-s1-162028/pope-new-year-message"
+    }
+   ],
+   "time": "2027-01-01T11:50:49+00:00"
+  },
+  {
+   "id": "culture-1",
+   "topic": "culture",
+   "headline": "Kennedy Center ends turbulent year with main building dark",
+   "summary": "A year after it was still hosting some performances, the main building is closed with no renovation date in sight.",
+   "why": "The future of a major national arts venue remains uncertain.",
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2027/01/01/nx-s1-6098035/reporters-notebook-looking-back-at-the-year-that-upended-the-kennedy-center"
+    }
+   ],
+   "time": "2027-01-01T14:44:40+00:00"
+  },
+  {
+   "id": "culture-12",
+   "topic": "culture",
+   "headline": "The Who plan first album in nearly eight years",
+   "summary": "Guitarist Pete Townshend said the band signed a deal to release the record in spring 2027.",
+   "why": "",
+   "sources": [
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.co.uk/news/articles/cmqll2v049xvo?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "time": "2027-01-01T09:40:46+00:00"
+  }
+ ],
+ "weather": {
+  "location": "San Antonio, TX",
+  "today": {
+   "date": "2027-01-02",
+   "emoji": "🌦️",
+   "desc": "Drizzle",
+   "summary": "Drizzle today, with a high of 75° and a low of 64°. No rain expected. Windy, with gusts up to 32 mph.",
+   "high": 75,
+   "low": 64,
+   "rain": 7,
+   "feels_high": 71,
+   "feels_low": 64,
+   "precip_in": 0.03,
+   "wind": 16,
+   "gust": 32,
+   "uv": 4,
+   "sunrise": "7:28 AM",
+   "sunset": "5:47 PM",
+   "slots": [
+    {
+     "label": "Morning",
+     "temp": 66,
+     "emoji": "🌦️",
+     "desc": "Drizzle",
+     "rain": 5
+    },
+    {
+     "label": "Midday",
+     "temp": 71,
+     "emoji": "☁️",
+     "desc": "Cloudy",
+     "rain": 0
+    },
+    {
+     "label": "Afternoon",
+     "temp": 74,
+     "emoji": "🌤️",
+     "desc": "Mostly clear",
+     "rain": 0
+    },
+    {
+     "label": "Evening",
+     "temp": 68,
+     "emoji": "☁️",
+     "desc": "Cloudy",
+     "rain": 0
+    }
+   ]
+  },
+  "days": [
+   {
+    "date": "2027-01-03",
+    "emoji": "🌦️",
+    "desc": "Light drizzle",
+    "high": 75,
+    "low": 57,
+    "rain": 32
+   },
+   {
+    "date": "2027-01-04",
+    "emoji": "☁️",
+    "desc": "Cloudy",
+    "high": 77,
+    "low": 56,
+    "rain": 0
+   },
+   {
+    "date": "2027-01-05",
+    "emoji": "☁️",
+    "desc": "Cloudy",
+    "high": 77,
+    "low": 58,
+    "rain": 3
+   },
+   {
+    "date": "2027-01-06",
+    "emoji": "🌦️",
+    "desc": "Light drizzle",
+    "high": 77,
+    "low": 62,
+    "rain": 3
+   },
+   {
+    "date": "2027-01-07",
+    "emoji": "☁️",
+    "desc": "Cloudy",
+    "high": 80,
+    "low": 59,
+    "rain": 5
+   },
+   {
+    "date": "2027-01-08",
+    "emoji": "⛈️",
+    "desc": "Thunderstorms",
+    "high": 77,
+    "low": 64,
+    "rain": 20
+   },
+   {
+    "date": "2027-01-09",
+    "emoji": "🌦️",
+    "desc": "Light drizzle",
+    "high": 68,
+    "low": 57,
+    "rain": 20
+   }
+  ]
+ }
+}

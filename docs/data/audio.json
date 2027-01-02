@@ -1,8 +1,8 @@
 {
- "date": "2027-01-01",
- "generated_at": "2027-01-01T11:43:23+00:00",
- "url": "https://cdn.jsdelivr.net/gh/croyal008/daily-brief@1aa4bdbb29ff77f19c81938f5e6fd4292d469a9e/brief-20270101-1147.mp3",
- "duration": 415.9,
+ "date": "2027-01-02",
+ "generated_at": "2027-01-02T11:43:34+00:00",
+ "url": "https://cdn.jsdelivr.net/gh/croyal008/daily-brief@e2d8cea0b488cbac672b4a0ebac313ba9ad280df/brief-20270102-1147.mp3",
+ "duration": 408.5,
  "voice": "Kokoro af_heart",
  "style": "host",
  "chapters": [
@@ -11,78 +11,78 @@
    "label": "Intro",
    "sid": null,
    "topic": null,
-   "text": "Happy New Year. It's Friday, January first, 2027, and if you're taking this in horizontally, no judgment. We've got Spurs, an affair in the chip business, and Jack Bauer with a legal problem."
+   "text": "Hey, happy Saturday, January second. 2027 is about a day old and it's already skipped the soft launch. We've got a war back on, a golf course, and a very good basketball team. Let's get into it."
   },
   {
-   "t": 14.45,
+   "t": 14.38,
    "label": "🌤️ Weather",
    "sid": null,
    "topic": "weather",
-   "text": "First, your San Antonio forecast. Foggy today, low sixties this morning, up to 74 this afternoon, with a low of 62 and basically no rain. It's mild, though gusts could hit 24. Saturday's cloudy, Sunday gets some heavy drizzle, and by next Friday we're up to 80. Winter's really giving it everything."
+   "text": "San Antonio first. High of 75, low of 64, a bit drizzly but nothing worth an umbrella, and windy, with gusts up to 32. A light layer does it. Tomorrow has about a one in three chance of rain. Thursday hits 80, Friday could bring thunderstorms, and next Saturday cools to 68."
   },
   {
-   "t": 36.13,
+   "t": 35.04,
    "label": "🏆 My Teams",
    "sid": "team-san-antonio-spurs",
    "topic": "myteams",
-   "text": "Your Spurs closed out the year by flattening the Charlotte Hornets, 115 to 93. Victor Wembanyama had 31 points, 13 rebounds and 4 blocks, plus half a dozen dunks, which for a man that size is basically putting dishes away. Thirty and six! They're back at it today in Washington, four o'clock on NBA TV or DAZN, against a Wizards team that's twelve and twenty-two and in the middle of some serious redecorating."
+   "text": "Your Spurs handled the Wizards, 120 to 101. Victor Wembanyama put up 24 points and 10 rebounds, which for him is a fairly calm night at the office and for Washington was plenty. That's 31 and 6. Thirty-one and six! Say it slowly. It's downright filthy."
   },
   {
-   "t": 63.14,
-   "label": "🏈 Sports",
-   "sid": "sports-2",
-   "topic": "sports",
-   "text": "About that. The Wizards have officially shipped Anthony Davis, a ten-time All-Star, to the Golden State Warriors. Back come Draymond Green, Moses Moody, Kristaps Porzingis and the Warriors' 2032 first-round pick, with no protections on it. But don't look for Draymond this afternoon. The four-time champ has permission to stay away while Washington tries to trade him again, which isn't easy when he's making 27 million dollars this season. Porzingis, who's been stuck with lingering health problems, is expected to be bought out. And if nobody wants Green, The Athletic reports the Wizards will hang on to him, because they value his toughness and his skill as a defensive communicator. Communicator. That's one word for it. Davis, meanwhile, had a jersey waiting in the Warriors' locker room before the deal was even official, and he could debut Saturday against Brooklyn."
-  },
-  {
-   "t": 115.19,
-   "label": "💻 Tech",
-   "sid": "tech-3",
-   "topic": "tech",
-   "text": "Over in tech, the New York Times has the backstory on the downfall of Jensen Huang, the leather jacket guy at the top of Nvidia, whose chips power pretty much the whole AI boom. According to the Times, things started unraveling when investigators closed in on Alice Huang, an executive at a company called Megaspeed. And Jensen, it turns out, was having an affair with her. Nvidia has always made a big deal of working closely with its partners. Apparently the boss was doing it without the leather jacket. Or anything else. It's a wild way for one of the most powerful people in technology to come undone: years spent as the face of the future, tripped up by one of the oldest moves in the book."
-  },
-  {
-   "t": 157.86,
-   "label": "🎬 Culture & Entertainment",
-   "sid": "culture-1",
-   "topic": "culture",
-   "text": "Kiefer Sutherland, Jack Bauer himself from the show 24, has been charged with three misdemeanors over an alleged run-in with an Uber driver near Sunset and Fairfax, smack in the middle of Hollywood. We're talking criminal threats, battery, and assault with force likely to cause serious injury. The driver wasn't hurt, and Sutherland has said he was defending himself. He was arrested last January and released on a 50 thousand dollar bond, so Jack Bauer could save the country in a day, but filing this took Los Angeles almost a year. Sutherland's 60 now, with some history, including 48 days in jail back in 2007 for drunk driving and violating probation. So this time he did the responsible thing and got a ride. And then, allegedly, all this."
-  },
-  {
-   "t": 205.48,
-   "label": "🎬 Culture & Entertainment",
-   "sid": "culture-2",
-   "topic": "culture",
-   "text": "Some sad music news. Louie Pérez, co-founder of Los Lobos, has died at 73 after a stroke. He met David Hidalgo in high school in Los Angeles, they pulled in three more school friends, and by 1973 they had a band. Pérez went from guitar to drums and back again, and he and Hidalgo wrote songs that ran rock and roll and rockabilly straight into norteño and other Mexican folk styles, a mix that makes plenty of sense to anybody in San Antonio. Most people know them for La Bamba, recorded for the movie about Ritchie Valens at his family's request. If that's all you know, try their 1984 album, How Will the Wolf Survive. The band says they shared more than five decades of music, friendship, laughter and brotherhood."
-  },
-  {
-   "t": 254.88,
-   "label": "🇺🇸 U.S.",
-   "sid": "us-7",
-   "topic": "us",
-   "text": "California, meanwhile, started the year getting absolutely hammered. Another big storm brought flooded streets, mudslides and blizzard conditions in the mountains, with forecasts of up to ten inches of rain in Los Angeles and sixteen higher up. The Rose Parade, Pasadena's giant New Year's Day tradition, got bumped to Saturday, a step ABC News calls unprecedented. There was even a tornado, with 75 mile an hour winds, in Altadena, a community that already went through the Eaton Fire two years ago. A man named Neil Smith says the trailer he was in went flying and landed upside down on his neighbor's property. He crawled out unscathed and said he's glad to be walking. Over in Topanga Canyon, near Malibu, firefighters rescued several families trapped by a landslide and rising water."
-  },
-  {
-   "t": 304.28,
+   "t": 54.57,
    "label": "🌍 World",
-   "sid": "world-3",
+   "sid": "world-6",
    "topic": "world",
-   "text": "Now the big one overseas. Several major outlets reported that President Trump met with his national security team Wednesday about whether to restart major combat against Iran. At a New Year's Eve event at Mar-a-Lago, his Florida club, he said nothing's imminent, but also that he wouldn't tell you if it were. Very soothing. He added that Iran is misbehaving, which is quite a word for a country you've been at war with. Iran's foreign minister says its forces are locked and loaded. Remember, the US and Israel attacked in February, killing Iran's supreme leader. The all-out fighting stopped, but the two sides still trade strikes, and a June deal to reopen the Strait of Hormuz, a crucial chokepoint for the world's oil, fell apart. Brent crude, the global oil benchmark, jumped over six percent Thursday, so keep an eye on the gas pump."
+   "text": "Now the big one. The war with Iran, about ten months old, is back at full blast. The US and Israel hit Iran early today, and Israel says it went after Mojtaba Khamenei, the Supreme Leader who took over from his father last year. Iran says he's alive, and nobody independent can confirm it either way. Trump told the New York Times the odds he's dead are fifty-fifty, maybe seventy-thirty, which is two very different numbers. The US also says that on Friday it dropped the so-called mother of all bombs, a 21,000 pound monster, on an island in the Strait of Hormuz, the narrow chokepoint for much of the world's oil. Iran fired back within minutes, it says, with missiles and drones aimed across the Gulf and at Israel and Jordan. There are deaths on both sides of the water, including civilians near a major shrine in the Iranian city of Mashhad and a man in Dubai hit by falling debris."
   },
   {
-   "t": 354.42,
+   "t": 108.18,
+   "label": "🏛️ Politics",
+   "sid": "politics-8",
+   "topic": "politics",
+   "text": "Back in Washington, check the calendar. The missiles started falling about a day and a half before Democrats were due to take over Congress. Total coincidence, I'm sure, that Trump got this in under the old management. The Constitution gives Congress the power to declare war, so expect a brawl over who's actually in charge of this thing. The president's case is that Iran was up to what he calls brazen conduct. He's declassifying sensitive intelligence that he says shows attack plans, and the White House plans to lay out some of it today. Why you'll feel it: Mohamed El-Erian, a well-known economist, says if the strikes keep going, pricier energy, higher mortgage rates and more inflation are almost inevitable. He says it could push the world closer to recession. So, great week to be a gas pump."
+  },
+  {
+   "t": 156.88,
+   "label": "🏛️ Politics",
+   "sid": "politics-2",
+   "topic": "politics",
+   "text": "Some people hoped to get lucky on New Year's Eve. The president actually did. A DC planning commission packed with his allies held a special holiday meeting and approved his plan to remake the East Potomac public golf course into a championship style one. Hundreds of people had signed up to comment over Zoom, which is a hell of a way to ring in the year. City officials sued, saying the administration was ramming it through and skipping the usual careful review, but a federal judge wouldn't stop the meeting. The White House says the current course is dangerous and decrepit and the new one will be beautiful and affordable. Also on the menu: a Lincoln Memorial promenade and painting the big office building next to the White House, well, white. The man knows what he likes."
+  },
+  {
+   "t": 202.94,
+   "label": "🇺🇸 U.S.",
+   "sid": "us-2",
+   "topic": "us",
+   "text": "Remember Making a Murderer, the Netflix series that turned everyone you know into a defense attorney in 2015? Wisconsin's governor, Tony Evers, just commuted Brendan Dassey's life sentence. Dassey was a teenager when he was convicted of rape and murder, and the big fight has always been over his confession, which critics say was coerced. This isn't a pardon, so the conviction stands. But he now gets out under supervision in 2036, when before he couldn't even ask until 2048. His lawyers wanted him out now. The victim's family opposed any early release. And the former prosecutor, Ken Kratz, called it a slap in the face to all crime victims. That's the same Ken Kratz who resigned after sexting a domestic abuse victim whose case he was handling, so he's obviously the guy to ask. Evers leaves office Monday, so this was very much a clear-out-the-desk move."
+  },
+  {
+   "t": 259.42,
+   "label": "📍 Local · San Antonio",
+   "sid": "local-3",
+   "topic": "local",
+   "text": "Closer to home, a real gut punch. Car-Vel Skate Center in Leon Valley, the little city tucked inside San Antonio's northwest side, burned on New Year's Day. It's a total loss, and it's closing for good. The place had been open more than sixty years, which means generations of people around here learned to skate there, fell on their asses there, and sweated through a couples skate with somebody whose name they may or may not remember. If that's you, today's a decent day to dig up the photos."
+  },
+  {
+   "t": 290.89,
+   "label": "🏈 Sports",
+   "sid": "sports-7",
+   "topic": "sports",
+   "text": "College football playoff time. Notre Dame beat Iowa 34 to 21 in Arlington, and quarterback CJ Carr threw for 311 yards and three touchdowns. He completed his first ten passes and looked untouchable. Then early in the second half he threw a pick that went back for a touchdown, and things got ugly. His teammates swarmed him on the sideline with the whole next play speech, and he answered with a gritty, grinding drive to steady the ship. The Irish get Utah next in the Sugar Bowl, a semifinal. Georgia's in the final four too after beating BYU 31 to 15 in the Peach Bowl. Bonus moment: Stephen A. Smith, ESPN's professional yeller, strolled onto the field before that one, waving to a not yet full stadium, and fans were not into it. The man has never seen a spotlight he didn't try to mount."
+  },
+  {
+   "t": 340.98,
    "label": "⚡ Quick hits",
    "sid": null,
    "topic": null,
-   "text": "Quick hits. Nathan Johnson, the first Democrat to be Texas attorney general in a generation, says he won't enforce the Ten Commandments classroom mandate, and he'll move against limits on abortion travel. Trump raised tariffs on Canadian cars and parts from 25 to 35 percent. After this week's US strikes on Havana, Cuba says it's open to serious talks, but its leaders aren't giving up power. California's Supreme Court blocked Governor Gavin Newsom's mass clemency for death row, though he says he'll still commute 167 sentences to life without parole. And Derrick Henry, allegedly slowing down, ran for 109 yards and two touchdowns and became the Ravens' all-time rushing touchdown leader, though they lost to the Bengals in overtime, 37 to 30."
+   "text": "Quick hits. Former mayor Ron Nirenberg is now Bexar County judge, which means running the county, no gavel required, and he's promising change. A 13-year-old girl on the West Side was struck by what police suspect was a falling bullet just after midnight, so to whoever celebrates by shooting at the sky: knock it the hell off. In Congo, the government and rebels agreed to a one month ceasefire to help fight an Ebola outbreak that's killed more than seven thousand people. Anthropic, which, full disclosure, makes the AI writing this show, admits it unintentionally sent users' chat titles to a fraud detection company for more than two years, plus possibly some location data. Those titles can quote you word for word, so I hope yours wasn't about that rash. And The Who have a new album due this spring. Pete Townshend, who's 81, says he's busy writing songs for singer Roger Daltrey to turn down."
   },
   {
-   "t": 404.04,
+   "t": 398.63,
    "label": "Wrapping up",
    "sid": null,
    "topic": null,
-   "text": "That's your first catch-up of the year. Spurs at four, jacket optional, and if your resolution is to stop sleeping with business contacts, you're already doing better than Jensen. Talk soon."
+   "text": "That's your Saturday. Hang on to your hat in that wind, enjoy being thirty-one and six, and please keep your celebrating pointed somewhere other than up. Talk tomorrow."
   }
  ],
- "backup_url": "https://github.com/croyal008/daily-brief/releases/download/podcast/brief-20270101-1147.mp3"
+ "backup_url": "https://github.com/croyal008/daily-brief/releases/download/podcast/brief-20270102-1147.mp3"
 }
